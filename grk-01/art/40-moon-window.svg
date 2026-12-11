@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 612 792" width="612" height="792" role="img" aria-labelledby="title">
+<title id="title">Moon Window</title>
+<rect width="612" height="792" fill="#ffffff"/>
+<path d="M 474 390 C 474 482.78 398.78 558 306 558 C 213.22 558 138 482.78 138 390 C 138 297.22 213.22 222 306 222 C 398.78 222 474 297.22 474 390 Z" fill="#ffffff" stroke="#000000" stroke-width="10" stroke-linecap="round" stroke-linejoin="round" data-region="1"/>
+<path d="M 432 318 C 432 340.09 414.09 358 392 358 C 369.91 358 352 340.09 352 318 C 352 295.91 369.91 278 392 278 C 414.09 278 432 295.91 432 318 Z" fill="#ffffff" stroke="#000000" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" data-region="2"/>
+<path d="M 214 290 L 221.57 307.58 L 240.63 309.35 L 226.25 321.98 L 230.46 340.65 L 214 330.88 L 197.54 340.65 L 201.75 321.98 L 187.37 309.35 L 206.43 307.58 Z" fill="#ffffff" stroke="#000000" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" data-region="3"/>
+<path d="M 230 450 L 235.41 462.56 L 249.02 463.82 L 238.75 472.84 L 241.76 486.18 L 230 479.2 L 218.24 486.18 L 221.25 472.84 L 210.98 463.82 L 224.59 462.56 Z" fill="#ffffff" stroke="#000000" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" data-region="4"/>
+<path d="M 400 446 L 406.49 461.07 L 422.83 462.58 L 410.5 473.41 L 414.11 489.42 L 400 481.04 L 385.89 489.42 L 389.5 473.41 L 377.17 462.58 L 393.51 461.07 Z" fill="#ffffff" stroke="#000000" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" data-region="5"/>
+<path d="M 300 236 L 312 236 C 315.31 236 318 238.69 318 242 L 318 538 C 318 541.31 315.31 544 312 544 L 300 544 C 296.69 544 294 541.31 294 538 L 294 242 C 294 238.69 296.69 236 300 236 Z" fill="#ffffff" stroke="#000000" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" data-region="6"/>
+<path d="M 162 378 L 450 378 C 453.31 378 456 380.69 456 384 L 456 396 C 456 399.31 453.31 402 450 402 L 162 402 C 158.69 402 156 399.31 156 396 L 156 384 C 156 380.69 158.69 378 162 378 Z" fill="#ffffff" stroke="#000000" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" data-region="7"/>
+<path d="M 520 390 C 520 508.19 424.19 604 306 604 C 187.81 604 92 508.19 92 390 C 92 271.81 187.81 176 306 176 C 424.19 176 520 271.81 520 390 Z M 474 390 C 474 482.78 398.78 558 306 558 C 213.22 558 138 482.78 138 390 C 138 297.22 213.22 222 306 222 C 398.78 222 474 297.22 474 390 Z" fill="#ffffff" stroke="#000000" stroke-width="10" stroke-linecap="round" stroke-linejoin="round" fill-rule="evenodd" data-region="8"/>
+<path d="M 158 612 L 454 612 C 458.42 612 462 615.58 462 620 L 462 630 C 462 634.42 458.42 638 454 638 L 158 638 C 153.58 638 150 634.42 150 630 L 150 620 C 150 615.58 153.58 612 158 612 Z" fill="#ffffff" stroke="#000000" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" data-region="9"/>
+<path d="M 48 22 L 564 22 C 575.05 22 584 30.95 584 42 L 584 750 C 584 761.05 575.05 770 564 770 L 48 770 C 36.95 770 28 761.05 28 750 L 28 42 C 28 30.95 36.95 22 48 22 Z" fill="none" stroke="#000000" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 56 36 L 556 36 C 563.73 36 570 42.27 570 50 L 570 742 C 570 749.73 563.73 756 556 756 L 56 756 C 48.27 756 42 749.73 42 742 L 42 50 C 42 42.27 48.27 36 56 36 Z" fill="none" stroke="#000000" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="64" y="64" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#000000">Bold &amp; Easy</text>
+<text x="548" y="64" text-anchor="end" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#000000">GRK-01</text>
+<text x="306" y="702" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="26" fill="#000000">Moon Window</text>
+<text x="306" y="732" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="15" fill="#000000">40  /  40</text>
+</svg>

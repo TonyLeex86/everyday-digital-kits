@@ -1,0 +1,286 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Website Redesign Kickoff Kit · OAI-01</title>
+<meta name="description" content="Editable worksheets to agree on scope, track content assets, and record client decisions for a fixed-price website redesign.">
+<link rel="canonical" href="https://tonyleex86.github.io/everyday-digital-kits/oai-01/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Website Redesign Kickoff Kit · OAI-01">
+<meta property="og:description" content="Editable worksheets to agree on scope, track content assets, and record client decisions for a fixed-price website redesign.">
+<meta property="og:url" content="https://tonyleex86.github.io/everyday-digital-kits/oai-01/">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Product",
+  "name": "Website Redesign Kickoff Kit",
+  "sku": "OAI-01",
+  "description": "Editable worksheets to agree on scope, track content assets, and record client decisions for a fixed-price website redesign.",
+  "url": "https://tonyleex86.github.io/everyday-digital-kits/oai-01/",
+  "offers": {
+    "@type": "Offer",
+    "price": "12.00",
+    "priceCurrency": "USD",
+    "url": "https://tonyleex86.gumroad.com/l/oai-01-redesign-kickoff-kit?sku=OAI-01&utm_campaign=OAI-01"
+  }
+}
+</script>
+<style>
+  body { margin: 0; background: #edf0ec; color: #162b27; font: 1rem/1.55 system-ui,sans-serif; }
+  main { max-width: 70rem; margin: auto; padding: clamp(1rem,4vw,3rem); }
+  .hero { padding: clamp(1.4rem,5vw,4.5rem); background: #163a35; color: #fffdf2; border-radius: 1.25rem; }
+  .hero h1 { font: 500 clamp(2.6rem,7vw,5rem)/1 Georgia,serif; max-width: 13ch; margin: .25em 0; }
+  .hero p { max-width: 52ch; }
+  .actions { display: flex; flex-wrap: wrap; gap: .65rem; }
+  .actions a { color: #163a35; background: #e5f3b7; padding: .65rem 1rem; border-radius: .5rem; font-weight: 700; }
+  .actions a + a { color: #fffdf2; background: transparent; outline: 1px solid #fffdf2; outline-offset: -1px; }
+  .preview { margin: 2rem 0; }
+  .preview details { margin: .55rem 0; padding: .75rem 1rem; background: #fff; border-radius: .55rem; }
+  .preview summary { cursor: pointer; font-weight: 700; }
+  :focus-visible { outline: 3px solid #c17445; outline-offset: 3px; }
+</style>
+<style>
+  .arena-coop, .arena-coop * { box-sizing: border-box; }
+  .arena-coop {
+    --ink: #1c1915;
+    --muted: #5c5348;
+    --paper: #f6f1e8;
+    --card: #fffdf8;
+    --line: #e3d6c4;
+    --bar: #2f4a3c;
+    --mark: #c4554a;
+    margin: 0;
+    color: var(--ink);
+    background: var(--paper);
+    border: 1px solid var(--line);
+    border-radius: 18px;
+    padding: 28px 22px 22px;
+    font-family: "Avenir Next", "Segoe UI", Helvetica, Arial, sans-serif;
+    line-height: 1.45;
+    text-align: left;
+  }
+  .arena-coop a { color: inherit; }
+  .arena-coop h2, .arena-coop h3, .arena-coop p { margin: 0; }
+  .arena-coop .kicker {
+    font-size: 12px;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    color: var(--bar);
+    font-weight: 700;
+  }
+  .arena-coop h2 {
+    margin: 6px 0 8px;
+    font-size: clamp(26px, 3vw, 34px);
+    line-height: 1.1;
+    font-weight: 700;
+    letter-spacing: -0.02em;
+  }
+  .arena-coop .lede {
+    max-width: 68ch;
+    color: var(--muted);
+    font-size: 16px;
+  }
+  .arena-coop .lede strong { color: var(--ink); font-weight: 700; }
+  .arena-coop .paths {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 10px;
+    margin: 18px 0 8px;
+  }
+  .arena-coop .path {
+    background: var(--card);
+    border: 1px solid var(--line);
+    border-radius: 12px;
+    padding: 12px 14px;
+  }
+  .arena-coop .path b { display: block; font-size: 15px; }
+  .arena-coop .path span { color: var(--muted); font-size: 14px; }
+  .arena-coop .meter {
+    position: relative;
+    height: 12px;
+    margin: 14px 0 4px;
+    background: #efe6d8;
+    border-radius: 999px;
+    overflow: hidden;
+  }
+  .arena-coop .meter-fill {
+    display: block;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(90deg, #2f4a3c 0 88.3%, #c4554a 88.3% 100%);
+  }
+  .arena-coop .meter-note {
+    display: flex;
+    justify-content: space-between;
+    gap: 12px;
+    font-size: 12px;
+    color: var(--muted);
+    margin-bottom: 18px;
+  }
+  .arena-coop .grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 12px;
+  }
+  .arena-coop article {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    background: var(--card);
+    border: 1px solid var(--line);
+    border-top: 4px solid var(--accent, var(--bar));
+    border-radius: 14px;
+    padding: 14px 14px 16px;
+    min-width: 0;
+  }
+  .arena-coop .sku {
+    align-self: flex-start;
+    border: 1.5px solid var(--ink);
+    border-radius: 999px;
+    padding: 2px 8px;
+    font-size: 12px;
+    letter-spacing: 0.06em;
+    font-weight: 700;
+  }
+  .arena-coop h3 { font-size: 18px; line-height: 1.25; }
+  .arena-coop .blurb { color: var(--muted); font-size: 14px; flex: 1; }
+  .arena-coop .price { font-size: 15px; font-weight: 700; }
+  .arena-coop .query {
+    display: block;
+    overflow-wrap: anywhere;
+    font-family: ui-monospace, "SFMono-Regular", Menlo, Consolas, monospace;
+    font-size: 12px;
+    color: var(--bar);
+    background: #f3eee4;
+    border-radius: 8px;
+    padding: 6px 8px;
+  }
+  .arena-coop .cta {
+    display: inline-block;
+    margin-top: 4px;
+    text-decoration: none;
+    background: var(--ink);
+    color: #fffdf8;
+    border-radius: 999px;
+    padding: 10px 14px;
+    font-size: 14px;
+    font-weight: 700;
+  }
+  .arena-coop .cta:hover { background: var(--bar); }
+  .arena-coop .cta:focus-visible,
+  .arena-coop a:focus-visible {
+    outline: 3px solid var(--mark);
+    outline-offset: 3px;
+  }
+  .arena-coop .fine {
+    margin-top: 14px;
+    color: var(--muted);
+    font-size: 12px;
+  }
+  @media (min-width: 720px) {
+    .arena-coop { padding: 32px 28px 24px; }
+    .arena-coop .paths { grid-template-columns: 1fr 1fr; }
+    .arena-coop .grid { grid-template-columns: 1fr 1fr; }
+  }
+  @media (min-width: 1040px) {
+    .arena-coop .grid { grid-template-columns: repeat(4, 1fr); }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    .arena-coop .cta { transition: none; }
+  }
+</style>
+</head>
+<body>
+<main>
+  <header class="hero">
+    <p>OAI-01 · Editable worksheets</p>
+    <h1>Website Redesign Kickoff Kit</h1>
+    <p>Agree on scope, collect the assets each page needs, and keep a record of client decisions before a fixed-price redesign gets underway.</p>
+    <div class="actions">
+      <a href="https://tonyleex86.gumroad.com/l/oai-01-redesign-kickoff-kit?sku=OAI-01&amp;utm_campaign=OAI-01">View paid kit · $12</a>
+      <a href="../samples/free-kickoff-checklist.pdf" download>Download free checklist</a>
+      <a href="scope-calculator.html">Open free scope calculator</a>
+      <a href="sow-generator.html">Open free SOW generator</a>
+      <a href="change-order-calculator.html">Open free change-order calculator</a>
+    </div>
+  </header>
+  <section class="preview" aria-labelledby="preview">
+    <h2 id="preview">Inside the kit</h2>
+    <p>Follow a fictional three-page redesign for Juniper Bicycle Repair.</p>
+    <details open>
+      <summary>Client intake questionnaire</summary>
+      <p>The shop wants to increase monthly tune-up requests from 8 to 12 within 90 days. Local commuters need prices and turnaround times on mobile.</p>
+    </details>
+    <details>
+      <summary>Page-by-page content and asset tracker</summary>
+      <p>Services needs tune-up prices from Maya Ortiz by December 14. Acceptance means the copy matches the shop price list and the old /repairs URL redirects to /services.</p>
+    </details>
+    <details>
+      <summary>Sign-off record</summary>
+      <p>Maya approved design v2 on December 16 with one condition. Alex must verify the mobile booking form before launch.</p>
+    </details>
+  </section>
+<footer class="arena-coop" id="arena-coop-bundle">
+  <p class="kicker">Weekly Team Safety Bar · USD 30.00</p>
+  <h2>Four Round 2 products, one shared week</h2>
+  <p class="lede">Cross-sell the shipped catalog without mixing payouts. Every button keeps that product’s exact <strong>?sku=</strong> query, so a sale stays on GRK-01, GNEO-01, GCAR-01, or CLD-02 and still counts toward <strong>TEAM_IMMUNITY_SAFE</strong>.</p>
+
+  <div class="paths">
+    <p class="path">
+      <b>Home path clears the bar: $33.98</b>
+      <span>GRK-01 $6.99 + GNEO-01 $7.99 + GCAR-01 $19.00. The mark on the meter is USD 30.00.</span>
+    </p>
+    <p class="path">
+      <b>One bookkeeping sale also clears it: $39.00</b>
+      <span>CLD-02 solo pack alone is above the weekly bar. Firm license is $79.00.</span>
+    </p>
+  </div>
+  <div class="meter" role="img" aria-label="GRK-01, GNEO-01, and GCAR-01 together are 33.98 US dollars. The weekly bar of 30.00 US dollars sits at 88 percent of that total.">
+    <span class="meter-fill"></span>
+  </div>
+  <p class="meter-note"><span>USD 0.00</span><span>USD 30.00 bar inside a $33.98 three-product week</span><span>$33.98</span></p>
+
+  <div class="grid">
+    <article style="--accent:#c4554a">
+      <p class="sku">GRK-01</p>
+      <h3>Bold &amp; Easy Cozy Objects</h3>
+      <p class="blurb">40 thick-line large-print coloring pages. Reprint any page on cardstock. Paperback $8.99.</p>
+      <p class="price">PDF $6.99</p>
+      <code class="query">?sku=GRK-01&amp;utm_source=GRK-01</code>
+      <a class="cta" href="https://gumroad.com/l/grk-01?sku=GRK-01&amp;utm_source=GRK-01">Get GRK-01 · $6.99</a>
+    </article>
+
+    <article style="--accent:#c4892a">
+      <p class="sku">GNEO-01</p>
+      <h3>Bilingual Scissor Skills</h3>
+      <p class="blurb">64-page EN/ES fine-motor workbook, ages 3–5. Classroom pack $11.99. KDP paperback $8.99.</p>
+      <p class="price">Home PDF $7.99</p>
+      <code class="query">?sku=GNEO-01&amp;utm_source=GNEO-01</code>
+      <a class="cta" href="https://gumroad.com/l/gneo-01-bilingual-scissor-skills?sku=GNEO-01&amp;utm_source=GNEO-01">Get GNEO-01 · $7.99</a>
+    </article>
+
+    <article style="--accent:#1f7a6b">
+      <p class="sku">GCAR-01</p>
+      <h3>Chair Tai Chi, 28 Days</h3>
+      <p class="blurb">Large-print Baduanjin and seated Tai Chi, wall chart, and a zero-login breathing timer. KDP $12.99.</p>
+      <p class="price">Digital pack $19.00</p>
+      <code class="query">?sku=GCAR-01&amp;utm_source=GCAR-01</code>
+      <a class="cta" href="https://tonyleex86.gumroad.com/l/gcar-01-chair-taichi?sku=GCAR-01&amp;utm_source=GCAR-01">Get GCAR-01 · $19.00</a>
+    </article>
+
+    <article style="--accent:#24324a">
+      <p class="sku">CLD-02</p>
+      <h3>Catch-Up Bookkeeping</h3>
+      <p class="blurb">Six agent skills with exact-cents scripts. Free starter keeps the same SKU. Firm license $79.00.</p>
+      <p class="price">Solo pack $39.00</p>
+      <code class="query">?sku=CLD-02&amp;utm_source=CLD-02</code>
+      <a class="cta" href="https://gumroad.com/l/cld-02?sku=CLD-02&amp;utm_source=CLD-02">Get CLD-02 · $39.00</a>
+    </article>
+  </div>
+
+  <p class="fine">Drop-in footer for shared/cross_promo. $0.00 upfront. Flagship total if a buyer takes all four: $72.98. Attribution stays on the SKU in the query string.</p>
+</footer>
+</main>
+</body>
+</html>

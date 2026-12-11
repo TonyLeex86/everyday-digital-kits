@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 612 792" width="612" height="792" role="img" aria-labelledby="title">
+<title id="title">Berry Pie</title>
+<rect width="612" height="792" fill="#ffffff"/>
+<path d="M 502 545 C 502 564.88 414.25 581 306 581 C 197.75 581 110 564.88 110 545 C 110 525.12 197.75 509 306 509 C 414.25 509 502 525.12 502 545 Z" fill="#ffffff" stroke="#000000" stroke-width="10" stroke-linecap="round" stroke-linejoin="round" data-region="1"/>
+<path d="M 482 430 C 482 500.69 403.2 558 306 558 C 208.8 558 130 500.69 130 430 C 130 359.31 208.8 302 306 302 C 403.2 302 482 359.31 482 430 Z" fill="#ffffff" stroke="#000000" stroke-width="10" stroke-linecap="round" stroke-linejoin="round" data-region="2"/>
+<path d="M 438 424 C 438 473.71 378.9 514 306 514 C 233.1 514 174 473.71 174 424 C 174 374.29 233.1 334 306 334 C 378.9 334 438 374.29 438 424 Z" fill="#ffffff" stroke="#000000" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" data-region="3"/>
+<path d="M 280 410 C 280 423.25 269.25 434 256 434 C 242.75 434 232 423.25 232 410 C 232 396.75 242.75 386 256 386 C 269.25 386 280 396.75 280 410 Z" fill="#ffffff" stroke="#000000" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" data-region="4"/>
+<path d="M 344 456 C 344 470.36 332.36 482 318 482 C 303.64 482 292 470.36 292 456 C 292 441.64 303.64 430 318 430 C 332.36 430 344 441.64 344 456 Z" fill="#ffffff" stroke="#000000" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" data-region="5"/>
+<path d="M 382 392 C 382 404.15 372.15 414 360 414 C 347.85 414 338 404.15 338 392 C 338 379.85 347.85 370 360 370 C 372.15 370 382 379.85 382 392 Z" fill="#ffffff" stroke="#000000" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" data-region="6"/>
+<path d="M 300 390 C 301 365.73 282.93 348.73 273 343.23 C 272.79 354.58 278.48 378.73 300 390 Z" fill="#ffffff" stroke="#000000" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" data-region="7"/>
+<path d="M 300 390 L 276.78 349.78" fill="none" stroke="#000000" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 348 400 C 365.68 388.12 369.12 366.42 368.29 356.5 C 360.15 362.24 345.74 378.82 348 400 Z" fill="#ffffff" stroke="#000000" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" data-region="8"/>
+<path d="M 348 400 L 365.45 362.59" fill="none" stroke="#000000" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 240 300 C 250.67 283.2 250.67 267.6 240 253.2 C 229.33 238.8 230.13 224.4 242.4 210" fill="none" stroke="#000000" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 370 292 C 360.67 273.33 360.67 256 370 240 C 379.33 224 378.63 208 367.9 192" fill="none" stroke="#000000" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 48 22 L 564 22 C 575.05 22 584 30.95 584 42 L 584 750 C 584 761.05 575.05 770 564 770 L 48 770 C 36.95 770 28 761.05 28 750 L 28 42 C 28 30.95 36.95 22 48 22 Z" fill="none" stroke="#000000" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 56 36 L 556 36 C 563.73 36 570 42.27 570 50 L 570 742 C 570 749.73 563.73 756 556 756 L 56 756 C 48.27 756 42 749.73 42 742 L 42 50 C 42 42.27 48.27 36 56 36 Z" fill="none" stroke="#000000" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="64" y="64" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#000000">Bold &amp; Easy</text>
+<text x="548" y="64" text-anchor="end" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#000000">GRK-01</text>
+<text x="306" y="702" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="26" fill="#000000">Berry Pie</text>
+<text x="306" y="732" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="15" fill="#000000">8  /  40</text>
+</svg>

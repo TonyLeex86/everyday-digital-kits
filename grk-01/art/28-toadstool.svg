@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 612 792" width="612" height="792" role="img" aria-labelledby="title">
+<title id="title">Toadstool</title>
+<rect width="612" height="792" fill="#ffffff"/>
+<path d="M 290 400 L 322 400 C 335.25 400 346 410.75 346 424 L 346 551 C 346 564.25 335.25 575 322 575 L 290 575 C 276.75 575 266 564.25 266 551 L 266 424 C 266 410.75 276.75 400 290 400 Z" fill="#ffffff" stroke="#000000" stroke-width="10" stroke-linecap="round" stroke-linejoin="round" data-region="1"/>
+<path d="M 376 575 C 376 584.94 344.66 593 306 593 C 267.34 593 236 584.94 236 575 C 236 565.06 267.34 557 306 557 C 344.66 557 376 565.06 376 575 Z" fill="#ffffff" stroke="#000000" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" data-region="2"/>
+<path d="M 110 410 C 110 340.96 197.75 285 306 285 C 414.25 285 502 340.96 502 410 Z" fill="#ffffff" stroke="#000000" stroke-width="10" stroke-linecap="round" stroke-linejoin="round" data-region="3"/>
+<path d="M 254 350 C 254 363.25 243.25 374 230 374 C 216.75 374 206 363.25 206 350 C 206 336.75 216.75 326 230 326 C 243.25 326 254 336.75 254 350 Z" fill="#ffffff" stroke="#000000" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" data-region="4"/>
+<path d="M 334 328 C 334 343.46 321.46 356 306 356 C 290.54 356 278 343.46 278 328 C 278 312.54 290.54 300 306 300 C 321.46 300 334 312.54 334 328 Z" fill="#ffffff" stroke="#000000" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" data-region="5"/>
+<path d="M 400 355 C 400 367.15 390.15 377 378 377 C 365.85 377 356 367.15 356 355 C 356 342.85 365.85 333 378 333 C 390.15 333 400 342.85 400 355 Z" fill="#ffffff" stroke="#000000" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" data-region="6"/>
+<path d="M 356 385 C 356 393.84 348.84 401 340 401 C 331.16 401 324 393.84 324 385 C 324 376.16 331.16 369 340 369 C 348.84 369 356 376.16 356 385 Z" fill="#ffffff" stroke="#000000" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" data-region="7"/>
+<path d="M 210 575 C 235.87 579.42 258.23 563.67 266.38 554.48 C 254.23 552.68 226.98 554.99 210 575 Z" fill="#ffffff" stroke="#000000" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" data-region="8"/>
+<path d="M 210 575 L 258.49 557.35" fill="none" stroke="#000000" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 400 580 C 378.31 562.97 349.33 565.13 336.97 568.89 C 347.3 576.65 373.79 588.58 400 580 Z" fill="#ffffff" stroke="#000000" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" data-region="9"/>
+<path d="M 400 580 L 345.8 570.44" fill="none" stroke="#000000" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 48 22 L 564 22 C 575.05 22 584 30.95 584 42 L 584 750 C 584 761.05 575.05 770 564 770 L 48 770 C 36.95 770 28 761.05 28 750 L 28 42 C 28 30.95 36.95 22 48 22 Z" fill="none" stroke="#000000" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 56 36 L 556 36 C 563.73 36 570 42.27 570 50 L 570 742 C 570 749.73 563.73 756 556 756 L 56 756 C 48.27 756 42 749.73 42 742 L 42 50 C 42 42.27 48.27 36 56 36 Z" fill="none" stroke="#000000" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="64" y="64" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#000000">Bold &amp; Easy</text>
+<text x="548" y="64" text-anchor="end" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#000000">GRK-01</text>
+<text x="306" y="702" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="26" fill="#000000">Toadstool</text>
+<text x="306" y="732" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="15" fill="#000000">28  /  40</text>
+</svg>

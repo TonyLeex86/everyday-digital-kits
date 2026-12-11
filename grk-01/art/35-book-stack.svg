@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 612 792" width="612" height="792" role="img" aria-labelledby="title">
+<title id="title">Book Stack</title>
+<rect width="612" height="792" fill="#ffffff"/>
+<path d="M 144.99 486.61 L 457.27 453.79 C 461.67 453.33 465.6 456.52 466.06 460.91 L 472.13 518.59 C 472.59 522.99 469.4 526.92 465.01 527.39 L 152.73 560.21 C 148.33 560.67 144.4 557.48 143.94 553.09 L 137.87 495.41 C 137.41 491.01 140.6 487.08 144.99 486.61 Z" fill="#ffffff" stroke="#000000" stroke-width="10" stroke-linecap="round" stroke-linejoin="round" data-region="1"/>
+<path d="M 166.52 379.32 L 459.4 404.94 C 463.81 405.33 467.06 409.21 466.68 413.61 L 462.14 465.41 C 461.76 469.81 457.88 473.07 453.48 472.68 L 160.6 447.06 C 156.19 446.67 152.94 442.79 153.32 438.39 L 157.86 386.59 C 158.24 382.19 162.12 378.93 166.52 379.32 Z" fill="#ffffff" stroke="#000000" stroke-width="10" stroke-linecap="round" stroke-linejoin="round" data-region="2"/>
+<path d="M 154.07 324.68 L 457.33 303.48 C 461.74 303.17 465.56 306.49 465.87 310.9 L 469.35 360.78 C 469.66 365.19 466.34 369.01 461.93 369.32 L 158.67 390.52 C 154.26 390.83 150.44 387.51 150.13 383.1 L 146.65 333.22 C 146.34 328.81 149.66 324.99 154.07 324.68 Z" fill="#ffffff" stroke="#000000" stroke-width="10" stroke-linecap="round" stroke-linejoin="round" data-region="3"/>
+<path d="M 436 290 L 448 290 C 451.31 290 454 292.69 454 296 L 454 414 C 454 417.31 451.31 420 448 420 L 436 420 C 432.69 420 430 417.31 430 414 L 430 296 C 430 292.69 432.69 290 436 290 Z" fill="#ffffff" stroke="#000000" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" data-region="4"/>
+<path d="M 300 363 C 300 363 280 351 280 339 C 280 331.5 286.67 327 293.33 327 C 296.67 327 300 330 300 330 C 300 330 303.33 327 306.67 327 C 313.33 327 320 331.5 320 339 C 320 351 300 363 300 363 Z" fill="#ffffff" stroke="#000000" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" data-region="5"/>
+<path d="M 264 530 C 264 548.78 248.78 564 230 564 C 211.22 564 196 548.78 196 530 C 196 511.22 211.22 496 230 496 C 248.78 496 264 511.22 264 530 Z" fill="#ffffff" stroke="#000000" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" data-region="6"/>
+<path d="M 358 532 C 358 550.78 342.78 566 324 566 C 305.22 566 290 550.78 290 532 C 290 513.22 305.22 498 324 498 C 342.78 498 358 513.22 358 532 Z" fill="#ffffff" stroke="#000000" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" data-region="7"/>
+<path d="M 264 530 L 290 532" fill="none" stroke="#000000" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 198 516 L 160 470" fill="none" stroke="#000000" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 356 518 L 410 468" fill="none" stroke="#000000" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 48 22 L 564 22 C 575.05 22 584 30.95 584 42 L 584 750 C 584 761.05 575.05 770 564 770 L 48 770 C 36.95 770 28 761.05 28 750 L 28 42 C 28 30.95 36.95 22 48 22 Z" fill="none" stroke="#000000" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 56 36 L 556 36 C 563.73 36 570 42.27 570 50 L 570 742 C 570 749.73 563.73 756 556 756 L 56 756 C 48.27 756 42 749.73 42 742 L 42 50 C 42 42.27 48.27 36 56 36 Z" fill="none" stroke="#000000" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="64" y="64" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#000000">Bold &amp; Easy</text>
+<text x="548" y="64" text-anchor="end" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#000000">GRK-01</text>
+<text x="306" y="702" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="26" fill="#000000">Book Stack</text>
+<text x="306" y="732" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="15" fill="#000000">35  /  40</text>
+</svg>

@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 612 792" width="612" height="792" role="img" aria-labelledby="title">
+<title id="title">Oven Mitt</title>
+<rect width="612" height="792" fill="#ffffff"/>
+<path d="M 300 168 L 312 168 C 316.42 168 320 171.58 320 176 L 320 230 C 320 234.42 316.42 238 312 238 L 300 238 C 295.58 238 292 234.42 292 230 L 292 176 C 292 171.58 295.58 168 300 168 Z" fill="#ffffff" stroke="#000000" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" data-region="1"/>
+<path d="M 332 162 C 332 176.36 320.36 188 306 188 C 291.64 188 280 176.36 280 162 C 280 147.64 291.64 136 306 136 C 320.36 136 332 147.64 332 162 Z M 318 162 C 318 168.63 312.63 174 306 174 C 299.37 174 294 168.63 294 162 C 294 155.37 299.37 150 306 150 C 312.63 150 318 155.37 318 162 Z" fill="#ffffff" stroke="#000000" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" fill-rule="evenodd" data-region="2"/>
+<path d="M 248 430 C 248 470.87 224.72 504 196 504 C 167.28 504 144 470.87 144 430 C 144 389.13 167.28 356 196 356 C 224.72 356 248 389.13 248 430 Z" fill="#ffffff" stroke="#000000" stroke-width="10" stroke-linecap="round" stroke-linejoin="round" data-region="3"/>
+<path d="M 300 250 L 330 250 C 379.71 250 420 290.29 420 340 L 420 460 C 420 509.71 379.71 550 330 550 L 300 550 C 250.29 550 210 509.71 210 460 L 210 340 C 210 290.29 250.29 250 300 250 Z" fill="#ffffff" stroke="#000000" stroke-width="10" stroke-linecap="round" stroke-linejoin="round" data-region="4"/>
+<path d="M 228 236 L 400 236 C 407.73 236 414 242.27 414 250 L 414 292 C 414 299.73 407.73 306 400 306 L 228 306 C 220.27 306 214 299.73 214 292 L 214 250 C 214 242.27 220.27 236 228 236 Z" fill="#ffffff" stroke="#000000" stroke-width="10" stroke-linecap="round" stroke-linejoin="round" data-region="5"/>
+<path d="M 236 258 L 392 258 C 395.31 258 398 260.69 398 264 L 398 274 C 398 277.31 395.31 280 392 280 L 236 280 C 232.69 280 230 277.31 230 274 L 230 264 C 230 260.69 232.69 258 236 258 Z" fill="#ffffff" stroke="#000000" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" data-region="6"/>
+<path d="M 330 429 C 330 429 298 409.67 298 390.33 C 298 378.25 308.67 371 319.33 371 C 324.67 371 330 375.83 330 375.83 C 330 375.83 335.33 371 340.67 371 C 351.33 371 362 378.25 362 390.33 C 362 409.67 330 429 330 429 Z" fill="#ffffff" stroke="#000000" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" data-region="7"/>
+<path d="M 48 22 L 564 22 C 575.05 22 584 30.95 584 42 L 584 750 C 584 761.05 575.05 770 564 770 L 48 770 C 36.95 770 28 761.05 28 750 L 28 42 C 28 30.95 36.95 22 48 22 Z" fill="none" stroke="#000000" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 56 36 L 556 36 C 563.73 36 570 42.27 570 50 L 570 742 C 570 749.73 563.73 756 556 756 L 56 756 C 48.27 756 42 749.73 42 742 L 42 50 C 42 42.27 48.27 36 56 36 Z" fill="none" stroke="#000000" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="64" y="64" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#000000">Bold &amp; Easy</text>
+<text x="548" y="64" text-anchor="end" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#000000">GRK-01</text>
+<text x="306" y="702" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="26" fill="#000000">Oven Mitt</text>
+<text x="306" y="732" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="15" fill="#000000">39  /  40</text>
+</svg>

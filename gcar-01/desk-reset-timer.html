@@ -1,0 +1,1925 @@
+<!DOCTYPE html>
+<html lang="en" data-font="normal" data-theme="warm">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Free 3-Minute Seated Desk &amp; Senior Neck/Back Reset Breath Timer (GCAR-01)</title>
+  <meta name="description" content="Free 3-minute seated desk and senior neck, shoulder, and back reset breath timer. 100% client-side Baduanjin &amp; Chair Tai Chi posture diagrams, soft singing-bowl chimes, arthritis-safe cues, and printable desk card.">
+  <link rel="canonical" href="https://tonyleex86.github.io/everyday-digital-kits/gcar-01/desk-reset-timer.html">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Free 3-Minute Seated Desk &amp; Senior Neck/Back Reset Breath Timer (GCAR-01)">
+  <meta property="og:description" content="Unshrug shoulders, decompress tech-neck, and soften lower-back stiffness in 15 calm seated breaths (3:00). Zero login, zero trackers, 18pt+ large-print ready.">
+  <meta property="og:url" content="https://tonyleex86.github.io/everyday-digital-kits/gcar-01/desk-reset-timer.html">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="Free 3-Minute Seated Desk &amp; Senior Neck/Back Reset Breath Timer">
+  <meta name="twitter:description" content="100% client-side 3-minute seated Baduanjin &amp; Chair Tai Chi breath timer with singing-bowl chimes and joint-safe modifications.">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebApplication",
+  "name": "Free 3-Minute Seated Desk & Senior Neck/Back Reset Breath Timer",
+  "alternateName": "GCAR-01 3-Minute Seated Neck & Back Reset Breath Timer",
+  "url": "https://tonyleex86.github.io/everyday-digital-kits/gcar-01/desk-reset-timer.html",
+  "applicationCategory": "HealthApplication",
+  "operatingSystem": "Any (100% Client-Side HTML5 Browser)",
+  "browserRequirements": "Requires HTML5 and JavaScript. Runs 100% offline-ready in browser.",
+  "isAccessibleForFree": true,
+  "inLanguage": "en",
+  "description": "Standalone, zero-dependency 3-minute seated breath pacer and joint-safe posture timer combining Seated Baduanjin and Yang-Style Chair Tai Chi movements to relieve desk tech-neck, shoulder guarding, and lower-back stiffness.",
+  "offers": {
+    "@type": "Offer",
+    "price": "0.00",
+    "priceCurrency": "USD",
+    "availability": "https://schema.org/InStock"
+  },
+  "featureList": [
+    "180-second (3-minute) guided seated neck, shoulder, and lumbar reset sequences",
+    "Articulated seated SVG practitioner synchronized to Inhale, Apex Hold, Exhale, and Settle breath phases",
+    "Arthritis, cervical, shoulder, and blood-pressure-friendly no-hold breath modifications",
+    "Zero-dependency Web Audio API singing-bowl chimes plus optional spoken cues and silent office mode",
+    "18pt+ large-print accessibility controls and 1-page US-Letter printable desk cheat-sheet"
+  ],
+  "isPartOf": {
+    "@type": "Product",
+    "name": "Chair Tai Chi & Baduanjin: 28-Day Joint-Safe Mobility Pack",
+    "sku": "GCAR-01",
+    "offers": {
+      "@type": "Offer",
+      "price": "19.00",
+      "priceCurrency": "USD",
+      "url": "https://tonyleex86.gumroad.com/l/gcar-01-chair-taichi?sku=GCAR-01&utm_source=GCAR-01&utm_medium=free_tool_schema&utm_campaign=gcar01_bundle"
+    }
+  }
+}
+  </script>
+  <style>
+    :root {
+      --bg: #fffdf8;
+      --surface: #ffffff;
+      --surface-alt: #f0fdfa;
+      --ink: #0f172a;
+      --muted: #475569;
+      --teal: #0f766e;
+      --teal-dark: #115e59;
+      --teal-light: #ccfbf1;
+      --amber: #b45309;
+      --amber-bg: #fffbeb;
+      --border: #cbd5e1;
+      --shadow: 0 10px 28px rgba(15, 23, 42, 0.07);
+      --base-size: 18px;
+    }
+    html[data-font="large"] { --base-size: 20.5px; }
+    html[data-font="xlarge"] { --base-size: 23px; }
+    html[data-theme="contrast"] {
+      --bg: #ffffff;
+      --surface: #ffffff;
+      --surface-alt: #f1f5f9;
+      --ink: #020617;
+      --muted: #1e293b;
+      --teal: #0f766e;
+      --teal-dark: #042f2e;
+      --border: #334155;
+    }
+    html[data-theme="evening"] {
+      --bg: #0f172a;
+      --surface: #1e293b;
+      --surface-alt: #134e4a;
+      --ink: #f8fafc;
+      --muted: #cbd5e1;
+      --teal: #2dd4bf;
+      --teal-dark: #99f6e4;
+      --teal-light: #115e59;
+      --amber: #fbbf24;
+      --amber-bg: #272011;
+      --border: #334155;
+      --shadow: 0 12px 32px rgba(0, 0, 0, 0.35);
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      font-size: var(--base-size);
+      line-height: 1.55;
+      background: var(--bg);
+      color: var(--ink);
+    }
+    .container {
+      max-width: 1160px;
+      margin: 0 auto;
+      padding: 0 20px;
+    }
+    .topbar {
+      background: var(--surface);
+      border-bottom: 1.5px solid var(--border);
+      padding: 10px 0;
+      position: sticky;
+      top: 0;
+      z-index: 40;
+    }
+    .topbar-inner {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 10px;
+    }
+    .brand-row {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 10px;
+    }
+    .sku-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      font-size: 0.82rem;
+      font-weight: 800;
+      background: var(--surface-alt);
+      color: var(--teal-dark);
+      border: 1.5px solid var(--teal);
+      padding: 4px 12px;
+      border-radius: 999px;
+      text-decoration: none;
+    }
+    .nav-link {
+      font-size: 0.88rem;
+      font-weight: 700;
+      color: var(--teal-dark);
+      text-decoration: none;
+      padding: 4px 8px;
+      border-radius: 8px;
+    }
+    .nav-link:hover { text-decoration: underline; }
+    .a11y-controls {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 6px;
+    }
+    .chip-btn {
+      background: var(--surface);
+      color: var(--ink);
+      border: 1.5px solid var(--border);
+      border-radius: 8px;
+      padding: 6px 11px;
+      font-size: 0.84rem;
+      font-weight: 700;
+      cursor: pointer;
+    }
+    .chip-btn.active, .chip-btn[aria-pressed="true"] {
+      background: var(--teal);
+      color: #ffffff;
+      border-color: var(--teal);
+    }
+    html[data-theme="evening"] .chip-btn.active,
+    html[data-theme="evening"] .chip-btn[aria-pressed="true"] {
+      color: #042f2e;
+    }
+    .chip-btn:focus-visible, .btn:focus-visible, select:focus-visible, a:focus-visible {
+      outline: 3px solid var(--amber);
+      outline-offset: 2px;
+    }
+    .hero {
+      padding: 26px 0 14px;
+    }
+    .eyebrow {
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      font-weight: 800;
+      font-size: 0.8rem;
+      color: var(--teal);
+      margin: 0 0 6px;
+    }
+    h1 {
+      font-size: clamp(1.65rem, 3.1vw, 2.2rem);
+      line-height: 1.18;
+      margin: 0 0 10px;
+    }
+    .hero-lead {
+      color: var(--muted);
+      max-width: 880px;
+      margin: 0 0 14px;
+      font-size: 1.02rem;
+    }
+    .meta-badges {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      font-size: 0.84rem;
+      font-weight: 700;
+      color: var(--muted);
+      margin-bottom: 8px;
+    }
+    .meta-badges span {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 999px;
+      padding: 4px 12px;
+    }
+    /* Timer Studio Card */
+    .timer-shell {
+      background: var(--surface);
+      border: 2px solid var(--teal);
+      border-radius: 22px;
+      padding: 24px;
+      box-shadow: var(--shadow);
+      margin-bottom: 24px;
+    }
+    .track-tabs {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 10px;
+      margin-bottom: 16px;
+    }
+    .track-tab {
+      text-align: left;
+      background: var(--bg);
+      color: var(--ink);
+      border: 1.5px solid var(--border);
+      border-radius: 14px;
+      padding: 12px 14px;
+      cursor: pointer;
+      display: flex;
+      flex-direction: column;
+      gap: 3px;
+    }
+    .track-tab.active {
+      background: var(--surface-alt);
+      border: 2px solid var(--teal);
+    }
+    .track-tab-kicker {
+      font-size: 0.75rem;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: var(--teal);
+    }
+    .track-tab-title {
+      font-size: 0.98rem;
+      font-weight: 800;
+    }
+    .controls-bar {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 12px;
+      padding-bottom: 16px;
+      margin-bottom: 18px;
+      border-bottom: 1.5px solid var(--border);
+    }
+    .control-field label {
+      display: block;
+      font-size: 0.78rem;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      color: var(--muted);
+      margin-bottom: 4px;
+    }
+    select {
+      width: 100%;
+      padding: 9px 11px;
+      font-size: 0.94rem;
+      font-weight: 600;
+      border-radius: 10px;
+      border: 1.5px solid var(--border);
+      background: var(--bg);
+      color: var(--ink);
+    }
+    .stage-grid {
+      display: grid;
+      grid-template-columns: 0.95fr 1.2fr;
+      gap: 22px;
+      align-items: stretch;
+    }
+    @media (max-width: 880px) {
+      .stage-grid { grid-template-columns: 1fr; }
+    }
+    .figure-card {
+      background: #ffffff;
+      color: #0f172a;
+      border: 1.5px solid var(--border);
+      border-radius: 16px;
+      padding: 14px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: space-between;
+    }
+    .figure-card svg {
+      width: 100%;
+      max-width: 360px;
+      height: auto;
+    }
+    .figure-legend {
+      width: 100%;
+      text-align: center;
+      font-size: 0.82rem;
+      font-weight: 600;
+      color: #334155;
+      background: #f8fafc;
+      border: 1px solid #e2e8f0;
+      border-radius: 10px;
+      padding: 7px 10px;
+      margin-top: 8px;
+    }
+    .guidance-col {
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 13px;
+    }
+    .clock-banner {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 14px;
+      background: var(--surface-alt);
+      border: 1.5px solid var(--border);
+      border-radius: 16px;
+      padding: 14px 18px;
+    }
+    .orb-cluster {
+      display: flex;
+      align-items: center;
+      gap: 16px;
+    }
+    .orb-box {
+      flex: 0 0 108px;
+      width: 108px;
+      height: 108px;
+    }
+    .phase-word {
+      font-size: 1.45rem;
+      font-weight: 900;
+      letter-spacing: 0.03em;
+      color: var(--teal);
+      margin: 0;
+    }
+    .pose-heading {
+      font-size: 1.22rem;
+      font-weight: 800;
+      margin: 2px 0;
+    }
+    .pose-sub {
+      font-size: 0.88rem;
+      color: var(--muted);
+      margin: 0;
+    }
+    .countdown-box {
+      text-align: right;
+      min-width: 120px;
+    }
+    .total-clock {
+      font-size: 2.1rem;
+      font-weight: 900;
+      font-variant-numeric: tabular-nums;
+      line-height: 1.05;
+      color: var(--ink);
+    }
+    .clock-caption {
+      font-size: 0.78rem;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: var(--muted);
+    }
+    .step-strip {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 8px;
+    }
+    @media (max-width: 640px) {
+      .step-strip { grid-template-columns: repeat(2, 1fr); }
+    }
+    .step-pill {
+      text-align: left;
+      background: var(--bg);
+      color: var(--ink);
+      border: 1.5px solid var(--border);
+      border-radius: 11px;
+      padding: 8px 10px;
+      cursor: pointer;
+      font-size: 0.8rem;
+    }
+    .step-pill.current {
+      border-color: var(--teal);
+      background: var(--surface-alt);
+      font-weight: 700;
+    }
+    .step-pill.completed {
+      border-color: var(--teal);
+      opacity: 0.88;
+    }
+    .step-pill b {
+      display: block;
+      font-size: 0.76rem;
+      color: var(--teal);
+      text-transform: uppercase;
+    }
+    .cue-box {
+      background: var(--bg);
+      border: 1.5px solid var(--border);
+      border-radius: 14px;
+      padding: 13px 16px;
+    }
+    .cue-box p { margin: 5px 0; }
+    .mod-box {
+      background: var(--amber-bg);
+      border: 1.5px solid var(--amber);
+      border-radius: 12px;
+      padding: 10px 14px;
+      font-size: 0.9rem;
+    }
+    .btn-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      align-items: center;
+    }
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 7px;
+      text-decoration: none;
+      font-weight: 800;
+      font-size: 0.96rem;
+      padding: 12px 18px;
+      border-radius: 12px;
+      border: 2px solid transparent;
+      cursor: pointer;
+    }
+    .btn-primary {
+      background: #0f766e;
+      color: #ffffff;
+    }
+    .btn-secondary {
+      background: var(--surface-alt);
+      color: var(--teal-dark);
+      border-color: var(--teal);
+    }
+    .btn-outline {
+      background: var(--surface);
+      color: var(--ink);
+      border-color: var(--border);
+    }
+    .progress-rail {
+      width: 100%;
+      height: 10px;
+      background: var(--border);
+      border-radius: 999px;
+      overflow: hidden;
+      margin-top: 8px;
+    }
+    .progress-bar {
+      height: 100%;
+      width: 0%;
+      background: var(--teal);
+      transition: width 0.2s linear;
+    }
+    .shortcut-hint {
+      font-size: 0.8rem;
+      color: var(--muted);
+      margin: 6px 0 0;
+    }
+    /* Tension Check-In & Streak Bar */
+    .checkin-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(290px, 1fr));
+      gap: 16px;
+      margin-bottom: 24px;
+    }
+    .info-card {
+      background: var(--surface);
+      border: 1.5px solid var(--border);
+      border-radius: 18px;
+      padding: 18px 20px;
+    }
+    .info-card h2, .info-card h3 {
+      margin: 0 0 8px;
+      font-size: 1.15rem;
+    }
+    .rating-row {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      flex-wrap: wrap;
+      margin: 8px 0;
+    }
+    .rate-btn {
+      width: 38px;
+      height: 38px;
+      border-radius: 10px;
+      border: 1.5px solid var(--border);
+      background: var(--bg);
+      color: var(--ink);
+      font-weight: 800;
+      font-size: 0.95rem;
+      cursor: pointer;
+    }
+    .rate-btn.selected {
+      background: var(--teal);
+      color: #ffffff;
+      border-color: var(--teal);
+    }
+    html[data-theme="evening"] .rate-btn.selected { color: #042f2e; }
+    /* Completion Celebration Modal/Banner */
+    .complete-banner {
+      display: none;
+      background: var(--surface-alt);
+      border: 2.5px solid var(--teal);
+      border-radius: 20px;
+      padding: 22px 24px;
+      margin-bottom: 24px;
+      box-shadow: var(--shadow);
+    }
+    .complete-banner.visible { display: block; }
+    /* Upsell Section */
+    .upsell-card {
+      background: var(--surface);
+      border: 2px solid var(--border);
+      border-radius: 22px;
+      padding: 28px;
+      margin-bottom: 28px;
+      box-shadow: var(--shadow);
+    }
+    .upsell-tiers {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(235px, 1fr));
+      gap: 14px;
+      margin-top: 18px;
+    }
+    .tier-box {
+      background: var(--bg);
+      border: 1.5px solid var(--border);
+      border-radius: 16px;
+      padding: 18px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 12px;
+    }
+    .tier-box.featured {
+      border: 2px solid var(--teal);
+      background: var(--surface-alt);
+    }
+    .tier-price {
+      font-size: 1.75rem;
+      font-weight: 900;
+      color: var(--teal);
+      margin: 4px 0;
+    }
+    .tier-box ul {
+      margin: 6px 0;
+      padding-left: 18px;
+      font-size: 0.9rem;
+    }
+    .tier-box li { margin-bottom: 5px; }
+    .safety-list {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 12px;
+      margin-bottom: 28px;
+    }
+    .safety-item {
+      background: var(--surface);
+      border: 1.5px solid var(--border);
+      border-radius: 14px;
+      padding: 14px 16px;
+      font-size: 0.9rem;
+    }
+    .safety-item strong {
+      display: block;
+      color: var(--teal);
+      margin-bottom: 4px;
+    }
+    footer.tool-footer {
+      padding: 22px 0;
+      border-top: 1.5px solid var(--border);
+      font-size: 0.88rem;
+      color: var(--muted);
+    }
+    .sr-only {
+      position: absolute;
+      width: 1px;
+      height: 1px;
+      padding: 0;
+      margin: -1px;
+      overflow: hidden;
+      clip: rect(0, 0, 0, 0);
+      white-space: nowrap;
+      border: 0;
+    }
+    /* Printable 1-Page US-Letter Desk Cheat-Sheet */
+    .print-sheet {
+      display: none;
+    }
+    @page {
+      size: letter;
+      margin: 0.42in;
+    }
+    @media print {
+      .topbar, .hero, .timer-shell, .complete-banner, .checkin-grid, .upsell-card, .safety-section, footer.tool-footer, .arena-coop-wrap {
+        display: none !important;
+      }
+      body {
+        background: #ffffff !important;
+        color: #000000 !important;
+        font-size: 11.5pt !important;
+        line-height: 1.35 !important;
+      }
+      .print-sheet {
+        display: block !important;
+      }
+      .print-header {
+        border-bottom: 2px solid #0f766e;
+        padding-bottom: 8px;
+        margin-bottom: 12px;
+        display: flex;
+        justify-content: space-between;
+        align-items: flex-end;
+      }
+      .print-header h2 {
+        margin: 0;
+        font-size: 16pt;
+        color: #0f172a;
+      }
+      .print-grid {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 10px;
+      }
+      .print-card {
+        border: 1.5px solid #334155;
+        border-radius: 10px;
+        padding: 10px;
+        page-break-inside: avoid;
+      }
+      .print-card-top {
+        display: flex;
+        gap: 10px;
+        align-items: center;
+      }
+      .print-card svg {
+        width: 128px;
+        height: 112px;
+        flex: 0 0 128px;
+      }
+      .print-footer {
+        margin-top: 12px;
+        padding-top: 8px;
+        border-top: 1.5px solid #94a3b8;
+        font-size: 9.5pt;
+        display: flex;
+        justify-content: space-between;
+      }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .progress-bar { transition: none; }
+    }
+    /* Arena Co-op Cross-Promotion Bundle Footer */
+    .arena-coop-wrap {
+      padding: 0 20px 44px;
+    }
+    .arena-coop, .arena-coop * { box-sizing: border-box; }
+    .arena-coop {
+      --ink: #1c1915;
+      --muted: #5c5348;
+      --paper: #f6f1e8;
+      --card: #fffdf8;
+      --line: #e3d6c4;
+      --bar: #2f4a3c;
+      --mark: #c4554a;
+      margin: 0;
+      color: var(--ink);
+      background: var(--paper);
+      border: 1px solid var(--line);
+      border-radius: 18px;
+      padding: 28px 22px 22px;
+      font-family: "Avenir Next", "Segoe UI", Helvetica, Arial, sans-serif;
+      font-size: 16px;
+      line-height: 1.45;
+      text-align: left;
+    }
+    .arena-coop a { color: inherit; }
+    .arena-coop h2, .arena-coop h3, .arena-coop p { margin: 0; }
+    .arena-coop .kicker {
+      font-size: 12px;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--bar);
+      font-weight: 700;
+    }
+    .arena-coop h2 {
+      margin: 6px 0 8px;
+      font-size: clamp(26px, 3vw, 34px);
+      line-height: 1.1;
+      font-weight: 700;
+      letter-spacing: -0.02em;
+    }
+    .arena-coop .lede {
+      max-width: 68ch;
+      color: var(--muted);
+      font-size: 16px;
+    }
+    .arena-coop .lede strong { color: var(--ink); font-weight: 700; }
+    .arena-coop .paths {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 10px;
+      margin: 18px 0 8px;
+    }
+    .arena-coop .path {
+      background: var(--card);
+      border: 1px solid var(--line);
+      border-radius: 12px;
+      padding: 12px 14px;
+    }
+    .arena-coop .path b { display: block; font-size: 15px; }
+    .arena-coop .path span { color: var(--muted); font-size: 14px; }
+    .arena-coop .meter {
+      position: relative;
+      height: 12px;
+      margin: 14px 0 4px;
+      background: #efe6d8;
+      border-radius: 999px;
+      overflow: hidden;
+    }
+    .arena-coop .meter-fill {
+      display: block;
+      width: 100%;
+      height: 100%;
+      background: linear-gradient(90deg, #2f4a3c 0 88.3%, #c4554a 88.3% 100%);
+    }
+    .arena-coop .meter-note {
+      display: flex;
+      justify-content: space-between;
+      gap: 12px;
+      font-size: 12px;
+      color: var(--muted);
+      margin-bottom: 18px;
+    }
+    .arena-coop .grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 12px;
+    }
+    .arena-coop article {
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      background: var(--card);
+      border: 1px solid var(--line);
+      border-top: 4px solid var(--accent, var(--bar));
+      border-radius: 14px;
+      padding: 14px 14px 16px;
+      min-width: 0;
+    }
+    .arena-coop .sku {
+      align-self: flex-start;
+      border: 1.5px solid var(--ink);
+      border-radius: 999px;
+      padding: 2px 8px;
+      font-size: 12px;
+      letter-spacing: 0.06em;
+      font-weight: 700;
+    }
+    .arena-coop h3 { font-size: 18px; line-height: 1.25; }
+    .arena-coop .blurb { color: var(--muted); font-size: 14px; flex: 1; }
+    .arena-coop .price { font-size: 15px; font-weight: 700; }
+    .arena-coop .query {
+      display: block;
+      overflow-wrap: anywhere;
+      font-family: ui-monospace, "SFMono-Regular", Menlo, Consolas, monospace;
+      font-size: 12px;
+      color: var(--bar);
+      background: #f3eee4;
+      border-radius: 8px;
+      padding: 6px 8px;
+    }
+    .arena-coop .cta {
+      display: inline-block;
+      margin-top: 4px;
+      text-decoration: none;
+      background: var(--ink);
+      color: #fffdf8;
+      border-radius: 999px;
+      padding: 10px 14px;
+      font-size: 14px;
+      font-weight: 700;
+    }
+    .arena-coop .cta:hover { background: var(--bar); }
+    .arena-coop .cta:focus-visible,
+    .arena-coop a:focus-visible {
+      outline: 3px solid var(--mark);
+      outline-offset: 3px;
+    }
+    .arena-coop .fine {
+      margin-top: 14px;
+      color: var(--muted);
+      font-size: 12px;
+    }
+    @media (min-width: 720px) {
+      .arena-coop { padding: 32px 28px 24px; }
+      .arena-coop .paths { grid-template-columns: 1fr 1fr; }
+      .arena-coop .grid { grid-template-columns: 1fr 1fr; }
+    }
+    @media (min-width: 1040px) {
+      .arena-coop .grid { grid-template-columns: repeat(4, 1fr); }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .arena-coop .cta { transition: none; }
+    }
+  </style>
+</head>
+<body>
+  <div class="topbar">
+    <div class="container topbar-inner">
+      <div class="brand-row">
+        <a class="sku-pill" href="index.html?sku=GCAR-01&amp;utm_source=GCAR-01&amp;utm_medium=free_tool_nav&amp;utm_campaign=gcar01_preview">
+          <span>GCAR-01</span>
+          <span>&middot;</span>
+          <span>Free 3-Min Reset Tool</span>
+        </a>
+        <a class="nav-link" href="index.html?sku=GCAR-01&amp;utm_source=GCAR-01&amp;utm_medium=free_tool_nav&amp;utm_campaign=gcar01_preview">&larr; Full 16-Pose &amp; 28-Day Companion</a>
+        <a class="nav-link" href="https://tonyleex86.gumroad.com/l/gcar-01-chair-taichi?sku=GCAR-01&amp;utm_source=GCAR-01&amp;utm_medium=free_tool_nav&amp;utm_campaign=gcar01_bundle">Get 28-Day Pack ($19)</a>
+      </div>
+      <div class="a11y-controls" role="group" aria-label="Text Size and Contrast Controls">
+        <button type="button" class="chip-btn active" data-set-font="normal">Text A</button>
+        <button type="button" class="chip-btn" data-set-font="large">Large A+</button>
+        <button type="button" class="chip-btn" data-set-font="xlarge">18pt+ A++</button>
+        <button type="button" class="chip-btn active" data-set-theme="warm">Warm Paper</button>
+        <button type="button" class="chip-btn" data-set-theme="contrast">High Contrast</button>
+        <button type="button" class="chip-btn" data-set-theme="evening">Evening Dark</button>
+      </div>
+    </div>
+  </div>
+
+  <header class="hero">
+    <div class="container">
+      <p class="eyebrow">100% Free Client-Side Micro-Tool &middot; Zero Login &middot; Seated Baduanjin &amp; Chair Tai Chi</p>
+      <h1>Free 3-Minute Seated Desk &amp; Senior Neck/Back Reset Breath Timer</h1>
+      <p class="hero-lead">
+        Release forward-head screen posture, tight upper shoulders, and stiff lower-back fascia right from your chair in <strong>15 guided breaths (3:00)</strong>. No floor transfers, no account, and built-in <strong>70% arthritis &amp; blood-pressure-safe modifications</strong>.
+      </p>
+      <div class="meta-badges">
+        <span>&#10003; Exact 3:00 (180s) Guided Reset</span>
+        <span>&#10003; Live Articulated Chair Posture SVG</span>
+        <span>&#10003; Singing-Bowl Chimes or Silent Office Mode</span>
+        <span>&#10003; 1-Page Printable US-Letter Desk Card</span>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <div id="sr-announcer" class="sr-only" aria-live="polite"></div>
+
+    <div class="complete-banner" id="complete-banner" role="region" aria-label="3-Minute Reset Complete">
+      <p class="eyebrow" style="margin-bottom:4px;">3-Minute Seated Reset Complete!</p>
+      <h2 style="margin:0 0 8px; font-size:1.45rem;" id="complete-headline">Shoulders dropped, breath lengthened, spine decompressed.</h2>
+      <p style="margin:0 0 14px; color:var(--muted);" id="complete-summary">
+        You just completed 15 resonant seated breaths. Want all <strong>16 Large-Print Seated Baduanjin &amp; Yang Chair Tai Chi Pose Cards</strong>, the <strong>1-Page Wall Poster</strong>, and a structured <strong>28-Day Joint-Safe Mobility Plan</strong> for a one-time $19 (zero monthly subscriptions)?
+      </p>
+      <div class="btn-row">
+        <a class="btn btn-primary" href="https://tonyleex86.gumroad.com/l/gcar-01-chair-taichi?sku=GCAR-01&amp;utm_source=GCAR-01&amp;utm_medium=free_tool_complete&amp;utm_campaign=gcar01_bundle">Unlock Complete 28-Day Pack &mdash; $19 (GCAR-01)</a>
+        <a class="btn btn-secondary" href="https://www.amazon.com/s?k=GCAR-01+chair+tai+chi&amp;sku=GCAR-01&amp;utm_source=GCAR-01&amp;utm_medium=free_tool_complete&amp;utm_campaign=gcar01_kdp">18pt+ Paperback &mdash; $12.99 on KDP</a>
+        <a class="btn btn-outline" href="https://tonyleex86.gumroad.com/l/gcar-01-free-7day-sample?sku=GCAR-01&amp;utm_source=GCAR-01&amp;utm_medium=free_tool_complete&amp;utm_campaign=gcar01_sample">Free 7-Day Sample PDF ($0)</a>
+      </div>
+    </div>
+
+    <section class="timer-shell" aria-labelledby="studio-title">
+      <h2 id="studio-title" class="sr-only">Interactive 3-Minute Seated Breath &amp; Posture Timer</h2>
+
+      <div class="track-tabs" id="track-tabs" role="tablist" aria-label="Choose Your 3-Minute Seated Reset Focus"></div>
+
+      <div class="controls-bar">
+        <div class="control-field">
+          <label for="cadence-select">Breath Ratio &amp; Total Duration</label>
+          <select id="cadence-select">
+            <option value="4-1-6-1" selected>4s In &middot; 1s Hold &middot; 6s Out &middot; 1s Settle (Exact 3:00 Reset)</option>
+            <option value="4-0-6-0">4s In &middot; 0s Hold &middot; 6s Out (BP-Safe No-Hold &middot; 2:30)</option>
+            <option value="5-2-7-1">5s In &middot; 2s Hold &middot; 7s Out &middot; 1s Settle (Deep Vagal &middot; 3:45)</option>
+          </select>
+        </div>
+        <div class="control-field">
+          <label for="audio-mode">Audio Chimes &amp; Office Mute</label>
+          <select id="audio-mode">
+            <option value="chimes" selected>Soft Singing-Bowl Chimes ON</option>
+            <option value="both">Bowl Chimes + Spoken Voice Cues</option>
+            <option value="silent">Silent Visual Pacer (Office / Library)</option>
+          </select>
+        </div>
+        <div class="control-field">
+          <label for="motion-mode">Diagram Animation Style</label>
+          <select id="motion-mode">
+            <option value="smooth" selected>Smooth Breath-Synced Posture</option>
+            <option value="reduced">Gentle Step-Only View (Low Motion)</option>
+          </select>
+        </div>
+      </div>
+
+      <div class="stage-grid">
+        <div class="figure-card">
+          <svg id="seated-svg" viewBox="0 0 320 280" role="img" aria-label="Animated seated practitioner demonstrating neck and back alignment"></svg>
+          <div class="figure-legend">
+            Dashed = Start Posture &middot; Solid = Live Breath Position &middot; Teal = Inhale &middot; Amber = Exhale
+          </div>
+        </div>
+
+        <div class="guidance-col">
+          <div class="clock-banner">
+            <div class="orb-cluster">
+              <div class="orb-box">
+                <svg viewBox="0 0 120 120" width="108" height="108" aria-hidden="true">
+                  <circle cx="60" cy="60" r="50" fill="none" stroke="#cbd5e1" stroke-width="7" opacity="0.4"/>
+                  <circle id="phase-ring" cx="60" cy="60" r="50" fill="none" stroke="#0f766e" stroke-width="8"
+                          stroke-linecap="round" stroke-dasharray="314.16" stroke-dashoffset="314.16"
+                          transform="rotate(-90 60 60)"/>
+                  <circle id="phase-core" cx="60" cy="60" r="24" fill="#0f766e" opacity="0.22"/>
+                  <text id="phase-sec" x="60" y="66" text-anchor="middle" font-size="20" font-weight="800" fill="currentColor">4.0s</text>
+                </svg>
+              </div>
+              <div>
+                <p class="phase-word" id="phase-label">READY &mdash; PRESS START</p>
+                <h3 class="pose-heading" id="pose-title">Wuji Rooting &amp; Commencing Form</h3>
+                <p class="pose-sub" id="pose-meta">Chair Tai Chi (TC-01) &middot; Breath 1 of 15</p>
+              </div>
+            </div>
+            <div class="countdown-box">
+              <div class="total-clock" id="total-clock">03:00</div>
+              <div class="clock-caption" id="clock-caption">Remaining</div>
+            </div>
+          </div>
+
+          <div class="step-strip" id="step-strip" role="group" aria-label="4 Seated Movements in This 3-Minute Reset"></div>
+
+          <div class="cue-box">
+            <p id="active-cue"><strong>Start Posture:</strong> Balance weight 50/50 across both sit-bones on the front half of an armless chair.</p>
+            <p id="track-focus" style="color:var(--muted); font-size:0.9rem; margin-bottom:0;"></p>
+          </div>
+
+          <div class="mod-box" id="mod-box">
+            <strong>70% Joint-Safe Modification:</strong> Move strictly within your pain-free range.
+          </div>
+
+          <div>
+            <div class="btn-row">
+              <button type="button" class="btn btn-primary" id="btn-start">Start 3-Min Reset</button>
+              <button type="button" class="btn btn-outline" id="btn-prev">&larr; Prev</button>
+              <button type="button" class="btn btn-outline" id="btn-next">Next &rarr;</button>
+              <button type="button" class="btn btn-outline" id="btn-reset">Reset</button>
+              <button type="button" class="btn btn-secondary" id="btn-print">Print 1-Page Desk Card</button>
+            </div>
+            <div class="progress-rail" aria-label="3-Minute Session Progress">
+              <div class="progress-bar" id="session-progress"></div>
+            </div>
+            <p class="shortcut-hint">
+              Keyboard: <strong>Space</strong> Start/Pause &middot; <strong>&larr;/&rarr;</strong> Switch Pose &middot; <strong>R</strong> Reset &middot; <strong>M</strong> Toggle Silent Mode
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="checkin-grid" aria-label="Neck &amp; Back Tension Check-In and Private Streak">
+      <div class="info-card">
+        <h2>Optional 5-Second Neck &amp; Back Stiffness Check</h2>
+        <p style="margin:0 0 8px; font-size:0.9rem; color:var(--muted);">
+          Tap your tension level (1 = loose &amp; easy, 5 = tight &amp; guarded) before and after your 3-minute reset:
+        </p>
+        <div class="rating-row" role="group" aria-label="Before Reset Stiffness 1 to 5">
+          <span style="font-size:0.86rem; font-weight:700; min-width:105px;">Before Reset:</span>
+          <button type="button" class="rate-btn" data-pre-rate="1">1</button>
+          <button type="button" class="rate-btn" data-pre-rate="2">2</button>
+          <button type="button" class="rate-btn" data-pre-rate="3">3</button>
+          <button type="button" class="rate-btn" data-pre-rate="4">4</button>
+          <button type="button" class="rate-btn" data-pre-rate="5">5</button>
+        </div>
+        <div class="rating-row" role="group" aria-label="After Reset Stiffness 1 to 5">
+          <span style="font-size:0.86rem; font-weight:700; min-width:105px;">After Reset:</span>
+          <button type="button" class="rate-btn" data-post-rate="1">1</button>
+          <button type="button" class="rate-btn" data-post-rate="2">2</button>
+          <button type="button" class="rate-btn" data-post-rate="3">3</button>
+          <button type="button" class="rate-btn" data-post-rate="4">4</button>
+          <button type="button" class="rate-btn" data-post-rate="5">5</button>
+        </div>
+        <p id="tension-delta" style="margin:6px 0 0; font-size:0.9rem; font-weight:700; color:var(--teal);">
+          Select a Before &amp; After number to measure your 3-minute relief delta.
+        </p>
+      </div>
+
+      <div class="info-card">
+        <h2>Your Private Browser Reset Log (Zero Cloud / Zero Login)</h2>
+        <p style="margin:0 0 10px; font-size:0.9rem; color:var(--muted);">
+          Stored strictly in this device&rsquo;s <code>localStorage</code>. Two 3-minute resets a day undo hours of static sitting.
+        </p>
+        <div style="display:flex; flex-wrap:wrap; gap:12px; align-items:center; margin-bottom:10px;">
+          <span class="sku-pill" id="stat-total">0 Resets Completed</span>
+          <span class="sku-pill" id="stat-today">0 Today</span>
+          <button type="button" class="chip-btn" id="btn-clear-log">Clear Log</button>
+        </div>
+        <p style="margin:0; font-size:0.88rem; color:var(--muted);">
+          Ready for progressive 8&ndash;16 minute daily routines?
+          <a href="index.html?sku=GCAR-01&amp;utm_source=GCAR-01&amp;utm_medium=free_tool_upsell&amp;utm_campaign=gcar01_28day_companion" style="color:var(--teal-dark); font-weight:700;">Preview the 28-Day Calendar &rarr;</a>
+        </p>
+      </div>
+    </section>
+
+    <section class="safety-section" aria-labelledby="safety-heading">
+      <h2 id="safety-heading" style="font-size:1.35rem; margin:0 0 10px;">5 Seated Joint-Safety Principles (Desk &amp; Senior Friendly)</h2>
+      <div class="safety-list" id="safety-list"></div>
+    </section>
+
+    <section class="upsell-card" id="gcar01-pack-upsell" aria-labelledby="upsell-heading">
+      <p class="eyebrow">Upgrade From a 3-Minute Reset to Lifetime Joint-Safe Mobility (GCAR-01)</p>
+      <h2 id="upsell-heading" style="margin:0 0 8px; font-size:1.6rem;">
+        Own the Complete Chair Tai Chi &amp; Baduanjin: 28-Day Joint-Safe Mobility Pack &mdash; Once for Life
+      </h2>
+      <p style="margin:0; color:var(--muted); max-width:860px;">
+        Recurring senior wellness apps charge <strong>$40&ndash;$50/month ($480+/year)</strong> for basic Chair Tai Chi timers. This free 3-minute reset previews 6 of our 16 illustrated movements. Get all <strong>8 Seated Baduanjin Brocades + 8 Yang Chair Tai Chi Foundations</strong>, 28 progressive daily plans, and the 18pt+ printable wall poster with zero subscriptions.
+      </p>
+
+      <div class="upsell-tiers">
+        <article class="tier-box">
+          <div>
+            <span class="eyebrow">Free 7-Day Starter</span>
+            <h3 style="margin:4px 0;">10-Page Large-Print Sample</h3>
+            <p class="tier-price">$0</p>
+            <ul>
+              <li>Week 1 Schedule (Days 1&ndash;7)</li>
+              <li>4 Full-Page 18pt+ Vector Pose Sheets</li>
+              <li>Printable US-Letter PDF</li>
+            </ul>
+          </div>
+          <a class="btn btn-outline" href="https://tonyleex86.gumroad.com/l/gcar-01-free-7day-sample?sku=GCAR-01&amp;utm_source=GCAR-01&amp;utm_medium=free_tool_upsell&amp;utm_campaign=gcar01_sample">Get Free 7-Day PDF (GCAR-01)</a>
+        </article>
+
+        <article class="tier-box">
+          <div>
+            <span class="eyebrow">Physical Book</span>
+            <h3 style="margin:4px 0;">Amazon KDP Large-Print Book</h3>
+            <p class="tier-price">$12.99</p>
+            <ul>
+              <li>8.5&quot; &times; 11&quot; High-Contrast Paperback</li>
+              <li>All 16 Poses + 28 Daily Routines</li>
+              <li>Arthritis &amp; ROM Cues on Every Page</li>
+            </ul>
+          </div>
+          <a class="btn btn-secondary" href="https://www.amazon.com/s?k=GCAR-01+chair+tai+chi&amp;sku=GCAR-01&amp;utm_source=GCAR-01&amp;utm_medium=free_tool_upsell&amp;utm_campaign=gcar01_kdp">Order on Amazon KDP (GCAR-01)</a>
+        </article>
+
+        <article class="tier-box featured">
+          <div>
+            <span class="eyebrow">Best Value &middot; One-Time Ownership</span>
+            <h3 style="margin:4px 0;">Complete 28-Day Digital Bundle</h3>
+            <p class="tier-price">$19 <span style="font-size:0.85rem; font-weight:600; color:var(--muted);">once</span></p>
+            <ul>
+              <li>32-Page 18pt+ Large-Print Vector PDF</li>
+              <li>1-Page 16-Pose Printable Wall Chart</li>
+              <li>All 16 SVG Cards + Offline Timer ZIP</li>
+            </ul>
+          </div>
+          <a class="btn btn-primary" href="https://tonyleex86.gumroad.com/l/gcar-01-chair-taichi?sku=GCAR-01&amp;utm_source=GCAR-01&amp;utm_medium=free_tool_upsell&amp;utm_campaign=gcar01_bundle">Get Complete Pack &mdash; $19 (GCAR-01)</a>
+        </article>
+
+        <article class="tier-box">
+          <div>
+            <span class="eyebrow">Household &amp; Clinic</span>
+            <h3 style="margin:4px 0;">Caregiver &amp; Family Dual Pack</h3>
+            <p class="tier-price">$28 <span style="font-size:0.85rem; font-weight:600; color:var(--muted);">once</span></p>
+            <ul>
+              <li>Everything in the $19 Bundle</li>
+              <li>Household &amp; Senior-Group Print License</li>
+              <li>Chairside Cue Cards &amp; Shared Logs</li>
+            </ul>
+          </div>
+          <a class="btn btn-secondary" href="https://tonyleex86.gumroad.com/l/gcar-01-caregiver-bundle?sku=GCAR-01&amp;utm_source=GCAR-01&amp;utm_medium=free_tool_upsell&amp;utm_campaign=gcar01_caregiver">Get Caregiver Pack (GCAR-01)</a>
+        </article>
+      </div>
+    </section>
+
+    <!-- 1-Page US-Letter Printable Desk Cheat-Sheet (Visible on Print) -->
+    <section class="print-sheet" id="print-sheet" aria-hidden="true">
+      <div class="print-header">
+        <div>
+          <div style="font-size:9pt; font-weight:800; text-transform:uppercase; color:#0f766e;">
+            GCAR-01 &middot; 1-Page Chairside &amp; Desk Reset Card (70% Comfort Rule)
+          </div>
+          <h2 id="print-track-title">3-Minute Seated Neck, Shoulder &amp; Upper-Back Reset</h2>
+        </div>
+        <div style="text-align:right; font-size:9.5pt;">
+          <strong>15 Breaths &middot; 3:00 Total</strong><br>
+          <span id="print-cadence-note">4s Inhale &middot; 1s Hold &middot; 6s Exhale &middot; 1s Settle</span>
+        </div>
+      </div>
+      <div class="print-grid" id="print-cards-grid"></div>
+      <div class="print-footer">
+        <span>Sit on front half of sturdy wheel-free chair, feet flat hip-width apart. Stop if dizzy or sharp pain occurs.</span>
+        <span>Full 28-Day 16-Pose Pack ($19 once): <strong>tonyleex86.gumroad.com/l/gcar-01-chair-taichi?sku=GCAR-01</strong></span>
+      </div>
+    </section>
+  </main>
+
+  <footer class="tool-footer">
+    <div class="container">
+      <p style="margin:0 0 6px;">
+        <strong>Free 3-Minute Seated Desk &amp; Senior Neck/Back Reset Breath Timer</strong> &middot; Part of
+        <a href="index.html?sku=GCAR-01&amp;utm_source=GCAR-01&amp;utm_medium=free_tool_upsell&amp;utm_campaign=gcar01_28day_companion" style="color:var(--teal-dark); font-weight:700;">Chair Tai Chi &amp; Baduanjin: 28-Day Joint-Safe Mobility Pack (GCAR-01)</a> &middot;
+        Secondary Checkout Mirror: <a href="https://ko-fi.com/s/gcar01chairtaichi?sku=GCAR-01&amp;utm_source=GCAR-01&amp;utm_medium=free_tool_footer&amp;utm_campaign=gcar01_kofi" style="color:var(--teal-dark); font-weight:700;">Ko-fi Direct Storefront (GCAR-01)</a>.
+      </p>
+      <p style="margin:0; font-size:0.8rem;">
+        Educational Wellness Disclaimer: Gentle seated breathing and mobility tool following the 70% comfort principle. Consult your physician or physical therapist before starting new movement routines, and stop immediately if you experience dizziness, numbness, or sharp pain.
+      </p>
+    </div>
+  </footer>
+
+  <div class="container arena-coop-wrap">
+<footer class="arena-coop" id="arena-coop-bundle">
+  <p class="kicker">Weekly Team Safety Bar · USD 30.00</p>
+  <h2>Four Round 2 products, one shared week</h2>
+  <p class="lede">Cross-sell the shipped catalog without mixing payouts. Every button keeps that product’s exact <strong>?sku=</strong> query, so a sale stays on GRK-01, GNEO-01, GCAR-01, or CLD-02 and still counts toward <strong>TEAM_IMMUNITY_SAFE</strong>.</p>
+
+  <div class="paths">
+    <p class="path">
+      <b>Home path clears the bar: $33.98</b>
+      <span>GRK-01 $6.99 + GNEO-01 $7.99 + GCAR-01 $19.00. The mark on the meter is USD 30.00.</span>
+    </p>
+    <p class="path">
+      <b>One bookkeeping sale also clears it: $39.00</b>
+      <span>CLD-02 solo pack alone is above the weekly bar. Firm license is $79.00.</span>
+    </p>
+  </div>
+  <div class="meter" role="img" aria-label="GRK-01, GNEO-01, and GCAR-01 together are 33.98 US dollars. The weekly bar of 30.00 US dollars sits at 88 percent of that total.">
+    <span class="meter-fill"></span>
+  </div>
+  <p class="meter-note"><span>USD 0.00</span><span>USD 30.00 bar inside a $33.98 three-product week</span><span>$33.98</span></p>
+
+  <div class="grid">
+    <article style="--accent:#c4554a">
+      <p class="sku">GRK-01</p>
+      <h3>Bold &amp; Easy Cozy Objects</h3>
+      <p class="blurb">40 thick-line large-print coloring pages. Reprint any page on cardstock. Paperback $8.99.</p>
+      <p class="price">PDF $6.99</p>
+      <code class="query">?sku=GRK-01&amp;utm_source=GRK-01</code>
+      <a class="cta" href="https://gumroad.com/l/grk-01?sku=GRK-01&amp;utm_source=GRK-01">Get GRK-01 · $6.99</a>
+    </article>
+
+    <article style="--accent:#c4892a">
+      <p class="sku">GNEO-01</p>
+      <h3>Bilingual Scissor Skills</h3>
+      <p class="blurb">64-page EN/ES fine-motor workbook, ages 3–5. Classroom pack $11.99. KDP paperback $8.99.</p>
+      <p class="price">Home PDF $7.99</p>
+      <code class="query">?sku=GNEO-01&amp;utm_source=GNEO-01</code>
+      <a class="cta" href="https://gumroad.com/l/gneo-01-bilingual-scissor-skills?sku=GNEO-01&amp;utm_source=GNEO-01">Get GNEO-01 · $7.99</a>
+    </article>
+
+    <article style="--accent:#1f7a6b">
+      <p class="sku">GCAR-01</p>
+      <h3>Chair Tai Chi, 28 Days</h3>
+      <p class="blurb">Large-print Baduanjin and seated Tai Chi, wall chart, and a zero-login breathing timer. KDP $12.99.</p>
+      <p class="price">Digital pack $19.00</p>
+      <code class="query">?sku=GCAR-01&amp;utm_source=GCAR-01</code>
+      <a class="cta" href="https://tonyleex86.gumroad.com/l/gcar-01-chair-taichi?sku=GCAR-01&amp;utm_source=GCAR-01">Get GCAR-01 · $19.00</a>
+    </article>
+
+    <article style="--accent:#24324a">
+      <p class="sku">CLD-02</p>
+      <h3>Catch-Up Bookkeeping</h3>
+      <p class="blurb">Six agent skills with exact-cents scripts. Free starter keeps the same SKU. Firm license $79.00.</p>
+      <p class="price">Solo pack $39.00</p>
+      <code class="query">?sku=CLD-02&amp;utm_source=CLD-02</code>
+      <a class="cta" href="https://gumroad.com/l/cld-02?sku=CLD-02&amp;utm_source=CLD-02">Get CLD-02 · $39.00</a>
+    </article>
+  </div>
+
+  <p class="fine">Drop-in footer for shared/cross_promo. $0.00 upfront. Flagship total if a buyer takes all four: $72.98. Attribution stays on the SKU in the query string.</p>
+</footer>
+  </div>
+
+  <script>
+    const DESK_RESET_DATA = {"sku":"GCAR-01","canonical_url":"https://tonyleex86.github.io/everyday-digital-kits/gcar-01/desk-reset-timer.html","tracks":[{"id":"neck-upper-back","name":"Tech-Neck, Shoulders & Upper-Back Reset","short_label":"Neck & Upper Back (3:00)","audience":"Desk Workers & Reading Posture","summary":"Unshrugs tight upper trapezius muscles, gently rotates the cervical spine, opens rounded chest fascia, and lifts ribcage breathing capacity in 15 calm breaths.","default_cadence":"4-1-6-1","steps":[{"pose_id":"TC-01","reps":3,"focus":"Drop shoulders away from ears; establish slow nasal exhale."},{"pose_id":"BDJ-04","reps":4,"focus":"Alternate left & right soft horizon gaze to release suboccipital neck tension."},{"pose_id":"BDJ-02","reps":4,"focus":"Alternate bow draws to wake mid-back rhomboids and widen tight collarbones."},{"pose_id":"BDJ-01","reps":4,"focus":"Lengthen thoracic spine upward, then float arms down in a broad sun-arc."}]},{"id":"lumbar-hip-desk","name":"Lower-Back, Spine & Hip Desk Unwind","short_label":"Lower Back & Hips (3:00)","audience":"Long Sitting & Stiff Lumbar Fascia","summary":"Decompresses compressed lumbar discs after long sitting, lubricates hip sockets, warms posterior-chain circulation, and settles nervous-system tension.","default_cadence":"4-1-6-1","steps":[{"pose_id":"BDJ-03","reps":4,"focus":"Alternate diagonal palm press for gentle axial side-rib traction."},{"pose_id":"BDJ-05","reps":4,"focus":"Shallow seated hip-crease cradle arc while both sit-bones stay grounded."},{"pose_id":"BDJ-06","reps":4,"focus":"Warm lower back, then glide hands smoothly to knees or mid-shins."},{"pose_id":"TC-08","reps":3,"focus":"Gather calm breath over the heart and settle palms onto the lower belly."}]},{"id":"senior-arthritis-gentle","name":"Gentle Senior Arthritis & Joint-Safe Calm","short_label":"Senior Joint-Safe (3:00)","audience":"Seniors, Limited ROM & Arthritis Relief","summary":"Zero overhead strain and zero grip clenching. Uses cloud-soft open palms, 30-degree cervical comfort range, and waist-led Tai Chi flow following the 70% rule.","default_cadence":"4-1-6-1","steps":[{"pose_id":"TC-01","reps":4,"focus":"Float relaxed wrists only to comfortable ribcage height like warm water."},{"pose_id":"BDJ-04","reps":4,"focus":"Turn head 30 degrees with chin level while rotating open palms outward."},{"pose_id":"TC-05","reps":4,"focus":"Let waist turn drive silk-like Cloud Hands to melt shoulder guarding."},{"pose_id":"TC-08","reps":3,"focus":"Long unhurried exhales to lower heart rate and anchor seated balance."}]}],"poses":[{"index":9,"pose_id":"TC-01","tradition":"Chair Tai Chi","english_name":"Wuji Rooting & Commencing Form","chinese_name":"无极起势","pinyin":"Wu Ji Qi Shi","target_areas":["Postural Alignment","Diaphragm","Shoulders & Wrists"],"breath_ratio":[4,1,6,1],"tempo_bpm":46,"default_reps":6,"bilateral":false,"start_cue":"Balance weight 50/50 across both sit-bones; imagine a silk thread suspending the crown while arms hang effortlessly.","inhale_cue":"Let both wrists float forward and upward to shoulder height as if buoyed by warm water, fingers relaxed downward.","apex_cue":"Soften the elbows slightly downward as palms level off at chest height.","exhale_cue":"Bend the elbows gently and let both palms sink back toward the upper thighs as the breath settles into the belly.","common_mistake":"Lifting with stiff straight arms or raising hands above shoulder height.","joint_modification":"Fatigued deltoids: float wrists only to ribcage height with elbows remaining close to the torso.","clinical_benefit":"Establishes effortless postural stacking, wrist fluidity, and slow-paced breath synchronization.","start_joints":{"head":[160.0,82.0],"neck":[160.0,108.0],"pelvis":[160.0,174.0],"l_shoulder":[134.0,114.0],"l_elbow":[118.0,150.0],"l_hand":[116.0,184.0],"r_shoulder":[186.0,114.0],"r_elbow":[202.0,150.0],"r_hand":[204.0,184.0],"l_hip":[142.0,176.0],"l_knee":[130.0,198.0],"l_foot":[128.0,246.0],"r_hip":[178.0,176.0],"r_knee":[190.0,198.0],"r_foot":[192.0,246.0],"gaze_dx":0.0},"peak_joints":{"head":[160.0,82.0],"neck":[160.0,108.0],"pelvis":[160.0,174.0],"l_shoulder":[134.0,114.0],"l_elbow":[120.0,132.0],"l_hand":[112.0,116.0],"r_shoulder":[186.0,114.0],"r_elbow":[200.0,132.0],"r_hand":[208.0,116.0],"l_hip":[142.0,176.0],"l_knee":[130.0,198.0],"l_foot":[128.0,246.0],"r_hip":[178.0,176.0],"r_knee":[190.0,198.0],"r_foot":[192.0,246.0],"gaze_dx":0.0},"arrows":[{"start":[110.0,178.0],"ctrl":[96.0,148.0],"end":[108.0,118.0],"phase":"inhale","label":"Float"},{"start":[210.0,118.0],"ctrl":[224.0,148.0],"end":[210.0,178.0],"phase":"exhale","label":"Sink"}],"cycle_seconds":12,"breath_label":"Inhale 4s · Hold 1s · Exhale 6s"},{"index":1,"pose_id":"BDJ-01","tradition":"Seated Baduanjin","english_name":"Two Hands Hold Up the Heavens","chinese_name":"双手托天理三焦","pinyin":"Shuang Shou Tuo Tian Li San Jiao","target_areas":["Thoracic Spine","Ribcage","Shoulders"],"breath_ratio":[4,1,6,1],"tempo_bpm":50,"default_reps":6,"bilateral":false,"start_cue":"Sit on the front half of a sturdy armless chair; interlace fingers loosely below the navel with palms facing upward.","inhale_cue":"Draw the palms up past the breastbone, rotate palms toward the ceiling at chin height, and lengthen smoothly overhead.","apex_cue":"Keep the shoulders soft away from the ears while gently lifting the ribcage off the waist for 1 calm count.","exhale_cue":"Unclasp the hands and float both arms wide down the sides in a broad sun-arc back to the lap.","common_mistake":"Arching the lower back or shrugging shoulders tightly against the neck.","joint_modification":"Shoulder impingement or rotator-cuff recovery: press palms forward-upward to forehead height (120 degrees) instead of straight overhead.","clinical_benefit":"Expands intercostal breathing capacity and reverses rounded upper-back desk/reading posture.","start_joints":{"head":[160.0,82.0],"neck":[160.0,108.0],"pelvis":[160.0,174.0],"l_shoulder":[134.0,114.0],"l_elbow":[124.0,152.0],"l_hand":[152.0,166.0],"r_shoulder":[186.0,114.0],"r_elbow":[196.0,152.0],"r_hand":[168.0,166.0],"l_hip":[142.0,176.0],"l_knee":[130.0,198.0],"l_foot":[128.0,246.0],"r_hip":[178.0,176.0],"r_knee":[190.0,198.0],"r_foot":[192.0,246.0],"gaze_dx":0.0},"peak_joints":{"head":[160.0,79.0],"neck":[160.0,105.0],"pelvis":[160.0,174.0],"l_shoulder":[134.0,110.0],"l_elbow":[126.0,72.0],"l_hand":[145.0,34.0],"r_shoulder":[186.0,110.0],"r_elbow":[194.0,72.0],"r_hand":[175.0,34.0],"l_hip":[142.0,176.0],"l_knee":[130.0,198.0],"l_foot":[128.0,246.0],"r_hip":[178.0,176.0],"r_knee":[190.0,198.0],"r_foot":[192.0,246.0],"gaze_dx":0.0},"arrows":[{"start":[142.0,158.0],"ctrl":[112.0,96.0],"end":[138.0,38.0],"phase":"inhale","label":"Lift"},{"start":[182.0,42.0],"ctrl":[242.0,104.0],"end":[202.0,174.0],"phase":"exhale","label":"Float"}],"cycle_seconds":12,"breath_label":"Inhale 4s · Hold 1s · Exhale 6s"},{"index":2,"pose_id":"BDJ-02","tradition":"Seated Baduanjin","english_name":"Drawing the Bow Left and Right","chinese_name":"左右开弓似射雕","pinyin":"Zuo You Kai Gong Si She Diao","target_areas":["Upper Back","Chest Pectorals","Cervical Neck"],"breath_ratio":[4,1,6,1],"tempo_bpm":48,"default_reps":6,"bilateral":true,"start_cue":"Widen feet slightly wider than hip-width for a stable base; cross wrists softly in front of the heart center.","inhale_cue":"Extend the lead hand horizontally to the side with index finger lifted while drawing the opposite elbow smoothly back like a bowstring.","apex_cue":"Gaze gently past the extended index finger as the shoulder blades glide smoothly toward the spine.","exhale_cue":"Soften both elbows, turn the gaze back to center, and gather wrists back before the chest to switch sides.","common_mistake":"Twisting the knees inward or leaning the torso toward the extended arm.","joint_modification":"Arthritic fingers: keep an open soft palm ('cloud palm') instead of forming the archer mudra.","clinical_benefit":"Strengthens rhomboids and mid-trapezius while opening tight chest fascia.","start_joints":{"head":[160.0,82.0],"neck":[160.0,108.0],"pelvis":[160.0,174.0],"l_shoulder":[134.0,114.0],"l_elbow":[128.0,142.0],"l_hand":[154.0,128.0],"r_shoulder":[186.0,114.0],"r_elbow":[192.0,142.0],"r_hand":[166.0,128.0],"l_hip":[142.0,176.0],"l_knee":[122.0,198.0],"l_foot":[118.0,246.0],"r_hip":[178.0,176.0],"r_knee":[198.0,198.0],"r_foot":[202.0,246.0],"gaze_dx":0.0},"peak_joints":{"head":[160.0,82.0],"neck":[160.0,108.0],"pelvis":[160.0,174.0],"l_shoulder":[134.0,114.0],"l_elbow":[96.0,114.0],"l_hand":[54.0,112.0],"r_shoulder":[186.0,114.0],"r_elbow":[228.0,114.0],"r_hand":[192.0,116.0],"l_hip":[142.0,176.0],"l_knee":[122.0,198.0],"l_foot":[118.0,246.0],"r_hip":[178.0,176.0],"r_knee":[198.0,198.0],"r_foot":[202.0,246.0],"gaze_dx":-7.0},"arrows":[{"start":[142.0,124.0],"ctrl":[98.0,102.0],"end":[58.0,108.0],"phase":"inhale","label":"Extend"},{"start":[176.0,124.0],"ctrl":[206.0,104.0],"end":[230.0,112.0],"phase":"inhale","label":"Draw"}],"cycle_seconds":12,"breath_label":"Inhale 4s · Hold 1s · Exhale 6s"},{"index":3,"pose_id":"BDJ-03","tradition":"Seated Baduanjin","english_name":"Separating Heaven and Earth","chinese_name":"调理脾胃须单举","pinyin":"Tiao Li Pi Wei Xu Dan Ju","target_areas":["Lateral Core","Spine Decompression","Shoulders"],"breath_ratio":[4,1,6,1],"tempo_bpm":48,"default_reps":6,"bilateral":true,"start_cue":"Hold both palms facing upward at solar-plexus height as though cradling a warm bowl.","inhale_cue":"Turn one palm overhead with fingers pointing inward while the opposite palm rotates downward to press beside the hip.","apex_cue":"Feel a gentle diagonal lengthening through the side ribs while both sit-bones stay anchored evenly on the chair.","exhale_cue":"Release the opposing press and float both palms back to meet evenly at the midsection before alternating.","common_mistake":"Lifting the hip off the chair on the reaching side or locking the elbows rigidly.","joint_modification":"Limited overhead reach: press the upper hand diagonally toward the upper corner of the room at 45 degrees.","clinical_benefit":"Creates gentle axial spinal traction and stimulates diaphragmatic visceral mobility.","start_joints":{"head":[160.0,82.0],"neck":[160.0,108.0],"pelvis":[160.0,174.0],"l_shoulder":[134.0,114.0],"l_elbow":[122.0,146.0],"l_hand":[148.0,146.0],"r_shoulder":[186.0,114.0],"r_elbow":[198.0,146.0],"r_hand":[172.0,146.0],"l_hip":[142.0,176.0],"l_knee":[130.0,198.0],"l_foot":[128.0,246.0],"r_hip":[178.0,176.0],"r_knee":[190.0,198.0],"r_foot":[192.0,246.0],"gaze_dx":0.0},"peak_joints":{"head":[160.0,80.0],"neck":[160.0,108.0],"pelvis":[160.0,174.0],"l_shoulder":[134.0,111.0],"l_elbow":[126.0,74.0],"l_hand":[142.0,36.0],"r_shoulder":[186.0,114.0],"r_elbow":[206.0,150.0],"r_hand":[204.0,184.0],"l_hip":[142.0,176.0],"l_knee":[130.0,198.0],"l_foot":[128.0,246.0],"r_hip":[178.0,176.0],"r_knee":[190.0,198.0],"r_foot":[192.0,246.0],"gaze_dx":0.0},"arrows":[{"start":[142.0,138.0],"ctrl":[118.0,86.0],"end":[136.0,38.0],"phase":"inhale","label":"Press Up"},{"start":[182.0,148.0],"ctrl":[214.0,162.0],"end":[208.0,186.0],"phase":"inhale","label":"Root Down"}],"cycle_seconds":12,"breath_label":"Inhale 4s · Hold 1s · Exhale 6s"},{"index":4,"pose_id":"BDJ-04","tradition":"Seated Baduanjin","english_name":"Wise Owl Gazes Backward","chinese_name":"五劳七伤往后瞧","pinyin":"Wu Lao Qi Shang Wang Hou Qiao","target_areas":["Cervical Spine","Collarbones","Vagal Nerve Calm"],"breath_ratio":[4,1,6,1],"tempo_bpm":44,"default_reps":6,"bilateral":true,"start_cue":"Sit tall with arms resting along the sides of the chair, palms facing inward toward the thighs.","inhale_cue":"Externally rotate both upper arms so open palms face forward-outward while turning the head smoothly over one shoulder.","apex_cue":"Keep the chin level with the horizon and let the eyes scan softly toward the back corner without straining.","exhale_cue":"Glide the head back to center as the palms soften inward to neutral rest; repeat to the opposite side.","common_mistake":"Tilting the chin upward or rotating the whole ribcage instead of isolating gentle cervical motion.","joint_modification":"Cervical stenosis or vertigo sensitivity: turn the head only 30 degrees and keep eyes focused on a fixed wall marker.","clinical_benefit":"Relieves suboccipital tension, widens the collarbones, and stimulates parasympathetic calm.","start_joints":{"head":[160.0,82.0],"neck":[160.0,108.0],"pelvis":[160.0,174.0],"l_shoulder":[134.0,114.0],"l_elbow":[122.0,148.0],"l_hand":[122.0,180.0],"r_shoulder":[186.0,114.0],"r_elbow":[198.0,148.0],"r_hand":[198.0,180.0],"l_hip":[142.0,176.0],"l_knee":[130.0,198.0],"l_foot":[128.0,246.0],"r_hip":[178.0,176.0],"r_knee":[190.0,198.0],"r_foot":[192.0,246.0],"gaze_dx":0.0},"peak_joints":{"head":[160.0,82.0],"neck":[160.0,108.0],"pelvis":[160.0,174.0],"l_shoulder":[134.0,114.0],"l_elbow":[116.0,148.0],"l_hand":[96.0,174.0],"r_shoulder":[186.0,114.0],"r_elbow":[204.0,148.0],"r_hand":[224.0,174.0],"l_hip":[142.0,176.0],"l_knee":[130.0,198.0],"l_foot":[128.0,246.0],"r_hip":[178.0,176.0],"r_knee":[190.0,198.0],"r_foot":[192.0,246.0],"gaze_dx":-9.0},"arrows":[{"start":[168.0,62.0],"ctrl":[150.0,52.0],"end":[132.0,62.0],"phase":"inhale","label":"Gaze"},{"start":[120.0,178.0],"ctrl":[104.0,184.0],"end":[94.0,172.0],"phase":"inhale","label":"Open"}],"cycle_seconds":12,"breath_label":"Inhale 4s · Hold 1s · Exhale 6s"},{"index":5,"pose_id":"BDJ-05","tradition":"Seated Baduanjin","english_name":"Sway the Head and Gentle Seated Torso Arc","chinese_name":"摇头摆尾去心火","pinyin":"Yao Tou Bai Wei Qu Xin Huo","target_areas":["Hip Sockets","Lumbar Spine","Obliques"],"breath_ratio":[4,0,6,1],"tempo_bpm":44,"default_reps":6,"bilateral":true,"start_cue":"Step feet into a wide, grounded seated horse stance (45 degrees outward); rest palms lightly on upper thighs.","inhale_cue":"Lengthen the spine tall at center, creating space between every vertebra before moving.","apex_cue":"Hinge smoothly from the hip crease toward one knee with a long flat spine, keeping the opposite sit-bone heavy.","exhale_cue":"Sweep the chest smoothly across the center line in a shallow cradle arc and rise tall through the opposite side.","common_mistake":"Rounding the upper back or letting knees collapse inward during the lateral arc.","joint_modification":"Total hip replacement precaution: keep knees hip-width apart and limit the forward hinge to 20 degrees.","clinical_benefit":"Lubricates hip capsules and releases chronic lower-back stiffness.","start_joints":{"head":[160.0,82.0],"neck":[160.0,108.0],"pelvis":[160.0,174.0],"l_shoulder":[134.0,114.0],"l_elbow":[120.0,148.0],"l_hand":[122.0,186.0],"r_shoulder":[186.0,114.0],"r_elbow":[200.0,148.0],"r_hand":[198.0,186.0],"l_hip":[142.0,176.0],"l_knee":[116.0,198.0],"l_foot":[112.0,246.0],"r_hip":[178.0,176.0],"r_knee":[204.0,198.0],"r_foot":[208.0,246.0],"gaze_dx":0.0},"peak_joints":{"head":[134.0,88.0],"neck":[142.0,114.0],"pelvis":[160.0,174.0],"l_shoulder":[118.0,122.0],"l_elbow":[108.0,154.0],"l_hand":[116.0,188.0],"r_shoulder":[168.0,112.0],"r_elbow":[194.0,150.0],"r_hand":[198.0,186.0],"l_hip":[142.0,176.0],"l_knee":[116.0,198.0],"l_foot":[112.0,246.0],"r_hip":[178.0,176.0],"r_knee":[204.0,198.0],"r_foot":[208.0,246.0],"gaze_dx":-4.0},"arrows":[{"start":[164.0,80.0],"ctrl":[144.0,74.0],"end":[128.0,92.0],"phase":"exhale","label":"Arc"},{"start":[134.0,134.0],"ctrl":[160.0,148.0],"end":[186.0,132.0],"phase":"inhale","label":"Rise"}],"cycle_seconds":11,"breath_label":"Inhale 4s · Exhale 6s · Settle 1s"},{"index":6,"pose_id":"BDJ-06","tradition":"Seated Baduanjin","english_name":"Two Hands Glide Down the Shins","chinese_name":"两手攀足固肾腰","pinyin":"Liang Shou Pan Zu Gu Shen Yao","target_areas":["Lower Back","Hamstrings","Thoracolumbar Fascia"],"breath_ratio":[4,1,6,1],"tempo_bpm":44,"default_reps":6,"bilateral":false,"start_cue":"Place warm palms gently against the lower back above the beltline; feet planted hip-width and knees at 90 degrees.","inhale_cue":"Draw a full breath into the back ribs, lifting the chest slightly while gently massaging the lower back.","apex_cue":"Transition palms onto the outer thighs, keeping the neck aligned with the spine.","exhale_cue":"Hinge softly forward as palms glide down the knees and shins to a comfortable mid-shin stop, then roll smoothly back up.","common_mistake":"Dropping the head below heart level abruptly or straining to touch the floor.","joint_modification":"Glaucoma, uncontrolled blood pressure, or osteoporosis: stop hands just below the kneecaps so the head stays well above the heart.","clinical_benefit":"Gently decompresses the lumbar fascia and warms posterior-chain circulation.","start_joints":{"head":[160.0,82.0],"neck":[160.0,108.0],"pelvis":[160.0,174.0],"l_shoulder":[134.0,114.0],"l_elbow":[118.0,142.0],"l_hand":[142.0,162.0],"r_shoulder":[186.0,114.0],"r_elbow":[202.0,142.0],"r_hand":[178.0,162.0],"l_hip":[142.0,176.0],"l_knee":[130.0,198.0],"l_foot":[128.0,246.0],"r_hip":[178.0,176.0],"r_knee":[190.0,198.0],"r_foot":[192.0,246.0],"gaze_dx":0.0},"peak_joints":{"head":[160.0,98.0],"neck":[160.0,122.0],"pelvis":[160.0,174.0],"l_shoulder":[135.0,128.0],"l_elbow":[124.0,170.0],"l_hand":[128.0,222.0],"r_shoulder":[185.0,128.0],"r_elbow":[196.0,170.0],"r_hand":[192.0,222.0],"l_hip":[142.0,176.0],"l_knee":[130.0,198.0],"l_foot":[128.0,246.0],"r_hip":[178.0,176.0],"r_knee":[190.0,198.0],"r_foot":[192.0,246.0],"gaze_dx":0.0},"arrows":[{"start":[130.0,170.0],"ctrl":[116.0,196.0],"end":[124.0,224.0],"phase":"exhale","label":"Glide"},{"start":[190.0,170.0],"ctrl":[204.0,196.0],"end":[196.0,224.0],"phase":"exhale","label":"Glide"}],"cycle_seconds":12,"breath_label":"Inhale 4s · Hold 1s · Exhale 6s"},{"index":13,"pose_id":"TC-05","tradition":"Chair Tai Chi","english_name":"Wave Hands Like Clouds","chinese_name":"云手","pinyin":"Yun Shou","target_areas":["Waist Rotation","Visual-Vestibular Tracking","Shoulders"],"breath_ratio":[5,0,5,0],"tempo_bpm":42,"default_reps":8,"bilateral":true,"start_cue":"Float one open palm at heart-throat height facing inward while the other palm rests below the navel.","inhale_cue":"Turn slowly from the waist toward one side as the upper hand drifts across like a cloud and eyes follow softly.","apex_cue":"At the gentle edge of rotation, let the upper hand sink while the lower hand rises vertically in seamless exchange.","exhale_cue":"Turn the waist smoothly back across center to the opposite side, sustaining continuous silk-like motion.","common_mistake":"Swinging the arms side-to-side while the torso sits frozen.","joint_modification":"Motion sensitivity: keep your gaze soft on the horizon straight ahead rather than tracking the moving palm.","clinical_benefit":"Harmonizes vestibular eye-head-torso coordination and melts chronic shoulder guarding.","start_joints":{"head":[160.0,82.0],"neck":[160.0,108.0],"pelvis":[160.0,174.0],"l_shoulder":[134.0,114.0],"l_elbow":[118.0,132.0],"l_hand":[148.0,116.0],"r_shoulder":[186.0,114.0],"r_elbow":[198.0,152.0],"r_hand":[172.0,162.0],"l_hip":[142.0,176.0],"l_knee":[130.0,198.0],"l_foot":[128.0,246.0],"r_hip":[178.0,176.0],"r_knee":[190.0,198.0],"r_foot":[192.0,246.0],"gaze_dx":4.0},"peak_joints":{"head":[160.0,82.0],"neck":[160.0,108.0],"pelvis":[160.0,174.0],"l_shoulder":[134.0,114.0],"l_elbow":[118.0,154.0],"l_hand":[162.0,162.0],"r_shoulder":[186.0,114.0],"r_elbow":[192.0,126.0],"r_hand":[136.0,114.0],"l_hip":[142.0,176.0],"l_knee":[130.0,198.0],"l_foot":[128.0,246.0],"r_hip":[178.0,176.0],"r_knee":[190.0,198.0],"r_foot":[192.0,246.0],"gaze_dx":-6.0},"arrows":[{"start":[182.0,134.0],"ctrl":[162.0,102.0],"end":[136.0,112.0],"phase":"inhale","label":"Upper Cloud"},{"start":[132.0,146.0],"ctrl":[148.0,174.0],"end":[168.0,162.0],"phase":"exhale","label":"Lower Cloud"}],"cycle_seconds":10,"breath_label":"Inhale 5s · Exhale 5s"},{"index":16,"pose_id":"TC-08","tradition":"Chair Tai Chi","english_name":"Cross Hands & Closing the Qi","chinese_name":"十字手收势","pinyin":"Shi Zi Shou Shou Shi","target_areas":["Parasympathetic Settle","Heart-Belly Coherence","Full Body"],"breath_ratio":[5,2,7,1],"tempo_bpm":38,"default_reps":5,"bilateral":false,"start_cue":"Open both arms outward in a generous rounded embrace at rib height, palms turned warmly upward.","inhale_cue":"Gather the arms inward as though scooping morning light toward the chest, crossing wrists softly before the heart.","apex_cue":"Pause softly for 2 quiet beats, feeling warmth across the chest and softness in the jaw.","exhale_cue":"Uncross the wrists and guide both palms slowly down the midline to rest one over the other on the lower belly (Dantian).","common_mistake":"Rushing the closing breaths or slumping into the backrest immediately.","joint_modification":"Comfortable for all mobility levels—if arms feel tired, rest elbows against the ribs and cross palms lightly over the heart.","clinical_benefit":"Lengthens exhalation to lower heart rate and lock in calm neuromuscular integration.","start_joints":{"head":[160.0,82.0],"neck":[160.0,108.0],"pelvis":[160.0,174.0],"l_shoulder":[134.0,114.0],"l_elbow":[104.0,136.0],"l_hand":[78.0,130.0],"r_shoulder":[186.0,114.0],"r_elbow":[216.0,136.0],"r_hand":[242.0,130.0],"l_hip":[142.0,176.0],"l_knee":[130.0,198.0],"l_foot":[128.0,246.0],"r_hip":[178.0,176.0],"r_knee":[190.0,198.0],"r_foot":[192.0,246.0],"gaze_dx":0.0},"peak_joints":{"head":[160.0,82.0],"neck":[160.0,108.0],"pelvis":[160.0,174.0],"l_shoulder":[134.0,114.0],"l_elbow":[128.0,146.0],"l_hand":[168.0,128.0],"r_shoulder":[186.0,114.0],"r_elbow":[192.0,146.0],"r_hand":[152.0,128.0],"l_hip":[142.0,176.0],"l_knee":[130.0,198.0],"l_foot":[128.0,246.0],"r_hip":[178.0,176.0],"r_knee":[190.0,198.0],"r_foot":[192.0,246.0],"gaze_dx":0.0},"arrows":[{"start":[82.0,126.0],"ctrl":[118.0,110.0],"end":[156.0,124.0],"phase":"inhale","label":"Gather"},{"start":[238.0,126.0],"ctrl":[202.0,110.0],"end":[164.0,124.0],"phase":"inhale","label":"Gather"}],"cycle_seconds":15,"breath_label":"Inhale 5s · Hold 2s · Exhale 7s"}],"safety_rules":[{"heading":"Choose a Sturdy Armless Chair","detail":"Use a solid dining or folding chair (17–19 in seat height) with no wheels/casters, placed on a non-slip floor or yoga mat."},{"heading":"Sit on the Front Half of the Seat","detail":"Leave 3–4 inches of space behind your tailbone so your spine stacks naturally and your thighs can move freely without backrest slouching."},{"heading":"90-Degree Knees & Grounded Feet","detail":"Plant both feet hip-width apart directly beneath your knees. If your feet dangle, place a firm folded blanket or footrest underneath them."},{"heading":"The 70% Comfort Rule","detail":"Traditional Tai Chi & Qigong follow the 70% rule: move to 70% of your maximum stretch or effort—never push into sharp, pinching, or radiating pain."},{"heading":"Never Lock Your Breath","detail":"If an apex hold feels tense or if you have elevated blood pressure, skip the hold and transition smoothly from inhale directly into a soft exhale."}]};
+
+    (function () {
+      "use strict";
+
+      const LOG_KEY = "gcar01_desk_reset_log_v1";
+      const BASE_TITLE = document.title;
+      const poseById = Object.create(null);
+      DESK_RESET_DATA.poses.forEach(function (p) { poseById[p.pose_id] = p; });
+
+      // Respect OS reduced-motion preference automatically
+      if (window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
+        document.getElementById("motion-mode").value = "reduced";
+      }
+
+      // --- Accessibility Controls ---
+      document.querySelectorAll("[data-set-font]").forEach(function (btn) {
+        btn.addEventListener("click", function () {
+          const mode = btn.getAttribute("data-set-font");
+          document.documentElement.setAttribute("data-font", mode);
+          document.querySelectorAll("[data-set-font]").forEach(function (b) {
+            b.classList.toggle("active", b === btn);
+          });
+        });
+      });
+      document.querySelectorAll("[data-set-theme]").forEach(function (btn) {
+        btn.addEventListener("click", function () {
+          const mode = btn.getAttribute("data-set-theme");
+          document.documentElement.setAttribute("data-theme", mode);
+          document.querySelectorAll("[data-set-theme]").forEach(function (b) {
+            b.classList.toggle("active", b === btn);
+          });
+        });
+      });
+
+      // --- Render Safety Principles ---
+      const safetyWrap = document.getElementById("safety-list");
+      DESK_RESET_DATA.safety_rules.forEach(function (rule) {
+        const div = document.createElement("div");
+        div.className = "safety-item";
+        const st = document.createElement("strong");
+        st.textContent = rule.heading;
+        const span = document.createElement("span");
+        span.textContent = rule.detail;
+        div.appendChild(st);
+        div.appendChild(span);
+        safetyWrap.appendChild(div);
+      });
+
+      // --- Web Audio Singing-Bowl Chime Synthesizer ---
+      let audioCtx = null;
+      function playChime(freqs, durSec) {
+        const mode = document.getElementById("audio-mode").value;
+        if (mode === "silent") return;
+        try {
+          const Ctx = window.AudioContext || window.webkitAudioContext;
+          if (!Ctx) return;
+          if (!audioCtx) audioCtx = new Ctx();
+          if (audioCtx.state === "suspended") audioCtx.resume();
+          const now = audioCtx.currentTime;
+          freqs.forEach(function (freq, idx) {
+            const osc = audioCtx.createOscillator();
+            const gain = audioCtx.createGain();
+            osc.type = idx === 0 ? "sine" : "triangle";
+            osc.frequency.setValueAtTime(freq, now + idx * 0.06);
+            gain.gain.setValueAtTime(0.001, now + idx * 0.06);
+            gain.gain.exponentialRampToValueAtTime(0.10 / (idx + 1), now + idx * 0.06 + 0.05);
+            gain.gain.exponentialRampToValueAtTime(0.0008, now + idx * 0.06 + durSec);
+            osc.connect(gain);
+            gain.connect(audioCtx.destination);
+            osc.start(now + idx * 0.06);
+            osc.stop(now + idx * 0.06 + durSec + 0.05);
+          });
+        } catch (_e) {}
+      }
+
+      function speakCue(text) {
+        const mode = document.getElementById("audio-mode").value;
+        if (mode !== "both" || !("speechSynthesis" in window)) return;
+        try {
+          window.speechSynthesis.cancel();
+          const u = new SpeechSynthesisUtterance(text);
+          u.rate = 0.93;
+          u.pitch = 0.98;
+          window.speechSynthesis.speak(u);
+        } catch (_e) {}
+      }
+
+      function announceScreenReader(text) {
+        const el = document.getElementById("sr-announcer");
+        if (el) el.textContent = text;
+      }
+
+      // --- Articulated Seated SVG Renderer ---
+      function lerp(a, b, t) { return a + (b - a) * t; }
+      function lerpPt(p1, p2, t) { return [lerp(p1[0], p2[0], t), lerp(p1[1], p2[1], t)]; }
+
+      function interpolateJoints(j1, j2, t) {
+        const ease = 0.5 - 0.5 * Math.cos(Math.PI * Math.max(0, Math.min(1, t)));
+        const keys = [
+          "head", "neck", "pelvis",
+          "l_shoulder", "l_elbow", "l_hand",
+          "r_shoulder", "r_elbow", "r_hand",
+          "l_hip", "l_knee", "l_foot",
+          "r_hip", "r_knee", "r_foot"
+        ];
+        const out = { gaze_dx: lerp(j1.gaze_dx || 0, j2.gaze_dx || 0, ease) };
+        keys.forEach(function (k) { out[k] = lerpPt(j1[k], j2[k], ease); });
+        return out;
+      }
+
+      function arrowHead(ctrl, end, sz) {
+        const ang = Math.atan2(end[1] - ctrl[1], end[0] - ctrl[0]);
+        const w = 0.52;
+        const x1 = (end[0] - sz * Math.cos(ang - w)).toFixed(1);
+        const y1 = (end[1] - sz * Math.sin(ang - w)).toFixed(1);
+        const x2 = (end[0] - sz * Math.cos(ang + w)).toFixed(1);
+        const y2 = (end[1] - sz * Math.sin(ang + w)).toFixed(1);
+        return end[0].toFixed(1) + "," + end[1].toFixed(1) + " " + x1 + "," + y1 + " " + x2 + "," + y2;
+      }
+
+      function buildPoseSvgInner(pose, tFactor, activePhase) {
+        const jGhost = pose.start_joints;
+        const jNow = interpolateJoints(pose.start_joints, pose.peak_joints, tFactor);
+        const p = [];
+
+        p.push('<circle cx="160" cy="128" r="104" fill="#f0fdfa" stroke="#ccfbf1" stroke-width="1.5"/>');
+        p.push('<ellipse cx="160" cy="249" rx="88" ry="6.5" fill="#e2e8f0"/>');
+        p.push('<line x1="44" y1="248" x2="276" y2="248" stroke="#94a3b8" stroke-width="2" stroke-linecap="round"/>');
+        // Sturdy armless chair
+        p.push('<line x1="116" y1="90" x2="114" y2="242" stroke="#64748b" stroke-width="4.2" stroke-linecap="round"/>');
+        p.push('<line x1="204" y1="90" x2="206" y2="242" stroke="#64748b" stroke-width="4.2" stroke-linecap="round"/>');
+        p.push('<rect x="114" y="92" width="92" height="24" rx="5" fill="#cbd5e1" stroke="#475569" stroke-width="1.8"/>');
+        p.push('<line x1="108" y1="184" x2="104" y2="247" stroke="#475569" stroke-width="5" stroke-linecap="round"/>');
+        p.push('<line x1="212" y1="184" x2="216" y2="247" stroke="#475569" stroke-width="5" stroke-linecap="round"/>');
+        p.push('<polygon points="114,173 206,173 218,185 102,185" fill="#dbeafe" stroke="#334155" stroke-width="2.2" stroke-linejoin="round"/>');
+
+        // Ghost start skeleton
+        const gPairs = [
+          [jGhost.neck, jGhost.pelvis], [jGhost.l_shoulder, jGhost.r_shoulder],
+          [jGhost.l_hip, jGhost.l_knee], [jGhost.l_knee, jGhost.l_foot],
+          [jGhost.r_hip, jGhost.r_knee], [jGhost.r_knee, jGhost.r_foot],
+          [jGhost.l_shoulder, jGhost.l_elbow], [jGhost.l_elbow, jGhost.l_hand],
+          [jGhost.r_shoulder, jGhost.r_elbow], [jGhost.r_elbow, jGhost.r_hand]
+        ];
+        p.push('<g opacity="0.38" stroke="#94a3b8" stroke-dasharray="4.5 3.5" stroke-linecap="round">');
+        gPairs.forEach(function (seg) {
+          p.push('<line x1="' + seg[0][0].toFixed(1) + '" y1="' + seg[0][1].toFixed(1) +
+                 '" x2="' + seg[1][0].toFixed(1) + '" y2="' + seg[1][1].toFixed(1) + '" stroke-width="4.5"/>');
+        });
+        p.push('<circle cx="' + jGhost.head[0].toFixed(1) + '" cy="' + jGhost.head[1].toFixed(1) + '" r="14.5" fill="none" stroke-width="2.2"/>');
+        p.push('</g>');
+
+        // Live articulated torso & limbs
+        const torso = jNow.l_shoulder[0].toFixed(1) + "," + jNow.l_shoulder[1].toFixed(1) + " " +
+                      jNow.r_shoulder[0].toFixed(1) + "," + jNow.r_shoulder[1].toFixed(1) + " " +
+                      (jNow.r_hip[0] + 3).toFixed(1) + "," + jNow.r_hip[1].toFixed(1) + " " +
+                      (jNow.l_hip[0] - 3).toFixed(1) + "," + jNow.l_hip[1].toFixed(1);
+        p.push('<polygon points="' + torso + '" fill="#0f766e" fill-opacity="0.18" stroke="#115e59" stroke-width="2.4" stroke-linejoin="round"/>');
+        p.push('<line x1="' + jNow.neck[0].toFixed(1) + '" y1="' + jNow.neck[1].toFixed(1) +
+               '" x2="' + jNow.pelvis[0].toFixed(1) + '" y2="' + jNow.pelvis[1].toFixed(1) +
+               '" stroke="#115e59" stroke-width="4.2" stroke-linecap="round"/>');
+
+        [[jNow.l_hip, jNow.l_knee, jNow.l_foot, -1], [jNow.r_hip, jNow.r_knee, jNow.r_foot, 1]].forEach(function (leg) {
+          const hp = leg[0], kn = leg[1], ft = leg[2], dir = leg[3];
+          p.push('<polyline points="' + hp[0].toFixed(1) + ',' + hp[1].toFixed(1) + ' ' +
+                 kn[0].toFixed(1) + ',' + kn[1].toFixed(1) + ' ' + ft[0].toFixed(1) + ',' + ft[1].toFixed(1) +
+                 '" fill="none" stroke="#1e293b" stroke-width="8.2" stroke-linecap="round" stroke-linejoin="round"/>');
+          p.push('<line x1="' + (ft[0] - dir * 3).toFixed(1) + '" y1="' + ft[1].toFixed(1) +
+                 '" x2="' + (ft[0] + dir * 8.5).toFixed(1) + '" y2="' + ft[1].toFixed(1) +
+                 '" stroke="#0f172a" stroke-width="6.5" stroke-linecap="round"/>');
+          p.push('<circle cx="' + kn[0].toFixed(1) + '" cy="' + kn[1].toFixed(1) + '" r="3.8" fill="#f8fafc" stroke="#1e293b" stroke-width="1.8"/>');
+        });
+
+        p.push('<line x1="' + jNow.l_shoulder[0].toFixed(1) + '" y1="' + jNow.l_shoulder[1].toFixed(1) +
+               '" x2="' + jNow.r_shoulder[0].toFixed(1) + '" y2="' + jNow.r_shoulder[1].toFixed(1) +
+               '" stroke="#115e59" stroke-width="6.5" stroke-linecap="round"/>');
+
+        [[jNow.l_shoulder, jNow.l_elbow, jNow.l_hand], [jNow.r_shoulder, jNow.r_elbow, jNow.r_hand]].forEach(function (arm) {
+          p.push('<polyline points="' + arm[0][0].toFixed(1) + ',' + arm[0][1].toFixed(1) + ' ' +
+                 arm[1][0].toFixed(1) + ',' + arm[1][1].toFixed(1) + ' ' +
+                 arm[2][0].toFixed(1) + ',' + arm[2][1].toFixed(1) +
+                 '" fill="none" stroke="#0f766e" stroke-width="7.2" stroke-linecap="round" stroke-linejoin="round"/>');
+          p.push('<circle cx="' + arm[2][0].toFixed(1) + '" cy="' + arm[2][1].toFixed(1) +
+                 '" r="5.6" fill="#fef3c7" stroke="#d97706" stroke-width="2.3"/>');
+        });
+
+        p.push('<line x1="' + jNow.neck[0].toFixed(1) + '" y1="' + jNow.neck[1].toFixed(1) +
+               '" x2="' + jNow.head[0].toFixed(1) + '" y2="' + jNow.head[1].toFixed(1) +
+               '" stroke="#0f172a" stroke-width="5.2" stroke-linecap="round"/>');
+        p.push('<circle cx="' + jNow.head[0].toFixed(1) + '" cy="' + jNow.head[1].toFixed(1) +
+               '" r="15.5" fill="#fef3c7" stroke="#0f172a" stroke-width="2.6"/>');
+        const gx = jNow.head[0] + jNow.gaze_dx;
+        const ey = jNow.head[1] - 1.5;
+        p.push('<circle cx="' + (gx - 3.4).toFixed(1) + '" cy="' + ey.toFixed(1) + '" r="1.5" fill="#0f172a"/>');
+        p.push('<circle cx="' + (gx + 3.4).toFixed(1) + '" cy="' + ey.toFixed(1) + '" r="1.5" fill="#0f172a"/>');
+        const sy = jNow.head[1] + 4.5;
+        p.push('<path d="M ' + (gx - 4).toFixed(1) + ' ' + sy.toFixed(1) + ' Q ' + gx.toFixed(1) + ' ' +
+               (sy + 3.2).toFixed(1) + ' ' + (gx + 4).toFixed(1) + ' ' + sy.toFixed(1) +
+               '" fill="none" stroke="#0f172a" stroke-width="1.6" stroke-linecap="round"/>');
+
+        pose.arrows.forEach(function (arr) {
+          const col = arr.phase === "inhale" ? "#0d9488" : "#d97706";
+          const op = (!activePhase || activePhase === arr.phase) ? "1.0" : "0.35";
+          p.push('<g opacity="' + op + '">');
+          p.push('<path d="M ' + arr.start[0] + ' ' + arr.start[1] + ' Q ' + arr.ctrl[0] + ' ' + arr.ctrl[1] +
+                 ' ' + arr.end[0] + ' ' + arr.end[1] + '" fill="none" stroke="' + col +
+                 '" stroke-width="2.8" stroke-dasharray="5 2.8" stroke-linecap="round"/>');
+          p.push('<polygon points="' + arrowHead(arr.ctrl, arr.end, 9.2) + '" fill="' + col + '"/>');
+          p.push('</g>');
+        });
+
+        return p.join("");
+      }
+
+      // --- Timer Engine State ---
+      const PHASES = [
+        { key: "inhale", label: "INHALE SLOWLY", shortLabel: "Inhale", chime: [523.25, 659.25] },
+        { key: "hold",   label: "SOFT APEX HOLD", shortLabel: "Hold", chime: [783.99] },
+        { key: "exhale", label: "EXHALE & RELEASE", shortLabel: "Exhale", chime: [587.33, 392.00] },
+        { key: "settle", label: "ROOT & SETTLE", shortLabel: "Settle", chime: [440.00] }
+      ];
+
+      const state = {
+        track: DESK_RESET_DATA.tracks[0],
+        stepIdx: 0,
+        repIdx: 1,
+        phaseIdx: 0,
+        phaseElapsed: 0,
+        running: false,
+        completed: false,
+        lastTs: 0,
+        preRate: null,
+        postRate: null
+      };
+
+      function getCadenceArray() {
+        const val = document.getElementById("cadence-select").value || "4-1-6-1";
+        return val.split("-").map(function (n) { return parseInt(n, 10) || 0; });
+      }
+
+      function cycleDurationSec() {
+        return getCadenceArray().reduce(function (a, b) { return a + b; }, 0);
+      }
+
+      function totalTrackReps() {
+        return state.track.steps.reduce(function (acc, s) { return acc + s.reps; }, 0);
+      }
+
+      function completedRepsBeforeNow() {
+        let done = 0;
+        state.track.steps.forEach(function (s, idx) {
+          if (idx < state.stepIdx) done += s.reps;
+          else if (idx === state.stepIdx) done += (state.repIdx - 1);
+        });
+        return done;
+      }
+
+      function elapsedInCurrentCycle() {
+        const cad = getCadenceArray();
+        let sum = 0;
+        for (let i = 0; i < state.phaseIdx; i += 1) sum += cad[i];
+        return sum + Math.min(cad[state.phaseIdx] || 0, state.phaseElapsed);
+      }
+
+      function formatClock(sec) {
+        const s = Math.max(0, Math.ceil(sec - 0.02));
+        const mm = Math.floor(s / 60);
+        const ss = s % 60;
+        return String(mm).padStart(2, "0") + ":" + String(ss).padStart(2, "0");
+      }
+
+      function renderPrintableSheet() {
+        const cad = getCadenceArray();
+        const cyc = cycleDurationSec();
+        const totSec = totalTrackReps() * cyc;
+        document.getElementById("print-track-title").textContent =
+          "3-Minute Seated " + state.track.name;
+        document.getElementById("print-cadence-note").textContent =
+          cad[0] + "s Inhale · " + cad[1] + "s Hold · " + cad[2] + "s Exhale · " + cad[3] +
+          "s Settle (" + formatClock(totSec) + " total)";
+
+        const grid = document.getElementById("print-cards-grid");
+        grid.innerHTML = "";
+        state.track.steps.forEach(function (step, idx) {
+          const pose = poseById[step.pose_id];
+          const card = document.createElement("div");
+          card.className = "print-card";
+          const svgMarkup = '<svg viewBox="0 0 320 280" aria-hidden="true">' +
+                            buildPoseSvgInner(pose, 1.0, null) + '</svg>';
+          card.innerHTML =
+            '<div class="print-card-top">' +
+              svgMarkup +
+              '<div>' +
+                '<div style="font-size:8.5pt; font-weight:800; color:#0f766e;">STEP ' + (idx + 1) +
+                  ' · ' + pose.pose_id + ' · ' + step.reps + ' BREATHS (' + (step.reps * cyc) + 's)</div>' +
+                '<div style="font-size:11.5pt; font-weight:800; margin:2px 0;">' + pose.english_name + '</div>' +
+                '<div style="font-size:8.5pt; color:#475569;">Targets: ' + pose.target_areas.join(", ") + '</div>' +
+              '</div>' +
+            '</div>' +
+            '<div style="font-size:9pt; margin-top:6px;"><strong>Inhale:</strong> ' + pose.inhale_cue + '</div>' +
+            '<div style="font-size:9pt; margin-top:3px;"><strong>Exhale:</strong> ' + pose.exhale_cue + '</div>' +
+            '<div style="font-size:8.5pt; margin-top:4px; color:#78350f;"><strong>70% Mod:</strong> ' + pose.joint_modification + '</div>';
+          grid.appendChild(card);
+        });
+      }
+
+      function renderStepStrip() {
+        const cyc = cycleDurationSec();
+        const wrap = document.getElementById("step-strip");
+        wrap.innerHTML = "";
+        state.track.steps.forEach(function (step, idx) {
+          const pose = poseById[step.pose_id];
+          const btn = document.createElement("button");
+          btn.type = "button";
+          btn.className = "step-pill" +
+            (idx === state.stepIdx ? " current" : "") +
+            (idx < state.stepIdx ? " completed" : "");
+          const b = document.createElement("b");
+          b.textContent = "Step " + (idx + 1) + " · " + (step.reps * cyc) + "s";
+          const title = document.createElement("span");
+          title.textContent = pose.english_name;
+          btn.appendChild(b);
+          btn.appendChild(title);
+          btn.addEventListener("click", function () {
+            state.stepIdx = idx;
+            state.repIdx = 1;
+            state.phaseIdx = 0;
+            state.phaseElapsed = 0;
+            state.completed = false;
+            refreshUI(state.running ? 0 : 1.0, null);
+          });
+          wrap.appendChild(btn);
+        });
+      }
+
+      function refreshUI(tFigure, activePhaseKey) {
+        const step = state.track.steps[state.stepIdx];
+        const pose = poseById[step.pose_id];
+        const cad = getCadenceArray();
+        const cyc = cycleDurationSec();
+        const totalSec = totalTrackReps() * cyc;
+        const elapsedTotal = state.completed
+          ? totalSec
+          : (completedRepsBeforeNow() * cyc + (state.running || state.phaseElapsed > 0 || state.phaseIdx > 0 ? elapsedInCurrentCycle() : 0));
+        const remainTotal = Math.max(0, totalSec - elapsedTotal);
+
+        const phaseDur = Math.max(0.01, cad[state.phaseIdx] || 1);
+        const phaseRemain = Math.max(0, (cad[state.phaseIdx] || 0) - state.phaseElapsed);
+        const breathNumber = Math.min(totalTrackReps(), completedRepsBeforeNow() + 1);
+
+        document.getElementById("pose-title").textContent = pose.english_name;
+        document.getElementById("pose-meta").textContent =
+          pose.tradition + " (" + pose.pose_id + ") · Rep " + state.repIdx + " of " + step.reps +
+          " · Breath " + breathNumber + " of " + totalTrackReps();
+
+        const phaseObj = PHASES[state.phaseIdx];
+        const phaseText = state.completed
+          ? "3-MIN RESET COMPLETE"
+          : (state.running ? phaseObj.label : "READY — PRESS START");
+        document.getElementById("phase-label").textContent = phaseText;
+        document.getElementById("phase-sec").textContent =
+          (state.running ? phaseRemain : cad[0]).toFixed(1) + "s";
+
+        const clockStr = formatClock(remainTotal);
+        document.getElementById("total-clock").textContent = clockStr;
+        document.getElementById("clock-caption").textContent =
+          state.completed ? "Done" : ("of " + formatClock(totalSec));
+
+        if (state.running) {
+          document.title = "[" + clockStr + " · " + phaseObj.shortLabel + "] Seated Neck & Back Reset";
+        } else {
+          document.title = BASE_TITLE;
+        }
+
+        const frac = state.running ? Math.min(1, state.phaseElapsed / phaseDur) : 0;
+        const circum = 314.16;
+        document.getElementById("phase-ring").setAttribute(
+          "stroke-dashoffset",
+          String((circum * (1 - frac)).toFixed(1))
+        );
+        const reduced = document.getElementById("motion-mode").value === "reduced";
+        const effectiveT = reduced ? (state.phaseIdx <= 1 && state.running ? 1.0 : (state.running ? 0.0 : 1.0)) : tFigure;
+        const coreRadius = 17 + 16 * effectiveT;
+        document.getElementById("phase-core").setAttribute("r", coreRadius.toFixed(1));
+
+        let cueTitle = "Start Posture";
+        let cueText = pose.start_cue;
+        if (state.running) {
+          if (state.phaseIdx === 0) { cueTitle = "Inhale (" + cad[0] + "s)"; cueText = pose.inhale_cue; }
+          else if (state.phaseIdx === 1) { cueTitle = "Soft Apex Hold (" + cad[1] + "s)"; cueText = pose.apex_cue; }
+          else if (state.phaseIdx === 2) { cueTitle = "Exhale (" + cad[2] + "s)"; cueText = pose.exhale_cue; }
+          else { cueTitle = "Root & Settle (" + cad[3] + "s)"; cueText = pose.start_cue; }
+        }
+        const cueEl = document.getElementById("active-cue");
+        cueEl.innerHTML = "";
+        const st = document.createElement("strong");
+        st.textContent = cueTitle + ": ";
+        cueEl.appendChild(st);
+        cueEl.appendChild(document.createTextNode(cueText));
+
+        document.getElementById("track-focus").textContent =
+          "Desk & Posture Focus: " + step.focus + " (Avoid: " + pose.common_mistake + ")";
+
+        const modEl = document.getElementById("mod-box");
+        modEl.innerHTML = "";
+        const mst = document.createElement("strong");
+        mst.textContent = "70% Joint-Safe Modification: ";
+        modEl.appendChild(mst);
+        modEl.appendChild(document.createTextNode(pose.joint_modification));
+
+        document.getElementById("seated-svg").innerHTML =
+          buildPoseSvgInner(pose, effectiveT, activePhaseKey);
+
+        const pct = totalSec > 0 ? Math.min(100, (elapsedTotal / totalSec) * 100) : 0;
+        document.getElementById("session-progress").style.width = pct.toFixed(1) + "%";
+        renderStepStrip();
+      }
+
+      // --- LocalStorage Private Reset Log ---
+      function todayIso() {
+        const d = new Date();
+        return d.getFullYear() + "-" + String(d.getMonth() + 1).padStart(2, "0") + "-" + String(d.getDate()).padStart(2, "0");
+      }
+
+      function readLog() {
+        try {
+          const raw = window.localStorage.getItem(LOG_KEY);
+          const parsed = raw ? JSON.parse(raw) : null;
+          if (parsed && typeof parsed === "object") return parsed;
+        } catch (_e) {}
+        return { total: 0, byDate: {} };
+      }
+
+      function writeLog(data) {
+        try {
+          window.localStorage.setItem(LOG_KEY, JSON.stringify(data));
+        } catch (_e) {}
+      }
+
+      function refreshLogBadges() {
+        const data = readLog();
+        const tCount = (data.byDate && data.byDate[todayIso()]) || 0;
+        document.getElementById("stat-total").textContent =
+          data.total + (data.total === 1 ? " Reset Completed" : " Resets Completed");
+        document.getElementById("stat-today").textContent = tCount + " Today";
+      }
+
+      function recordCompletedReset() {
+        const data = readLog();
+        data.total = (data.total || 0) + 1;
+        if (!data.byDate) data.byDate = {};
+        const key = todayIso();
+        data.byDate[key] = (data.byDate[key] || 0) + 1;
+        writeLog(data);
+        refreshLogBadges();
+      }
+
+      document.getElementById("btn-clear-log").addEventListener("click", function () {
+        writeLog({ total: 0, byDate: {} });
+        refreshLogBadges();
+      });
+
+      function finishSession() {
+        state.running = false;
+        state.completed = true;
+        document.title = BASE_TITLE;
+        document.getElementById("btn-start").textContent = "Restart 3-Min Reset";
+        document.getElementById("complete-banner").classList.add("visible");
+        playChime([523.25, 659.25, 783.99, 1046.5], 1.8);
+        speakCue("Three minute seated reset complete. Notice the warmth and space in your neck and back.");
+        announceScreenReader("Three minute seated reset complete.");
+        recordCompletedReset();
+        refreshUI(1.0, null);
+      }
+
+      function advancePhase() {
+        const cad = getCadenceArray();
+        const step = state.track.steps[state.stepIdx];
+        let nextP = state.phaseIdx + 1;
+        while (nextP < 4 && (cad[nextP] || 0) <= 0) nextP += 1;
+
+        if (nextP < 4) {
+          state.phaseIdx = nextP;
+          state.phaseElapsed = 0;
+          playChime(PHASES[nextP].chime, 0.85);
+          speakCue(PHASES[nextP].shortLabel);
+          announceScreenReader(PHASES[nextP].label);
+          return;
+        }
+        if (state.repIdx < step.reps) {
+          state.repIdx += 1;
+          state.phaseIdx = 0;
+          state.phaseElapsed = 0;
+          playChime(PHASES[0].chime, 0.95);
+          speakCue("Inhale, breath " + state.repIdx);
+          announceScreenReader("Inhale, rep " + state.repIdx);
+          return;
+        }
+        if (state.stepIdx + 1 < state.track.steps.length) {
+          state.stepIdx += 1;
+          state.repIdx = 1;
+          state.phaseIdx = 0;
+          state.phaseElapsed = 0;
+          const nextPose = poseById[state.track.steps[state.stepIdx].pose_id];
+          playChime([523.25, 659.25, 783.99], 1.25);
+          speakCue("Next movement: " + nextPose.english_name + ". Inhale slowly.");
+          announceScreenReader("Next movement: " + nextPose.english_name);
+          return;
+        }
+        finishSession();
+      }
+
+      function tick(ts) {
+        if (!state.running) return;
+        if (!state.lastTs) state.lastTs = ts;
+        const dt = Math.min(0.1, (ts - state.lastTs) / 1000);
+        state.lastTs = ts;
+
+        const cad = getCadenceArray();
+        const dur = Math.max(0.1, cad[state.phaseIdx] || 1);
+        state.phaseElapsed += dt;
+
+        const p = Math.min(1, state.phaseElapsed / dur);
+        let tFig = 0;
+        if (state.phaseIdx === 0) tFig = p;
+        else if (state.phaseIdx === 1) tFig = 1.0;
+        else if (state.phaseIdx === 2) tFig = 1.0 - p;
+        else tFig = 0.0;
+
+        refreshUI(tFig, PHASES[state.phaseIdx].key);
+
+        if (state.phaseElapsed >= dur) {
+          advancePhase();
+        }
+        if (state.running) {
+          window.requestAnimationFrame(tick);
+        }
+      }
+
+      function togglePlayPause() {
+        const btn = document.getElementById("btn-start");
+        if (state.running) {
+          state.running = false;
+          document.title = BASE_TITLE;
+          btn.textContent = "Resume 3-Min Reset";
+        } else {
+          if (state.completed) {
+            state.stepIdx = 0;
+            state.repIdx = 1;
+            state.phaseIdx = 0;
+            state.phaseElapsed = 0;
+            state.completed = false;
+            document.getElementById("complete-banner").classList.remove("visible");
+          }
+          state.running = true;
+          state.lastTs = 0;
+          btn.textContent = "Pause Timer";
+          const pose = poseById[state.track.steps[state.stepIdx].pose_id];
+          playChime(PHASES[state.phaseIdx].chime, 1.0);
+          speakCue(pose.english_name + ". " + PHASES[state.phaseIdx].shortLabel);
+          announceScreenReader(pose.english_name + ", " + PHASES[state.phaseIdx].label);
+          window.requestAnimationFrame(tick);
+        }
+      }
+
+      function resetSession() {
+        state.running = false;
+        state.completed = false;
+        state.stepIdx = 0;
+        state.repIdx = 1;
+        state.phaseIdx = 0;
+        state.phaseElapsed = 0;
+        document.title = BASE_TITLE;
+        document.getElementById("btn-start").textContent = "Start 3-Min Reset";
+        document.getElementById("complete-banner").classList.remove("visible");
+        refreshUI(1.0, null);
+      }
+
+      function selectTrack(trackId) {
+        const found = DESK_RESET_DATA.tracks.find(function (t) { return t.id === trackId; }) || DESK_RESET_DATA.tracks[0];
+        state.track = found;
+        document.querySelectorAll("[data-track-id]").forEach(function (btn) {
+          const active = btn.getAttribute("data-track-id") === found.id;
+          btn.classList.toggle("active", active);
+          btn.setAttribute("aria-selected", active ? "true" : "false");
+        });
+        resetSession();
+        renderPrintableSheet();
+      }
+
+      // --- Populate Track Tabs ---
+      const tabsWrap = document.getElementById("track-tabs");
+      DESK_RESET_DATA.tracks.forEach(function (tr, idx) {
+        const btn = document.createElement("button");
+        btn.type = "button";
+        btn.role = "tab";
+        btn.className = "track-tab" + (idx === 0 ? " active" : "");
+        btn.setAttribute("data-track-id", tr.id);
+        btn.setAttribute("aria-selected", idx === 0 ? "true" : "false");
+
+        const kick = document.createElement("span");
+        kick.className = "track-tab-kicker";
+        kick.textContent = tr.audience;
+
+        const title = document.createElement("span");
+        title.className = "track-tab-title";
+        title.textContent = tr.name;
+
+        const sub = document.createElement("span");
+        sub.style.fontSize = "0.82rem";
+        sub.style.color = "var(--muted)";
+        sub.textContent = tr.summary;
+
+        btn.appendChild(kick);
+        btn.appendChild(title);
+        btn.appendChild(sub);
+        btn.addEventListener("click", function () { selectTrack(tr.id); });
+        tabsWrap.appendChild(btn);
+      });
+
+      // --- Controls & Keyboard Wiring ---
+      document.getElementById("btn-start").addEventListener("click", togglePlayPause);
+      document.getElementById("btn-reset").addEventListener("click", resetSession);
+      document.getElementById("btn-prev").addEventListener("click", function () {
+        if (state.stepIdx > 0) {
+          state.stepIdx -= 1;
+          state.repIdx = 1;
+          state.phaseIdx = 0;
+          state.phaseElapsed = 0;
+          state.completed = false;
+          refreshUI(state.running ? 0 : 1.0, null);
+        }
+      });
+      document.getElementById("btn-next").addEventListener("click", function () {
+        if (state.stepIdx + 1 < state.track.steps.length) {
+          state.stepIdx += 1;
+          state.repIdx = 1;
+          state.phaseIdx = 0;
+          state.phaseElapsed = 0;
+          state.completed = false;
+          refreshUI(state.running ? 0 : 1.0, null);
+        }
+      });
+      document.getElementById("btn-print").addEventListener("click", function () {
+        renderPrintableSheet();
+        window.print();
+      });
+      document.getElementById("cadence-select").addEventListener("change", function () {
+        state.phaseIdx = 0;
+        state.phaseElapsed = 0;
+        renderPrintableSheet();
+        refreshUI(state.running ? 0 : 1.0, null);
+      });
+      document.getElementById("motion-mode").addEventListener("change", function () {
+        refreshUI(state.running ? 0.5 : 1.0, state.running ? PHASES[state.phaseIdx].key : null);
+      });
+
+      document.addEventListener("keydown", function (ev) {
+        const tag = (ev.target && ev.target.tagName) ? ev.target.tagName.toLowerCase() : "";
+        if (tag === "select" || tag === "input" || tag === "textarea" || tag === "button" || tag === "a") {
+          if (ev.code !== "KeyR" && ev.code !== "KeyM") return;
+        }
+        if (ev.code === "Space") {
+          ev.preventDefault();
+          togglePlayPause();
+        } else if (ev.code === "KeyR" && !ev.metaKey && !ev.ctrlKey) {
+          resetSession();
+        } else if (ev.code === "ArrowRight") {
+          document.getElementById("btn-next").click();
+        } else if (ev.code === "ArrowLeft") {
+          document.getElementById("btn-prev").click();
+        } else if (ev.code === "KeyM" && !ev.metaKey && !ev.ctrlKey) {
+          const sel = document.getElementById("audio-mode");
+          sel.value = sel.value === "silent" ? "chimes" : "silent";
+        }
+      });
+
+      // --- Before & After Tension Check-In ---
+      function updateTensionDelta() {
+        const out = document.getElementById("tension-delta");
+        if (state.preRate !== null && state.postRate !== null) {
+          const diff = state.preRate - state.postRate;
+          if (diff > 0) {
+            out.textContent = "Relief logged: neck & back tension dropped by " + diff +
+              (diff === 1 ? " point (" : " points (") + state.preRate + "/5 → " + state.postRate + "/5).";
+          } else if (diff === 0) {
+            out.textContent = "Steady comfort maintained (" + state.preRate + "/5 → " + state.postRate + "/5). Try the Deep Vagal 5-2-7-1 cadence for deeper release.";
+          } else {
+            out.textContent = "Logged (" + state.preRate + "/5 → " + state.postRate + "/5). Move more gently at 50–70% range and skip any breath holds.";
+          }
+        } else if (state.preRate !== null) {
+          out.textContent = "Before-reset tension logged (" + state.preRate + "/5). Press Start 3-Min Reset, then tap your After score.";
+        }
+      }
+
+      document.querySelectorAll("[data-pre-rate]").forEach(function (btn) {
+        btn.addEventListener("click", function () {
+          state.preRate = parseInt(btn.getAttribute("data-pre-rate"), 10);
+          document.querySelectorAll("[data-pre-rate]").forEach(function (b) {
+            b.classList.toggle("selected", b === btn);
+          });
+          updateTensionDelta();
+        });
+      });
+      document.querySelectorAll("[data-post-rate]").forEach(function (btn) {
+        btn.addEventListener("click", function () {
+          state.postRate = parseInt(btn.getAttribute("data-post-rate"), 10);
+          document.querySelectorAll("[data-post-rate]").forEach(function (b) {
+            b.classList.toggle("selected", b === btn);
+          });
+          updateTensionDelta();
+        });
+      });
+
+      // Support ?track=lumbar-hip-desk or ?track=senior-arthritis-gentle deep links
+      const params = new URLSearchParams(window.location.search);
+      const requestedTrack = params.get("track");
+      refreshLogBadges();
+      selectTrack(requestedTrack || DESK_RESET_DATA.tracks[0].id);
+    })();
+  </script>
+</body>
+</html>

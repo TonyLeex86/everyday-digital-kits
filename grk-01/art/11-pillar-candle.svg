@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 612 792" width="612" height="792" role="img" aria-labelledby="title">
+<title id="title">Pillar Candle</title>
+<rect width="612" height="792" fill="#ffffff"/>
+<path d="M 436 615 C 436 628.25 377.8 639 306 639 C 234.2 639 176 628.25 176 615 C 176 601.75 234.2 591 306 591 C 377.8 591 436 601.75 436 615 Z" fill="#ffffff" stroke="#000000" stroke-width="10" stroke-linecap="round" stroke-linejoin="round" data-region="1"/>
+<path d="M 256 575 L 356 575 C 361.52 575 366 579.48 366 585 L 366 607 C 366 612.52 361.52 617 356 617 L 256 617 C 250.48 617 246 612.52 246 607 L 246 585 C 246 579.48 250.48 575 256 575 Z" fill="#ffffff" stroke="#000000" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" data-region="2"/>
+<path d="M 280 268 L 332 268 C 339.73 268 346 274.27 346 282 L 346 574 C 346 581.73 339.73 588 332 588 L 280 588 C 272.27 588 266 581.73 266 574 L 266 282 C 266 274.27 272.27 268 280 268 Z" fill="#ffffff" stroke="#000000" stroke-width="10" stroke-linecap="round" stroke-linejoin="round" data-region="3"/>
+<path d="M 346 268 C 346 275.73 328.09 282 306 282 C 283.91 282 266 275.73 266 268 C 266 260.27 283.91 254 306 254 C 328.09 254 346 260.27 346 268 Z" fill="#ffffff" stroke="#000000" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" data-region="4"/>
+<path d="M 258 409.5 C 261.2 390 274 364.5 274 358.5 C 274 343.5 266.84 330 258 330 C 249.16 330 242 343.5 242 358.5 C 242 364.5 254.8 390 258 409.5 Z" fill="#ffffff" stroke="#000000" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" data-region="5"/>
+<path d="M 352 479.4 C 355 456 367 425.4 367 418.2 C 367 400.2 360.28 384 352 384 C 343.72 384 337 400.2 337 418.2 C 337 425.4 349 456 352 479.4 Z" fill="#ffffff" stroke="#000000" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" data-region="6"/>
+<path d="M 306 109 C 311.2 135 332 169 332 177 C 332 197 320.36 215 306 215 C 291.64 215 280 197 280 177 C 280 169 300.8 135 306 109 Z" fill="#ffffff" stroke="#000000" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" data-region="7"/>
+<path d="M 306 151.7 C 308.4 166 318 184.7 318 189.1 C 318 200.1 312.63 210 306 210 C 299.37 210 294 200.1 294 189.1 C 294 184.7 303.6 166 306 151.7 Z" fill="#ffffff" stroke="#000000" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" data-region="8"/>
+<path d="M 48 22 L 564 22 C 575.05 22 584 30.95 584 42 L 584 750 C 584 761.05 575.05 770 564 770 L 48 770 C 36.95 770 28 761.05 28 750 L 28 42 C 28 30.95 36.95 22 48 22 Z" fill="none" stroke="#000000" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 56 36 L 556 36 C 563.73 36 570 42.27 570 50 L 570 742 C 570 749.73 563.73 756 556 756 L 56 756 C 48.27 756 42 749.73 42 742 L 42 50 C 42 42.27 48.27 36 56 36 Z" fill="none" stroke="#000000" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="64" y="64" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#000000">Bold &amp; Easy</text>
+<text x="548" y="64" text-anchor="end" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#000000">GRK-01</text>
+<text x="306" y="702" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="26" fill="#000000">Pillar Candle</text>
+<text x="306" y="732" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="15" fill="#000000">11  /  40</text>
+</svg>

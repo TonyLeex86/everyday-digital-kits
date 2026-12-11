@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 612 792" width="612" height="792" role="img" aria-labelledby="title">
+<title id="title">Sleeping Cat</title>
+<rect width="612" height="792" fill="#ffffff"/>
+<path d="M 506 610 C 506 623.25 416.46 634 306 634 C 195.54 634 106 623.25 106 610 C 106 596.75 195.54 586 306 586 C 416.46 586 506 596.75 506 610 Z" fill="#ffffff" stroke="#000000" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" data-region="1"/>
+<path d="M 562.35 491 C 578.26 463.45 574.2 428.73 552.37 405.59 C 530.54 382.45 496.11 376.38 467.69 390.66 C 439.26 404.94 423.57 436.18 429.09 467.5 L 456.67 462.64 C 453.29 443.5 462.88 424.4 480.25 415.68 C 497.63 406.96 518.66 410.67 532 424.81 C 545.34 438.95 547.83 460.16 538.11 477 Z" fill="#ffffff" stroke="#000000" stroke-width="10" stroke-linecap="round" stroke-linejoin="round" data-region="2"/>
+<path d="M 515 490 C 515 545.23 450.08 590 370 590 C 289.92 590 225 545.23 225 490 C 225 434.77 289.92 390 370 390 C 450.08 390 515 434.77 515 490 Z" fill="#ffffff" stroke="#000000" stroke-width="10" stroke-linecap="round" stroke-linejoin="round" data-region="3"/>
+<path d="M 304 450 C 304 490.87 270.87 524 230 524 C 189.13 524 156 490.87 156 450 C 156 409.13 189.13 376 230 376 C 270.87 376 304 409.13 304 450 Z" fill="#ffffff" stroke="#000000" stroke-width="10" stroke-linecap="round" stroke-linejoin="round" data-region="4"/>
+<path d="M 168 420 L 198 300 L 248 400 Z" fill="#ffffff" stroke="#000000" stroke-width="10" stroke-linecap="round" stroke-linejoin="round" data-region="5"/>
+<path d="M 188 400 L 208 330 L 230 392 Z" fill="#ffffff" stroke="#000000" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" data-region="6"/>
+<path d="M 220 390 L 268 292 L 308 400 Z" fill="#ffffff" stroke="#000000" stroke-width="10" stroke-linecap="round" stroke-linejoin="round" data-region="7"/>
+<path d="M 236 385 L 262 328 L 286 392 Z" fill="#ffffff" stroke="#000000" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" data-region="8"/>
+<path d="M 297 555 C 297 567.15 278.2 577 255 577 C 231.8 577 213 567.15 213 555 C 213 542.85 231.8 533 255 533 C 278.2 533 297 542.85 297 555 Z" fill="#ffffff" stroke="#000000" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" data-region="9"/>
+<path d="M 358 575 C 358 586.05 340.99 595 320 595 C 299.01 595 282 586.05 282 575 C 282 563.95 299.01 555 320 555 C 340.99 555 358 563.95 358 575 Z" fill="#ffffff" stroke="#000000" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" data-region="10"/>
+<path d="M 190 445 C 202 455 214 455 226 445" fill="none" stroke="#000000" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 236 448 C 248 458 260 458 272 448" fill="none" stroke="#000000" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 224 470 L 234 488 L 214 488 Z" fill="#ffffff" stroke="#000000" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" data-region="11"/>
+<path d="M 224 492 C 230.67 498.67 238 498 246 490" fill="none" stroke="#000000" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 160 455 L 110 445" fill="none" stroke="#000000" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 162 470 L 108 475" fill="none" stroke="#000000" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 168 485 L 116 500" fill="none" stroke="#000000" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 400 450 C 433.33 436.67 433.33 450 400 490" fill="none" stroke="#000000" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 420 500 C 453.33 493.33 456.67 506.67 430 540" fill="none" stroke="#000000" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 48 22 L 564 22 C 575.05 22 584 30.95 584 42 L 584 750 C 584 761.05 575.05 770 564 770 L 48 770 C 36.95 770 28 761.05 28 750 L 28 42 C 28 30.95 36.95 22 48 22 Z" fill="none" stroke="#000000" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 56 36 L 556 36 C 563.73 36 570 42.27 570 50 L 570 742 C 570 749.73 563.73 756 556 756 L 56 756 C 48.27 756 42 749.73 42 742 L 42 50 C 42 42.27 48.27 36 56 36 Z" fill="none" stroke="#000000" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="64" y="64" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#000000">Bold &amp; Easy</text>
+<text x="548" y="64" text-anchor="end" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#000000">GRK-01</text>
+<text x="306" y="702" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="26" fill="#000000">Sleeping Cat</text>
+<text x="306" y="732" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="15" fill="#000000">34  /  40</text>
+</svg>

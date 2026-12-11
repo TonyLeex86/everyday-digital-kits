@@ -1,0 +1,1727 @@
+<!DOCTYPE html>
+<html lang="en" data-font="normal" data-theme="warm">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Chair Tai Chi &amp; Baduanjin: 28-Day Joint-Safe Mobility Pack (GCAR-01) — Interactive Seated Breathing &amp; Routine Timer</title>
+  <meta name="description" content="Large-Print Illustrated Pose Cards, Printable Wall Chart &amp; Zero-Login Breathing Pacer. Zero-login interactive HTML5 breathing pacer, 16 seated Baduanjin &amp; Yang Chair Tai Chi pose diagrams, and 28-day large-print mobility plan.">
+  <style>
+    :root {
+      --bg: #fffdf8;
+      --surface: #ffffff;
+      --surface-alt: #f0fdfa;
+      --ink: #0f172a;
+      --muted: #475569;
+      --teal: #0f766e;
+      --teal-dark: #115e59;
+      --teal-light: #ccfbf1;
+      --blue: #1d4ed8;
+      --amber: #b45309;
+      --amber-bg: #fffbeb;
+      --border: #cbd5e1;
+      --shadow: 0 10px 28px rgba(15, 23, 42, 0.07);
+      --base-size: 18px;
+    }
+    html[data-font="large"] { --base-size: 20.5px; }
+    html[data-font="xlarge"] { --base-size: 23px; }
+    html[data-theme="contrast"] {
+      --bg: #ffffff;
+      --surface: #ffffff;
+      --surface-alt: #f1f5f9;
+      --ink: #020617;
+      --muted: #1e293b;
+      --teal: #0f766e;
+      --teal-dark: #042f2e;
+      --border: #334155;
+    }
+    html[data-theme="evening"] {
+      --bg: #0f172a;
+      --surface: #1e293b;
+      --surface-alt: #134e4a;
+      --ink: #f8fafc;
+      --muted: #cbd5e1;
+      --teal: #2dd4bf;
+      --teal-dark: #99f6e4;
+      --teal-light: #115e59;
+      --amber: #fbbf24;
+      --amber-bg: #272011;
+      --border: #334155;
+      --shadow: 0 12px 32px rgba(0, 0, 0, 0.35);
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      font-size: var(--base-size);
+      line-height: 1.55;
+      background: var(--bg);
+      color: var(--ink);
+    }
+    .container {
+      max-width: 1180px;
+      margin: 0 auto;
+      padding: 0 20px;
+    }
+    .topbar {
+      background: var(--surface);
+      border-bottom: 1.5px solid var(--border);
+      padding: 10px 0;
+      position: sticky;
+      top: 0;
+      z-index: 40;
+    }
+    .topbar-inner {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+    }
+    .sku-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      font-size: 0.85rem;
+      font-weight: 700;
+      background: var(--surface-alt);
+      color: var(--teal-dark);
+      border: 1.5px solid var(--teal);
+      padding: 5px 14px;
+      border-radius: 999px;
+    }
+    .a11y-controls {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 8px;
+    }
+    .chip-btn {
+      background: var(--surface);
+      color: var(--ink);
+      border: 1.5px solid var(--border);
+      border-radius: 8px;
+      padding: 6px 12px;
+      font-size: 0.85rem;
+      font-weight: 700;
+      cursor: pointer;
+    }
+    .chip-btn[aria-pressed="true"], .chip-btn.active {
+      background: var(--teal);
+      color: #ffffff;
+      border-color: var(--teal);
+    }
+    html[data-theme="evening"] .chip-btn[aria-pressed="true"],
+    html[data-theme="evening"] .chip-btn.active {
+      color: #042f2e;
+    }
+    .hero {
+      padding: 40px 0 30px;
+    }
+    .hero-card {
+      background: var(--surface);
+      border: 2px solid var(--border);
+      border-radius: 22px;
+      padding: 34px;
+      box-shadow: var(--shadow);
+    }
+    .eyebrow {
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      font-weight: 800;
+      font-size: 0.82rem;
+      color: var(--teal);
+      margin: 0 0 8px;
+    }
+    h1 {
+      font-size: 2.15rem;
+      line-height: 1.18;
+      margin: 0 0 14px;
+    }
+    .hero-sub {
+      font-size: 1.12rem;
+      color: var(--muted);
+      max-width: 850px;
+      margin: 0 0 22px;
+    }
+    .cta-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-bottom: 18px;
+    }
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      text-decoration: none;
+      font-weight: 800;
+      font-size: 1rem;
+      padding: 13px 22px;
+      border-radius: 12px;
+      border: 2px solid transparent;
+      cursor: pointer;
+      transition: transform 0.12s ease;
+    }
+    .btn:active { transform: scale(0.99); }
+    .btn-primary {
+      background: #0f766e;
+      color: #ffffff;
+    }
+    .btn-secondary {
+      background: var(--surface-alt);
+      color: var(--teal-dark);
+      border-color: var(--teal);
+    }
+    .btn-outline {
+      background: var(--surface);
+      color: var(--ink);
+      border-color: var(--border);
+    }
+    .trust-strip {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 18px;
+      font-size: 0.9rem;
+      color: var(--muted);
+      font-weight: 600;
+      padding-top: 12px;
+      border-top: 1px solid var(--border);
+    }
+    section { padding: 22px 0; }
+    .section-title {
+      font-size: 1.65rem;
+      margin: 0 0 6px;
+    }
+    .section-lead {
+      color: var(--muted);
+      margin: 0 0 20px;
+    }
+    /* Interactive Pacer Studio */
+    .studio-shell {
+      background: var(--surface);
+      border: 2px solid var(--teal);
+      border-radius: 22px;
+      padding: 26px;
+      box-shadow: var(--shadow);
+    }
+    .studio-toolbar {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+      gap: 14px;
+      padding-bottom: 18px;
+      border-bottom: 1.5px solid var(--border);
+      margin-bottom: 20px;
+    }
+    .control-group label {
+      display: block;
+      font-size: 0.82rem;
+      font-weight: 800;
+      text-transform: uppercase;
+      color: var(--muted);
+      margin-bottom: 5px;
+    }
+    select {
+      width: 100%;
+      padding: 10px 12px;
+      font-size: 0.98rem;
+      font-weight: 600;
+      border-radius: 10px;
+      border: 1.5px solid var(--border);
+      background: var(--bg);
+      color: var(--ink);
+    }
+    .preset-pills {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 18px;
+    }
+    .studio-stage {
+      display: grid;
+      grid-template-columns: 1fr 1.15fr;
+      gap: 24px;
+      align-items: stretch;
+    }
+    @media (max-width: 880px) {
+      .studio-stage { grid-template-columns: 1fr; }
+    }
+    .pose-viewport {
+      background: #ffffff;
+      color: #0f172a;
+      border: 1.5px solid var(--border);
+      border-radius: 16px;
+      padding: 16px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: space-between;
+    }
+    .pose-viewport svg {
+      width: 100%;
+      max-width: 380px;
+      height: auto;
+    }
+    .viewport-caption {
+      width: 100%;
+      text-align: center;
+      font-size: 0.86rem;
+      color: #475569;
+      background: #f8fafc;
+      padding: 8px 12px;
+      border-radius: 10px;
+      margin-top: 8px;
+    }
+    .pacer-panel {
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 14px;
+    }
+    .pacer-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+    .pose-tag {
+      display: inline-block;
+      font-size: 0.82rem;
+      font-weight: 800;
+      background: var(--teal-light);
+      color: #042f2e;
+      padding: 3px 10px;
+      border-radius: 999px;
+      margin-bottom: 4px;
+    }
+    .live-pose-title {
+      font-size: 1.45rem;
+      margin: 0;
+    }
+    .live-pinyin {
+      font-size: 0.95rem;
+      color: var(--muted);
+      margin: 2px 0 0;
+    }
+    .breath-orb-row {
+      display: flex;
+      align-items: center;
+      gap: 20px;
+      background: var(--surface-alt);
+      border: 1.5px solid var(--border);
+      border-radius: 16px;
+      padding: 16px 20px;
+    }
+    .orb-svg-wrap {
+      flex: 0 0 124px;
+      width: 124px;
+      height: 124px;
+    }
+    .phase-readout { flex: 1; }
+    .phase-word {
+      font-size: 1.55rem;
+      font-weight: 900;
+      letter-spacing: 0.03em;
+      color: var(--teal);
+      margin: 0;
+    }
+    .phase-timer {
+      font-size: 1.15rem;
+      font-weight: 700;
+      margin: 2px 0 6px;
+    }
+    .rep-counter {
+      font-size: 0.92rem;
+      color: var(--muted);
+      font-weight: 700;
+      margin: 0;
+    }
+    .cue-card {
+      background: var(--bg);
+      border: 1.5px solid var(--border);
+      border-radius: 14px;
+      padding: 14px 18px;
+    }
+    .cue-card p { margin: 6px 0; }
+    .mod-alert {
+      background: var(--amber-bg);
+      border: 1.5px solid var(--amber);
+      border-radius: 12px;
+      padding: 10px 14px;
+      font-size: 0.92rem;
+    }
+    .transport-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      align-items: center;
+    }
+    .progress-track {
+      width: 100%;
+      height: 10px;
+      background: var(--border);
+      border-radius: 999px;
+      overflow: hidden;
+      margin-top: 8px;
+    }
+    .progress-fill {
+      height: 100%;
+      width: 0%;
+      background: var(--teal);
+      transition: width 0.2s linear;
+    }
+    /* 28-Day Calendar Grid */
+    .tracker-header {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+      margin-bottom: 14px;
+    }
+    .days-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(245px, 1fr));
+      gap: 12px;
+    }
+    .day-tile {
+      background: var(--surface);
+      border: 1.5px solid var(--border);
+      border-radius: 14px;
+      padding: 14px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 10px;
+    }
+    .day-tile.done {
+      border-color: var(--teal);
+      background: var(--surface-alt);
+    }
+    .day-tile-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 0.85rem;
+      font-weight: 800;
+      color: var(--teal);
+    }
+    .day-tile h4 {
+      margin: 4px 0;
+      font-size: 1.02rem;
+    }
+    .day-tile p {
+      margin: 0;
+      font-size: 0.86rem;
+      color: var(--muted);
+    }
+    .tile-actions {
+      display: flex;
+      gap: 8px;
+    }
+    /* 16-Pose Reference Cards */
+    .pose-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(265px, 1fr));
+      gap: 16px;
+    }
+    .pose-ref-card {
+      background: var(--surface);
+      border: 1.5px solid var(--border);
+      border-radius: 16px;
+      padding: 16px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 10px;
+    }
+    .mini-svg-box {
+      background: #ffffff;
+      border: 1px solid #e2e8f0;
+      border-radius: 12px;
+      padding: 6px;
+      text-align: center;
+    }
+    .mini-svg-box svg {
+      width: 100%;
+      max-width: 240px;
+      height: auto;
+    }
+    /* Pricing & Anti-Subscription Table */
+    .compare-table {
+      width: 100%;
+      border-collapse: collapse;
+      background: var(--surface);
+      border-radius: 14px;
+      overflow: hidden;
+      border: 1.5px solid var(--border);
+      margin-bottom: 24px;
+    }
+    .compare-table th, .compare-table td {
+      padding: 14px 16px;
+      text-align: left;
+      border-bottom: 1px solid var(--border);
+    }
+    .compare-table th {
+      background: var(--surface-alt);
+      font-weight: 800;
+    }
+    .pricing-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(245px, 1fr));
+      gap: 16px;
+    }
+    .price-card {
+      background: var(--surface);
+      border: 2px solid var(--border);
+      border-radius: 18px;
+      padding: 22px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 14px;
+    }
+    .price-card.featured {
+      border-color: var(--teal);
+      box-shadow: var(--shadow);
+    }
+    .price-tag {
+      font-size: 2rem;
+      font-weight: 900;
+      color: var(--teal);
+      margin: 4px 0;
+    }
+    .price-card ul {
+      padding-left: 20px;
+      margin: 8px 0;
+      font-size: 0.94rem;
+    }
+    .price-card li { margin-bottom: 6px; }
+    footer.site-footer {
+      margin-top: 40px;
+      padding: 28px 0 24px;
+      border-top: 1.5px solid var(--border);
+      font-size: 0.9rem;
+      color: var(--muted);
+    }
+    /* Arena Co-op Cross-Promotion Bundle Footer */
+    .arena-coop-wrap {
+      padding: 0 20px 44px;
+    }
+    .arena-coop, .arena-coop * { box-sizing: border-box; }
+    .arena-coop {
+      --ink: #1c1915;
+      --muted: #5c5348;
+      --paper: #f6f1e8;
+      --card: #fffdf8;
+      --line: #e3d6c4;
+      --bar: #2f4a3c;
+      --mark: #c4554a;
+      margin: 0;
+      color: var(--ink);
+      background: var(--paper);
+      border: 1px solid var(--line);
+      border-radius: 18px;
+      padding: 28px 22px 22px;
+      font-family: "Avenir Next", "Segoe UI", Helvetica, Arial, sans-serif;
+      font-size: 16px;
+      line-height: 1.45;
+      text-align: left;
+    }
+    .arena-coop a { color: inherit; }
+    .arena-coop h2, .arena-coop h3, .arena-coop p { margin: 0; }
+    .arena-coop .kicker {
+      font-size: 12px;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--bar);
+      font-weight: 700;
+    }
+    .arena-coop h2 {
+      margin: 6px 0 8px;
+      font-size: clamp(26px, 3vw, 34px);
+      line-height: 1.1;
+      font-weight: 700;
+      letter-spacing: -0.02em;
+    }
+    .arena-coop .lede {
+      max-width: 68ch;
+      color: var(--muted);
+      font-size: 16px;
+    }
+    .arena-coop .lede strong { color: var(--ink); font-weight: 700; }
+    .arena-coop .paths {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 10px;
+      margin: 18px 0 8px;
+    }
+    .arena-coop .path {
+      background: var(--card);
+      border: 1px solid var(--line);
+      border-radius: 12px;
+      padding: 12px 14px;
+    }
+    .arena-coop .path b { display: block; font-size: 15px; }
+    .arena-coop .path span { color: var(--muted); font-size: 14px; }
+    .arena-coop .meter {
+      position: relative;
+      height: 12px;
+      margin: 14px 0 4px;
+      background: #efe6d8;
+      border-radius: 999px;
+      overflow: hidden;
+    }
+    .arena-coop .meter-fill {
+      display: block;
+      width: 100%;
+      height: 100%;
+      background: linear-gradient(90deg, #2f4a3c 0 88.3%, #c4554a 88.3% 100%);
+    }
+    .arena-coop .meter-note {
+      display: flex;
+      justify-content: space-between;
+      gap: 12px;
+      font-size: 12px;
+      color: var(--muted);
+      margin-bottom: 18px;
+    }
+    .arena-coop .grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 12px;
+    }
+    .arena-coop article {
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      background: var(--card);
+      border: 1px solid var(--line);
+      border-top: 4px solid var(--accent, var(--bar));
+      border-radius: 14px;
+      padding: 14px 14px 16px;
+      min-width: 0;
+    }
+    .arena-coop .sku {
+      align-self: flex-start;
+      border: 1.5px solid var(--ink);
+      border-radius: 999px;
+      padding: 2px 8px;
+      font-size: 12px;
+      letter-spacing: 0.06em;
+      font-weight: 700;
+    }
+    .arena-coop h3 { font-size: 18px; line-height: 1.25; }
+    .arena-coop .blurb { color: var(--muted); font-size: 14px; flex: 1; }
+    .arena-coop .price { font-size: 15px; font-weight: 700; }
+    .arena-coop .query {
+      display: block;
+      overflow-wrap: anywhere;
+      font-family: ui-monospace, "SFMono-Regular", Menlo, Consolas, monospace;
+      font-size: 12px;
+      color: var(--bar);
+      background: #f3eee4;
+      border-radius: 8px;
+      padding: 6px 8px;
+    }
+    .arena-coop .cta {
+      display: inline-block;
+      margin-top: 4px;
+      text-decoration: none;
+      background: var(--ink);
+      color: #fffdf8;
+      border-radius: 999px;
+      padding: 10px 14px;
+      font-size: 14px;
+      font-weight: 700;
+    }
+    .arena-coop .cta:hover { background: var(--bar); }
+    .arena-coop .cta:focus-visible,
+    .arena-coop a:focus-visible {
+      outline: 3px solid var(--mark);
+      outline-offset: 3px;
+    }
+    .arena-coop .fine {
+      margin-top: 14px;
+      color: var(--muted);
+      font-size: 12px;
+    }
+    @media (min-width: 720px) {
+      .arena-coop { padding: 32px 28px 24px; }
+      .arena-coop .paths { grid-template-columns: 1fr 1fr; }
+      .arena-coop .grid { grid-template-columns: 1fr 1fr; }
+    }
+    @media (min-width: 1040px) {
+      .arena-coop .grid { grid-template-columns: repeat(4, 1fr); }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .arena-coop .cta { transition: none; }
+    }
+    @media print {
+      .topbar, .hero, #library-section, #pricing-section, .studio-toolbar, .preset-pills, .transport-row, footer, .arena-coop-wrap {
+        display: none !important;
+      }
+      body { background: #ffffff; color: #000000; }
+      .studio-shell { border: 2px solid #000000; box-shadow: none; }
+    }
+  </style>
+</head>
+<body>
+  <div class="topbar">
+    <div class="container topbar-inner">
+      <div style="display:flex; flex-wrap:wrap; align-items:center; gap:10px;">
+        <div class="sku-badge" id="sku-status-pill">
+          <span>SKU: GCAR-01</span>
+          <span>&middot;</span>
+          <span id="sku-attribution-note">Zero-Login Companion &amp; Preview</span>
+        </div>
+        <a class="sku-badge" href="desk-reset-timer.html?sku=GCAR-01&amp;utm_source=GCAR-01&amp;utm_medium=site_topbar&amp;utm_campaign=gcar01_desk_reset" style="text-decoration:none;">
+          Free 3-Min Neck &amp; Back Reset Timer &rarr;
+        </a>
+        <a class="sku-badge" href="mobility-tracker.html?sku=GCAR-01&amp;utm_source=GCAR-01&amp;utm_medium=site_topbar&amp;utm_campaign=gcar01_mobility_tracker" style="text-decoration:none;">
+          Free 7-Day Printable Mobility Tracker &rarr;
+        </a>
+      </div>
+      <div class="a11y-controls" role="group" aria-label="Text Size and Contrast Controls">
+        <button type="button" class="chip-btn active" data-set-font="normal">Text A</button>
+        <button type="button" class="chip-btn" data-set-font="large">Large A+</button>
+        <button type="button" class="chip-btn" data-set-font="xlarge">18pt+ A++</button>
+        <button type="button" class="chip-btn active" data-set-theme="warm">Warm Paper</button>
+        <button type="button" class="chip-btn" data-set-theme="contrast">High Contrast</button>
+        <button type="button" class="chip-btn" data-set-theme="evening">Evening Dark</button>
+      </div>
+    </div>
+  </div>
+
+  <header class="hero">
+    <div class="container">
+      <div class="hero-card">
+        <p class="eyebrow">Authentic Seated Eight Pieces of Brocade + Yang-Style Chair Tai Chi</p>
+        <h1>Chair Tai Chi &amp; Baduanjin: 28-Day Joint-Safe Mobility Pack</h1>
+        <p class="hero-sub">
+          Gentle, joint-safe 8&ndash;16 minute seated routines with high-contrast <strong>18pt+ Large-Print Vector Pose Diagrams</strong>,
+          a printable <strong>16-Pose Wall Chart</strong>, and this <strong>Zero-Login Interactive Breathing &amp; Audio-Chime Timer</strong>.
+          Pay once&mdash;never get trapped in a $40&ndash;$50/month recurring wellness app subscription.
+        </p>
+        <div class="cta-row">
+          <a class="btn btn-primary" href="https://tonyleex86.gumroad.com/l/gcar-01-chair-taichi?sku=GCAR-01&amp;utm_source=GCAR-01&amp;utm_medium=site_hero&amp;utm_campaign=gcar01_bundle">
+            Get Full 28-Day Pack &mdash; $19 One-Time (SKU GCAR-01)
+          </a>
+          <a class="btn btn-secondary" href="https://www.amazon.com/s?k=GCAR-01+chair+tai+chi&amp;sku=GCAR-01&amp;utm_source=GCAR-01&amp;utm_medium=site_hero&amp;utm_campaign=gcar01_kdp">
+            Large-Print Paperback &mdash; $12.99 on Amazon KDP
+          </a>
+          <a class="btn btn-outline" href="https://tonyleex86.gumroad.com/l/gcar-01-free-7day-sample?sku=GCAR-01&amp;utm_source=GCAR-01&amp;utm_medium=site_hero&amp;utm_campaign=gcar01_sample">
+            Free 7-Day Sample PDF ($0)
+          </a>
+          <a class="btn btn-secondary" href="desk-reset-timer.html?sku=GCAR-01&amp;utm_source=GCAR-01&amp;utm_medium=site_hero&amp;utm_campaign=gcar01_desk_reset">
+            Free 3-Min Desk &amp; Neck/Back Reset Timer
+          </a>
+          <a class="btn btn-secondary" href="mobility-tracker.html?sku=GCAR-01&amp;utm_source=GCAR-01&amp;utm_medium=site_hero&amp;utm_campaign=gcar01_mobility_tracker">
+            Free Printable 7-Day Mobility &amp; Balance Sheet
+          </a>
+          <button type="button" class="btn btn-outline" id="jump-timer-btn">
+            Try Live Breathing Timer &darr;
+          </button>
+        </div>
+        <div class="trust-strip">
+          <span>&#10003; 100% Seated &amp; Zero Floor Transfers</span>
+          <span>&#10003; Arthritis, Shoulder &amp; Knee Modifications</span>
+          <span>&#10003; Pure Offline-Ready HTML5 Audio Pacer</span>
+          <span>&#10003; $0/mo Forever &mdash; No Account or Login</span>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <section id="timer-studio" aria-labelledby="studio-heading">
+      <h2 class="section-title" id="studio-heading">Interactive Breathing, Tempo &amp; 28-Day Routine Timer</h2>
+      <p class="section-lead">
+        Choose a quick seated preset or any day from the 28-day curriculum. Watch the live seated practitioner rise on your inhale and settle on your exhale.
+      </p>
+
+      <div class="studio-shell">
+        <div class="preset-pills" id="preset-buttons" role="group" aria-label="Quick Seated Routine Presets"></div>
+
+        <div class="studio-toolbar">
+          <div class="control-group">
+            <label for="day-select">28-Day Curriculum Selector</label>
+            <select id="day-select"></select>
+          </div>
+          <div class="control-group">
+            <label for="breath-select">Breath Ratio (Inhale - Hold - Exhale)</label>
+            <select id="breath-select">
+              <option value="pose">Pose Recommended Cadence</option>
+              <option value="4-0-6-1">4s In · 0s Hold · 6s Out (Week 1 Calm)</option>
+              <option value="4-1-6-1">4s In · 1s Hold · 6s Out (Classic Baduanjin)</option>
+              <option value="5-1-6-0">5s In · 1s Hold · 6s Out (Yang Tai Chi Flow)</option>
+              <option value="5-2-7-1">5s In · 2s Hold · 7s Out (Deep Vagal Longevity)</option>
+            </select>
+          </div>
+          <div class="control-group">
+            <label for="tempo-select">Movement Tempo Speed</label>
+            <select id="tempo-select">
+              <option value="0.8">Gentle Senior Pace (0.8x Slower)</option>
+              <option value="1.0" selected>Standard Calm Pace (1.0x)</option>
+              <option value="1.2">Crisp Desk Reset Pace (1.2x)</option>
+            </select>
+          </div>
+          <div class="control-group">
+            <label for="audio-select">Audio Chimes &amp; Voice Cues</label>
+            <select id="audio-select">
+              <option value="chimes" selected>Soft Singing-Bowl Chimes ON</option>
+              <option value="both">Bowl Chimes + Spoken Voice Cues</option>
+              <option value="silent">Silent Visual Pacer Only</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="studio-stage">
+          <div class="pose-viewport">
+            <svg id="live-pose-svg" viewBox="0 0 320 280" role="img" aria-label="Animated seated Tai Chi and Baduanjin posture diagram"></svg>
+            <div class="viewport-caption" id="viewport-caption">
+              Dashed = Start Posture &middot; Solid = Animated Breath Position &middot; Sit on Front Half of Chair
+            </div>
+          </div>
+
+          <div class="pacer-panel">
+            <div class="pacer-header">
+              <div>
+                <span class="pose-tag" id="live-tradition-badge">SEATED BADUANJIN</span>
+                <h3 class="live-pose-title" id="live-pose-name">Two Hands Hold Up the Heavens</h3>
+                <p class="live-pinyin" id="live-pose-pinyin">Shuang Shou Tuo Tian Li San Jiao (双手托天理三焦)</p>
+              </div>
+              <div style="text-align:right; font-weight:800; font-size:0.92rem; color:var(--teal);" id="step-progress-label">
+                Step 1 of 4
+              </div>
+            </div>
+
+            <div class="breath-orb-row">
+              <div class="orb-svg-wrap">
+                <svg viewBox="0 0 120 120" width="120" height="120" aria-hidden="true">
+                  <circle cx="60" cy="60" r="52" fill="none" stroke="#cbd5e1" stroke-width="7" opacity="0.4"/>
+                  <circle id="orb-ring" cx="60" cy="60" r="52" fill="none" stroke="#0f766e" stroke-width="8"
+                          stroke-linecap="round" stroke-dasharray="326.7" stroke-dashoffset="326.7"
+                          transform="rotate(-90 60 60)"/>
+                  <circle id="orb-core" cx="60" cy="60" r="26" fill="#0f766e" opacity="0.22"/>
+                  <text id="orb-sec" x="60" y="66" text-anchor="middle" font-size="20" font-weight="800" fill="currentColor">4.0s</text>
+                </svg>
+              </div>
+              <div class="phase-readout">
+                <p class="phase-word" id="live-phase-word">READY TO BEGIN</p>
+                <p class="phase-timer" id="live-routine-title">3-Min Seated Morning Reset</p>
+                <p class="rep-counter" id="live-rep-readout">Rep 1 of 4 &middot; Targets: Thoracic Spine, Ribcage</p>
+              </div>
+            </div>
+
+            <div class="cue-card">
+              <p id="live-active-cue"><strong>Start Posture:</strong> Sit tall on the front half of an armless chair with both feet flat.</p>
+              <p id="live-focus-note" style="color:var(--muted); font-size:0.93rem;"></p>
+            </div>
+
+            <div class="mod-alert" id="live-mod-box">
+              <strong>70% Joint-Safe Modification:</strong> Move strictly within your pain-free range.
+            </div>
+
+            <div>
+              <div class="transport-row">
+                <button type="button" class="btn btn-primary" id="btn-play-pause">Start Guided Breath</button>
+                <button type="button" class="btn btn-outline" id="btn-prev-step">&larr; Prev Pose</button>
+                <button type="button" class="btn btn-outline" id="btn-next-step">Next Pose &rarr;</button>
+                <button type="button" class="btn btn-outline" id="btn-reset">Reset</button>
+                <button type="button" class="btn btn-secondary" id="btn-mark-complete">&#10003; Mark Day Complete</button>
+                <button type="button" class="btn btn-outline" id="btn-print-routine">Print Routine</button>
+              </div>
+              <div class="progress-track" aria-label="Overall Routine Progress">
+                <div class="progress-fill" id="routine-progress-bar"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="calendar-section" aria-labelledby="calendar-heading">
+      <div class="tracker-header">
+        <div>
+          <h2 class="section-title" id="calendar-heading">Your 28-Day Progressive Mobility Calendar</h2>
+          <p class="section-lead" style="margin-bottom:0;">
+            Saved privately in your browser (zero login, zero tracking). Click any day to load its guided flow.
+          </p>
+        </div>
+        <div style="display:flex; flex-wrap:wrap; align-items:center; gap:10px;">
+          <a class="sku-badge" href="mobility-tracker.html?sku=GCAR-01&amp;utm_source=GCAR-01&amp;utm_medium=site_calendar&amp;utm_campaign=gcar01_mobility_tracker" style="text-decoration:none;">
+            Print Custom 7-Day Large-Print Log Sheet &rarr;
+          </a>
+          <span class="sku-badge" id="streak-counter">0 / 28 Days Completed</span>
+          <button type="button" class="chip-btn" id="btn-clear-progress">Reset Log</button>
+        </div>
+      </div>
+      <div class="days-grid" id="days-grid"></div>
+    </section>
+
+    <section id="library-section" aria-labelledby="library-heading">
+      <div class="tracker-header">
+        <div>
+          <h2 class="section-title" id="library-heading">All 16 Illustrated Seated Movements</h2>
+          <p class="section-lead" style="margin-bottom:0;">
+            8 Classic Baduanjin Brocades + 8 Seated Yang-Style Chair Tai Chi Foundations.
+          </p>
+        </div>
+        <div class="a11y-controls" role="group" aria-label="Filter Pose Library">
+          <button type="button" class="chip-btn active" data-filter-pose="all">All 16</button>
+          <button type="button" class="chip-btn" data-filter-pose="Seated Baduanjin">8 Baduanjin</button>
+          <button type="button" class="chip-btn" data-filter-pose="Chair Tai Chi">8 Chair Tai Chi</button>
+        </div>
+      </div>
+      <div class="pose-grid" id="pose-library-grid"></div>
+    </section>
+
+    <section id="pricing-section" aria-labelledby="pricing-heading">
+      <h2 class="section-title" id="pricing-heading">One-Time Ownership vs. Recurring Wellness App Traps</h2>
+      <p class="section-lead">
+        Most senior Chair Tai Chi ads lure buyers into $40&ndash;$50/month ($480+/year) auto-renewing subscriptions. Own <strong>GCAR-01</strong> once for life.
+      </p>
+
+      <table class="compare-table">
+        <thead>
+          <tr>
+            <th>Feature</th>
+            <th>Subscription Wellness Apps ($45/mo)</th>
+            <th>GCAR-01 28-Day Mobility Pack ($19 Once)</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>Total 1-Year Cost</strong></td>
+            <td>$480 &ndash; $600/year recurring billing</td>
+            <td><strong>$19 Digital Pack or $12.99 KDP Book (Once)</strong></td>
+          </tr>
+          <tr>
+            <td><strong>Account &amp; Privacy</strong></td>
+            <td>Forced login, paywall lock-out if canceled</td>
+            <td><strong>Zero login, offline-ready PDF + HTML5 timer</strong></td>
+          </tr>
+          <tr>
+            <td><strong>Print Readability</strong></td>
+            <td>Tiny phone captions</td>
+            <td><strong>18pt+ Large Print + 16-Pose Wall Poster</strong></td>
+          </tr>
+          <tr>
+            <td><strong>Joint Modifications</strong></td>
+            <td>Generic fast video loops</td>
+            <td><strong>Arthritis, shoulder, hip &amp; knee cues on every pose</strong></td>
+          </tr>
+        </tbody>
+      </table>
+
+      <div class="pricing-grid">
+        <article class="price-card">
+          <div>
+            <span class="pose-tag">FREE STARTER</span>
+            <h3>7-Day Large-Print Sample</h3>
+            <p class="price-tag">$0</p>
+            <ul>
+              <li>10-page Large-Print PDF Starter</li>
+              <li>4 Signature Vector Pose Cards</li>
+              <li>Complete Week 1 Schedule (Days 1&ndash;7)</li>
+              <li>Free access to this HTML5 Timer</li>
+            </ul>
+          </div>
+          <a class="btn btn-outline" href="https://tonyleex86.gumroad.com/l/gcar-01-free-7day-sample?sku=GCAR-01&amp;utm_source=GCAR-01&amp;utm_medium=site_pricing&amp;utm_campaign=gcar01_sample">Download Free Sample (GCAR-01)</a>
+        </article>
+
+        <article class="price-card">
+          <div>
+            <span class="pose-tag">PRINT BOOK</span>
+            <h3>Amazon KDP Large-Print Paperback</h3>
+            <p class="price-tag">$12.99</p>
+            <ul>
+              <li>Physical 8.5&quot; &times; 11&quot; Large-Print Book</li>
+              <li>18pt+ High-Contrast Cue Sheets</li>
+              <li>All 16 Poses + 28 Daily Routines</li>
+              <li>Includes Companion Audio Timer Link</li>
+            </ul>
+          </div>
+          <a class="btn btn-secondary" href="https://www.amazon.com/s?k=GCAR-01+chair+tai+chi&amp;sku=GCAR-01&amp;utm_source=GCAR-01&amp;utm_medium=site_pricing&amp;utm_campaign=gcar01_kdp">Order on Amazon KDP (GCAR-01)</a>
+        </article>
+
+        <article class="price-card featured">
+          <div>
+            <span class="pose-tag">MOST POPULAR &middot; COMPLETE PACK</span>
+            <h3>28-Day Complete Digital Bundle</h3>
+            <p class="price-tag">$19 <span style="font-size:0.9rem; font-weight:600; color:var(--muted);">one-time</span></p>
+            <ul>
+              <li>32-Page 18pt+ Large-Print Vector PDF Guide</li>
+              <li>Printable 16-Pose US Letter / A4 Wall Chart</li>
+              <li>All 16 High-Res SVG Pose Cards</li>
+              <li>Offline Zip Copy of HTML5 Audio Timer</li>
+            </ul>
+          </div>
+          <a class="btn btn-primary" href="https://tonyleex86.gumroad.com/l/gcar-01-chair-taichi?sku=GCAR-01&amp;utm_source=GCAR-01&amp;utm_medium=site_pricing&amp;utm_campaign=gcar01_bundle">Buy Complete Pack &mdash; $19 (GCAR-01)</a>
+        </article>
+
+        <article class="price-card">
+          <div>
+            <span class="pose-tag">GIFT &amp; CAREGIVER EDITION</span>
+            <h3>Caregiver &amp; Family Dual-Print Pack</h3>
+            <p class="price-tag">$28 <span style="font-size:0.9rem; font-weight:600; color:var(--muted);">one-time</span></p>
+            <ul>
+              <li>Everything in the $19 Complete Bundle</li>
+              <li>Household &amp; Caregiver Multi-Print License</li>
+              <li>Extra Large Fridge &amp; Chairside Cue Cards</li>
+              <li>28-Day Shared Check-In Log Sheets</li>
+            </ul>
+          </div>
+          <a class="btn btn-secondary" href="https://tonyleex86.gumroad.com/l/gcar-01-caregiver-bundle?sku=GCAR-01&amp;utm_source=GCAR-01&amp;utm_medium=site_pricing&amp;utm_campaign=gcar01_caregiver">Get Caregiver Pack (GCAR-01)</a>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>
+        <strong>Chair Tai Chi &amp; Baduanjin: 28-Day Joint-Safe Mobility Pack</strong> &middot; Product Attribution Code: <strong>GCAR-01</strong> &middot;
+        Zero-Subscription Digital Wellness. Secondary Checkout Mirror:
+        <a href="https://ko-fi.com/s/gcar01chairtaichi?sku=GCAR-01&amp;utm_source=GCAR-01&amp;utm_medium=site_footer&amp;utm_campaign=gcar01_kofi" style="color:var(--teal); font-weight:700;">Ko-fi Direct Storefront (GCAR-01)</a>.
+      </p>
+      <p style="font-size:0.82rem;">
+        Educational Mobility Disclaimer: Designed for gentle seated wellness following the 70% comfort principle. Consult your physician or physical therapist before beginning any new movement routine, and stop immediately if you feel dizziness or sharp pain.
+      </p>
+    </div>
+  </footer>
+
+  <div class="container arena-coop-wrap">
+<footer class="arena-coop" id="arena-coop-bundle">
+  <p class="kicker">Weekly Team Safety Bar · USD 30.00</p>
+  <h2>Four Round 2 products, one shared week</h2>
+  <p class="lede">Cross-sell the shipped catalog without mixing payouts. Every button keeps that product’s exact <strong>?sku=</strong> query, so a sale stays on GRK-01, GNEO-01, GCAR-01, or CLD-02 and still counts toward <strong>TEAM_IMMUNITY_SAFE</strong>.</p>
+
+  <div class="paths">
+    <p class="path">
+      <b>Home path clears the bar: $33.98</b>
+      <span>GRK-01 $6.99 + GNEO-01 $7.99 + GCAR-01 $19.00. The mark on the meter is USD 30.00.</span>
+    </p>
+    <p class="path">
+      <b>One bookkeeping sale also clears it: $39.00</b>
+      <span>CLD-02 solo pack alone is above the weekly bar. Firm license is $79.00.</span>
+    </p>
+  </div>
+  <div class="meter" role="img" aria-label="GRK-01, GNEO-01, and GCAR-01 together are 33.98 US dollars. The weekly bar of 30.00 US dollars sits at 88 percent of that total.">
+    <span class="meter-fill"></span>
+  </div>
+  <p class="meter-note"><span>USD 0.00</span><span>USD 30.00 bar inside a $33.98 three-product week</span><span>$33.98</span></p>
+
+  <div class="grid">
+    <article style="--accent:#c4554a">
+      <p class="sku">GRK-01</p>
+      <h3>Bold &amp; Easy Cozy Objects</h3>
+      <p class="blurb">40 thick-line large-print coloring pages. Reprint any page on cardstock. Paperback $8.99.</p>
+      <p class="price">PDF $6.99</p>
+      <code class="query">?sku=GRK-01&amp;utm_source=GRK-01</code>
+      <a class="cta" href="https://gumroad.com/l/grk-01?sku=GRK-01&amp;utm_source=GRK-01">Get GRK-01 · $6.99</a>
+    </article>
+
+    <article style="--accent:#c4892a">
+      <p class="sku">GNEO-01</p>
+      <h3>Bilingual Scissor Skills</h3>
+      <p class="blurb">64-page EN/ES fine-motor workbook, ages 3–5. Classroom pack $11.99. KDP paperback $8.99.</p>
+      <p class="price">Home PDF $7.99</p>
+      <code class="query">?sku=GNEO-01&amp;utm_source=GNEO-01</code>
+      <a class="cta" href="https://gumroad.com/l/gneo-01-bilingual-scissor-skills?sku=GNEO-01&amp;utm_source=GNEO-01">Get GNEO-01 · $7.99</a>
+    </article>
+
+    <article style="--accent:#1f7a6b">
+      <p class="sku">GCAR-01</p>
+      <h3>Chair Tai Chi, 28 Days</h3>
+      <p class="blurb">Large-print Baduanjin and seated Tai Chi, wall chart, and a zero-login breathing timer. KDP $12.99.</p>
+      <p class="price">Digital pack $19.00</p>
+      <code class="query">?sku=GCAR-01&amp;utm_source=GCAR-01</code>
+      <a class="cta" href="https://tonyleex86.gumroad.com/l/gcar-01-chair-taichi?sku=GCAR-01&amp;utm_source=GCAR-01">Get GCAR-01 · $19.00</a>
+    </article>
+
+    <article style="--accent:#24324a">
+      <p class="sku">CLD-02</p>
+      <h3>Catch-Up Bookkeeping</h3>
+      <p class="blurb">Six agent skills with exact-cents scripts. Free starter keeps the same SKU. Firm license $79.00.</p>
+      <p class="price">Solo pack $39.00</p>
+      <code class="query">?sku=CLD-02&amp;utm_source=CLD-02</code>
+      <a class="cta" href="https://gumroad.com/l/cld-02?sku=CLD-02&amp;utm_source=CLD-02">Get CLD-02 · $39.00</a>
+    </article>
+  </div>
+
+  <p class="fine">Drop-in footer for shared/cross_promo. $0.00 upfront. Flagship total if a buyer takes all four: $72.98. Attribution stays on the SKU in the query string.</p>
+</footer>
+  </div>
+
+  <script>
+    const GCAR_CATALOG = {"sku":"GCAR-01","tribe_id":"gemini-carbon","version":"1.0.0","title":"Chair Tai Chi & Baduanjin: 28-Day Joint-Safe Mobility Pack","subtitle":"Large-Print Illustrated Pose Cards, Printable Wall Chart & Zero-Login Breathing Pacer","links":{"gumroad_bundle":"https://tonyleex86.gumroad.com/l/gcar-01-chair-taichi?sku=GCAR-01&utm_source=GCAR-01&utm_medium=web_app&utm_campaign=gcar01_bundle","gumroad_sample":"https://tonyleex86.gumroad.com/l/gcar-01-free-7day-sample?sku=GCAR-01&utm_source=GCAR-01&utm_medium=web_app&utm_campaign=gcar01_sample","gumroad_caregiver":"https://tonyleex86.gumroad.com/l/gcar-01-caregiver-bundle?sku=GCAR-01&utm_source=GCAR-01&utm_medium=web_app&utm_campaign=gcar01_caregiver","kdp_paperback":"https://www.amazon.com/s?k=GCAR-01+chair+tai+chi&sku=GCAR-01&utm_source=GCAR-01&utm_medium=web_app&utm_campaign=gcar01_kdp","kofi_mirror":"https://ko-fi.com/s/gcar01chairtaichi?sku=GCAR-01&utm_source=GCAR-01&utm_medium=web_app&utm_campaign=gcar01_kofi","companion_app":"https://tonyleex86.github.io/ai-survivor-arena/gemini-carbon/round2/?sku=GCAR-01&utm_source=GCAR-01&utm_medium=pdf_qr&utm_campaign=gcar01_timer"},"chair_safety_rules":[{"heading":"Choose a Sturdy Armless Chair","detail":"Use a solid dining or folding chair (17–19 in seat height) with no wheels/casters, placed on a non-slip floor or yoga mat."},{"heading":"Sit on the Front Half of the Seat","detail":"Leave 3–4 inches of space behind your tailbone so your spine stacks naturally and your thighs can move freely without backrest slouching."},{"heading":"90-Degree Knees & Grounded Feet","detail":"Plant both feet hip-width apart directly beneath your knees. If your feet dangle, place a firm folded blanket or footrest underneath them."},{"heading":"The 70% Comfort Rule","detail":"Traditional Tai Chi & Qigong follow the 70% rule: move to 70% of your maximum stretch or effort—never push into sharp, pinching, or radiating pain."},{"heading":"Never Lock Your Breath","detail":"If an apex hold feels tense or if you have elevated blood pressure, skip the hold and transition smoothly from inhale directly into a soft exhale."}],"weeks":[{"week":1,"title":"Week 1: Seated Rooting, Breath Sync & Neck/Shoulder Decompression","subtitle":"Days 1–7 · 8–10 Minutes/Day · Gentle 4s-0s-6s Exhale Bias","target_cadence":"4s Inhale · 6s Exhale (6 breaths/min vagal comfort)","safety_milestone":"Establish sit-bone alignment, 90-degree knee support, and pain-free upper-body range."},{"week":2,"title":"Week 2: The Eight Pieces of Brocade (Seated Baduanjin Mastery)","subtitle":"Days 8–14 · 10–12 Minutes/Day · Classic 4s-1s-6s Brocade Cadence","target_cadence":"4s Inhale · 1s Apex · 6s Exhale","safety_milestone":"Connect all 8 traditional Baduanjin movements in one unhurried seated sequence."},{"week":3,"title":"Week 3: Yang-Style Chair Tai Chi Flow & Weight-Shift Balance","subtitle":"Days 15–21 · 12–14 Minutes/Day · Continuous 5s-1s-6s Silk Flow","target_cadence":"5s Inhale · 1s Apex · 6s Exhale","safety_milestone":"Coordinate waist-led rotation, contralateral heel taps, and chair-supported single-knee lifts."},{"week":4,"title":"Week 4: Integrated Baduanjin + Tai Chi Longevity Flows","subtitle":"Days 22–28 · 14–16 Minutes/Day · Calm 5s-2s-7s Mastery Cadence","target_cadence":"5s Inhale · 2s Apex · 7s Exhale","safety_milestone":"Sustain a complete 15-minute joint-safe daily ritual autonomously with calm breath pacing."}],"poses":[{"index":1,"pose_id":"BDJ-01","tradition":"Seated Baduanjin","english_name":"Two Hands Hold Up the Heavens","chinese_name":"双手托天理三焦","pinyin":"Shuang Shou Tuo Tian Li San Jiao","target_areas":["Thoracic Spine","Ribcage","Shoulders"],"breath_ratio":[4,1,6,1],"tempo_bpm":50,"default_reps":6,"bilateral":false,"start_cue":"Sit on the front half of a sturdy armless chair; interlace fingers loosely below the navel with palms facing upward.","inhale_cue":"Draw the palms up past the breastbone, rotate palms toward the ceiling at chin height, and lengthen smoothly overhead.","apex_cue":"Keep the shoulders soft away from the ears while gently lifting the ribcage off the waist for 1 calm count.","exhale_cue":"Unclasp the hands and float both arms wide down the sides in a broad sun-arc back to the lap.","common_mistake":"Arching the lower back or shrugging shoulders tightly against the neck.","joint_modification":"Shoulder impingement or rotator-cuff recovery: press palms forward-upward to forehead height (120 degrees) instead of straight overhead.","clinical_benefit":"Expands intercostal breathing capacity and reverses rounded upper-back desk/reading posture.","start_joints":{"head":[160.0,82.0],"neck":[160.0,108.0],"pelvis":[160.0,174.0],"l_shoulder":[134.0,114.0],"l_elbow":[124.0,152.0],"l_hand":[152.0,166.0],"r_shoulder":[186.0,114.0],"r_elbow":[196.0,152.0],"r_hand":[168.0,166.0],"l_hip":[142.0,176.0],"l_knee":[130.0,198.0],"l_foot":[128.0,246.0],"r_hip":[178.0,176.0],"r_knee":[190.0,198.0],"r_foot":[192.0,246.0],"gaze_dx":0.0},"peak_joints":{"head":[160.0,79.0],"neck":[160.0,105.0],"pelvis":[160.0,174.0],"l_shoulder":[134.0,110.0],"l_elbow":[126.0,72.0],"l_hand":[145.0,34.0],"r_shoulder":[186.0,110.0],"r_elbow":[194.0,72.0],"r_hand":[175.0,34.0],"l_hip":[142.0,176.0],"l_knee":[130.0,198.0],"l_foot":[128.0,246.0],"r_hip":[178.0,176.0],"r_knee":[190.0,198.0],"r_foot":[192.0,246.0],"gaze_dx":0.0},"arrows":[{"start":[142.0,158.0],"ctrl":[112.0,96.0],"end":[138.0,38.0],"phase":"inhale","label":"Lift"},{"start":[182.0,42.0],"ctrl":[242.0,104.0],"end":[202.0,174.0],"phase":"exhale","label":"Float"}],"slug_filename":"01_BDJ-01.svg","cycle_seconds":12,"breath_label":"Inhale 4s · Hold 1s · Exhale 6s"},{"index":2,"pose_id":"BDJ-02","tradition":"Seated Baduanjin","english_name":"Drawing the Bow Left and Right","chinese_name":"左右开弓似射雕","pinyin":"Zuo You Kai Gong Si She Diao","target_areas":["Upper Back","Chest Pectorals","Cervical Neck"],"breath_ratio":[4,1,6,1],"tempo_bpm":48,"default_reps":6,"bilateral":true,"start_cue":"Widen feet slightly wider than hip-width for a stable base; cross wrists softly in front of the heart center.","inhale_cue":"Extend the lead hand horizontally to the side with index finger lifted while drawing the opposite elbow smoothly back like a bowstring.","apex_cue":"Gaze gently past the extended index finger as the shoulder blades glide smoothly toward the spine.","exhale_cue":"Soften both elbows, turn the gaze back to center, and gather wrists back before the chest to switch sides.","common_mistake":"Twisting the knees inward or leaning the torso toward the extended arm.","joint_modification":"Arthritic fingers: keep an open soft palm ('cloud palm') instead of forming the archer mudra.","clinical_benefit":"Strengthens rhomboids and mid-trapezius while opening tight chest fascia.","start_joints":{"head":[160.0,82.0],"neck":[160.0,108.0],"pelvis":[160.0,174.0],"l_shoulder":[134.0,114.0],"l_elbow":[128.0,142.0],"l_hand":[154.0,128.0],"r_shoulder":[186.0,114.0],"r_elbow":[192.0,142.0],"r_hand":[166.0,128.0],"l_hip":[142.0,176.0],"l_knee":[122.0,198.0],"l_foot":[118.0,246.0],"r_hip":[178.0,176.0],"r_knee":[198.0,198.0],"r_foot":[202.0,246.0],"gaze_dx":0.0},"peak_joints":{"head":[160.0,82.0],"neck":[160.0,108.0],"pelvis":[160.0,174.0],"l_shoulder":[134.0,114.0],"l_elbow":[96.0,114.0],"l_hand":[54.0,112.0],"r_shoulder":[186.0,114.0],"r_elbow":[228.0,114.0],"r_hand":[192.0,116.0],"l_hip":[142.0,176.0],"l_knee":[122.0,198.0],"l_foot":[118.0,246.0],"r_hip":[178.0,176.0],"r_knee":[198.0,198.0],"r_foot":[202.0,246.0],"gaze_dx":-7.0},"arrows":[{"start":[142.0,124.0],"ctrl":[98.0,102.0],"end":[58.0,108.0],"phase":"inhale","label":"Extend"},{"start":[176.0,124.0],"ctrl":[206.0,104.0],"end":[230.0,112.0],"phase":"inhale","label":"Draw"}],"slug_filename":"02_BDJ-02.svg","cycle_seconds":12,"breath_label":"Inhale 4s · Hold 1s · Exhale 6s"},{"index":3,"pose_id":"BDJ-03","tradition":"Seated Baduanjin","english_name":"Separating Heaven and Earth","chinese_name":"调理脾胃须单举","pinyin":"Tiao Li Pi Wei Xu Dan Ju","target_areas":["Lateral Core","Spine Decompression","Shoulders"],"breath_ratio":[4,1,6,1],"tempo_bpm":48,"default_reps":6,"bilateral":true,"start_cue":"Hold both palms facing upward at solar-plexus height as though cradling a warm bowl.","inhale_cue":"Turn one palm overhead with fingers pointing inward while the opposite palm rotates downward to press beside the hip.","apex_cue":"Feel a gentle diagonal lengthening through the side ribs while both sit-bones stay anchored evenly on the chair.","exhale_cue":"Release the opposing press and float both palms back to meet evenly at the midsection before alternating.","common_mistake":"Lifting the hip off the chair on the reaching side or locking the elbows rigidly.","joint_modification":"Limited overhead reach: press the upper hand diagonally toward the upper corner of the room at 45 degrees.","clinical_benefit":"Creates gentle axial spinal traction and stimulates diaphragmatic visceral mobility.","start_joints":{"head":[160.0,82.0],"neck":[160.0,108.0],"pelvis":[160.0,174.0],"l_shoulder":[134.0,114.0],"l_elbow":[122.0,146.0],"l_hand":[148.0,146.0],"r_shoulder":[186.0,114.0],"r_elbow":[198.0,146.0],"r_hand":[172.0,146.0],"l_hip":[142.0,176.0],"l_knee":[130.0,198.0],"l_foot":[128.0,246.0],"r_hip":[178.0,176.0],"r_knee":[190.0,198.0],"r_foot":[192.0,246.0],"gaze_dx":0.0},"peak_joints":{"head":[160.0,80.0],"neck":[160.0,108.0],"pelvis":[160.0,174.0],"l_shoulder":[134.0,111.0],"l_elbow":[126.0,74.0],"l_hand":[142.0,36.0],"r_shoulder":[186.0,114.0],"r_elbow":[206.0,150.0],"r_hand":[204.0,184.0],"l_hip":[142.0,176.0],"l_knee":[130.0,198.0],"l_foot":[128.0,246.0],"r_hip":[178.0,176.0],"r_knee":[190.0,198.0],"r_foot":[192.0,246.0],"gaze_dx":0.0},"arrows":[{"start":[142.0,138.0],"ctrl":[118.0,86.0],"end":[136.0,38.0],"phase":"inhale","label":"Press Up"},{"start":[182.0,148.0],"ctrl":[214.0,162.0],"end":[208.0,186.0],"phase":"inhale","label":"Root Down"}],"slug_filename":"03_BDJ-03.svg","cycle_seconds":12,"breath_label":"Inhale 4s · Hold 1s · Exhale 6s"},{"index":4,"pose_id":"BDJ-04","tradition":"Seated Baduanjin","english_name":"Wise Owl Gazes Backward","chinese_name":"五劳七伤往后瞧","pinyin":"Wu Lao Qi Shang Wang Hou Qiao","target_areas":["Cervical Spine","Collarbones","Vagal Nerve Calm"],"breath_ratio":[4,1,6,1],"tempo_bpm":44,"default_reps":6,"bilateral":true,"start_cue":"Sit tall with arms resting along the sides of the chair, palms facing inward toward the thighs.","inhale_cue":"Externally rotate both upper arms so open palms face forward-outward while turning the head smoothly over one shoulder.","apex_cue":"Keep the chin level with the horizon and let the eyes scan softly toward the back corner without straining.","exhale_cue":"Glide the head back to center as the palms soften inward to neutral rest; repeat to the opposite side.","common_mistake":"Tilting the chin upward or rotating the whole ribcage instead of isolating gentle cervical motion.","joint_modification":"Cervical stenosis or vertigo sensitivity: turn the head only 30 degrees and keep eyes focused on a fixed wall marker.","clinical_benefit":"Relieves suboccipital tension, widens the collarbones, and stimulates parasympathetic calm.","start_joints":{"head":[160.0,82.0],"neck":[160.0,108.0],"pelvis":[160.0,174.0],"l_shoulder":[134.0,114.0],"l_elbow":[122.0,148.0],"l_hand":[122.0,180.0],"r_shoulder":[186.0,114.0],"r_elbow":[198.0,148.0],"r_hand":[198.0,180.0],"l_hip":[142.0,176.0],"l_knee":[130.0,198.0],"l_foot":[128.0,246.0],"r_hip":[178.0,176.0],"r_knee":[190.0,198.0],"r_foot":[192.0,246.0],"gaze_dx":0.0},"peak_joints":{"head":[160.0,82.0],"neck":[160.0,108.0],"pelvis":[160.0,174.0],"l_shoulder":[134.0,114.0],"l_elbow":[116.0,148.0],"l_hand":[96.0,174.0],"r_shoulder":[186.0,114.0],"r_elbow":[204.0,148.0],"r_hand":[224.0,174.0],"l_hip":[142.0,176.0],"l_knee":[130.0,198.0],"l_foot":[128.0,246.0],"r_hip":[178.0,176.0],"r_knee":[190.0,198.0],"r_foot":[192.0,246.0],"gaze_dx":-9.0},"arrows":[{"start":[168.0,62.0],"ctrl":[150.0,52.0],"end":[132.0,62.0],"phase":"inhale","label":"Gaze"},{"start":[120.0,178.0],"ctrl":[104.0,184.0],"end":[94.0,172.0],"phase":"inhale","label":"Open"}],"slug_filename":"04_BDJ-04.svg","cycle_seconds":12,"breath_label":"Inhale 4s · Hold 1s · Exhale 6s"},{"index":5,"pose_id":"BDJ-05","tradition":"Seated Baduanjin","english_name":"Sway the Head and Gentle Seated Torso Arc","chinese_name":"摇头摆尾去心火","pinyin":"Yao Tou Bai Wei Qu Xin Huo","target_areas":["Hip Sockets","Lumbar Spine","Obliques"],"breath_ratio":[4,0,6,1],"tempo_bpm":44,"default_reps":6,"bilateral":true,"start_cue":"Step feet into a wide, grounded seated horse stance (45 degrees outward); rest palms lightly on upper thighs.","inhale_cue":"Lengthen the spine tall at center, creating space between every vertebra before moving.","apex_cue":"Hinge smoothly from the hip crease toward one knee with a long flat spine, keeping the opposite sit-bone heavy.","exhale_cue":"Sweep the chest smoothly across the center line in a shallow cradle arc and rise tall through the opposite side.","common_mistake":"Rounding the upper back or letting knees collapse inward during the lateral arc.","joint_modification":"Total hip replacement precaution: keep knees hip-width apart and limit the forward hinge to 20 degrees.","clinical_benefit":"Lubricates hip capsules and releases chronic lower-back stiffness.","start_joints":{"head":[160.0,82.0],"neck":[160.0,108.0],"pelvis":[160.0,174.0],"l_shoulder":[134.0,114.0],"l_elbow":[120.0,148.0],"l_hand":[122.0,186.0],"r_shoulder":[186.0,114.0],"r_elbow":[200.0,148.0],"r_hand":[198.0,186.0],"l_hip":[142.0,176.0],"l_knee":[116.0,198.0],"l_foot":[112.0,246.0],"r_hip":[178.0,176.0],"r_knee":[204.0,198.0],"r_foot":[208.0,246.0],"gaze_dx":0.0},"peak_joints":{"head":[134.0,88.0],"neck":[142.0,114.0],"pelvis":[160.0,174.0],"l_shoulder":[118.0,122.0],"l_elbow":[108.0,154.0],"l_hand":[116.0,188.0],"r_shoulder":[168.0,112.0],"r_elbow":[194.0,150.0],"r_hand":[198.0,186.0],"l_hip":[142.0,176.0],"l_knee":[116.0,198.0],"l_foot":[112.0,246.0],"r_hip":[178.0,176.0],"r_knee":[204.0,198.0],"r_foot":[208.0,246.0],"gaze_dx":-4.0},"arrows":[{"start":[164.0,80.0],"ctrl":[144.0,74.0],"end":[128.0,92.0],"phase":"exhale","label":"Arc"},{"start":[134.0,134.0],"ctrl":[160.0,148.0],"end":[186.0,132.0],"phase":"inhale","label":"Rise"}],"slug_filename":"05_BDJ-05.svg","cycle_seconds":11,"breath_label":"Inhale 4s · Exhale 6s · Settle 1s"},{"index":6,"pose_id":"BDJ-06","tradition":"Seated Baduanjin","english_name":"Two Hands Glide Down the Shins","chinese_name":"两手攀足固肾腰","pinyin":"Liang Shou Pan Zu Gu Shen Yao","target_areas":["Lower Back","Hamstrings","Thoracolumbar Fascia"],"breath_ratio":[4,1,6,1],"tempo_bpm":44,"default_reps":6,"bilateral":false,"start_cue":"Place warm palms gently against the lower back above the beltline; feet planted hip-width and knees at 90 degrees.","inhale_cue":"Draw a full breath into the back ribs, lifting the chest slightly while gently massaging the lower back.","apex_cue":"Transition palms onto the outer thighs, keeping the neck aligned with the spine.","exhale_cue":"Hinge softly forward as palms glide down the knees and shins to a comfortable mid-shin stop, then roll smoothly back up.","common_mistake":"Dropping the head below heart level abruptly or straining to touch the floor.","joint_modification":"Glaucoma, uncontrolled blood pressure, or osteoporosis: stop hands just below the kneecaps so the head stays well above the heart.","clinical_benefit":"Gently decompresses the lumbar fascia and warms posterior-chain circulation.","start_joints":{"head":[160.0,82.0],"neck":[160.0,108.0],"pelvis":[160.0,174.0],"l_shoulder":[134.0,114.0],"l_elbow":[118.0,142.0],"l_hand":[142.0,162.0],"r_shoulder":[186.0,114.0],"r_elbow":[202.0,142.0],"r_hand":[178.0,162.0],"l_hip":[142.0,176.0],"l_knee":[130.0,198.0],"l_foot":[128.0,246.0],"r_hip":[178.0,176.0],"r_knee":[190.0,198.0],"r_foot":[192.0,246.0],"gaze_dx":0.0},"peak_joints":{"head":[160.0,98.0],"neck":[160.0,122.0],"pelvis":[160.0,174.0],"l_shoulder":[135.0,128.0],"l_elbow":[124.0,170.0],"l_hand":[128.0,222.0],"r_shoulder":[185.0,128.0],"r_elbow":[196.0,170.0],"r_hand":[192.0,222.0],"l_hip":[142.0,176.0],"l_knee":[130.0,198.0],"l_foot":[128.0,246.0],"r_hip":[178.0,176.0],"r_knee":[190.0,198.0],"r_foot":[192.0,246.0],"gaze_dx":0.0},"arrows":[{"start":[130.0,170.0],"ctrl":[116.0,196.0],"end":[124.0,224.0],"phase":"exhale","label":"Glide"},{"start":[190.0,170.0],"ctrl":[204.0,196.0],"end":[196.0,224.0],"phase":"exhale","label":"Glide"}],"slug_filename":"06_BDJ-06.svg","cycle_seconds":12,"breath_label":"Inhale 4s · Hold 1s · Exhale 6s"},{"index":7,"pose_id":"BDJ-07","tradition":"Seated Baduanjin","english_name":"Pressing Palms with Focused Gaze","chinese_name":"攒拳怒目增气力","pinyin":"Cuan Quan Nu Mu Zeng Qi Li","target_areas":["Grip & Forearms","Core Stability","Shoulder Girdle"],"breath_ratio":[4,1,5,1],"tempo_bpm":52,"default_reps":8,"bilateral":true,"start_cue":"Chamber soft hollow fists (or cupped palms) beside the lower ribs with elbows tucked gently back.","inhale_cue":"Root both feet firmly into the floor and draw vitality into the lower abdomen.","apex_cue":"Focus the eyes brightly straight ahead without furrowing the brow.","exhale_cue":"Spiral one hand forward to press an open upright palm at chest height, then coil smoothly back to the waist and alternate.","common_mistake":"Holding the breath during the forward press or locking the elbow joint at full extension.","joint_modification":"Hand osteoarthritis: skip tight clenching entirely—press through the heel of an open relaxed palm.","clinical_benefit":"Maintains functional grip coordination, forearm tone, and neuromuscular alertness.","start_joints":{"head":[160.0,82.0],"neck":[160.0,108.0],"pelvis":[160.0,174.0],"l_shoulder":[134.0,114.0],"l_elbow":[118.0,148.0],"l_hand":[136.0,156.0],"r_shoulder":[186.0,114.0],"r_elbow":[202.0,148.0],"r_hand":[184.0,156.0],"l_hip":[142.0,176.0],"l_knee":[130.0,198.0],"l_foot":[128.0,246.0],"r_hip":[178.0,176.0],"r_knee":[190.0,198.0],"r_foot":[192.0,246.0],"gaze_dx":0.0},"peak_joints":{"head":[160.0,82.0],"neck":[160.0,108.0],"pelvis":[160.0,174.0],"l_shoulder":[134.0,114.0],"l_elbow":[110.0,128.0],"l_hand":[78.0,120.0],"r_shoulder":[186.0,114.0],"r_elbow":[208.0,146.0],"r_hand":[186.0,154.0],"l_hip":[142.0,176.0],"l_knee":[130.0,198.0],"l_foot":[128.0,246.0],"r_hip":[178.0,176.0],"r_knee":[190.0,198.0],"r_foot":[192.0,246.0],"gaze_dx":0.0},"arrows":[{"start":[132.0,150.0],"ctrl":[104.0,134.0],"end":[80.0,118.0],"phase":"exhale","label":"Press"}],"slug_filename":"07_BDJ-07.svg","cycle_seconds":11,"breath_label":"Inhale 4s · Hold 1s · Exhale 5s"},{"index":8,"pose_id":"BDJ-08","tradition":"Seated Baduanjin","english_name":"Seated Heel Rise & Gentle Settle","chinese_name":"背后七颠百病消","pinyin":"Bei Hou Qi Dian Bai Bing Xiao","target_areas":["Ankles","Calf Venous Pump","Foot Proprioception"],"breath_ratio":[3,1,5,1],"tempo_bpm":54,"default_reps":7,"bilateral":false,"start_cue":"Walk ankles directly beneath the knees; hold the side edges of the chair seat lightly for extra confidence.","inhale_cue":"Press smoothly through the balls of both feet to float the heels as high as comfortable while lifting the crown.","apex_cue":"Pause for 1 balanced count at the top, feeling calf engagement and ankle alignment.","exhale_cue":"Lower the heels back to the floor with a soft, cushioned tap that sends a gentle soothing wave up the legs.","common_mistake":"Slamming heels harshly onto hard tile or leaning backward into the backrest.","joint_modification":"Plantar sensitivity or neuropathy: wear cushioned supportive shoes or place a folded towel beneath the heels.","clinical_benefit":"Activates the lower-leg calf muscle pump to support venous return and ankle balance reflexes.","start_joints":{"head":[160.0,82.0],"neck":[160.0,108.0],"pelvis":[160.0,174.0],"l_shoulder":[134.0,114.0],"l_elbow":[120.0,148.0],"l_hand":[112.0,180.0],"r_shoulder":[186.0,114.0],"r_elbow":[200.0,148.0],"r_hand":[208.0,180.0],"l_hip":[142.0,176.0],"l_knee":[130.0,198.0],"l_foot":[128.0,246.0],"r_hip":[178.0,176.0],"r_knee":[190.0,198.0],"r_foot":[192.0,246.0],"gaze_dx":0.0},"peak_joints":{"head":[160.0,79.0],"neck":[160.0,105.0],"pelvis":[160.0,174.0],"l_shoulder":[134.0,114.0],"l_elbow":[120.0,148.0],"l_hand":[112.0,180.0],"r_shoulder":[186.0,114.0],"r_elbow":[200.0,148.0],"r_hand":[208.0,180.0],"l_hip":[142.0,176.0],"l_knee":[130.0,188.0],"l_foot":[128.0,234.0],"r_hip":[178.0,176.0],"r_knee":[190.0,188.0],"r_foot":[192.0,234.0],"gaze_dx":0.0},"arrows":[{"start":[116.0,246.0],"ctrl":[110.0,238.0],"end":[116.0,228.0],"phase":"inhale","label":"Lift"},{"start":[204.0,246.0],"ctrl":[210.0,238.0],"end":[204.0,228.0],"phase":"inhale","label":"Lift"}],"slug_filename":"08_BDJ-08.svg","cycle_seconds":10,"breath_label":"Inhale 3s · Hold 1s · Exhale 5s"},{"index":9,"pose_id":"TC-01","tradition":"Chair Tai Chi","english_name":"Wuji Rooting & Commencing Form","chinese_name":"无极起势","pinyin":"Wu Ji Qi Shi","target_areas":["Postural Alignment","Diaphragm","Shoulders & Wrists"],"breath_ratio":[4,1,6,1],"tempo_bpm":46,"default_reps":6,"bilateral":false,"start_cue":"Balance weight 50/50 across both sit-bones; imagine a silk thread suspending the crown while arms hang effortlessly.","inhale_cue":"Let both wrists float forward and upward to shoulder height as if buoyed by warm water, fingers relaxed downward.","apex_cue":"Soften the elbows slightly downward as palms level off at chest height.","exhale_cue":"Bend the elbows gently and let both palms sink back toward the upper thighs as the breath settles into the belly.","common_mistake":"Lifting with stiff straight arms or raising hands above shoulder height.","joint_modification":"Fatigued deltoids: float wrists only to ribcage height with elbows remaining close to the torso.","clinical_benefit":"Establishes effortless postural stacking, wrist fluidity, and slow-paced breath synchronization.","start_joints":{"head":[160.0,82.0],"neck":[160.0,108.0],"pelvis":[160.0,174.0],"l_shoulder":[134.0,114.0],"l_elbow":[118.0,150.0],"l_hand":[116.0,184.0],"r_shoulder":[186.0,114.0],"r_elbow":[202.0,150.0],"r_hand":[204.0,184.0],"l_hip":[142.0,176.0],"l_knee":[130.0,198.0],"l_foot":[128.0,246.0],"r_hip":[178.0,176.0],"r_knee":[190.0,198.0],"r_foot":[192.0,246.0],"gaze_dx":0.0},"peak_joints":{"head":[160.0,82.0],"neck":[160.0,108.0],"pelvis":[160.0,174.0],"l_shoulder":[134.0,114.0],"l_elbow":[120.0,132.0],"l_hand":[112.0,116.0],"r_shoulder":[186.0,114.0],"r_elbow":[200.0,132.0],"r_hand":[208.0,116.0],"l_hip":[142.0,176.0],"l_knee":[130.0,198.0],"l_foot":[128.0,246.0],"r_hip":[178.0,176.0],"r_knee":[190.0,198.0],"r_foot":[192.0,246.0],"gaze_dx":0.0},"arrows":[{"start":[110.0,178.0],"ctrl":[96.0,148.0],"end":[108.0,118.0],"phase":"inhale","label":"Float"},{"start":[210.0,118.0],"ctrl":[224.0,148.0],"end":[210.0,178.0],"phase":"exhale","label":"Sink"}],"slug_filename":"09_TC-01.svg","cycle_seconds":12,"breath_label":"Inhale 4s · Hold 1s · Exhale 6s"},{"index":10,"pose_id":"TC-02","tradition":"Chair Tai Chi","english_name":"Parting the Wild Horse's Mane","chinese_name":"野马分鬃","pinyin":"Ye Ma Fen Zong","target_areas":["Thoracic Rotation","Sit-Bone Weight Shift","Shoulders"],"breath_ratio":[5,1,6,0],"tempo_bpm":44,"default_reps":6,"bilateral":true,"start_cue":"Hold an imaginary sphere on one side of the torso—top palm facing down at chest height, bottom palm facing up below it.","inhale_cue":"Breathe softly into the sphere while subtly shifting 60% of your seated weight onto the anchor sit-bone.","apex_cue":"Turn the waist 25 degrees toward the diagonal corner without sliding the hips.","exhale_cue":"Float the bottom hand diagonally upward to heart-eye level palm-in while the top hand smooths downward beside the hip.","common_mistake":"Moving the arms independently without initiating motion from the waist.","joint_modification":"Sensitive lower back: keep pelvis facing straight ahead and perform the graceful diagonal arm parting in a smaller frame.","clinical_benefit":"Trains cross-lateral coordination and controlled seated weight transfer.","start_joints":{"head":[160.0,82.0],"neck":[160.0,108.0],"pelvis":[160.0,174.0],"l_shoulder":[134.0,114.0],"l_elbow":[138.0,154.0],"l_hand":[170.0,162.0],"r_shoulder":[186.0,114.0],"r_elbow":[204.0,132.0],"r_hand":[174.0,126.0],"l_hip":[142.0,176.0],"l_knee":[130.0,198.0],"l_foot":[128.0,246.0],"r_hip":[178.0,176.0],"r_knee":[190.0,198.0],"r_foot":[192.0,246.0],"gaze_dx":0.0},"peak_joints":{"head":[160.0,82.0],"neck":[160.0,108.0],"pelvis":[160.0,174.0],"l_shoulder":[134.0,114.0],"l_elbow":[112.0,128.0],"l_hand":[80.0,102.0],"r_shoulder":[186.0,114.0],"r_elbow":[204.0,152.0],"r_hand":[212.0,178.0],"l_hip":[142.0,176.0],"l_knee":[130.0,198.0],"l_foot":[128.0,246.0],"r_hip":[178.0,176.0],"r_knee":[190.0,198.0],"r_foot":[192.0,246.0],"gaze_dx":-6.0},"arrows":[{"start":[164.0,158.0],"ctrl":[122.0,134.0],"end":[84.0,104.0],"phase":"exhale","label":"Part Up"},{"start":[180.0,130.0],"ctrl":[204.0,150.0],"end":[214.0,176.0],"phase":"exhale","label":"Settle"}],"slug_filename":"10_TC-02.svg","cycle_seconds":12,"breath_label":"Inhale 5s · Hold 1s · Exhale 6s"},{"index":11,"pose_id":"TC-03","tradition":"Chair Tai Chi","english_name":"White Crane Spreads Its Wings","chinese_name":"白鹤亮翅","pinyin":"Bai He Liang Chi","target_areas":["Chest & Lats","Core Equilibrium","Ankle Placement"],"breath_ratio":[5,1,6,0],"tempo_bpm":44,"default_reps":6,"bilateral":true,"start_cue":"Gather both hands into a soft sphere in front of the center chest; check tall posture.","inhale_cue":"Raise one wing smoothly toward temple height with palm facing gently outward while the other hand brushes past the hip.","apex_cue":"Lightly tap the ball or heel of the lead foot two inches forward in an effortless 'empty step' while staying tall.","exhale_cue":"Draw the foot back beneath the knee and fold both wings softly back to the center sphere before switching sides.","common_mistake":"Leaning back into the chair backrest when raising the upper wing.","joint_modification":"Shoulder bursitis: keep the upper 'wing' hand at cheekbone or collarbone height with elbow generously bent.","clinical_benefit":"Opens diagonal anterior fascia and refines upper/lower-body balance awareness.","start_joints":{"head":[160.0,82.0],"neck":[160.0,108.0],"pelvis":[160.0,174.0],"l_shoulder":[134.0,114.0],"l_elbow":[126.0,148.0],"l_hand":[150.0,148.0],"r_shoulder":[186.0,114.0],"r_elbow":[194.0,138.0],"r_hand":[170.0,132.0],"l_hip":[142.0,176.0],"l_knee":[130.0,198.0],"l_foot":[128.0,246.0],"r_hip":[178.0,176.0],"r_knee":[190.0,198.0],"r_foot":[192.0,246.0],"gaze_dx":0.0},"peak_joints":{"head":[160.0,82.0],"neck":[160.0,108.0],"pelvis":[160.0,174.0],"l_shoulder":[134.0,114.0],"l_elbow":[116.0,152.0],"l_hand":[106.0,182.0],"r_shoulder":[186.0,114.0],"r_elbow":[212.0,102.0],"r_hand":[202.0,58.0],"l_hip":[142.0,176.0],"l_knee":[130.0,198.0],"l_foot":[134.0,240.0],"r_hip":[178.0,176.0],"r_knee":[190.0,198.0],"r_foot":[192.0,246.0],"gaze_dx":0.0},"arrows":[{"start":[176.0,126.0],"ctrl":[208.0,94.0],"end":[204.0,60.0],"phase":"inhale","label":"Spread"},{"start":[144.0,152.0],"ctrl":[120.0,166.0],"end":[106.0,180.0],"phase":"inhale","label":"Brush"}],"slug_filename":"11_TC-03.svg","cycle_seconds":12,"breath_label":"Inhale 5s · Hold 1s · Exhale 6s"},{"index":12,"pose_id":"TC-04","tradition":"Chair Tai Chi","english_name":"Brush Knee and Seated Heel Tap","chinese_name":"搂膝拗步","pinyin":"Lou Xi Ao Bu","target_areas":["Hip Flexors","Contralateral Core","Shoulder Press"],"breath_ratio":[5,0,6,1],"tempo_bpm":44,"default_reps":6,"bilateral":true,"start_cue":"Poise one palm comfortably near the ear while the opposite palm sweeps across the lower ribs.","inhale_cue":"Lift the lead foot slightly to tap the heel gently forward on the floor while preparing the waist turn.","apex_cue":"Keep the torso upright directly above the sit-bones—never reach past your stable base.","exhale_cue":"Sweep the lower hand in a protective arc past the lead knee while the upper palm glides forward at chest level.","common_mistake":"Overreaching forward with the upper shoulder and losing vertical spine alignment.","joint_modification":"Hip flexor weakness: keep both feet planted flat and perform the waist-driven brush-and-press solely with the upper body.","clinical_benefit":"Reinforces contralateral gait neurology (opposite arm and leg coordination) crucial for fall prevention.","start_joints":{"head":[160.0,82.0],"neck":[160.0,108.0],"pelvis":[160.0,174.0],"l_shoulder":[134.0,114.0],"l_elbow":[128.0,142.0],"l_hand":[156.0,136.0],"r_shoulder":[186.0,114.0],"r_elbow":[208.0,114.0],"r_hand":[198.0,96.0],"l_hip":[142.0,176.0],"l_knee":[130.0,198.0],"l_foot":[128.0,246.0],"r_hip":[178.0,176.0],"r_knee":[190.0,198.0],"r_foot":[192.0,246.0],"gaze_dx":0.0},"peak_joints":{"head":[160.0,82.0],"neck":[160.0,108.0],"pelvis":[160.0,174.0],"l_shoulder":[134.0,114.0],"l_elbow":[112.0,158.0],"l_hand":[112.0,188.0],"r_shoulder":[186.0,114.0],"r_elbow":[194.0,126.0],"r_hand":[146.0,122.0],"l_hip":[142.0,176.0],"l_knee":[126.0,192.0],"l_foot":[114.0,242.0],"r_hip":[178.0,176.0],"r_knee":[190.0,198.0],"r_foot":[192.0,246.0],"gaze_dx":0.0},"arrows":[{"start":[150.0,142.0],"ctrl":[124.0,162.0],"end":[112.0,186.0],"phase":"exhale","label":"Brush"},{"start":[194.0,100.0],"ctrl":[176.0,114.0],"end":[148.0,120.0],"phase":"exhale","label":"Press"}],"slug_filename":"12_TC-04.svg","cycle_seconds":12,"breath_label":"Inhale 5s · Exhale 6s · Settle 1s"},{"index":13,"pose_id":"TC-05","tradition":"Chair Tai Chi","english_name":"Wave Hands Like Clouds","chinese_name":"云手","pinyin":"Yun Shou","target_areas":["Waist Rotation","Visual-Vestibular Tracking","Shoulders"],"breath_ratio":[5,0,5,0],"tempo_bpm":42,"default_reps":8,"bilateral":true,"start_cue":"Float one open palm at heart-throat height facing inward while the other palm rests below the navel.","inhale_cue":"Turn slowly from the waist toward one side as the upper hand drifts across like a cloud and eyes follow softly.","apex_cue":"At the gentle edge of rotation, let the upper hand sink while the lower hand rises vertically in seamless exchange.","exhale_cue":"Turn the waist smoothly back across center to the opposite side, sustaining continuous silk-like motion.","common_mistake":"Swinging the arms side-to-side while the torso sits frozen.","joint_modification":"Motion sensitivity: keep your gaze soft on the horizon straight ahead rather than tracking the moving palm.","clinical_benefit":"Harmonizes vestibular eye-head-torso coordination and melts chronic shoulder guarding.","start_joints":{"head":[160.0,82.0],"neck":[160.0,108.0],"pelvis":[160.0,174.0],"l_shoulder":[134.0,114.0],"l_elbow":[118.0,132.0],"l_hand":[148.0,116.0],"r_shoulder":[186.0,114.0],"r_elbow":[198.0,152.0],"r_hand":[172.0,162.0],"l_hip":[142.0,176.0],"l_knee":[130.0,198.0],"l_foot":[128.0,246.0],"r_hip":[178.0,176.0],"r_knee":[190.0,198.0],"r_foot":[192.0,246.0],"gaze_dx":4.0},"peak_joints":{"head":[160.0,82.0],"neck":[160.0,108.0],"pelvis":[160.0,174.0],"l_shoulder":[134.0,114.0],"l_elbow":[118.0,154.0],"l_hand":[162.0,162.0],"r_shoulder":[186.0,114.0],"r_elbow":[192.0,126.0],"r_hand":[136.0,114.0],"l_hip":[142.0,176.0],"l_knee":[130.0,198.0],"l_foot":[128.0,246.0],"r_hip":[178.0,176.0],"r_knee":[190.0,198.0],"r_foot":[192.0,246.0],"gaze_dx":-6.0},"arrows":[{"start":[182.0,134.0],"ctrl":[162.0,102.0],"end":[136.0,112.0],"phase":"inhale","label":"Upper Cloud"},{"start":[132.0,146.0],"ctrl":[148.0,174.0],"end":[168.0,162.0],"phase":"exhale","label":"Lower Cloud"}],"slug_filename":"13_TC-05.svg","cycle_seconds":10,"breath_label":"Inhale 5s · Exhale 5s"},{"index":14,"pose_id":"TC-06","tradition":"Chair Tai Chi","english_name":"Repulse Monkey (Open-Palm Spiral)","chinese_name":"倒卷肱","pinyin":"Dao Juan Gong","target_areas":["Posterior Shoulder","Thoracic Spiral","Breath Length"],"breath_ratio":[5,1,6,0],"tempo_bpm":44,"default_reps":6,"bilateral":true,"start_cue":"Extend one relaxed palm forward at sternum height while the other palm opens face-up beside the hip.","inhale_cue":"Turn the waist slightly open as the back hand floats smoothly upward in a gentle curve toward the ear.","apex_cue":"Turn the extended front palm face-up in receptive readiness.","exhale_cue":"Return the waist to center as the rear palm glides forward past the shoulder while the front hand draws back to the hip.","common_mistake":"Reaching too far behind the chair back and straining the front shoulder capsule.","joint_modification":"Anterior shoulder tightness: keep the retreating hand inside your peripheral vision (no deeper than the side seam of your shirt).","clinical_benefit":"Mobilizes upper-thoracic rotation and balances anterior/posterior shoulder musculature.","start_joints":{"head":[160.0,82.0],"neck":[160.0,108.0],"pelvis":[160.0,174.0],"l_shoulder":[134.0,114.0],"l_elbow":[116.0,130.0],"l_hand":[126.0,120.0],"r_shoulder":[186.0,114.0],"r_elbow":[206.0,148.0],"r_hand":[216.0,164.0],"l_hip":[142.0,176.0],"l_knee":[130.0,198.0],"l_foot":[128.0,246.0],"r_hip":[178.0,176.0],"r_knee":[190.0,198.0],"r_foot":[192.0,246.0],"gaze_dx":0.0},"peak_joints":{"head":[160.0,82.0],"neck":[160.0,108.0],"pelvis":[160.0,174.0],"l_shoulder":[134.0,114.0],"l_elbow":[106.0,144.0],"l_hand":[78.0,148.0],"r_shoulder":[186.0,114.0],"r_elbow":[196.0,122.0],"r_hand":[144.0,118.0],"l_hip":[142.0,176.0],"l_knee":[130.0,198.0],"l_foot":[128.0,246.0],"r_hip":[178.0,176.0],"r_knee":[190.0,198.0],"r_foot":[192.0,246.0],"gaze_dx":0.0},"arrows":[{"start":[214.0,158.0],"ctrl":[206.0,108.0],"end":[146.0,116.0],"phase":"exhale","label":"Glide Forward"},{"start":[122.0,126.0],"ctrl":[98.0,136.0],"end":[80.0,146.0],"phase":"inhale","label":"Draw Back"}],"slug_filename":"14_TC-06.svg","cycle_seconds":12,"breath_label":"Inhale 5s · Hold 1s · Exhale 6s"},{"index":15,"pose_id":"TC-07","tradition":"Chair Tai Chi","english_name":"Golden Rooster Lifts One Knee","chinese_name":"金鸡独立","pinyin":"Jin Ji Du Li","target_areas":["Deep Core & Psoas","Hip Stabilizers","Single-Side Control"],"breath_ratio":[4,1,5,1],"tempo_bpm":46,"default_reps":6,"bilateral":true,"start_cue":"Hold one edge of the chair seat firmly with your anchor hand; plant the anchor foot squarely beneath its knee.","inhale_cue":"Engage the lower belly gently to keep the spine tall, then float one knee 2 to 4 inches off the seat as the same-side wrist rises.","apex_cue":"Hold calmly for 1 count without tilting backward, letting the ankle hang relaxed beneath the lifted knee.","exhale_cue":"Set the foot and palm down simultaneously onto the floor and lap with whisper-quiet control; repeat other side.","common_mistake":"Rocking the upper body backward to yank the knee up with momentum.","joint_modification":"Hip arthritis or post-surgery: keep the toes lightly touching the floor and lift only the heel while raising the matching wrist.","clinical_benefit":"Strengthens hip flexors and deep core stabilizers essential for stair climbing and curb clearance.","start_joints":{"head":[160.0,82.0],"neck":[160.0,108.0],"pelvis":[160.0,174.0],"l_shoulder":[134.0,114.0],"l_elbow":[120.0,148.0],"l_hand":[128.0,180.0],"r_shoulder":[186.0,114.0],"r_elbow":[206.0,152.0],"r_hand":[210.0,180.0],"l_hip":[142.0,176.0],"l_knee":[130.0,198.0],"l_foot":[128.0,246.0],"r_hip":[178.0,176.0],"r_knee":[190.0,198.0],"r_foot":[192.0,246.0],"gaze_dx":0.0},"peak_joints":{"head":[160.0,82.0],"neck":[160.0,108.0],"pelvis":[160.0,174.0],"l_shoulder":[134.0,114.0],"l_elbow":[116.0,120.0],"l_hand":[122.0,74.0],"r_shoulder":[186.0,114.0],"r_elbow":[206.0,152.0],"r_hand":[210.0,180.0],"l_hip":[142.0,176.0],"l_knee":[128.0,166.0],"l_foot":[130.0,216.0],"r_hip":[178.0,176.0],"r_knee":[190.0,198.0],"r_foot":[192.0,246.0],"gaze_dx":0.0},"arrows":[{"start":[116.0,168.0],"ctrl":[104.0,118.0],"end":[118.0,76.0],"phase":"inhale","label":"Rise"},{"start":[116.0,238.0],"ctrl":[110.0,224.0],"end":[118.0,210.0],"phase":"inhale","label":"Knee Lift"}],"slug_filename":"15_TC-07.svg","cycle_seconds":11,"breath_label":"Inhale 4s · Hold 1s · Exhale 5s"},{"index":16,"pose_id":"TC-08","tradition":"Chair Tai Chi","english_name":"Cross Hands & Closing the Qi","chinese_name":"十字手收势","pinyin":"Shi Zi Shou Shou Shi","target_areas":["Parasympathetic Settle","Heart-Belly Coherence","Full Body"],"breath_ratio":[5,2,7,1],"tempo_bpm":38,"default_reps":5,"bilateral":false,"start_cue":"Open both arms outward in a generous rounded embrace at rib height, palms turned warmly upward.","inhale_cue":"Gather the arms inward as though scooping morning light toward the chest, crossing wrists softly before the heart.","apex_cue":"Pause softly for 2 quiet beats, feeling warmth across the chest and softness in the jaw.","exhale_cue":"Uncross the wrists and guide both palms slowly down the midline to rest one over the other on the lower belly (Dantian).","common_mistake":"Rushing the closing breaths or slumping into the backrest immediately.","joint_modification":"Comfortable for all mobility levels—if arms feel tired, rest elbows against the ribs and cross palms lightly over the heart.","clinical_benefit":"Lengthens exhalation to lower heart rate and lock in calm neuromuscular integration.","start_joints":{"head":[160.0,82.0],"neck":[160.0,108.0],"pelvis":[160.0,174.0],"l_shoulder":[134.0,114.0],"l_elbow":[104.0,136.0],"l_hand":[78.0,130.0],"r_shoulder":[186.0,114.0],"r_elbow":[216.0,136.0],"r_hand":[242.0,130.0],"l_hip":[142.0,176.0],"l_knee":[130.0,198.0],"l_foot":[128.0,246.0],"r_hip":[178.0,176.0],"r_knee":[190.0,198.0],"r_foot":[192.0,246.0],"gaze_dx":0.0},"peak_joints":{"head":[160.0,82.0],"neck":[160.0,108.0],"pelvis":[160.0,174.0],"l_shoulder":[134.0,114.0],"l_elbow":[128.0,146.0],"l_hand":[168.0,128.0],"r_shoulder":[186.0,114.0],"r_elbow":[192.0,146.0],"r_hand":[152.0,128.0],"l_hip":[142.0,176.0],"l_knee":[130.0,198.0],"l_foot":[128.0,246.0],"r_hip":[178.0,176.0],"r_knee":[190.0,198.0],"r_foot":[192.0,246.0],"gaze_dx":0.0},"arrows":[{"start":[82.0,126.0],"ctrl":[118.0,110.0],"end":[156.0,124.0],"phase":"inhale","label":"Gather"},{"start":[238.0,126.0],"ctrl":[202.0,110.0],"end":[164.0,124.0],"phase":"inhale","label":"Gather"}],"slug_filename":"16_TC-08.svg","cycle_seconds":15,"breath_label":"Inhale 5s · Hold 2s · Exhale 7s"}],"days":[{"day":1,"week":1,"title":"Sit-Bone Rooting & Floating Wrists","focus_theme":"Chair setup, tall effortless spine, and gentle wrist-breath synchronization.","duration_minutes":8,"breath_preset":"4-0-6","warmup_cue":"Rock gently 3 times front-to-back on your sit-bones to find dead-center balance.","steps":[{"pose_id":"TC-01","reps":6,"focus_note":"Let wrists float on the inhale without lifting the shoulders."},{"pose_id":"BDJ-01","reps":5,"focus_note":"Reach only to your pain-free ceiling; keep lower ribs soft."},{"pose_id":"TC-08","reps":4,"focus_note":"Rest palms on lower belly at the end of every exhale."}],"daily_check_prompt":"Did both feet remain comfortably flat on the floor without chair-edge thigh pressure?"},{"day":2,"week":1,"title":"Opening the Ribcage & Collarbones","focus_theme":"Reversing rounded reading/screen shoulders with chest-opening breath.","duration_minutes":8,"breath_preset":"4-0-6","warmup_cue":"Roll shoulders backward in 4 tiny, slow circles while breathing through the nose.","steps":[{"pose_id":"TC-01","reps":5,"focus_note":"Establish slow nasal inhale and longer soft exhale."},{"pose_id":"BDJ-02","reps":6,"focus_note":"Draw shoulder blades gently together without leaning sideways."},{"pose_id":"BDJ-04","reps":6,"focus_note":"Keep chin level as palms turn open beside the hips."},{"pose_id":"TC-08","reps":4,"focus_note":"Notice warmth spreading across the upper chest."}],"daily_check_prompt":"Rate neck and shoulder ease from 1–5 after finishing Wise Owl Gazes Backward."},{"day":3,"week":1,"title":"Diagonal Rib Lengthening","focus_theme":"Creating space between ribs and pelvis without tilting off the sit-bones.","duration_minutes":9,"breath_preset":"4-0-6","warmup_cue":"Place hands on side ribs for 3 breaths to feel lateral rib expansion.","steps":[{"pose_id":"BDJ-01","reps":6,"focus_note":"Lengthen waist before arms rise."},{"pose_id":"BDJ-03","reps":6,"focus_note":"Press equally downward through the lower palm to stay anchored."},{"pose_id":"TC-03","reps":6,"focus_note":"Keep upper wing soft and elbow generously curved."},{"pose_id":"TC-08","reps":4,"focus_note":"Exhale fully for 6 counts before starting the next gather."}],"daily_check_prompt":"Did both sit-bones stay evenly weighted during Separating Heaven and Earth?"},{"day":4,"week":1,"title":"Ankle Pump & Lower-Leg Circulation","focus_theme":"Waking up foot proprioception and calf venous return.","duration_minutes":9,"breath_preset":"4-0-6","warmup_cue":"Wiggle toes inside your shoes or socks for 15 seconds to wake plantar sensors.","steps":[{"pose_id":"TC-01","reps":5,"focus_note":"Soften knees directly over ankles."},{"pose_id":"BDJ-08","reps":7,"focus_note":"Hold chair edges lightly; cushion the heel landing softly."},{"pose_id":"BDJ-06","reps":5,"focus_note":"Stop hands at mid-shin or below knees with a flat back."},{"pose_id":"TC-08","reps":4,"focus_note":"Feel pleasant tingling warmth in calves and ankles."}],"daily_check_prompt":"Were your ankles aligned directly under your knees during the Seated Heel Rise?"},{"day":5,"week":1,"title":"Gentle Waist Turn & Cloud Hands Intro","focus_theme":"Moving from the belly/waist rather than isolated shoulder swinging.","duration_minutes":9,"breath_preset":"4-0-6","warmup_cue":"Rest both hands on your navel and turn the torso 15 degrees left and right.","steps":[{"pose_id":"BDJ-04","reps":6,"focus_note":"Coordinate gentle neck rotation with open palms."},{"pose_id":"TC-05","reps":6,"focus_note":"Keep upper palm below chin height and move like slow water."},{"pose_id":"BDJ-07","reps":6,"focus_note":"Press with an open relaxed palm rather than a tight fist."},{"pose_id":"TC-08","reps":5,"focus_note":"Settle jaw and brow completely on the closing breaths."}],"daily_check_prompt":"Could you feel your waist leading the hands during Wave Hands Like Clouds?"},{"day":6,"week":1,"title":"Hip Socket Lubrication & Safe Hinge","focus_theme":"Smooth pelvic-lumbar rhythm in a wide grounded seated stance.","duration_minutes":10,"breath_preset":"4-0-6","warmup_cue":"Step feet slightly wider and press heels gently into the floor for 3 breaths.","steps":[{"pose_id":"BDJ-01","reps":6,"focus_note":"Full breath into upper back and side ribs."},{"pose_id":"BDJ-05","reps":6,"focus_note":"Keep spine long during the shallow cradle arc."},{"pose_id":"BDJ-06","reps":6,"focus_note":"Glide palms down shins only as far as lower back feels spacious."},{"pose_id":"BDJ-08","reps":6,"focus_note":"Crisp heel lift, whisper-soft heel landing."},{"pose_id":"TC-08","reps":4,"focus_note":"Close eyes for 2 final breaths if steady."}],"daily_check_prompt":"Verify zero lower-back pinching during the gentle forward hip hinge."},{"day":7,"week":1,"title":"Week 1 Gentle Decompression Integration","focus_theme":"Flowing smoothly between 5 foundational movements without rushing transitions.","duration_minutes":10,"breath_preset":"4-0-6","warmup_cue":"Take 3 unhurried sighs, letting the shoulders drop half an inch each time.","steps":[{"pose_id":"TC-01","reps":6,"focus_note":"Establish effortless floating cadence."},{"pose_id":"BDJ-01","reps":6,"focus_note":"Two Hands Hold Up the Heavens with soft shoulders."},{"pose_id":"BDJ-02","reps":6,"focus_note":"Drawing the Bow Left and Right with calm gaze."},{"pose_id":"TC-05","reps":6,"focus_note":"Wave Hands Like Clouds from the waist."},{"pose_id":"TC-08","reps":5,"focus_note":"Cross Hands & Closing the Qi with gratitude."}],"daily_check_prompt":"Week 1 Milestone: Notice how much easier 6-second exhales feel compared to Day 1."},{"day":8,"week":2,"title":"Baduanjin Upper Four Brocades","focus_theme":"Mastering Brocades 1–4 with a 1-second apex pause.","duration_minutes":10,"breath_preset":"4-1-6","warmup_cue":"Sit tall and trace 3 small nose circles to release upper-neck stiffness.","steps":[{"pose_id":"BDJ-01","reps":6,"focus_note":"Add a 1-second buoyant pause at the top of the reach."},{"pose_id":"BDJ-02","reps":6,"focus_note":"Feel broad horizontal space across the collarbones."},{"pose_id":"BDJ-03","reps":6,"focus_note":"Alternate left and right heaven-and-earth presses smoothly."},{"pose_id":"BDJ-04","reps":6,"focus_note":"Wise Owl turn with soft eyes and downward-draining shoulders."},{"pose_id":"TC-08","reps":4,"focus_note":"Seal the upper-body session calmly."}],"daily_check_prompt":"Did the 1-second apex hold feel calm and unstrained rather than breath-locked?"},{"day":9,"week":2,"title":"Baduanjin Lower Four Brocades","focus_theme":"Mastering Brocades 5–8 for lumbar warmth, grip strength, and ankle spring.","duration_minutes":11,"breath_preset":"4-1-6","warmup_cue":"Rub palms briskly together until warm, then rest them over your lower back.","steps":[{"pose_id":"TC-01","reps":4,"focus_note":"Center sit-bones and breath."},{"pose_id":"BDJ-05","reps":6,"focus_note":"Smooth lateral-anterior arc in wide seated horse stance."},{"pose_id":"BDJ-06","reps":6,"focus_note":"Warm lower back first, then glide smoothly down shins."},{"pose_id":"BDJ-07","reps":8,"focus_note":"Spiral open palm press with bright focused gaze."},{"pose_id":"BDJ-08","reps":7,"focus_note":"Seven traditional heel rises with cushioned landings."},{"pose_id":"TC-08","reps":4,"focus_note":"Settle breath into the lower belly."}],"daily_check_prompt":"How steady did your grip and forearm energy feel during Pressing Palms?"},{"day":10,"week":2,"title":"Full 8-Piece Seated Baduanjin (Gentle 4-Rep Set)","focus_theme":"Your first complete pass through all 8 traditional Pieces of Brocade.","duration_minutes":11,"breath_preset":"4-1-6","warmup_cue":"Align feet hip-width apart and lengthen the back of your neck.","steps":[{"pose_id":"BDJ-01","reps":4,"focus_note":"1. Hold Up the Heavens."},{"pose_id":"BDJ-02","reps":4,"focus_note":"2. Draw the Bow Left & Right."},{"pose_id":"BDJ-03","reps":4,"focus_note":"3. Separate Heaven & Earth."},{"pose_id":"BDJ-04","reps":4,"focus_note":"4. Wise Owl Gazes Backward."},{"pose_id":"BDJ-05","reps":4,"focus_note":"5. Sway Head & Seated Torso Arc."},{"pose_id":"BDJ-06","reps":4,"focus_note":"6. Glide Hands Down Shins."},{"pose_id":"BDJ-07","reps":6,"focus_note":"7. Press Palms with Focused Gaze."},{"pose_id":"BDJ-08","reps":7,"focus_note":"8. Seven Seated Heel Rises."}],"daily_check_prompt":"Celebrate completing all 8 Brocades in order—note which brocade felt best!"},{"day":11,"week":2,"title":"Spine & Posture Alignment Deep Dive","focus_theme":"Pairing axial Baduanjin stretches with Commencing Form and White Crane.","duration_minutes":11,"breath_preset":"4-1-6","warmup_cue":"Inhale into the back of your ribcage for 3 slow breaths.","steps":[{"pose_id":"TC-01","reps":6,"focus_note":"Stack ears over shoulders, shoulders over hips."},{"pose_id":"BDJ-01","reps":6,"focus_note":"Full intercostal lift."},{"pose_id":"BDJ-03","reps":6,"focus_note":"Even left/right side-body length."},{"pose_id":"TC-03","reps":6,"focus_note":"White Crane wing lift with light empty-heel tap."},{"pose_id":"BDJ-06","reps":6,"focus_note":"Controlled posterior-chain release."},{"pose_id":"TC-08","reps":4,"focus_note":"Quiet closing breaths."}],"daily_check_prompt":"Did you feel taller sitting in your chair at the end of today's session?"},{"day":12,"week":2,"title":"Desk & Reading Neck Relief Special","focus_theme":"Targeted relief for tight upper trapezius, jaw tension, and stiff wrists.","duration_minutes":11,"breath_preset":"4-1-6","warmup_cue":"Unclench teeth slightly and rest tongue lightly behind upper front teeth.","steps":[{"pose_id":"TC-01","reps":6,"focus_note":"Feather-light wrists on the upward float."},{"pose_id":"BDJ-02","reps":6,"focus_note":"Open chest fascia while gliding shoulder blades together."},{"pose_id":"BDJ-04","reps":8,"focus_note":"Extra unhurried reps of Wise Owl Gazes Backward."},{"pose_id":"TC-06","reps":6,"focus_note":"Open-palm spiral to mobilize upper back."},{"pose_id":"TC-08","reps":5,"focus_note":"Long 6-second exhales."}],"daily_check_prompt":"Bookmark Day 12 whenever you spend a long afternoon reading or on a computer."},{"day":13,"week":2,"title":"Lower-Body Vitality & Grip Flow","focus_theme":"Building confident leg circulation, hip clearance, and hand vitality.","duration_minutes":12,"breath_preset":"4-1-6","warmup_cue":"Tap heels lightly 6 times on the floor to wake up ankle joints.","steps":[{"pose_id":"BDJ-05","reps":6,"focus_note":"Lubricate hip sockets in wide stance."},{"pose_id":"BDJ-07","reps":8,"focus_note":"Crisp exhale palm press, soft inhale recoil."},{"pose_id":"TC-04","reps":6,"focus_note":"Brush Knee with light forward heel placement."},{"pose_id":"BDJ-08","reps":7,"focus_note":"Full heel rise with 1-second balance pause."},{"pose_id":"TC-08","reps":5,"focus_note":"Gather and settle."}],"daily_check_prompt":"Did your feet feel warmer and more planted on the floor after finishing?"},{"day":14,"week":2,"title":"Full 8-Piece Seated Baduanjin Classic (6-Rep Mastery)","focus_theme":"Traditional 6-rep Seated Eight Pieces of Brocade sequence.","duration_minutes":12,"breath_preset":"4-1-6","warmup_cue":"Pause in quiet Wuji posture for 30 seconds before lifting the hands.","steps":[{"pose_id":"BDJ-01","reps":6,"focus_note":"Smooth overhead reach."},{"pose_id":"BDJ-02","reps":6,"focus_note":"Balanced archer expansion."},{"pose_id":"BDJ-03","reps":6,"focus_note":"Opposing vertical press."},{"pose_id":"BDJ-04","reps":6,"focus_note":"Gentle backward owl gaze."},{"pose_id":"BDJ-05","reps":6,"focus_note":"Grounded seated torso arc."},{"pose_id":"BDJ-06","reps":6,"focus_note":"Safe shin glide."},{"pose_id":"BDJ-07","reps":6,"focus_note":"Focused palm press."},{"pose_id":"BDJ-08","reps":7,"focus_note":"Seven calming heel rises + Dantian rest."}],"daily_check_prompt":"Week 2 Milestone: You now own the complete 800-year-old Seated Baduanjin sequence!"},{"day":15,"week":3,"title":"Holding the Tai Chi Sphere & Parting the Mane","focus_theme":"Discovering 60/40 sit-bone weight shifts and spherical arm coordination.","duration_minutes":12,"breath_preset":"5-1-6","warmup_cue":"Cradle an imaginary beach ball in front of your navel and breathe into it.","steps":[{"pose_id":"TC-01","reps":6,"focus_note":"5-second inhale float, 6-second exhale sink."},{"pose_id":"TC-02","reps":8,"focus_note":"Parting the Wild Horse's Mane alternating left and right."},{"pose_id":"TC-03","reps":6,"focus_note":"White Crane Spreads Its Wings from the center sphere."},{"pose_id":"TC-08","reps":5,"focus_note":"Cross Hands closing."}],"daily_check_prompt":"Could you feel the subtle 60/40 weight transfer from one sit-bone to the other?"},{"day":16,"week":3,"title":"Brush Knee & Contralateral Gait Harmony","focus_theme":"Coordinating opposite arm and heel placement for confident walking balance.","duration_minutes":12,"breath_preset":"5-1-6","warmup_cue":"Practice tapping left heel then right heel 4 times while keeping torso upright.","steps":[{"pose_id":"TC-01","reps":5,"focus_note":"Commencing breath."},{"pose_id":"TC-03","reps":6,"focus_note":"White Crane empty-step tap."},{"pose_id":"TC-04","reps":8,"focus_note":"Brush Knee and Seated Heel Tap with tall vertical spine."},{"pose_id":"BDJ-08","reps":7,"focus_note":"Ankle stabilizer heel rises."},{"pose_id":"TC-08","reps":5,"focus_note":"Calm Dantian centering."}],"daily_check_prompt":"Did your upper body stay upright over your hips without leaning forward on Brush Knee?"},{"day":17,"week":3,"title":"Continuous Cloud Hands & Spiral Reach","focus_theme":"Linking movements without dead stops—like silk unwinding from a reel.","duration_minutes":13,"breath_preset":"5-1-6","warmup_cue":"Sway gently 5% left and right across sit-bones with relaxed shoulders.","steps":[{"pose_id":"TC-01","reps":5,"focus_note":"Soften wrists and elbows."},{"pose_id":"TC-05","reps":10,"focus_note":"Ten unhurried cycles of Wave Hands Like Clouds."},{"pose_id":"TC-06","reps":8,"focus_note":"Repulse Monkey open-palm thoracic spiral."},{"pose_id":"BDJ-04","reps":6,"focus_note":"Cervical release check."},{"pose_id":"TC-08","reps":5,"focus_note":"Gather and close."}],"daily_check_prompt":"Did your breathing stay continuous during all 10 cycles of Cloud Hands?"},{"day":18,"week":3,"title":"Golden Rooster Seated Balance & Core","focus_theme":"Safe chair-anchored single-knee lifts to strengthen stair & curb clearance.","duration_minutes":13,"breath_preset":"5-1-6","warmup_cue":"Hold chair seat edges lightly and engage lower belly gently on an exhale.","steps":[{"pose_id":"TC-01","reps":5,"focus_note":"Root anchor foot squarely."},{"pose_id":"TC-04","reps":6,"focus_note":"Warm up hip flexors with Brush Knee."},{"pose_id":"TC-07","reps":6,"focus_note":"Golden Rooster Lifts One Knee (hold opposite chair edge!)."},{"pose_id":"BDJ-08","reps":7,"focus_note":"Calf pump heel rises."},{"pose_id":"TC-08","reps":5,"focus_note":"Deep relaxing closing breaths."}],"daily_check_prompt":"Did holding the chair edge let you lift the knee smoothly without rocking backward?"},{"day":19,"week":3,"title":"First Half Yang Chair Tai Chi Linking Flow","focus_theme":"Connecting TC-01 through TC-04 seamlessly.","duration_minutes":13,"breath_preset":"5-1-6","warmup_cue":"Three calm diaphragmatic breaths with hands resting over lower belly.","steps":[{"pose_id":"TC-01","reps":6,"focus_note":"Commencing Form."},{"pose_id":"TC-02","reps":6,"focus_note":"Transition smoothly into Parting Wild Horse's Mane."},{"pose_id":"TC-03","reps":6,"focus_note":"Gather into White Crane Spreads Its Wings."},{"pose_id":"TC-04","reps":6,"focus_note":"Flow directly into Brush Knee & Seated Heel Tap."},{"pose_id":"TC-08","reps":5,"focus_note":"Close and observe steady heart rate."}],"daily_check_prompt":"Notice how each ending posture naturally prepares the sphere for the next movement."},{"day":20,"week":3,"title":"Second Half Yang Chair Tai Chi Linking Flow","focus_theme":"Connecting TC-05 through TC-08 with poise and control.","duration_minutes":14,"breath_preset":"5-1-6","warmup_cue":"Soften gaze to take in the whole room (wide peripheral awareness).","steps":[{"pose_id":"TC-01","reps":4,"focus_note":"Open the flow."},{"pose_id":"TC-05","reps":8,"focus_note":"Wave Hands Like Clouds."},{"pose_id":"TC-06","reps":6,"focus_note":"Repulse Monkey spiral."},{"pose_id":"TC-07","reps":6,"focus_note":"Golden Rooster chair-supported lift."},{"pose_id":"TC-08","reps":6,"focus_note":"Cross Hands & Closing the Qi."}],"daily_check_prompt":"How steady and unhurried were your transitions out of Golden Rooster?"},{"day":21,"week":3,"title":"Complete 8-Form Seated Yang Tai Chi Set","focus_theme":"Flowing continuously through all 8 Chair Tai Chi forms.","duration_minutes":14,"breath_preset":"5-1-6","warmup_cue":"Check crown suspension, relaxed jaw, and 50/50 sit-bone balance.","steps":[{"pose_id":"TC-01","reps":5,"focus_note":"1. Wuji & Commencing Form."},{"pose_id":"TC-02","reps":6,"focus_note":"2. Parting the Wild Horse's Mane."},{"pose_id":"TC-03","reps":6,"focus_note":"3. White Crane Spreads Its Wings."},{"pose_id":"TC-04","reps":6,"focus_note":"4. Brush Knee & Seated Heel Tap."},{"pose_id":"TC-05","reps":8,"focus_note":"5. Wave Hands Like Clouds."},{"pose_id":"TC-06","reps":6,"focus_note":"6. Repulse Monkey."},{"pose_id":"TC-07","reps":6,"focus_note":"7. Golden Rooster Lifts One Knee."},{"pose_id":"TC-08","reps":6,"focus_note":"8. Cross Hands & Closing the Qi."}],"daily_check_prompt":"Week 3 Milestone: You completed the entire 8-Form Seated Yang Tai Chi routine!"},{"day":22,"week":4,"title":"Morning Joint Awakening Fusion","focus_theme":"Combining Baduanjin vertical stretches with Tai Chi spiral mobility.","duration_minutes":14,"breath_preset":"5-2-7","warmup_cue":"Sip warm water before sitting; begin with 3 gentle 5-2-7 breaths.","steps":[{"pose_id":"TC-01","reps":5,"focus_note":"Awaken wrists and breath."},{"pose_id":"BDJ-01","reps":6,"focus_note":"Hold Up the Heavens."},{"pose_id":"BDJ-03","reps":6,"focus_note":"Separate Heaven & Earth."},{"pose_id":"TC-02","reps":6,"focus_note":"Parting the Wild Horse's Mane."},{"pose_id":"TC-05","reps":8,"focus_note":"Wave Hands Like Clouds."},{"pose_id":"BDJ-08","reps":7,"focus_note":"Heel Rise circulation pump."},{"pose_id":"TC-08","reps":5,"focus_note":"Closing Qi."}],"daily_check_prompt":"How did the slower 5s-2s-7s breath cadence feel on your nervous system?"},{"day":23,"week":4,"title":"Posture & Upper-Back Resilience Fusion","focus_theme":"Deep thoracic extension, scapular strength, and open collarbones.","duration_minutes":14,"breath_preset":"5-2-7","warmup_cue":"Lengthen back of neck and let elbows feel pleasantly heavy.","steps":[{"pose_id":"BDJ-01","reps":6,"focus_note":"Decompress ribcage."},{"pose_id":"BDJ-02","reps":6,"focus_note":"Archer bow expansion."},{"pose_id":"BDJ-04","reps":6,"focus_note":"Wise Owl cervical glide."},{"pose_id":"TC-03","reps":6,"focus_note":"White Crane diagonal wing open."},{"pose_id":"TC-06","reps":6,"focus_note":"Repulse Monkey posterior shoulder control."},{"pose_id":"BDJ-07","reps":6,"focus_note":"Open-palm focused press."},{"pose_id":"TC-08","reps":5,"focus_note":"Heart-to-Dantian settle."}],"daily_check_prompt":"Check posture in a mirror or window—notice open chest and level shoulders."},{"day":24,"week":4,"title":"Fall-Prevention Lower-Body & Core Fusion","focus_theme":"Strengthening hips, knees, ankles, and contralateral reflexes safely.","duration_minutes":15,"breath_preset":"5-1-6","warmup_cue":"Press feet firmly into floor for 4 seconds, then relax completely.","steps":[{"pose_id":"TC-01","reps":5,"focus_note":"Rooted sit-bones."},{"pose_id":"BDJ-05","reps":6,"focus_note":"Wide-stance hip socket arc."},{"pose_id":"TC-04","reps":8,"focus_note":"Brush Knee & Heel Tap."},{"pose_id":"TC-07","reps":6,"focus_note":"Golden Rooster single-knee lift with chair-edge anchor."},{"pose_id":"BDJ-06","reps":5,"focus_note":"Gentle shin glide posterior stretch."},{"pose_id":"BDJ-08","reps":7,"focus_note":"Seven heel rises."},{"pose_id":"TC-08","reps":5,"focus_note":"Calm closing."}],"daily_check_prompt":"Compare your Golden Rooster knee control today against Day 18."},{"day":25,"week":4,"title":"Evening Vagal Calm & Blood-Pressure Settle","focus_theme":"Down-regulating evening stress and preparing for restorative sleep.","duration_minutes":14,"breath_preset":"5-2-7","warmup_cue":"Dim harsh overhead lights if practicing in the evening.","steps":[{"pose_id":"TC-01","reps":6,"focus_note":"Ultra-slow wrist float."},{"pose_id":"BDJ-04","reps":6,"focus_note":"Vagal neck & collarbone release."},{"pose_id":"TC-05","reps":10,"focus_note":"Meditative Cloud Hands."},{"pose_id":"BDJ-06","reps":5,"focus_note":"Soothing kidney/lower-back warmth & shallow shin glide."},{"pose_id":"TC-08","reps":7,"focus_note":"Extended 7-rep Cross Hands & quiet belly breathing."}],"daily_check_prompt":"Notice how quiet your breathing and pulse feel after 7 reps of Cross Hands."},{"day":26,"week":4,"title":"East-Meets-West Dual Tradition Medley A","focus_theme":"Alternating dynamic Baduanjin structure with fluid Tai Chi transitions.","duration_minutes":15,"breath_preset":"5-2-7","warmup_cue":"Three full breaths expanding front, sides, and back of lower ribs.","steps":[{"pose_id":"BDJ-01","reps":6,"focus_note":"Open the Three Burners."},{"pose_id":"TC-02","reps":6,"focus_note":"Part Wild Horse's Mane."},{"pose_id":"BDJ-02","reps":6,"focus_note":"Draw the Bow."},{"pose_id":"TC-03","reps":6,"focus_note":"White Crane Spreads Wings."},{"pose_id":"BDJ-03","reps":6,"focus_note":"Separate Heaven & Earth."},{"pose_id":"TC-04","reps":6,"focus_note":"Brush Knee & Heel Tap."},{"pose_id":"TC-08","reps":5,"focus_note":"Closing Qi."}],"daily_check_prompt":"Enjoy the contrast between Baduanjin's gentle stretch-holds and Tai Chi's flow."},{"day":27,"week":4,"title":"East-Meets-West Dual Tradition Medley B","focus_theme":"Completing the paired integration across movements 4–8 of both arts.","duration_minutes":15,"breath_preset":"5-2-7","warmup_cue":"Sit tall with soft gaze and warm palms resting on thighs.","steps":[{"pose_id":"TC-01","reps":4,"focus_note":"Commence."},{"pose_id":"BDJ-04","reps":6,"focus_note":"Wise Owl Gazes Backward."},{"pose_id":"TC-05","reps":8,"focus_note":"Wave Hands Like Clouds."},{"pose_id":"BDJ-05","reps":6,"focus_note":"Seated Torso Arc."},{"pose_id":"TC-06","reps":6,"focus_note":"Repulse Monkey."},{"pose_id":"BDJ-07","reps":6,"focus_note":"Focused Palm Press."},{"pose_id":"TC-07","reps":6,"focus_note":"Golden Rooster Knee Lift."},{"pose_id":"BDJ-08","reps":7,"focus_note":"Heel Rise + TC-08 Closing."}],"daily_check_prompt":"You are ready for tomorrow's full 16-movement Grand Graduation Flow!"},{"day":28,"week":4,"title":"Day 28 Grand Longevity Flow (All 16 Movements)","focus_theme":"Celebrating 28 days of joint-safe mobility with all 16 movements (3–4 reps each).","duration_minutes":16,"breath_preset":"5-2-7","warmup_cue":"Sit with quiet pride on the front half of your chair; take 3 deep centering breaths.","steps":[{"pose_id":"BDJ-01","reps":3,"focus_note":"1. Hold Up the Heavens."},{"pose_id":"BDJ-02","reps":4,"focus_note":"2. Draw the Bow."},{"pose_id":"BDJ-03","reps":4,"focus_note":"3. Separate Heaven & Earth."},{"pose_id":"BDJ-04","reps":4,"focus_note":"4. Wise Owl Gazes Backward."},{"pose_id":"BDJ-05","reps":4,"focus_note":"5. Seated Torso Arc."},{"pose_id":"BDJ-06","reps":3,"focus_note":"6. Glide Hands Down Shins."},{"pose_id":"BDJ-07","reps":4,"focus_note":"7. Press Palms with Gaze."},{"pose_id":"BDJ-08","reps":5,"focus_note":"8. Seated Heel Rise."},{"pose_id":"TC-01","reps":3,"focus_note":"9. Commencing Form."},{"pose_id":"TC-02","reps":4,"focus_note":"10. Part Wild Horse's Mane."},{"pose_id":"TC-03","reps":4,"focus_note":"11. White Crane Spreads Wings."},{"pose_id":"TC-04","reps":4,"focus_note":"12. Brush Knee & Heel Tap."},{"pose_id":"TC-05","reps":4,"focus_note":"13. Wave Hands Like Clouds."},{"pose_id":"TC-06","reps":4,"focus_note":"14. Repulse Monkey."},{"pose_id":"TC-07","reps":4,"focus_note":"15. Golden Rooster Knee Lift."},{"pose_id":"TC-08","reps":4,"focus_note":"16. Cross Hands & Closing the Qi."}],"daily_check_prompt":"28-Day Graduation Complete! Repeat Week 3–4 or use the Wall Chart 10-Min Daily Flow for life."}],"quick_presets":[{"id":"morning-3min","name":"3-Min Seated Morning Reset (Free Preview)","badge":"3 Min · Gentle","breath":[4,0,6,1],"steps":[{"pose_id":"TC-01","reps":4,"note":"Awaken wrists and nasal breathing."},{"pose_id":"BDJ-01","reps":4,"note":"Lift ribcage softly off the waist."},{"pose_id":"BDJ-04","reps":4,"note":"Release overnight neck stiffness."},{"pose_id":"TC-08","reps":3,"note":"Center calm energy for the day."}]},{"id":"baduanjin-8","name":"Classic 8-Piece Seated Baduanjin","badge":"10 Min · Brocades","breath":[4,1,6,1],"steps":[{"pose_id":"BDJ-01","reps":4,"note":"Expands intercostal breathing capacity and reverses rounded upper-back desk/reading posture."},{"pose_id":"BDJ-02","reps":4,"note":"Strengthens rhomboids and mid-trapezius while opening tight chest fascia."},{"pose_id":"BDJ-03","reps":4,"note":"Creates gentle axial spinal traction and stimulates diaphragmatic visceral mobility."},{"pose_id":"BDJ-04","reps":4,"note":"Relieves suboccipital tension, widens the collarbones, and stimulates parasympathetic calm."},{"pose_id":"BDJ-05","reps":4,"note":"Lubricates hip capsules and releases chronic lower-back stiffness."},{"pose_id":"BDJ-06","reps":4,"note":"Gently decompresses the lumbar fascia and warms posterior-chain circulation."},{"pose_id":"BDJ-07","reps":4,"note":"Maintains functional grip coordination, forearm tone, and neuromuscular alertness."},{"pose_id":"BDJ-08","reps":4,"note":"Activates the lower-leg calf muscle pump to support venous return and ankle balance reflexes."}]},{"id":"taichi-8","name":"8-Form Seated Yang Tai Chi Flow","badge":"10 Min · Balance","breath":[5,1,6,0],"steps":[{"pose_id":"TC-01","reps":4,"note":"Establishes effortless postural stacking, wrist fluidity, and slow-paced breath synchronization."},{"pose_id":"TC-02","reps":4,"note":"Trains cross-lateral coordination and controlled seated weight transfer."},{"pose_id":"TC-03","reps":4,"note":"Opens diagonal anterior fascia and refines upper/lower-body balance awareness."},{"pose_id":"TC-04","reps":4,"note":"Reinforces contralateral gait neurology (opposite arm and leg coordination) crucial for fall prevention."},{"pose_id":"TC-05","reps":4,"note":"Harmonizes vestibular eye-head-torso coordination and melts chronic shoulder guarding."},{"pose_id":"TC-06","reps":4,"note":"Mobilizes upper-thoracic rotation and balances anterior/posterior shoulder musculature."},{"pose_id":"TC-07","reps":4,"note":"Strengthens hip flexors and deep core stabilizers essential for stair climbing and curb clearance."},{"pose_id":"TC-08","reps":4,"note":"Lengthens exhalation to lower heart rate and lock in calm neuromuscular integration."}]},{"id":"evening-calm","name":"5-Min Evening Vagal Down-Regulation","badge":"5 Min · Sleep Prep","breath":[5,2,7,1],"steps":[{"pose_id":"TC-01","reps":4,"note":"Slow wrist float."},{"pose_id":"TC-05","reps":6,"note":"Unhurried Wave Hands Like Clouds."},{"pose_id":"TC-08","reps":5,"note":"Long 7-second closing exhales."}]}]};
+
+    (function () {
+      "use strict";
+
+      const STORAGE_KEY = "gcar01_completed_days_v1";
+      const poseMap = Object.create(null);
+      GCAR_CATALOG.poses.forEach(function (p) { poseMap[p.pose_id] = p; });
+
+      // --- URL Parameter & Attribution Handling (?sku=GCAR-01&day=1) ---
+      const params = new URLSearchParams(window.location.search);
+      const urlSku = params.get("sku") || GCAR_CATALOG.sku;
+      const skuNoteEl = document.getElementById("sku-attribution-note");
+      if (params.get("sku") === GCAR_CATALOG.sku) {
+        skuNoteEl.textContent = "Verified Direct Link (" + urlSku + ") · Lifetime Zero-Login Companion";
+      }
+
+      // --- Accessibility Switchers ---
+      document.querySelectorAll("[data-set-font]").forEach(function (btn) {
+        btn.addEventListener("click", function () {
+          const mode = btn.getAttribute("data-set-font");
+          document.documentElement.setAttribute("data-font", mode);
+          document.querySelectorAll("[data-set-font]").forEach(function (b) {
+            b.classList.toggle("active", b === btn);
+          });
+        });
+      });
+      document.querySelectorAll("[data-set-theme]").forEach(function (btn) {
+        btn.addEventListener("click", function () {
+          const mode = btn.getAttribute("data-set-theme");
+          document.documentElement.setAttribute("data-theme", mode);
+          document.querySelectorAll("[data-set-theme]").forEach(function (b) {
+            b.classList.toggle("active", b === btn);
+          });
+        });
+      });
+
+      document.getElementById("jump-timer-btn").addEventListener("click", function () {
+        document.getElementById("timer-studio").scrollIntoView({ behavior: "smooth" });
+      });
+
+      // --- Web Audio API Gentle Singing-Bowl Synthesizer ---
+      let audioCtx = null;
+      function playBowlChime(freqs, durationSec) {
+        const mode = document.getElementById("audio-select").value;
+        if (mode === "silent") return;
+        try {
+          const Ctx = window.AudioContext || window.webkitAudioContext;
+          if (!Ctx) return;
+          if (!audioCtx) audioCtx = new Ctx();
+          if (audioCtx.state === "suspended") audioCtx.resume();
+          const now = audioCtx.currentTime;
+          freqs.forEach(function (freq, idx) {
+            const osc = audioCtx.createOscillator();
+            const gain = audioCtx.createGain();
+            osc.type = idx === 0 ? "sine" : "triangle";
+            osc.frequency.setValueAtTime(freq, now + idx * 0.07);
+            gain.gain.setValueAtTime(0.001, now + idx * 0.07);
+            gain.gain.exponentialRampToValueAtTime(0.11 / (idx + 1), now + idx * 0.07 + 0.05);
+            gain.gain.exponentialRampToValueAtTime(0.0008, now + idx * 0.07 + durationSec);
+            osc.connect(gain);
+            gain.connect(audioCtx.destination);
+            osc.start(now + idx * 0.07);
+            osc.stop(now + idx * 0.07 + durationSec + 0.05);
+          });
+        } catch (_err) {
+          // Ignore browser autoplay restrictions when uninitiated
+        }
+      }
+
+      function speakCue(text) {
+        const mode = document.getElementById("audio-select").value;
+        if (mode !== "both" || !("speechSynthesis" in window)) return;
+        try {
+          window.speechSynthesis.cancel();
+          const u = new SpeechSynthesisUtterance(text);
+          u.rate = 0.92;
+          u.pitch = 0.98;
+          window.speechSynthesis.speak(u);
+        } catch (_err) {}
+      }
+
+      // --- Animated Seated SVG Renderer ---
+      function lerp(a, b, t) { return a + (b - a) * t; }
+      function lerpPt(p1, p2, t) { return [lerp(p1[0], p2[0], t), lerp(p1[1], p2[1], t)]; }
+
+      function interpolateJoints(j1, j2, t) {
+        const ease = 0.5 - 0.5 * Math.cos(Math.PI * Math.max(0, Math.min(1, t)));
+        const keys = [
+          "head", "neck", "pelvis",
+          "l_shoulder", "l_elbow", "l_hand",
+          "r_shoulder", "r_elbow", "r_hand",
+          "l_hip", "l_knee", "l_foot",
+          "r_hip", "r_knee", "r_foot"
+        ];
+        const out = { gaze_dx: lerp(j1.gaze_dx || 0, j2.gaze_dx || 0, ease) };
+        keys.forEach(function (k) { out[k] = lerpPt(j1[k], j2[k], ease); });
+        return out;
+      }
+
+      function arrowPolygon(ctrl, end, sz) {
+        const ang = Math.atan2(end[1] - ctrl[1], end[0] - ctrl[0]);
+        const w = 0.52;
+        const x1 = (end[0] - sz * Math.cos(ang - w)).toFixed(1);
+        const y1 = (end[1] - sz * Math.sin(ang - w)).toFixed(1);
+        const x2 = (end[0] - sz * Math.cos(ang + w)).toFixed(1);
+        const y2 = (end[1] - sz * Math.sin(ang + w)).toFixed(1);
+        return end[0].toFixed(1) + "," + end[1].toFixed(1) + " " + x1 + "," + y1 + " " + x2 + "," + y2;
+      }
+
+      function buildPoseSceneMarkup(pose, tFactor, activePhase) {
+        const jGhost = pose.start_joints;
+        const jNow = interpolateJoints(pose.start_joints, pose.peak_joints, tFactor);
+        const parts = [];
+
+        parts.push('<circle cx="160" cy="128" r="104" fill="#f0fdfa" stroke="#ccfbf1" stroke-width="1.5"/>');
+        parts.push('<ellipse cx="160" cy="249" rx="88" ry="6.5" fill="#e2e8f0"/>');
+        parts.push('<line x1="44" y1="248" x2="276" y2="248" stroke="#94a3b8" stroke-width="2" stroke-linecap="round"/>');
+        // Chair frame
+        parts.push('<line x1="116" y1="90" x2="114" y2="242" stroke="#64748b" stroke-width="4.2" stroke-linecap="round"/>');
+        parts.push('<line x1="204" y1="90" x2="206" y2="242" stroke="#64748b" stroke-width="4.2" stroke-linecap="round"/>');
+        parts.push('<rect x="114" y="92" width="92" height="24" rx="5" fill="#cbd5e1" stroke="#475569" stroke-width="1.8"/>');
+        parts.push('<line x1="108" y1="184" x2="104" y2="247" stroke="#475569" stroke-width="5" stroke-linecap="round"/>');
+        parts.push('<line x1="212" y1="184" x2="216" y2="247" stroke="#475569" stroke-width="5" stroke-linecap="round"/>');
+        parts.push('<polygon points="114,173 206,173 218,185 102,185" fill="#dbeafe" stroke="#334155" stroke-width="2.2" stroke-linejoin="round"/>');
+
+        // Ghost start skeleton
+        const gPairs = [
+          [jGhost.neck, jGhost.pelvis], [jGhost.l_shoulder, jGhost.r_shoulder],
+          [jGhost.l_hip, jGhost.l_knee], [jGhost.l_knee, jGhost.l_foot],
+          [jGhost.r_hip, jGhost.r_knee], [jGhost.r_knee, jGhost.r_foot],
+          [jGhost.l_shoulder, jGhost.l_elbow], [jGhost.l_elbow, jGhost.l_hand],
+          [jGhost.r_shoulder, jGhost.r_elbow], [jGhost.r_elbow, jGhost.r_hand]
+        ];
+        parts.push('<g opacity="0.38" stroke="#94a3b8" stroke-dasharray="4.5 3.5" stroke-linecap="round">');
+        gPairs.forEach(function (pair) {
+          parts.push('<line x1="' + pair[0][0].toFixed(1) + '" y1="' + pair[0][1].toFixed(1) +
+                     '" x2="' + pair[1][0].toFixed(1) + '" y2="' + pair[1][1].toFixed(1) + '" stroke-width="4.5"/>');
+        });
+        parts.push('<circle cx="' + jGhost.head[0].toFixed(1) + '" cy="' + jGhost.head[1].toFixed(1) + '" r="14.5" fill="none" stroke-width="2.2"/>');
+        parts.push('</g>');
+
+        // Live articulated body
+        const torsoPts = jNow.l_shoulder[0].toFixed(1) + "," + jNow.l_shoulder[1].toFixed(1) + " " +
+                         jNow.r_shoulder[0].toFixed(1) + "," + jNow.r_shoulder[1].toFixed(1) + " " +
+                         (jNow.r_hip[0] + 3).toFixed(1) + "," + jNow.r_hip[1].toFixed(1) + " " +
+                         (jNow.l_hip[0] - 3).toFixed(1) + "," + jNow.l_hip[1].toFixed(1);
+        parts.push('<polygon points="' + torsoPts + '" fill="#0f766e" fill-opacity="0.18" stroke="#115e59" stroke-width="2.4" stroke-linejoin="round"/>');
+        parts.push('<line x1="' + jNow.neck[0].toFixed(1) + '" y1="' + jNow.neck[1].toFixed(1) +
+                   '" x2="' + jNow.pelvis[0].toFixed(1) + '" y2="' + jNow.pelvis[1].toFixed(1) +
+                   '" stroke="#115e59" stroke-width="4.2" stroke-linecap="round"/>');
+
+        [[jNow.l_hip, jNow.l_knee, jNow.l_foot, -1], [jNow.r_hip, jNow.r_knee, jNow.r_foot, 1]].forEach(function (leg) {
+          const hp = leg[0], kn = leg[1], ft = leg[2], dir = leg[3];
+          parts.push('<polyline points="' + hp[0].toFixed(1) + ',' + hp[1].toFixed(1) + ' ' +
+                     kn[0].toFixed(1) + ',' + kn[1].toFixed(1) + ' ' + ft[0].toFixed(1) + ',' + ft[1].toFixed(1) +
+                     '" fill="none" stroke="#1e293b" stroke-width="8.2" stroke-linecap="round" stroke-linejoin="round"/>');
+          parts.push('<line x1="' + (ft[0] - dir * 3).toFixed(1) + '" y1="' + ft[1].toFixed(1) +
+                     '" x2="' + (ft[0] + dir * 8.5).toFixed(1) + '" y2="' + ft[1].toFixed(1) +
+                     '" stroke="#0f172a" stroke-width="6.5" stroke-linecap="round"/>');
+          parts.push('<circle cx="' + kn[0].toFixed(1) + '" cy="' + kn[1].toFixed(1) + '" r="3.8" fill="#f8fafc" stroke="#1e293b" stroke-width="1.8"/>');
+        });
+
+        parts.push('<line x1="' + jNow.l_shoulder[0].toFixed(1) + '" y1="' + jNow.l_shoulder[1].toFixed(1) +
+                   '" x2="' + jNow.r_shoulder[0].toFixed(1) + '" y2="' + jNow.r_shoulder[1].toFixed(1) +
+                   '" stroke="#115e59" stroke-width="6.5" stroke-linecap="round"/>');
+
+        [[jNow.l_shoulder, jNow.l_elbow, jNow.l_hand], [jNow.r_shoulder, jNow.r_elbow, jNow.r_hand]].forEach(function (arm) {
+          parts.push('<polyline points="' + arm[0][0].toFixed(1) + ',' + arm[0][1].toFixed(1) + ' ' +
+                     arm[1][0].toFixed(1) + ',' + arm[1][1].toFixed(1) + ' ' +
+                     arm[2][0].toFixed(1) + ',' + arm[2][1].toFixed(1) +
+                     '" fill="none" stroke="#0f766e" stroke-width="7.2" stroke-linecap="round" stroke-linejoin="round"/>');
+          parts.push('<circle cx="' + arm[2][0].toFixed(1) + '" cy="' + arm[2][1].toFixed(1) +
+                     '" r="5.6" fill="#fef3c7" stroke="#d97706" stroke-width="2.3"/>');
+        });
+
+        parts.push('<line x1="' + jNow.neck[0].toFixed(1) + '" y1="' + jNow.neck[1].toFixed(1) +
+                   '" x2="' + jNow.head[0].toFixed(1) + '" y2="' + jNow.head[1].toFixed(1) +
+                   '" stroke="#0f172a" stroke-width="5.2" stroke-linecap="round"/>');
+        parts.push('<circle cx="' + jNow.head[0].toFixed(1) + '" cy="' + jNow.head[1].toFixed(1) +
+                   '" r="15.5" fill="#fef3c7" stroke="#0f172a" stroke-width="2.6"/>');
+        const gx = jNow.head[0] + jNow.gaze_dx;
+        const ey = jNow.head[1] - 1.5;
+        parts.push('<circle cx="' + (gx - 3.4).toFixed(1) + '" cy="' + ey.toFixed(1) + '" r="1.5" fill="#0f172a"/>');
+        parts.push('<circle cx="' + (gx + 3.4).toFixed(1) + '" cy="' + ey.toFixed(1) + '" r="1.5" fill="#0f172a"/>');
+        const sy = jNow.head[1] + 4.5;
+        parts.push('<path d="M ' + (gx - 4).toFixed(1) + ' ' + sy.toFixed(1) + ' Q ' + gx.toFixed(1) + ' ' +
+                   (sy + 3.2).toFixed(1) + ' ' + (gx + 4).toFixed(1) + ' ' + sy.toFixed(1) +
+                   '" fill="none" stroke="#0f172a" stroke-width="1.6" stroke-linecap="round"/>');
+
+        // Motion trajectory arrows
+        pose.arrows.forEach(function (arr) {
+          const isInh = arr.phase === "inhale";
+          const col = isInh ? "#0d9488" : "#d97706";
+          const emph = (!activePhase || activePhase === arr.phase) ? "1.0" : "0.35";
+          parts.push('<g opacity="' + emph + '">');
+          parts.push('<path d="M ' + arr.start[0] + ' ' + arr.start[1] + ' Q ' + arr.ctrl[0] + ' ' + arr.ctrl[1] +
+                     ' ' + arr.end[0] + ' ' + arr.end[1] + '" fill="none" stroke="' + col +
+                     '" stroke-width="2.8" stroke-dasharray="5 2.8" stroke-linecap="round"/>');
+          parts.push('<polygon points="' + arrowPolygon(arr.ctrl, arr.end, 9.2) + '" fill="' + col + '"/>');
+          parts.push('</g>');
+        });
+
+        return parts.join("");
+      }
+
+      // --- State Management for Routine Player ---
+      const state = {
+        mode: "preset", // "preset" | "day" | "single"
+        activeDay: null,
+        routineTitle: "",
+        steps: [], // [{ pose_id, reps, note }]
+        stepIdx: 0,
+        repIdx: 1,
+        phaseIdx: 0, // 0=inhale, 1=hold, 2=exhale, 3=settle
+        phaseElapsed: 0,
+        running: false,
+        lastTs: 0
+      };
+
+      const PHASES = [
+        { key: "inhale", label: "INHALE SLOWLY", chime: [523.25, 659.25] },
+        { key: "hold",   label: "APEX HOLD (SOFT)", chime: [783.99] },
+        { key: "exhale", label: "EXHALE & FLOAT", chime: [587.33, 392.00] },
+        { key: "settle", label: "ROOT & SETTLE", chime: [440.00] }
+      ];
+
+      function getActiveBreathDurations(pose) {
+        const override = document.getElementById("breath-select").value;
+        const speed = parseFloat(document.getElementById("tempo-select").value) || 1.0;
+        let raw = pose.breath_ratio;
+        if (override !== "pose") {
+          raw = override.split("-").map(function (n) { return parseInt(n, 10) || 0; });
+        }
+        return raw.map(function (sec) { return sec > 0 ? (sec / speed) : 0; });
+      }
+
+      function loadRoutine(title, steps, dayNum) {
+        state.running = false;
+        state.routineTitle = title;
+        state.steps = steps;
+        state.activeDay = dayNum || null;
+        state.stepIdx = 0;
+        state.repIdx = 1;
+        state.phaseIdx = 0;
+        state.phaseElapsed = 0;
+        document.getElementById("btn-play-pause").textContent = "Start Guided Breath";
+        refreshStudioUI(1.0, null);
+      }
+
+      function loadPresetById(presetId) {
+        const preset = GCAR_CATALOG.quick_presets.find(function (p) { return p.id === presetId; }) || GCAR_CATALOG.quick_presets[0];
+        document.querySelectorAll("[data-preset-id]").forEach(function (btn) {
+          btn.classList.toggle("active", btn.getAttribute("data-preset-id") === preset.id);
+        });
+        loadRoutine(preset.name, preset.steps, null);
+      }
+
+      function loadDayPlan(dayNumber) {
+        const d = GCAR_CATALOG.days.find(function (item) { return item.day === dayNumber; });
+        if (!d) return;
+        document.getElementById("day-select").value = String(d.day);
+        document.querySelectorAll("[data-preset-id]").forEach(function (btn) { btn.classList.remove("active"); });
+        const mapped = d.steps.map(function (s) {
+          return { pose_id: s.pose_id, reps: s.reps, note: s.focus_note };
+        });
+        loadRoutine("Day " + d.day + ": " + d.title + " (" + d.duration_minutes + " Min)", mapped, d.day);
+      }
+
+      function currentStepAndPose() {
+        const step = state.steps[state.stepIdx] || state.steps[0];
+        return { step: step, pose: poseMap[step.pose_id] };
+      }
+
+      function computeTotalProgress() {
+        if (!state.steps.length) return 0;
+        let totalReps = 0;
+        let doneReps = 0;
+        state.steps.forEach(function (s, idx) {
+          totalReps += s.reps;
+          if (idx < state.stepIdx) doneReps += s.reps;
+          else if (idx === state.stepIdx) doneReps += (state.repIdx - 1);
+        });
+        return totalReps > 0 ? Math.min(100, (doneReps / totalReps) * 100) : 0;
+      }
+
+      function refreshStudioUI(tFigure, activePhaseKey) {
+        const cur = currentStepAndPose();
+        const pose = cur.pose;
+        const step = cur.step;
+        const durations = getActiveBreathDurations(pose);
+        const phaseDur = durations[state.phaseIdx] || 1;
+        const remaining = Math.max(0, phaseDur - state.phaseElapsed);
+
+        document.getElementById("live-tradition-badge").textContent =
+          pose.tradition.toUpperCase() + " · " + pose.pose_id;
+        document.getElementById("live-pose-name").textContent = pose.english_name;
+        document.getElementById("live-pose-pinyin").textContent =
+          pose.pinyin + " (" + pose.chinese_name + ")";
+        document.getElementById("step-progress-label").textContent =
+          "Movement " + (state.stepIdx + 1) + " of " + state.steps.length;
+        document.getElementById("live-routine-title").textContent = state.routineTitle;
+        document.getElementById("live-rep-readout").textContent =
+          "Rep " + state.repIdx + " of " + step.reps + " · Targets: " + pose.target_areas.join(", ");
+
+        const phaseObj = PHASES[state.phaseIdx];
+        document.getElementById("live-phase-word").textContent =
+          state.running ? phaseObj.label : "READY — PRESS START";
+        document.getElementById("orb-sec").textContent =
+          (state.running ? remaining : durations[0]).toFixed(1) + "s";
+
+        // Update ring & orb scale
+        const frac = state.running ? Math.min(1, state.phaseElapsed / Math.max(0.01, phaseDur)) : 0;
+        const circum = 326.7;
+        document.getElementById("orb-ring").setAttribute("stroke-dashoffset", String((circum * (1 - frac)).toFixed(1)));
+        const orbScale = 18 + 18 * tFigure;
+        document.getElementById("orb-core").setAttribute("r", orbScale.toFixed(1));
+
+        // Dynamic phase cue text
+        let cueLabel = "Start Posture";
+        let cueBody = pose.start_cue;
+        if (state.running) {
+          if (state.phaseIdx === 0) { cueLabel = "Inhale Cue"; cueBody = pose.inhale_cue; }
+          else if (state.phaseIdx === 1) { cueLabel = "Apex Cue"; cueBody = pose.apex_cue; }
+          else if (state.phaseIdx === 2) { cueLabel = "Exhale Cue"; cueBody = pose.exhale_cue; }
+          else { cueLabel = "Root & Settle"; cueBody = pose.start_cue; }
+        }
+        const cueEl = document.getElementById("live-active-cue");
+        cueEl.innerHTML = "";
+        const strong = document.createElement("strong");
+        strong.textContent = cueLabel + ": ";
+        cueEl.appendChild(strong);
+        cueEl.appendChild(document.createTextNode(cueBody));
+
+        document.getElementById("live-focus-note").textContent =
+          step.note ? ("Session Focus: " + step.note) : "";
+
+        const modEl = document.getElementById("live-mod-box");
+        modEl.innerHTML = "";
+        const modStrong = document.createElement("strong");
+        modStrong.textContent = "70% Joint-Safe Modification: ";
+        modEl.appendChild(modStrong);
+        modEl.appendChild(document.createTextNode(pose.joint_modification));
+
+        document.getElementById("live-pose-svg").innerHTML =
+          buildPoseSceneMarkup(pose, tFigure, activePhaseKey);
+        document.getElementById("routine-progress-bar").style.width =
+          computeTotalProgress().toFixed(1) + "%";
+      }
+
+      function advancePhase() {
+        const cur = currentStepAndPose();
+        const durations = getActiveBreathDurations(cur.pose);
+        let nextP = state.phaseIdx + 1;
+        while (nextP < 4 && durations[nextP] <= 0.01) {
+          nextP += 1;
+        }
+        if (nextP < 4) {
+          state.phaseIdx = nextP;
+          state.phaseElapsed = 0;
+          playBowlChime(PHASES[nextP].chime, 0.9);
+          speakCue(PHASES[nextP].label.toLowerCase());
+          return;
+        }
+        // Completed 1 full breath repetition
+        if (state.repIdx < cur.step.reps) {
+          state.repIdx += 1;
+          state.phaseIdx = 0;
+          state.phaseElapsed = 0;
+          playBowlChime(PHASES[0].chime, 1.0);
+          speakCue("Inhale, rep " + state.repIdx);
+          return;
+        }
+        // Completed all reps of current movement -> advance movement
+        if (state.stepIdx + 1 < state.steps.length) {
+          state.stepIdx += 1;
+          state.repIdx = 1;
+          state.phaseIdx = 0;
+          state.phaseElapsed = 0;
+          const nextPose = currentStepAndPose().pose;
+          playBowlChime([523.25, 659.25, 783.99], 1.3);
+          speakCue("Next movement: " + nextPose.english_name + ". Inhale slowly.");
+          return;
+        }
+        // Completed entire routine!
+        state.running = false;
+        document.getElementById("btn-play-pause").textContent = "Routine Complete · Restart";
+        document.getElementById("routine-progress-bar").style.width = "100%";
+        document.getElementById("live-phase-word").textContent = "SESSION COMPLETE";
+        playBowlChime([523.25, 659.25, 783.99, 1046.5], 1.8);
+        speakCue("Session complete. Rest your hands over your lower belly.");
+        if (state.activeDay) {
+          toggleDayComplete(state.activeDay, true);
+        }
+      }
+
+      function tick(ts) {
+        if (!state.running) return;
+        if (!state.lastTs) state.lastTs = ts;
+        const dt = Math.min(0.1, (ts - state.lastTs) / 1000);
+        state.lastTs = ts;
+
+        const cur = currentStepAndPose();
+        const durations = getActiveBreathDurations(cur.pose);
+        const dur = Math.max(0.1, durations[state.phaseIdx]);
+        state.phaseElapsed += dt;
+
+        let p = Math.min(1, state.phaseElapsed / dur);
+        let tFigure = 0;
+        if (state.phaseIdx === 0) tFigure = p;
+        else if (state.phaseIdx === 1) tFigure = 1.0;
+        else if (state.phaseIdx === 2) tFigure = 1.0 - p;
+        else tFigure = 0.0;
+
+        refreshStudioUI(tFigure, PHASES[state.phaseIdx].key);
+
+        if (state.phaseElapsed >= dur) {
+          advancePhase();
+        }
+        if (state.running) {
+          window.requestAnimationFrame(tick);
+        }
+      }
+
+      // --- Controls Wiring ---
+      document.getElementById("btn-play-pause").addEventListener("click", function () {
+        if (state.running) {
+          state.running = false;
+          this.textContent = "Resume Breath Pacer";
+        } else {
+          if (document.getElementById("live-phase-word").textContent === "SESSION COMPLETE") {
+            state.stepIdx = 0;
+            state.repIdx = 1;
+            state.phaseIdx = 0;
+            state.phaseElapsed = 0;
+          }
+          state.running = true;
+          state.lastTs = 0;
+          this.textContent = "Pause Pacer";
+          const curPose = currentStepAndPose().pose;
+          playBowlChime(PHASES[state.phaseIdx].chime, 1.0);
+          speakCue(curPose.english_name + ". " + PHASES[state.phaseIdx].label.toLowerCase());
+          window.requestAnimationFrame(tick);
+        }
+      });
+
+      document.getElementById("btn-prev-step").addEventListener("click", function () {
+        if (state.stepIdx > 0) {
+          state.stepIdx -= 1;
+          state.repIdx = 1;
+          state.phaseIdx = 0;
+          state.phaseElapsed = 0;
+          refreshStudioUI(state.running ? 0 : 1, null);
+        }
+      });
+
+      document.getElementById("btn-next-step").addEventListener("click", function () {
+        if (state.stepIdx + 1 < state.steps.length) {
+          state.stepIdx += 1;
+          state.repIdx = 1;
+          state.phaseIdx = 0;
+          state.phaseElapsed = 0;
+          refreshStudioUI(state.running ? 0 : 1, null);
+        }
+      });
+
+      document.getElementById("btn-reset").addEventListener("click", function () {
+        state.running = false;
+        state.stepIdx = 0;
+        state.repIdx = 1;
+        state.phaseIdx = 0;
+        state.phaseElapsed = 0;
+        document.getElementById("btn-play-pause").textContent = "Start Guided Breath";
+        refreshStudioUI(1.0, null);
+      });
+
+      document.getElementById("btn-print-routine").addEventListener("click", function () {
+        window.print();
+      });
+
+      // --- Populate Presets & 28-Day Dropdown ---
+      const presetWrap = document.getElementById("preset-buttons");
+      GCAR_CATALOG.quick_presets.forEach(function (pr, idx) {
+        const b = document.createElement("button");
+        b.type = "button";
+        b.className = "chip-btn" + (idx === 0 ? " active" : "");
+        b.setAttribute("data-preset-id", pr.id);
+        b.textContent = pr.name;
+        b.addEventListener("click", function () { loadPresetById(pr.id); });
+        presetWrap.appendChild(b);
+      });
+
+      const daySelect = document.getElementById("day-select");
+      GCAR_CATALOG.days.forEach(function (d) {
+        const opt = document.createElement("option");
+        opt.value = String(d.day);
+        opt.textContent = "Day " + String(d.day).padStart(2, "0") + " (Wk " + d.week + "): " + d.title + " · " + d.duration_minutes + "m";
+        daySelect.appendChild(opt);
+      });
+      daySelect.addEventListener("change", function () {
+        loadDayPlan(parseInt(this.value, 10));
+      });
+
+      // --- LocalStorage 28-Day Completion Grid ---
+      function loadCompletedDays() {
+        try {
+          const raw = window.localStorage.getItem(STORAGE_KEY);
+          const arr = raw ? JSON.parse(raw) : [];
+          return Array.isArray(arr) ? arr : [];
+        } catch (_e) {
+          return [];
+        }
+      }
+
+      function saveCompletedDays(daysArr) {
+        try {
+          window.localStorage.setItem(STORAGE_KEY, JSON.stringify(daysArr));
+        } catch (_e) {}
+      }
+
+      function toggleDayComplete(dayNum, forceTrue) {
+        const done = new Set(loadCompletedDays());
+        if (forceTrue || !done.has(dayNum)) done.add(dayNum);
+        else done.delete(dayNum);
+        saveCompletedDays(Array.from(done).sort(function (a, b) { return a - b; }));
+        renderDaysCalendar();
+      }
+
+      document.getElementById("btn-mark-complete").addEventListener("click", function () {
+        const targetDay = state.activeDay || parseInt(daySelect.value, 10) || 1;
+        toggleDayComplete(targetDay, true);
+      });
+
+      document.getElementById("btn-clear-progress").addEventListener("click", function () {
+        saveCompletedDays([]);
+        renderDaysCalendar();
+      });
+
+      function renderDaysCalendar() {
+        const doneSet = new Set(loadCompletedDays());
+        document.getElementById("streak-counter").textContent =
+          doneSet.size + " / 28 Days Completed";
+        const grid = document.getElementById("days-grid");
+        grid.innerHTML = "";
+        GCAR_CATALOG.days.forEach(function (d) {
+          const isDone = doneSet.has(d.day);
+          const card = document.createElement("article");
+          card.className = "day-tile" + (isDone ? " done" : "");
+
+          const top = document.createElement("div");
+          top.className = "day-tile-top";
+          top.textContent = "DAY " + String(d.day).padStart(2, "0") + " · WEEK " + d.week + " · " + d.duration_minutes + " MIN";
+
+          const h4 = document.createElement("h4");
+          h4.textContent = d.title;
+
+          const p = document.createElement("p");
+          p.textContent = d.steps.map(function (s) { return s.pose_id + " (" + s.reps + "x)"; }).join(" · ");
+
+          const actions = document.createElement("div");
+          actions.className = "tile-actions";
+
+          const loadBtn = document.createElement("button");
+          loadBtn.type = "button";
+          loadBtn.className = "chip-btn";
+          loadBtn.textContent = "Load in Timer";
+          loadBtn.addEventListener("click", function () {
+            loadDayPlan(d.day);
+            document.getElementById("timer-studio").scrollIntoView({ behavior: "smooth" });
+          });
+
+          const checkBtn = document.createElement("button");
+          checkBtn.type = "button";
+          checkBtn.className = "chip-btn" + (isDone ? " active" : "");
+          checkBtn.textContent = isDone ? "✓ Completed" : "Mark Done";
+          checkBtn.addEventListener("click", function () { toggleDayComplete(d.day, false); });
+
+          actions.appendChild(loadBtn);
+          actions.appendChild(checkBtn);
+          card.appendChild(top);
+          card.appendChild(h4);
+          card.appendChild(p);
+          card.appendChild(actions);
+          grid.appendChild(card);
+        });
+      }
+
+      // --- 16-Pose Reference Library ---
+      function renderPoseLibrary(filterTradition) {
+        const grid = document.getElementById("pose-library-grid");
+        grid.innerHTML = "";
+        GCAR_CATALOG.poses.forEach(function (pose) {
+          if (filterTradition !== "all" && pose.tradition !== filterTradition) return;
+          const card = document.createElement("article");
+          card.className = "pose-ref-card";
+
+          const headerDiv = document.createElement("div");
+          const tag = document.createElement("span");
+          tag.className = "pose-tag";
+          tag.textContent = pose.pose_id + " · " + pose.tradition;
+          const title = document.createElement("h3");
+          title.style.margin = "6px 0 2px";
+          title.style.fontSize = "1.12rem";
+          title.textContent = pose.english_name;
+          const pin = document.createElement("p");
+          pin.style.margin = "0 0 8px";
+          pin.style.fontSize = "0.86rem";
+          pin.style.color = "var(--muted)";
+          pin.textContent = pose.pinyin + " (" + pose.chinese_name + ")";
+
+          const svgBox = document.createElement("div");
+          svgBox.className = "mini-svg-box";
+          svgBox.innerHTML = '<svg viewBox="0 0 320 280" role="img" aria-label="' +
+            pose.english_name.replace(/"/g, "") + '">' + buildPoseSceneMarkup(pose, 1.0, null) + '</svg>';
+
+          const desc = document.createElement("p");
+          desc.style.fontSize = "0.88rem";
+          desc.style.margin = "8px 0";
+          desc.textContent = pose.breath_label + " · " + pose.clinical_benefit;
+
+          const drillBtn = document.createElement("button");
+          drillBtn.type = "button";
+          drillBtn.className = "chip-btn";
+          drillBtn.style.width = "100%";
+          drillBtn.textContent = "Practice " + pose.pose_id + " in Timer (" + pose.default_reps + " Reps)";
+          drillBtn.addEventListener("click", function () {
+            loadRoutine(
+              "Single-Pose Practice: " + pose.english_name,
+              [{ pose_id: pose.pose_id, reps: pose.default_reps, note: pose.clinical_benefit }],
+              null
+            );
+            document.getElementById("timer-studio").scrollIntoView({ behavior: "smooth" });
+          });
+
+          headerDiv.appendChild(tag);
+          headerDiv.appendChild(title);
+          headerDiv.appendChild(pin);
+          headerDiv.appendChild(svgBox);
+          headerDiv.appendChild(desc);
+          card.appendChild(headerDiv);
+          card.appendChild(drillBtn);
+          grid.appendChild(card);
+        });
+      }
+
+      document.querySelectorAll("[data-filter-pose]").forEach(function (btn) {
+        btn.addEventListener("click", function () {
+          const f = btn.getAttribute("data-filter-pose");
+          document.querySelectorAll("[data-filter-pose]").forEach(function (b) {
+            b.classList.toggle("active", b === btn);
+          });
+          renderPoseLibrary(f);
+        });
+      });
+
+      // Initial boot
+      renderDaysCalendar();
+      renderPoseLibrary("all");
+      const urlDay = parseInt(params.get("day") || "", 10);
+      if (urlDay >= 1 && urlDay <= 28) {
+        loadDayPlan(urlDay);
+      } else {
+        loadPresetById("morning-3min");
+      }
+    })();
+  </script>
+</body>
+</html>

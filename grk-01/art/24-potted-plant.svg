@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 612 792" width="612" height="792" role="img" aria-labelledby="title">
+<title id="title">Potted Plant</title>
+<rect width="612" height="792" fill="#ffffff"/>
+<path d="M 300 450 C 253.82 407.66 186.64 400.86 157.34 403.65 C 179.4 423.12 237.76 457.11 300 450 Z" fill="#ffffff" stroke="#000000" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" data-region="1"/>
+<path d="M 300 450 L 177.31 410.14" fill="none" stroke="#000000" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 312 450 C 374.24 457.11 432.6 423.12 454.66 403.65 C 425.36 400.86 358.18 407.66 312 450 Z" fill="#ffffff" stroke="#000000" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" data-region="2"/>
+<path d="M 312 450 L 434.69 410.14" fill="none" stroke="#000000" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 292 440 C 279.68 368.09 222.95 313.48 194.14 294.92 C 200.56 328.58 229.94 401.64 292 440 Z" fill="#ffffff" stroke="#000000" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" data-region="3"/>
+<path d="M 292 440 L 207.84 315.23" fill="none" stroke="#000000" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 320 440 C 382.06 401.64 411.44 328.58 417.86 294.92 C 389.05 313.48 332.32 368.09 320 440 Z" fill="#ffffff" stroke="#000000" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" data-region="4"/>
+<path d="M 320 440 L 404.16 315.23" fill="none" stroke="#000000" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 306 430 C 342 350.2 322.2 257.8 306 220 C 289.8 257.8 270 350.2 306 430 Z" fill="#ffffff" stroke="#000000" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" data-region="5"/>
+<path d="M 306 430 L 306 249.4" fill="none" stroke="#000000" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 228 455 L 384 455 L 352 600 L 260 600 Z" fill="#ffffff" stroke="#000000" stroke-width="10" stroke-linecap="round" stroke-linejoin="round" data-region="6"/>
+<path d="M 220 430 L 392 430 C 397.52 430 402 434.48 402 440 L 402 456 C 402 461.52 397.52 466 392 466 L 220 466 C 214.48 466 210 461.52 210 456 L 210 440 C 210 434.48 214.48 430 220 430 Z" fill="#ffffff" stroke="#000000" stroke-width="10" stroke-linecap="round" stroke-linejoin="round" data-region="7"/>
+<path d="M 378 468 C 378 475.73 345.76 482 306 482 C 266.24 482 234 475.73 234 468 C 234 460.27 266.24 454 306 454 C 345.76 454 378 460.27 378 468 Z" fill="#ffffff" stroke="#000000" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" data-region="8"/>
+<path d="M 48 22 L 564 22 C 575.05 22 584 30.95 584 42 L 584 750 C 584 761.05 575.05 770 564 770 L 48 770 C 36.95 770 28 761.05 28 750 L 28 42 C 28 30.95 36.95 22 48 22 Z" fill="none" stroke="#000000" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 56 36 L 556 36 C 563.73 36 570 42.27 570 50 L 570 742 C 570 749.73 563.73 756 556 756 L 56 756 C 48.27 756 42 749.73 42 742 L 42 50 C 42 42.27 48.27 36 56 36 Z" fill="none" stroke="#000000" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="64" y="64" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#000000">Bold &amp; Easy</text>
+<text x="548" y="64" text-anchor="end" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#000000">GRK-01</text>
+<text x="306" y="702" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="26" fill="#000000">Potted Plant</text>
+<text x="306" y="732" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="15" fill="#000000">24  /  40</text>
+</svg>

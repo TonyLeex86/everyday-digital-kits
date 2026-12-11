@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 612 792" width="612" height="792" role="img" aria-labelledby="title">
+<title id="title">Reading Lamp</title>
+<rect width="612" height="792" fill="#ffffff"/>
+<path d="M 168 230 L 444 230 L 398 390 L 214 390 Z" fill="#ffffff" stroke="#000000" stroke-width="10" stroke-linecap="round" stroke-linejoin="round" data-region="1"/>
+<path d="M 196 312 L 416 312" fill="none" stroke="#000000" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 402 390 C 402 399.94 359.02 408 306 408 C 252.98 408 210 399.94 210 390 C 210 380.06 252.98 372 306 372 C 359.02 372 402 380.06 402 390 Z" fill="#ffffff" stroke="#000000" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" data-region="2"/>
+<path d="M 298 400 L 314 400 C 317.31 400 320 402.69 320 406 L 320 544 C 320 547.31 317.31 550 314 550 L 298 550 C 294.69 550 292 547.31 292 544 L 292 406 C 292 402.69 294.69 400 298 400 Z" fill="#ffffff" stroke="#000000" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" data-region="3"/>
+<path d="M 220 548 L 392 548 C 395.31 548 398 550.69 398 554 L 398 564 C 398 567.31 395.31 570 392 570 L 220 570 C 216.69 570 214 567.31 214 564 L 214 554 C 214 550.69 216.69 548 220 548 Z" fill="#ffffff" stroke="#000000" stroke-width="10" stroke-linecap="round" stroke-linejoin="round" data-region="4"/>
+<path d="M 416 572 C 416 583.05 366.75 592 306 592 C 245.25 592 196 583.05 196 572 C 196 560.95 245.25 552 306 552 C 366.75 552 416 560.95 416 572 Z" fill="#ffffff" stroke="#000000" stroke-width="10" stroke-linecap="round" stroke-linejoin="round" data-region="5"/>
+<path d="M 398 390 L 430 470" fill="none" stroke="#000000" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 442 488 C 442 494.63 436.63 500 430 500 C 423.37 500 418 494.63 418 488 C 418 481.37 423.37 476 430 476 C 436.63 476 442 481.37 442 488 Z" fill="#ffffff" stroke="#000000" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" data-region="6"/>
+<path d="M 48 22 L 564 22 C 575.05 22 584 30.95 584 42 L 584 750 C 584 761.05 575.05 770 564 770 L 48 770 C 36.95 770 28 761.05 28 750 L 28 42 C 28 30.95 36.95 22 48 22 Z" fill="none" stroke="#000000" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 56 36 L 556 36 C 563.73 36 570 42.27 570 50 L 570 742 C 570 749.73 563.73 756 556 756 L 56 756 C 48.27 756 42 749.73 42 742 L 42 50 C 42 42.27 48.27 36 56 36 Z" fill="none" stroke="#000000" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="64" y="64" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#000000">Bold &amp; Easy</text>
+<text x="548" y="64" text-anchor="end" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#000000">GRK-01</text>
+<text x="306" y="702" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="26" fill="#000000">Reading Lamp</text>
+<text x="306" y="732" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="15" fill="#000000">13  /  40</text>
+</svg>

@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 612 792" width="612" height="792" role="img" aria-labelledby="title">
+<title id="title">Hot Water Bottle</title>
+<rect width="612" height="792" fill="#ffffff"/>
+<path d="M 214 355 L 214 530 C 214 600 250 628 306 628 C 362 628 398 600 398 530 L 398 355 C 398 318 362 292 306 292 C 250 292 214 318 214 355 Z" fill="#ffffff" stroke="#000000" stroke-width="10" stroke-linecap="round" stroke-linejoin="round" data-region="1"/>
+<path d="M 284 228 L 328 228 C 333.52 228 338 232.48 338 238 L 338 296 C 338 301.52 333.52 306 328 306 L 284 306 C 278.48 306 274 301.52 274 296 L 274 238 C 274 232.48 278.48 228 284 228 Z" fill="#ffffff" stroke="#000000" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" data-region="2"/>
+<path d="M 274 190 L 338 190 C 344.63 190 350 195.37 350 202 L 350 226 C 350 232.63 344.63 238 338 238 L 274 238 C 267.37 238 262 232.63 262 226 L 262 202 C 262 195.37 267.37 190 274 190 Z" fill="#ffffff" stroke="#000000" stroke-width="10" stroke-linecap="round" stroke-linejoin="round" data-region="3"/>
+<path d="M 286 250 L 326 250" fill="none" stroke="#000000" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 286 268 L 326 268" fill="none" stroke="#000000" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 306 505 C 306 505 267 481.67 267 458.33 C 267 443.75 280 435 293 435 C 299.5 435 306 440.83 306 440.83 C 306 440.83 312.5 435 319 435 C 332 435 345 443.75 345 458.33 C 345 481.67 306 505 306 505 Z" fill="#ffffff" stroke="#000000" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" data-region="4"/>
+<path d="M 48 22 L 564 22 C 575.05 22 584 30.95 584 42 L 584 750 C 584 761.05 575.05 770 564 770 L 48 770 C 36.95 770 28 761.05 28 750 L 28 42 C 28 30.95 36.95 22 48 22 Z" fill="none" stroke="#000000" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 56 36 L 556 36 C 563.73 36 570 42.27 570 50 L 570 742 C 570 749.73 563.73 756 556 756 L 56 756 C 48.27 756 42 749.73 42 742 L 42 50 C 42 42.27 48.27 36 56 36 Z" fill="none" stroke="#000000" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="64" y="64" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#000000">Bold &amp; Easy</text>
+<text x="548" y="64" text-anchor="end" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#000000">GRK-01</text>
+<text x="306" y="702" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="26" fill="#000000">Hot Water Bottle</text>
+<text x="306" y="732" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="15" fill="#000000">22  /  40</text>
+</svg>

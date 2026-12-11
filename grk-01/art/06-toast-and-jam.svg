@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 612 792" width="612" height="792" role="img" aria-labelledby="title">
+<title id="title">Toast and Jam</title>
+<rect width="612" height="792" fill="#ffffff"/>
+<path d="M 268 168 L 418 168 C 440.09 168 458 185.91 458 208 L 458 408 C 458 430.09 440.09 448 418 448 L 268 448 C 245.91 448 228 430.09 228 408 L 228 208 C 228 185.91 245.91 168 268 168 Z" fill="#ffffff" stroke="#000000" stroke-width="10" stroke-linecap="round" stroke-linejoin="round" data-region="1"/>
+<path d="M 218 230 L 384 230 C 407.2 230 426 248.8 426 272 L 426 498 C 426 521.2 407.2 540 384 540 L 218 540 C 194.8 540 176 521.2 176 498 L 176 272 C 176 248.8 194.8 230 218 230 Z M 244 286 L 360 286 C 376.57 286 390 299.43 390 316 L 390 452 C 390 468.57 376.57 482 360 482 L 244 482 C 227.43 482 214 468.57 214 452 L 214 316 C 214 299.43 227.43 286 244 286 Z" fill="#ffffff" stroke="#000000" stroke-width="10" stroke-linecap="round" stroke-linejoin="round" fill-rule="evenodd" data-region="2"/>
+<path d="M 244 286 L 360 286 C 376.57 286 390 299.43 390 316 L 390 452 C 390 468.57 376.57 482 360 482 L 244 482 C 227.43 482 214 468.57 214 452 L 214 316 C 214 299.43 227.43 286 244 286 Z" fill="#ffffff" stroke="#000000" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" data-region="3"/>
+<path d="M 302 413 C 302 413 270 393.67 270 374.33 C 270 362.25 280.67 355 291.33 355 C 296.67 355 302 359.83 302 359.83 C 302 359.83 307.33 355 312.67 355 C 323.33 355 334 362.25 334 374.33 C 334 393.67 302 413 302 413 Z" fill="#ffffff" stroke="#000000" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" data-region="4"/>
+<path d="M 48 22 L 564 22 C 575.05 22 584 30.95 584 42 L 584 750 C 584 761.05 575.05 770 564 770 L 48 770 C 36.95 770 28 761.05 28 750 L 28 42 C 28 30.95 36.95 22 48 22 Z" fill="none" stroke="#000000" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 56 36 L 556 36 C 563.73 36 570 42.27 570 50 L 570 742 C 570 749.73 563.73 756 556 756 L 56 756 C 48.27 756 42 749.73 42 742 L 42 50 C 42 42.27 48.27 36 56 36 Z" fill="none" stroke="#000000" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="64" y="64" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#000000">Bold &amp; Easy</text>
+<text x="548" y="64" text-anchor="end" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#000000">GRK-01</text>
+<text x="306" y="702" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="26" fill="#000000">Toast and Jam</text>
+<text x="306" y="732" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="15" fill="#000000">6  /  40</text>
+</svg>

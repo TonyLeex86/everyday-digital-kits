@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 612 792" width="612" height="792" role="img" aria-labelledby="title">
+<title id="title">Teacup</title>
+<rect width="612" height="792" fill="#ffffff"/>
+<path d="M 494 575 C 494 593.78 409.83 609 306 609 C 202.17 609 118 593.78 118 575 C 118 556.22 202.17 541 306 541 C 409.83 541 494 556.22 494 575 Z" fill="#ffffff" stroke="#000000" stroke-width="10" stroke-linecap="round" stroke-linejoin="round" data-region="1"/>
+<path d="M 448 562 C 448 571.94 384.42 580 306 580 C 227.58 580 164 571.94 164 562 C 164 552.06 227.58 544 306 544 C 384.42 544 448 552.06 448 562 Z" fill="#ffffff" stroke="#000000" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" data-region="2"/>
+<path d="M 375.95 370.11 C 401.13 363.37 427.84 373.09 442.79 394.44 C 457.74 415.79 457.74 444.21 442.79 465.56 C 427.84 486.91 401.13 496.63 375.95 489.89 L 382.16 466.71 C 397.6 470.84 413.96 464.88 423.13 451.8 C 432.29 438.71 432.29 421.29 423.13 408.2 C 413.96 395.12 397.6 389.16 382.16 393.29 Z" fill="#ffffff" stroke="#000000" stroke-width="10" stroke-linecap="round" stroke-linejoin="round" data-region="3"/>
+<path d="M 214 330 L 214 462 C 214 505.08 248.92 540 292 540 L 320 540 C 363.08 540 398 505.08 398 462 L 398 330 Z" fill="#ffffff" stroke="#000000" stroke-width="10" stroke-linecap="round" stroke-linejoin="round" data-region="4"/>
+<path d="M 398 330 C 398 343.25 356.81 354 306 354 C 255.19 354 214 343.25 214 330 C 214 316.75 255.19 306 306 306 C 356.81 306 398 316.75 398 330 Z" fill="#ffffff" stroke="#000000" stroke-width="10" stroke-linecap="round" stroke-linejoin="round" data-region="5"/>
+<path d="M 372 348 C 372 355.73 342.45 362 306 362 C 269.55 362 240 355.73 240 348 C 240 340.27 269.55 334 306 334 C 342.45 334 372 340.27 372 348 Z" fill="#ffffff" stroke="#000000" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" data-region="6"/>
+<path d="M 360 318 L 438 236" fill="none" stroke="#000000" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 426 188 L 464 188 C 468.42 188 472 191.58 472 196 L 472 244 C 472 248.42 468.42 252 464 252 L 426 252 C 421.58 252 418 248.42 418 244 L 418 196 C 418 191.58 421.58 188 426 188 Z" fill="#ffffff" stroke="#000000" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" data-region="7"/>
+<path d="M 445 235 C 445 235 431 226.33 431 217.67 C 431 212.25 435.67 209 440.33 209 C 442.67 209 445 211.17 445 211.17 C 445 211.17 447.33 209 449.67 209 C 454.33 209 459 212.25 459 217.67 C 459 226.33 445 235 445 235 Z" fill="#ffffff" stroke="#000000" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" data-region="8"/>
+<path d="M 48 22 L 564 22 C 575.05 22 584 30.95 584 42 L 584 750 C 584 761.05 575.05 770 564 770 L 48 770 C 36.95 770 28 761.05 28 750 L 28 42 C 28 30.95 36.95 22 48 22 Z" fill="none" stroke="#000000" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 56 36 L 556 36 C 563.73 36 570 42.27 570 50 L 570 742 C 570 749.73 563.73 756 556 756 L 56 756 C 48.27 756 42 749.73 42 742 L 42 50 C 42 42.27 48.27 36 56 36 Z" fill="none" stroke="#000000" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="64" y="64" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#000000">Bold &amp; Easy</text>
+<text x="548" y="64" text-anchor="end" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#000000">GRK-01</text>
+<text x="306" y="702" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="26" fill="#000000">Teacup</text>
+<text x="306" y="732" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="15" fill="#000000">3  /  40</text>
+</svg>

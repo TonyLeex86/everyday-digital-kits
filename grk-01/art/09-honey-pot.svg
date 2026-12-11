@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 612 792" width="612" height="792" role="img" aria-labelledby="title">
+<title id="title">Honey Pot</title>
+<rect width="612" height="792" fill="#ffffff"/>
+<path d="M 362 450 C 362 505.23 311.86 550 250 550 C 188.14 550 138 505.23 138 450 C 138 394.77 188.14 350 250 350 C 311.86 350 362 394.77 362 450 Z" fill="#ffffff" stroke="#000000" stroke-width="10" stroke-linecap="round" stroke-linejoin="round" data-region="1"/>
+<path d="M 328 348 C 328 357.94 293.08 366 250 366 C 206.92 366 172 357.94 172 348 C 172 338.06 206.92 330 250 330 C 293.08 330 328 338.06 328 348 Z" fill="#ffffff" stroke="#000000" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" data-region="2"/>
+<path d="M 188 346 C 188 323.91 215.76 306 250 306 C 284.24 306 312 323.91 312 346 Z" fill="#ffffff" stroke="#000000" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" data-region="3"/>
+<path d="M 264 292 C 264 299.73 257.73 306 250 306 C 242.27 306 236 299.73 236 292 C 236 284.27 242.27 278 250 278 C 257.73 278 264 284.27 264 292 Z" fill="#ffffff" stroke="#000000" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" data-region="4"/>
+<path d="M 204 430 L 296 430 C 300.42 430 304 433.58 304 438 L 304 486 C 304 490.42 300.42 494 296 494 L 204 494 C 199.58 494 196 490.42 196 486 L 196 438 C 196 433.58 199.58 430 204 430 Z" fill="#ffffff" stroke="#000000" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" data-region="5"/>
+<path d="M 145 516.2 C 148.2 498 161 474.2 161 468.6 C 161 454.6 153.84 442 145 442 C 136.16 442 129 454.6 129 468.6 C 129 474.2 141.8 498 145 516.2 Z" fill="#ffffff" stroke="#000000" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" data-region="6"/>
+<path d="M 434.86 321.64 L 436.43 322.87 C 440.78 326.27 441.56 332.56 438.16 336.91 L 321.18 486.63 C 317.78 490.99 311.5 491.76 307.14 488.36 L 305.57 487.13 C 301.22 483.73 300.44 477.44 303.84 473.09 L 420.82 323.37 C 424.22 319.01 430.5 318.24 434.86 321.64 Z" fill="#ffffff" stroke="#000000" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" data-region="7"/>
+<path d="M 495 268 C 495 282.36 477.09 294 455 294 C 432.91 294 415 282.36 415 268 C 415 253.64 432.91 242 455 242 C 477.09 242 495 253.64 495 268 Z M 471 268 C 471 273.52 463.84 278 455 278 C 446.16 278 439 273.52 439 268 C 439 262.48 446.16 258 455 258 C 463.84 258 471 262.48 471 268 Z" fill="#ffffff" stroke="#000000" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" fill-rule="evenodd" data-region="8"/>
+<path d="M 430 333 C 432.4 320 442 303 442 299 C 442 289 436.63 280 430 280 C 423.37 280 418 289 418 299 C 418 303 427.6 320 430 333 Z" fill="#ffffff" stroke="#000000" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" data-region="9"/>
+<path d="M 48 22 L 564 22 C 575.05 22 584 30.95 584 42 L 584 750 C 584 761.05 575.05 770 564 770 L 48 770 C 36.95 770 28 761.05 28 750 L 28 42 C 28 30.95 36.95 22 48 22 Z" fill="none" stroke="#000000" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 56 36 L 556 36 C 563.73 36 570 42.27 570 50 L 570 742 C 570 749.73 563.73 756 556 756 L 56 756 C 48.27 756 42 749.73 42 742 L 42 50 C 42 42.27 48.27 36 56 36 Z" fill="none" stroke="#000000" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="250" y="470" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="20" fill="#000000">HONEY</text>
+<text x="64" y="64" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#000000">Bold &amp; Easy</text>
+<text x="548" y="64" text-anchor="end" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#000000">GRK-01</text>
+<text x="306" y="702" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="26" fill="#000000">Honey Pot</text>
+<text x="306" y="732" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="15" fill="#000000">9  /  40</text>
+</svg>

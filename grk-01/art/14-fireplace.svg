@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 612 792" width="612" height="792" role="img" aria-labelledby="title">
+<title id="title">Fireplace</title>
+<rect width="612" height="792" fill="#ffffff"/>
+<path d="M 136 168 L 476 168 C 482.63 168 488 173.37 488 180 L 488 546 C 488 552.63 482.63 558 476 558 L 136 558 C 129.37 558 124 552.63 124 546 L 124 180 C 124 173.37 129.37 168 136 168 Z" fill="#ffffff" stroke="#000000" stroke-width="10" stroke-linecap="round" stroke-linejoin="round" data-region="1"/>
+<path d="M 116 140 L 496 140 C 500.42 140 504 143.58 504 148 L 504 174 C 504 178.42 500.42 182 496 182 L 116 182 C 111.58 182 108 178.42 108 174 L 108 148 C 108 143.58 111.58 140 116 140 Z" fill="#ffffff" stroke="#000000" stroke-width="10" stroke-linecap="round" stroke-linejoin="round" data-region="2"/>
+<path d="M 118 530 L 494 530 C 499.52 530 504 534.48 504 540 L 504 568 C 504 573.52 499.52 578 494 578 L 118 578 C 112.48 578 108 573.52 108 568 L 108 540 C 108 534.48 112.48 530 118 530 Z" fill="#ffffff" stroke="#000000" stroke-width="10" stroke-linecap="round" stroke-linejoin="round" data-region="3"/>
+<path d="M 186 520 L 186 350 C 186 283.73 239.73 230 306 230 C 372.27 230 426 283.73 426 350 L 426 520 Z" fill="#ffffff" stroke="#000000" stroke-width="10" stroke-linecap="round" stroke-linejoin="round" data-region="4"/>
+<path d="M 306 314.2 C 313.2 348 342 392.2 342 402.6 C 342 428.6 325.88 452 306 452 C 286.12 452 270 428.6 270 402.6 C 270 392.2 298.8 348 306 314.2 Z" fill="#ffffff" stroke="#000000" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" data-region="5"/>
+<path d="M 262 380.6 C 266.8 404 286 434.6 286 441.8 C 286 459.8 275.25 476 262 476 C 248.75 476 238 459.8 238 441.8 C 238 434.6 257.2 404 262 380.6 Z" fill="#ffffff" stroke="#000000" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" data-region="6"/>
+<path d="M 350 379.9 C 354.4 402 372 430.9 372 437.7 C 372 454.7 362.15 470 350 470 C 337.85 470 328 454.7 328 437.7 C 328 430.9 345.6 402 350 379.9 Z" fill="#ffffff" stroke="#000000" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" data-region="7"/>
+<path d="M 211.72 458.55 L 215.25 456.67 C 221.1 453.56 228.37 455.78 231.48 461.63 L 281.24 555.22 C 284.35 561.08 282.13 568.34 276.28 571.45 L 272.75 573.33 C 266.9 576.44 259.63 574.22 256.52 568.37 L 206.76 474.78 C 203.65 468.92 205.87 461.66 211.72 458.55 Z" fill="#ffffff" stroke="#000000" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" data-region="8"/>
+<path d="M 334.55 471.99 L 336.4 472.74 C 342.55 475.23 345.52 482.22 343.03 488.37 L 307.07 577.37 C 304.59 583.52 297.6 586.49 291.45 584.01 L 289.6 583.26 C 283.45 580.77 280.48 573.78 282.97 567.63 L 318.93 478.63 C 321.41 472.48 328.4 469.51 334.55 471.99 Z" fill="#ffffff" stroke="#000000" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" data-region="9"/>
+<path d="M 48 22 L 564 22 C 575.05 22 584 30.95 584 42 L 584 750 C 584 761.05 575.05 770 564 770 L 48 770 C 36.95 770 28 761.05 28 750 L 28 42 C 28 30.95 36.95 22 48 22 Z" fill="none" stroke="#000000" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 56 36 L 556 36 C 563.73 36 570 42.27 570 50 L 570 742 C 570 749.73 563.73 756 556 756 L 56 756 C 48.27 756 42 749.73 42 742 L 42 50 C 42 42.27 48.27 36 56 36 Z" fill="none" stroke="#000000" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="64" y="64" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#000000">Bold &amp; Easy</text>
+<text x="548" y="64" text-anchor="end" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#000000">GRK-01</text>
+<text x="306" y="702" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="26" fill="#000000">Fireplace</text>
+<text x="306" y="732" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="15" fill="#000000">14  /  40</text>
+</svg>

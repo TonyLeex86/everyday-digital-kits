@@ -1,0 +1,834 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Free Bank CSV Normalizer</title>
+<meta name="description" content="Free, private bank CSV normalizer: turn Chase, Bank of America, Wells Fargo, Capital One, Amex, Citi and U.S. Bank exports into QuickBooks Online or Xero import files. Removes overlapping-download duplicates and flags double charges. Runs 100% in your browser.">
+<link rel="canonical" href="https://tonyleex86.github.io/everyday-digital-kits/cld-02/free-csv-normalizer.html">
+<meta name="robots" content="index,follow">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Everyday Digital Kits">
+<meta property="og:url" content="https://tonyleex86.github.io/everyday-digital-kits/cld-02/free-csv-normalizer.html">
+<meta property="og:locale" content="en_US">
+<meta property="og:title" content="Free 8-Bank CSV to QuickBooks / Xero Normalizer and Duplicate Detector">
+<meta property="og:description" content="Drop in bank and card CSV exports, get one clean import file for QuickBooks Online or Xero. Overlap duplicates removed, double charges flagged, transfers paired. Nothing is uploaded.">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Free Bank CSV Normalizer for QuickBooks and Xero">
+<meta name="twitter:description" content="8 bank layouts, overlap-duplicate removal, double-charge flags. 100% client-side.">
+<meta name="sku" content="CLD-02">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  "@id": "https://tonyleex86.github.io/everyday-digital-kits/cld-02/free-csv-normalizer.html#app",
+  "name": "Free 8-Bank CSV-to-QuickBooks/Xero Normalizer & Duplicate Detector",
+  "alternateName": "CLD-02 Free CSV Normalizer",
+  "url": "https://tonyleex86.github.io/everyday-digital-kits/cld-02/free-csv-normalizer.html",
+  "description": "Browser-only tool that converts Chase, Bank of America, Wells Fargo, Capital One, American Express, Citi and U.S. Bank CSV exports into one signed, exact-cents file and exports QuickBooks Online (3- or 4-column) or Xero bank statement CSVs. Removes overlapping-download duplicates, flags possible double charges and pairs transfers. No upload, no sign-up. Not tax, legal or accounting advice.",
+  "applicationCategory": "FinanceApplication",
+  "applicationSubCategory": "Bank statement CSV conversion",
+  "operatingSystem": "Any (modern web browser)",
+  "browserRequirements": "Requires JavaScript. Works offline once loaded.",
+  "isAccessibleForFree": true,
+  "featureList": [
+    "Auto-detects 8 bank and card CSV export layouts",
+    "Exports QuickBooks Online 3-column and 4-column CSV",
+    "Exports Xero bank statement CSV",
+    "Removes duplicates caused by overlapping downloads",
+    "Flags possible vendor double charges for review",
+    "Pairs transfers and card payments between accounts",
+    "100% client-side: files never leave the browser"
+  ],
+  "brand": {"@type": "Brand", "name": "Everyday Digital Kits"},
+  "isPartOf": {"@type": "WebSite", "name": "Everyday Digital Kits", "url": "https://tonyleex86.github.io/everyday-digital-kits/"},
+  "offers": {
+    "@type": "Offer",
+    "price": "0.00",
+    "priceCurrency": "USD",
+    "availability": "https://schema.org/InStock",
+    "url": "https://tonyleex86.github.io/everyday-digital-kits/cld-02/free-csv-normalizer.html"
+  }
+}
+</script>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%231f5f4a'/%3E%3Cpath d='M8 11h16M8 16h16M8 21h10' stroke='white' stroke-width='3' stroke-linecap='round'/%3E%3C/svg%3E">
+<style>
+:root{
+  --bg:#f7f6f2;--surface:#ffffff;--surface-2:#efede6;--ink:#1c1f1d;--ink-2:#4a504c;--ink-3:#6c726e;
+  --line:#dcd9cf;--brand:#1f5f4a;--brand-ink:#ffffff;--brand-soft:#e3efe9;
+  --ok:#1d6b45;--ok-bg:#e2f2e8;--warn:#8a5a00;--warn-bg:#fbf0d6;--bad:#a3271f;--bad-bg:#fbe5e2;--info:#2b4f8a;--info-bg:#e4ebf7;
+  --mono:ui-monospace,SFMono-Regular,Menlo,Consolas,"Liberation Mono",monospace;
+  --sans:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;
+  --radius:10px;
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){
+    --bg:#141715;--surface:#1c201e;--surface-2:#242926;--ink:#ecefed;--ink-2:#b9c0bc;--ink-3:#8d958f;
+    --line:#323834;--brand:#5fb592;--brand-ink:#0d1a14;--brand-soft:#1f3229;
+    --ok:#6fd29c;--ok-bg:#183326;--warn:#f0c062;--warn-bg:#352a12;--bad:#ff8a7e;--bad-bg:#3a1c19;--info:#9dbcf0;--info-bg:#1c2638;
+  }
+}
+:root[data-theme="dark"]{
+  --bg:#141715;--surface:#1c201e;--surface-2:#242926;--ink:#ecefed;--ink-2:#b9c0bc;--ink-3:#8d958f;
+  --line:#323834;--brand:#5fb592;--brand-ink:#0d1a14;--brand-soft:#1f3229;
+  --ok:#6fd29c;--ok-bg:#183326;--warn:#f0c062;--warn-bg:#352a12;--bad:#ff8a7e;--bad-bg:#3a1c19;--info:#9dbcf0;--info-bg:#1c2638;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 var(--sans);-webkit-font-smoothing:antialiased}
+a{color:var(--brand)}
+.wrap{max-width:1080px;margin:0 auto;padding:0 16px}
+header.top{border-bottom:1px solid var(--line);background:var(--bg)}
+header.top .wrap{display:flex;align-items:center;gap:12px;min-height:56px;flex-wrap:wrap}
+.logo{font-weight:700;text-decoration:none;color:var(--ink);display:flex;align-items:center;gap:8px;min-width:0}
+.tag{font:600 11px/1 var(--mono);padding:4px 6px;border:1px solid var(--line);border-radius:5px;color:var(--ink-3)}
+nav.links{margin-left:auto;display:flex;gap:16px;align-items:center}
+nav.links a.plain{color:var(--ink-2);text-decoration:none;font-size:14px}
+@media (max-width:640px){nav.links a.plain{display:none}}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:10px 16px;border-radius:8px;font:600 15px/1.2 var(--sans);text-decoration:none;border:1px solid transparent;cursor:pointer}
+.btn.primary{background:var(--brand);color:var(--brand-ink)}
+.btn.primary:hover{filter:brightness(1.08)}
+.btn.ghost{border-color:var(--line);color:var(--ink);background:var(--surface)}
+.btn.small{padding:7px 12px;font-size:14px}
+.btn:disabled{opacity:.5;cursor:not-allowed}
+.hero{padding:44px 16px 20px}
+.hero h1{font-size:clamp(28px,4.6vw,46px);line-height:1.08;letter-spacing:-.02em;margin:0 0 14px;max-width:22ch}
+.hero p{font-size:clamp(16px,1.9vw,19px);color:var(--ink-2);max-width:64ch;margin:0}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin:18px 0 0;padding:0;list-style:none}
+.chips li{font:600 12px/1 var(--mono);padding:6px 8px;border-radius:6px;background:var(--surface);border:1px solid var(--line);color:var(--ink-2)}
+section{padding:24px 0}
+h2{font-size:clamp(21px,2.8vw,28px);letter-spacing:-.015em;line-height:1.2;margin:0 0 8px}
+.sub{color:var(--ink-2);max-width:66ch;margin:0 0 18px}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius)}
+.pad{padding:20px}
+@media (max-width:560px){.pad{padding:14px}}
+.step{font:700 12px var(--mono);color:var(--brand);letter-spacing:.04em;text-transform:uppercase;margin:0 0 6px}
+.drop{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px;border:2px dashed var(--line);border-radius:var(--radius);padding:26px 16px;text-align:center;cursor:pointer;background:var(--surface-2)}
+.drop.over{border-color:var(--brand);background:var(--brand-soft)}
+.drop b{font-size:16px}
+.drop span{color:var(--ink-3);font-size:14px}
+.drop input{position:absolute;width:1px;height:1px;opacity:0}
+.row{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-top:14px}
+.privacy{font-size:13px;color:var(--ink-3)}
+.scroll{overflow-x:auto;-webkit-overflow-scrolling:touch}
+table{border-collapse:collapse;width:100%;font-size:14px}
+th,td{padding:7px 8px;border-bottom:1px solid var(--line);text-align:left;vertical-align:middle}
+th{font-weight:600;color:var(--ink-3);font-size:12px;text-transform:uppercase;letter-spacing:.04em;white-space:nowrap}
+td.num,th.num{text-align:right;font-family:var(--mono);white-space:nowrap}
+td.mono{font-family:var(--mono);font-size:13px;white-space:nowrap}
+td.neg{color:var(--bad)}
+input,select{padding:7px 9px;border-radius:7px;border:1px solid var(--line);background:var(--surface);color:var(--ink);font:14px var(--sans);max-width:100%}
+input[type=checkbox]{width:16px;height:16px;accent-color:var(--brand)}
+label.f{display:block;font-size:12px;font-weight:600;color:var(--ink-2);margin-bottom:4px}
+.files td{white-space:nowrap}
+.files td.fname{white-space:normal;word-break:break-all;font-family:var(--mono);font-size:13px;min-width:140px}
+.files input[type=text]{width:170px}
+.err{color:var(--bad);font-size:13px;white-space:normal;max-width:360px}
+.stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:1px;background:var(--line);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;margin:4px 0 18px}
+.stats div{background:var(--surface);padding:12px 14px}
+.stats b{display:block;font:700 22px/1.1 var(--mono)}
+.stats span{color:var(--ink-3);font-size:13px}
+@media (max-width:640px){.stats{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.pill{display:inline-block;font:700 11px/1 var(--mono);padding:4px 6px;border-radius:5px;white-space:nowrap}
+.pill.dup{background:var(--warn-bg);color:var(--warn)}
+.pill.xfer{background:var(--info-bg);color:var(--info)}
+.pill.ovl{background:var(--bad-bg);color:var(--bad)}
+.group{border:1px solid var(--line);border-radius:8px;margin:0 0 10px;overflow:hidden}
+.group h4{margin:0;padding:8px 12px;background:var(--surface-2);font-size:14px;display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+.group h4 small{color:var(--ink-3);font-weight:500}
+details.box{border:1px solid var(--line);border-radius:8px;margin:0 0 10px}
+details.box>summary{cursor:pointer;padding:10px 12px;font-weight:600;font-size:15px}
+details.box>div{padding:0 12px 12px}
+.empty{color:var(--ink-3);font-size:14px;margin:4px 0 12px}
+.export{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:12px;align-items:end}
+.export select{width:100%}
+.hint{font-size:13px;color:var(--ink-3);margin:10px 0 0}
+pre.peek{background:var(--surface-2);border-radius:8px;padding:10px 12px;overflow-x:auto;font:12px/1.5 var(--mono);margin:12px 0 0;max-height:180px}
+.upsell{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:24px;align-items:center;border:2px solid var(--brand)}
+@media (max-width:760px){.upsell{grid-template-columns:1fr}}
+.upsell ul{margin:10px 0 0;padding-left:18px;color:var(--ink-2);font-size:15px}
+.upsell .price{font:700 34px/1 var(--mono);letter-spacing:-.03em}
+.upsell .ctas{display:flex;flex-direction:column;gap:10px}
+.layouts{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:10px}
+.layouts div{padding:12px 14px;font-size:14px}
+.layouts b{display:block;font-size:15px}
+.layouts code{font:12px var(--mono);color:var(--ink-3)}
+details.faq{border-bottom:1px solid var(--line);padding:12px 0}
+details.faq summary{cursor:pointer;font-weight:600}
+details.faq p{color:var(--ink-2);margin:8px 0 0}
+footer{border-top:1px solid var(--line);padding:24px 0 40px;color:var(--ink-3);font-size:13px;margin-top:24px}
+[hidden]{display:none!important}
+</style>
+</head>
+<body>
+<header class="top">
+  <div class="wrap">
+    <a class="logo" href="index.html">Everyday Digital Kits <small class="tag">FREE TOOL</small></a>
+    <nav class="links">
+      <a class="plain" href="#tool">Tool</a>
+      <a class="plain" href="#layouts">Supported banks</a>
+      <a class="plain" href="index.html">Skill pack</a>
+      <a class="btn primary small" data-cta="free-tool-header" href="https://gumroad.com/l/cld-02?sku=CLD-02&amp;utm_source=CLD-02&amp;utm_medium=free-tool&amp;utm_campaign=CLD-02&amp;utm_content=header">Full pack - $39</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+<div class="wrap hero">
+  <h1>Bank CSVs in, a clean QuickBooks or Xero import out.</h1>
+  <p>Drop in exports from up to 8 bank and card formats. This free tool converts them to one signed, exact-cents file, removes the rows that overlapping downloads repeat, flags possible double charges and pairs transfers. Everything runs in your browser. Your files are never uploaded.</p>
+  <ul class="chips" aria-label="Supported layouts">
+    <li>Chase checking</li><li>Chase card</li><li>Bank of America</li><li>Wells Fargo</li><li>Capital One</li><li>Amex</li><li>Citi</li><li>U.S. Bank</li>
+  </ul>
+</div>
+
+<section id="tool">
+  <div class="wrap">
+    <div class="card pad">
+      <p class="step">Step 1 &middot; Add bank exports</p>
+      <label class="drop" id="drop" for="files">
+        <b>Drop CSV files here, or click to choose</b>
+        <span>Several files and several accounts at once. Overlapping date ranges are fine.</span>
+        <input id="files" type="file" accept=".csv,text/csv,text/plain" multiple>
+      </label>
+      <div class="row">
+        <button class="btn ghost small" type="button" id="load-sample">Load sample CSVs</button>
+        <button class="btn ghost small" type="button" id="clear" hidden>Clear all</button>
+        <span class="privacy">Processed locally. No upload, no sign-up, no tracking of file contents.</span>
+      </div>
+
+      <div id="files-wrap" hidden>
+        <div class="scroll" style="margin-top:16px">
+          <table class="files">
+            <thead><tr><th>File</th><th>Layout</th><th>Account label</th><th class="num">Rows</th><th class="num">Net</th><th>Status</th></tr></thead>
+            <tbody id="files-body"></tbody>
+          </table>
+        </div>
+        <p class="hint">Files with the same account label are de-duplicated together. Give each bank account or card its own label.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="results" hidden>
+  <div class="wrap">
+    <div class="card pad">
+      <p class="step">Step 2 &middot; Review</p>
+      <div class="stats" id="stats"></div>
+
+      <h2 style="font-size:19px">Possible duplicates <span class="pill dup">REVIEW</span></h2>
+      <p class="sub" style="font-size:14px;margin-bottom:12px">Same account, amount and description within 3 days. Often a vendor charging twice, sometimes two real purchases. Untick a row to leave it out of the export.</p>
+      <div id="dups"></div>
+
+      <details class="box" id="ovl-box">
+        <summary>Overlap duplicates removed (<span id="ovl-n">0</span>)</summary>
+        <div><p class="hint" style="margin-top:0">When two downloads cover the same days, the same transaction appears in both files. For each identical row, the tool keeps as many copies as the single file with the most of them, so two real same-day purchases in one file are kept.</p><div id="ovl"></div></div>
+      </details>
+      <details class="box" id="xfer-box">
+        <summary>Transfers and card payments paired (<span id="xfer-n">0</span>)</summary>
+        <div><p class="hint" style="margin-top:0">Opposite amounts in two different accounts within 3 days. Book these to the other balance-sheet account, never to income or expense.</p><div id="xfer"></div></div>
+      </details>
+      <details class="box">
+        <summary>Normalized rows (<span id="rows-n">0</span>)</summary>
+        <div><div class="scroll"><table><thead><tr><th>Date</th><th>Account</th><th>Description</th><th class="num">Amount</th><th>Flag</th></tr></thead><tbody id="rows"></tbody></table></div><p class="hint" id="rows-more"></p></div>
+      </details>
+    </div>
+  </div>
+</section>
+
+<section id="export" hidden>
+  <div class="wrap">
+    <div class="card pad">
+      <p class="step">Step 3 &middot; Download</p>
+      <div class="export">
+        <div><label class="f" for="x-format">Format</label>
+          <select id="x-format">
+            <option value="qbo3">QuickBooks Online, 3-column</option>
+            <option value="qbo4">QuickBooks Online, 4-column</option>
+            <option value="xero">Xero bank statement</option>
+            <option value="canonical">Canonical CSV (all fields + flags)</option>
+          </select></div>
+        <div><label class="f" for="x-account">Account</label><select id="x-account"></select></div>
+        <div><label class="f" for="x-date">Date format</label>
+          <select id="x-date">
+            <option value="MDY">MM/DD/YYYY (US)</option>
+            <option value="DMY">DD/MM/YYYY (UK, AU, NZ)</option>
+            <option value="ISO">YYYY-MM-DD</option>
+          </select></div>
+        <div><button class="btn primary" type="button" id="download" style="width:100%">Download CSV</button></div>
+      </div>
+      <p class="hint" id="x-hint"></p>
+      <pre class="peek" id="peek" aria-label="Preview of the export file"></pre>
+    </div>
+  </div>
+</section>
+
+<section id="upsell">
+  <div class="wrap">
+    <div class="card pad upsell">
+      <div>
+        <p class="step">Next step: prove the books tie</p>
+        <h2>Clean CSVs are step one. The Catch-Up Bookkeeping Skill Pack does the rest.</h2>
+        <ul>
+          <li>Exact-cents bank-to-ledger reconciler that refuses to say "reconciled" unless the difference is 0.00</li>
+          <li>Finds transpositions (54.30 keyed as 45.30), missing fees and payouts, and verified timing items</li>
+          <li>Uncategorized triage plus a client question list, a fixed-fee quote calculator and a month-end close gate</li>
+          <li>Six Agent Skills with stdlib Python scripts, a 6-month practice client and the full test suite</li>
+        </ul>
+      </div>
+      <div class="ctas">
+        <div class="price">$39 <small style="font:500 14px var(--sans);color:var(--ink-3)">one-time</small></div>
+        <a class="btn primary" data-cta="free-tool-upsell" href="https://gumroad.com/l/cld-02?sku=CLD-02&amp;utm_source=CLD-02&amp;utm_medium=free-tool&amp;utm_campaign=CLD-02&amp;utm_content=upsell">Get the full pack - $39</a>
+        <a class="btn ghost" data-cta="free-tool-firm" href="https://gumroad.com/l/cld-02?sku=CLD-02&amp;utm_source=CLD-02&amp;utm_medium=free-tool&amp;utm_campaign=CLD-02-FIRM&amp;utm_content=upsell-firm&amp;option=firm">Firm license - $79</a>
+        <a class="btn ghost" data-cta="free-tool-starter" href="https://gumroad.com/l/cld-02-free?sku=CLD-02&amp;utm_source=CLD-02&amp;utm_medium=free-tool&amp;utm_campaign=CLD-02-FREE&amp;utm_content=upsell">Free Python starter (2 skills)</a>
+        <a href="index.html" style="font-size:14px;text-align:center">See the live reconciliation demo</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="layouts">
+  <div class="wrap">
+    <h2>Supported export layouts</h2>
+    <p class="sub">Detected from the header row. Every layout is converted to one sign rule: negative is money out (withdrawal, card charge, fee), positive is money in (deposit, refund, a payment made to a card).</p>
+    <div class="layouts">
+      <div class="card"><b>Chase checking</b><code>Details, Posting Date, Description, Amount, Type, Balance</code></div>
+      <div class="card"><b>Chase card</b><code>Transaction Date, Post Date, Description, Category, Type, Amount</code></div>
+      <div class="card"><b>Bank of America</b><code>Summary preamble, then Date, Description, Amount, Running Bal.</code></div>
+      <div class="card"><b>Wells Fargo</b><code>No header: date, amount, *, check, description</code></div>
+      <div class="card"><b>Capital One</b><code>Transaction Date, Posted Date, Card No., Description, Debit, Credit</code></div>
+      <div class="card"><b>American Express</b><code>Date, Description, Card Member, Account #, Amount (charges positive, flipped)</code></div>
+      <div class="card"><b>Citi</b><code>Status, Date, Description, Debit, Credit (pending rows skipped)</code></div>
+      <div class="card"><b>U.S. Bank</b><code>Date, Transaction, Name, Memo, Amount</code></div>
+    </div>
+  </div>
+</section>
+
+<section id="faq">
+  <div class="wrap">
+    <h2>Questions</h2>
+    <details class="faq"><summary>Are my bank files uploaded anywhere?</summary><p>No. The page reads the files with your browser's File API and does all the work in JavaScript on your device. There is no server, no analytics on file contents and no network request when you add a file. You can disconnect from the internet after the page loads and it still works.</p></details>
+    <details class="faq"><summary>Which QuickBooks format should I pick?</summary><p>QuickBooks Online accepts a 3-column file (Date, Description, Amount with negatives for money out) or a 4-column file (Date, Description, Credit, Debit). Both import one bank account at a time, so pick the account first. Use MM/DD/YYYY for US companies.</p></details>
+    <details class="faq"><summary>What does the Xero export contain?</summary><p>Xero's bank statement CSV columns: <code>*Date, *Amount, Payee, Description, Reference</code>. Pick the date format that matches your Xero organisation's region.</p></details>
+    <details class="faq"><summary>Why did it refuse my 3-column Date, Description, Amount file?</summary><p>Some banks export card charges as positive numbers and some as negative, and a 3-column file does not say which. Rather than guess the sign, the tool asks: choose Bank of America (signed amounts) or American Express (charges positive) in the Layout column.</p></details>
+    <details class="faq"><summary>Will it delete a real duplicate purchase?</summary><p>It only removes a row automatically when it is explained by overlapping downloads. Possible double charges are flagged for you and stay in the export unless you untick them.</p></details>
+    <details class="faq"><summary>Is this accounting or tax advice?</summary><p>No. It is a free productivity tool for bookkeepers and small business owners. Review every import before you accept it in your accounting software.</p></details>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <p>Free CSV Normalizer &middot; part of the Catch-Up Bookkeeping Skill Pack (SKU CLD-02) &middot; <a href="index.html">Skill pack home</a></p>
+    <p>Bank names identify CSV export formats only. Not affiliated with, or endorsed by, any bank, Intuit (QuickBooks) or Xero. Not tax, legal or accounting advice.</p>
+  </div>
+</footer>
+
+<script id="cld02n-engine">
+/* CLD-02 free normalizer engine: a JavaScript port of skills/bank-csv-normalizer and
+   skills/duplicate-transfer-detector. tests/test_free_normalizer_page.py checks it against the Python. */
+(function (root) {
+  "use strict";
+
+  function InputError(msg) { var e = new Error(msg); e.inputError = true; return e; }
+  function repr(s) { return "'" + String(s) + "'"; }
+  function cleanText(s) { return String(s == null ? "" : s).trim().replace(/\s+/g, " "); }
+  function hasText(row) { return row.some(function (c) { return String(c).trim() !== ""; }); }
+
+  // ---- money: integer cents. Like Python's Decimal negation, a negated zero stays 0.00 (never -0.00).
+  function parseMoney(raw) {
+    if (raw == null) return null;
+    var s = String(raw).trim().replace(/−/g, "-").replace(/ /g, "");
+    if (s === "") return null;
+    var neg = false, up = s.toUpperCase();
+    if (up.slice(-2) === "CR") s = s.slice(0, -2).trim();
+    else if (up.slice(-2) === "DR") { s = s.slice(0, -2).trim(); neg = true; }
+    if (s.charAt(0) === "(" && s.charAt(s.length - 1) === ")") { s = s.slice(1, -1).trim(); neg = !neg; }
+    if (s.slice(-1) === "-") { s = s.slice(0, -1).trim(); neg = !neg; }
+    if (s.charAt(0) === "-") { s = s.slice(1).trim(); neg = !neg; }
+    else if (s.charAt(0) === "+") s = s.slice(1).trim();
+    s = s.replace(/\$/g, "").replace(/,/g, "").trim();
+    var m = /^(\d+)(?:\.(\d{1,2}))?$|^\.(\d{1,2})$/.exec(s);
+    if (!m) throw InputError("not an exact money amount: " + repr(raw));
+    var c = Number(m[1] || "0") * 100 + Number(((m[2] || m[3] || "") + "00").slice(0, 2));
+    return neg && c ? -c : c;
+  }
+  function isNeg(c) { return c < 0; }
+  function money(c) {
+    var a = Math.abs(c), s = Math.floor(a / 100) + "." + ("0" + (a % 100)).slice(-2);
+    return (isNeg(c) ? "-" : "") + s;
+  }
+
+  // ---- dates (same formats as the Python DATE_FORMATS, tried in the same order)
+  var DATE_RES = [
+    [/^(\d{1,2})\/(\d{1,2})\/(\d{4})$/, "mdY"], [/^(\d{4})-(\d{1,2})-(\d{1,2})$/, "Ymd"],
+    [/^(\d{1,2})\/(\d{1,2})\/(\d{2})$/, "mdy"], [/^(\d{1,2})-(\d{1,2})-(\d{4})$/, "mdY"],
+    [/^(\d{4})\/(\d{1,2})\/(\d{1,2})$/, "Ymd"]
+  ];
+  function pad(n, w) { n = String(n); while (n.length < w) n = "0" + n; return n; }
+  function parseDate(raw) {
+    var s = String(raw == null ? "" : raw).trim();
+    for (var i = 0; i < DATE_RES.length; i++) {
+      var m = DATE_RES[i][0].exec(s);
+      if (!m) continue;
+      var y, mo, d;
+      if (DATE_RES[i][1] === "Ymd") { y = +m[1]; mo = +m[2]; d = +m[3]; }
+      else { mo = +m[1]; d = +m[2]; y = +m[3]; if (DATE_RES[i][1] === "mdy") y += y < 69 ? 2000 : 1900; }
+      var dt = new Date(Date.UTC(y, mo - 1, d));
+      if (y >= 1 && mo >= 1 && mo <= 12 && d >= 1 && dt.getUTCMonth() === mo - 1 && dt.getUTCDate() === d) {
+        return pad(y, 4) + "-" + pad(mo, 2) + "-" + pad(d, 2);
+      }
+    }
+    throw InputError("unrecognized date: " + repr(raw));
+  }
+  function dayNum(iso) { return Math.round(Date.UTC(+iso.slice(0, 4), +iso.slice(5, 7) - 1, +iso.slice(8, 10)) / 86400000); }
+
+  // ---- CSV reader with Python csv.reader semantics (blank line -> [], so row numbers match)
+  function parseCSV(text) {
+    var rows = [], row = [], field = "", state = 0, i = 0, n = text.length, c;
+    // states: 0 start record, 1 start field, 2 unquoted, 3 quoted, 4 quote inside quoted
+    function endField() { row.push(field); field = ""; }
+    function endRecord() { if (state === 0) rows.push([]); else { endField(); rows.push(row); } row = []; state = 0; }
+    for (; i < n; i++) {
+      c = text.charAt(i);
+      if (c === "\r" || c === "\n") {
+        if (state === 3) { field += c; continue; }
+        endRecord();
+        if (c === "\r" && text.charAt(i + 1) === "\n") i++;
+        continue;
+      }
+      if (state === 0 || state === 1) {
+        if (c === '"') state = 3;
+        else if (c === ",") { endField(); state = 1; }
+        else { field += c; state = 2; }
+      } else if (state === 2) {
+        if (c === ",") { endField(); state = 1; } else field += c;
+      } else if (state === 3) {
+        if (c === '"') state = 4; else field += c;
+      } else {
+        if (c === '"') { field += '"'; state = 3; }
+        else if (c === ",") { endField(); state = 1; }
+        else { field += c; state = 2; }
+      }
+    }
+    if (state !== 0) endRecord();
+    return rows;
+  }
+
+  // ---- layouts
+  function signed(col) { return function (rec) { return parseMoney(rec[col]); }; }
+  function flipped(col) { return function (rec) { var v = parseMoney(rec[col]); return v === null ? null : (v ? -v : 0); }; }
+  function debitCredit(dc, cc) {
+    return function (rec) {
+      var d = parseMoney(rec[dc]), c = parseMoney(rec[cc]);
+      var dz = d === null || d === 0, cz = c === null || c === 0;
+      if (!dz && !cz) throw InputError("row has both a debit and a credit amount");
+      if (!dz) return -Math.abs(d);
+      if (!cz) return Math.abs(c);
+      if (d === null && c === null) return null;
+      return 0;
+    };
+  }
+  var LAYOUTS = {
+    chase_checking: { label: "Chase checking", amountCols: ["amount"], required: ["details", "posting date", "description", "amount", "type", "balance"], date: "posting date", desc: ["description"], amount: signed("amount") },
+    chase_card: { label: "Chase card", amountCols: ["amount"], required: ["transaction date", "post date", "description", "category", "type", "amount"], date: "transaction date", desc: ["description"], amount: signed("amount") },
+    bofa: { label: "Bank of America", amountCols: ["amount"], required: ["date", "description", "amount", "running bal."], date: "date", desc: ["description"], amount: signed("amount") },
+    wells_fargo: { label: "Wells Fargo", headerless: ["date", "amount", "star", "check", "description"], date: "date", desc: ["description"], amount: signed("amount") },
+    capital_one: { label: "Capital One", amountCols: ["debit", "credit"], required: ["transaction date", "posted date", "card no.", "description", "debit", "credit"], date: "transaction date", desc: ["description"], amount: debitCredit("debit", "credit") },
+    amex: { label: "American Express", amountCols: ["amount"], required: ["date", "description", "card member", "account #", "amount"], date: "date", desc: ["description"], amount: flipped("amount") },
+    citi: { label: "Citi", amountCols: ["debit", "credit"], required: ["status", "date", "description", "debit", "credit"], date: "date", desc: ["description"], amount: debitCredit("debit", "credit"),
+      skipIf: function (rec) { return cleanText(rec.status).toLowerCase() === "pending"; } },
+    us_bank: { label: "U.S. Bank", amountCols: ["amount"], required: ["date", "transaction", "name", "memo", "amount"], date: "date", desc: ["name", "memo"], amount: signed("amount") }
+  };
+  var DETECTION_ORDER = ["chase_card", "chase_checking", "capital_one", "citi", "us_bank", "amex", "bofa"];
+  var CARD_LAYOUTS = { chase_card: 1, capital_one: 1, amex: 1, citi: 1 };
+  function normHeader(row) { return row.map(function (c) { return cleanText(c).toLowerCase(); }); }
+
+  function looksLikeWellsFargo(rows) {
+    var data = rows.filter(hasText);
+    if (!data.length) return false;
+    for (var i = 0; i < Math.min(5, data.length); i++) {
+      var r = data[i];
+      if (r.length < 5) return false;
+      try { parseDate(r[0]); parseMoney(r[1]); } catch (e) { if (e.inputError) return false; throw e; }
+      if (r[2].trim() !== "*") return false;
+    }
+    return true;
+  }
+  function detectLayout(rows) {
+    if (looksLikeWellsFargo(rows)) return ["wells_fargo", -1];
+    for (var idx = 0; idx < Math.min(15, rows.length); idx++) {
+      var h = {}, distinct = 0;
+      normHeader(rows[idx]).forEach(function (k) { if (!h[k]) { h[k] = 1; if (k !== "") distinct++; } });
+      for (var j = 0; j < DETECTION_ORDER.length; j++) {
+        var name = DETECTION_ORDER[j];
+        if (LAYOUTS[name].required.every(function (k) { return h[k]; })) return [name, idx];
+      }
+      if (h.date && h.description && h.amount && distinct === 3) {
+        throw InputError("ambiguous 3-column 'Date,Description,Amount' export: the sign convention cannot be inferred. " +
+          "Choose the layout: Bank of America (signed amounts) or American Express (charges positive).");
+      }
+    }
+    throw InputError("could not detect the bank export layout; choose the layout explicitly");
+  }
+  function findHeader(rows, layout) {
+    var spec = LAYOUTS[layout];
+    if (spec.headerless) return -1;
+    var req = [spec.date].concat(spec.desc, spec.amountCols);
+    for (var idx = 0; idx < Math.min(15, rows.length); idx++) {
+      var h = {}; normHeader(rows[idx]).forEach(function (k) { h[k] = 1; });
+      if (req.every(function (k) { return h[k]; })) return idx;
+    }
+    throw InputError("header for layout " + repr(layout) + " not found in the first 15 rows");
+  }
+
+  function normalizeText(text, fileName, account, layout) {
+    var rows = parseCSV(String(text).replace(/^﻿/, "")), headerIdx;
+    layout = layout || "auto";
+    if (layout === "auto") { var d = detectLayout(rows); layout = d[0]; headerIdx = d[1]; }
+    else {
+      if (!LAYOUTS[layout]) throw InputError("unknown layout " + repr(layout));
+      headerIdx = findHeader(rows, layout);
+    }
+    var spec = LAYOUTS[layout];
+    var header = headerIdx >= 0 ? normHeader(rows[headerIdx]) : spec.headerless;
+    var out = [], skipped = [];
+    for (var k = headerIdx + 1; k < rows.length; k++) {
+      var row = rows[k], lineNo = k + 1;
+      if (!hasText(row)) continue;
+      var rec = {};
+      for (var i = 0; i < Math.min(header.length, row.length); i++) if (header[i]) rec[header[i]] = row[i];
+      if (spec.skipIf && spec.skipIf(rec)) { skipped.push({ row: lineNo, reason: "pending transaction" }); continue; }
+      var amount, when;
+      try { amount = spec.amount(rec); } catch (e) { if (e.inputError) throw InputError(fileName + " row " + lineNo + ": " + e.message); throw e; }
+      if (amount === null) { skipped.push({ row: lineNo, reason: "no amount (balance/summary row)" }); continue; }
+      try { when = parseDate(rec[spec.date] == null ? "" : rec[spec.date]); } catch (e) { if (e.inputError) throw InputError(fileName + " row " + lineNo + ": " + e.message); throw e; }
+      out.push({
+        date: when, account: account,
+        description: cleanText(spec.desc.map(function (c) { return cleanText(rec[c]); }).join(" ")),
+        amount: money(amount), source_layout: layout, source_file: fileName, source_row: String(lineNo)
+      });
+    }
+    if (!out.length) throw InputError(fileName + ": no transactions found");
+    var dates = out.map(function (r) { return r.date; }).sort();
+    return {
+      rows: out,
+      summary: { file: fileName, layout: layout, rows: out.length, skipped: skipped, first_date: dates[0], last_date: dates[dates.length - 1],
+        net_total: money(out.reduce(function (s, r) { return s + parseMoney(r.amount); }, 0)) }
+    };
+  }
+
+  function decodeBytes(bytes) {
+    try { return new TextDecoder("utf-8", { fatal: true }).decode(bytes).replace(/^﻿/, ""); }
+    catch (e) { return new TextDecoder("windows-1252").decode(bytes); }
+  }
+
+  // ---- duplicate / transfer detection (Python: detect_dupes_transfers.analyze)
+  var TRANSFER_WORDS = /\b(TRANSFER|XFER|PAYMENT|PMT|EPAYMENT|THANK YOU)\b/i;
+  var FIELDS = ["date", "account", "description", "amount", "source_layout", "source_file", "source_row"];
+  function normDesc(s) { return String(s || "").toUpperCase().replace(/\s+/g, " ").trim(); }
+  function cmp(a, b) {
+    for (var i = 0; i < a.length; i++) { if (a[i] < b[i]) return -1; if (a[i] > b[i]) return 1; }
+    return 0;
+  }
+  function pub(r) { var o = {}; FIELDS.forEach(function (k) { o[k] = r[k]; }); return o; }
+  function id3(n) { return ("00" + n).slice(-3); }
+
+  function analyze(input, dupDays, transferDays) {
+    dupDays = dupDays == null ? 3 : dupDays; transferDays = transferDays == null ? 3 : transferDays;
+    var rows = input.map(function (r) {
+      var o = pub(r);
+      o._cents = parseMoney(r.amount); o._day = dayNum(r.date);
+      o._key = JSON.stringify([r.account, r.date, r.amount, normDesc(r.description)]);
+      o._srow = parseInt(r.source_row, 10) || 0;
+      return o;
+    });
+    rows.sort(function (a, b) { return cmp([a.date, a.account, a.source_file, a._srow], [b.date, b.account, b.source_file, b._srow]); });
+
+    // 1. overlap duplicates
+    var perKey = {};
+    rows.forEach(function (r) { var f = perKey[r._key] = perKey[r._key] || {}; f[r.source_file] = (f[r.source_file] || 0) + 1; });
+    var keeper = {};
+    Object.keys(perKey).forEach(function (k) {
+      var f = perKey[k], best = 0;
+      Object.keys(f).forEach(function (n) { if (f[n] > best) best = f[n]; });
+      keeper[k] = Object.keys(f).filter(function (n) { return f[n] === best; }).sort()[0];
+    });
+    var kept = [], removed = [];
+    rows.forEach(function (r) { (r.source_file === keeper[r._key] ? kept : removed).push(r); });
+
+    // 2. possible duplicates
+    var groups = {};
+    kept.forEach(function (r) { var k = JSON.stringify([r.account, r.amount, normDesc(r.description)]); (groups[k] = groups[k] || []).push(r); });
+    var clusters = [];
+    Object.keys(groups).map(function (k) { return [JSON.parse(k), groups[k]]; })
+      .sort(function (a, b) { return cmp(a[0], b[0]); })
+      .forEach(function (g) {
+        var items = g[1];
+        if (items.length < 2) return;
+        items.sort(function (a, b) { return a._day - b._day; });
+        var cl = [items[0]];
+        for (var i = 1; i < items.length; i++) {
+          if (items[i]._day - cl[cl.length - 1]._day <= dupDays) cl.push(items[i]);
+          else { if (cl.length > 1) clusters.push(cl); cl = [items[i]]; }
+        }
+        if (cl.length > 1) clusters.push(cl);
+      });
+
+    // 3. transfers
+    var byAmt = {}, used = [], pairs = [];
+    kept.forEach(function (r) { if (r._cents > 0) (byAmt[r._cents] = byAmt[r._cents] || []).push(r); });
+    kept.forEach(function (o) {
+      if (!(o._cents < 0)) return;
+      var best = null;
+      (byAmt[-o._cents] || []).forEach(function (i) {
+        if (used.indexOf(i) >= 0 || i.account === o.account) return;
+        var dd = Math.abs(i._day - o._day);
+        if (dd > transferDays) return;
+        var worded = TRANSFER_WORDS.test(o.description) || TRANSFER_WORDS.test(i.description);
+        var score = [worded ? 0 : 1, dd, i.date, i.account];
+        if (!best || cmp(score, best[0]) < 0) best = [score, i, worded];
+      });
+      if (best) { used.push(best[1]); pairs.push([o, best[1], best[2] ? "transfer" : "possible_transfer"]); }
+    });
+
+    kept.forEach(function (r) { r.flag = ""; r.pair_id = ""; });
+    clusters.forEach(function (cl, n) { cl.forEach(function (r) { r.flag = "possible_duplicate"; r.pair_id = "D" + id3(n + 1); }); });
+    pairs.forEach(function (p, n) { [p[0], p[1]].forEach(function (r) { if (!r.flag) { r.flag = p[2]; r.pair_id = "T" + id3(n + 1); } }); });
+
+    var out = kept.map(function (r) { var o = pub(r); o.flag = r.flag; o.pair_id = r.pair_id; return o; });
+    return {
+      rows: out,
+      report: {
+        input_rows: rows.length, output_rows: kept.length,
+        overlap_duplicates_removed: removed.map(pub),
+        possible_duplicates: clusters.map(function (cl, n) { return { id: "D" + id3(n + 1), count: cl.length, amount: cl[0].amount, rows: cl.map(pub) }; }),
+        transfers: pairs.map(function (p, n) { return { id: "T" + id3(n + 1), kind: p[2], amount: p[1].amount, from: pub(p[0]), to: pub(p[1]) }; }),
+        summary: {
+          overlap_duplicates_removed: removed.length, possible_duplicate_groups: clusters.length,
+          transfers: pairs.filter(function (p) { return p[2] === "transfer"; }).length,
+          possible_transfers: pairs.filter(function (p) { return p[2] === "possible_transfer"; }).length
+        }
+      }
+    };
+  }
+
+  // ---- exports
+  function fmtDate(iso, f) {
+    var y = iso.slice(0, 4), m = iso.slice(5, 7), d = iso.slice(8, 10);
+    return f === "DMY" ? d + "/" + m + "/" + y : f === "ISO" ? iso : m + "/" + d + "/" + y;
+  }
+  function safeText(s) { s = String(s); return /^[=+\-@\t\r]/.test(s) ? "'" + s : s; }
+  function csvCell(v) { v = String(v); return /[",\r\n]/.test(v) ? '"' + v.replace(/"/g, '""') + '"' : v; }
+  function toCSV(table, eol) { return table.map(function (r) { return r.map(csvCell).join(","); }).join(eol) + eol; }
+  var FORMATS = {
+    qbo3: { label: "QuickBooks Online 3-column", eol: "\r\n", header: ["Date", "Description", "Amount"],
+      row: function (r, f) { return [fmtDate(r.date, f), safeText(r.description), r.amount]; } },
+    qbo4: { label: "QuickBooks Online 4-column", eol: "\r\n", header: ["Date", "Description", "Credit", "Debit"],
+      row: function (r, f) { var c = parseMoney(r.amount), a = money(Math.abs(c)); return [fmtDate(r.date, f), safeText(r.description), isNeg(c) ? "" : a, isNeg(c) ? a : ""]; } },
+    xero: { label: "Xero bank statement", eol: "\r\n", header: ["*Date", "*Amount", "Payee", "Description", "Reference"],
+      row: function (r, f) { return [fmtDate(r.date, f), r.amount, safeText(r.description), "", ""]; } },
+    canonical: { label: "Canonical CSV", eol: "\n", header: FIELDS.concat(["flag", "pair_id"]),
+      row: function (r) { return FIELDS.concat(["flag", "pair_id"]).map(function (k) { return k === "description" || k === "account" || k === "source_file" ? safeText(r[k] || "") : (r[k] || ""); }); } }
+  };
+  function slug(s) { return String(s).toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-+|-+$/g, "") || "all-accounts"; }
+  function buildExport(rows, format, opts) {
+    opts = opts || {};
+    var spec = FORMATS[format];
+    if (!spec) throw InputError("unknown export format " + repr(format));
+    var dateFmt = format === "canonical" ? "ISO" : (opts.dateFormat || "MDY");
+    var sel = rows.filter(function (r) { return !opts.account || r.account === opts.account; })
+      .slice().sort(function (a, b) { return cmp([a.date, a.account, a.source_file, parseInt(a.source_row, 10) || 0], [b.date, b.account, b.source_file, parseInt(b.source_row, 10) || 0]); });
+    var table = [spec.header].concat(sel.map(function (r) { return spec.row(r, dateFmt); }));
+    var span = sel.length ? "_" + sel[0].date + "_" + sel[sel.length - 1].date : "";
+    return { filename: slug(opts.account || "") + "_" + format + span + ".csv", text: toCSV(table, spec.eol), rows: sel.length };
+  }
+
+  var api = { parseMoney: parseMoney, money: money, parseDate: parseDate, parseCSV: parseCSV, detectLayout: detectLayout,
+    normalizeText: normalizeText, decodeBytes: decodeBytes, analyze: analyze, buildExport: buildExport,
+    LAYOUTS: LAYOUTS, CARD_LAYOUTS: CARD_LAYOUTS, FORMATS: FORMATS, SAMPLES: [{"name":"chase_checking_2026-10.csv","account":"Operating Checking","text":"Details,Posting Date,Description,Amount,Type,Balance,Check or Slip #,\nCREDIT,10/01/2026,STRIPE TRANSFER ST-8K2L,\"2,418.60\",ACH_CREDIT,\"9,418.60\",,\nDEBIT,10/02/2026,BLUE HERON CAFE,-6.75,DEBIT_CARD,\"9,411.85\",,\nDEBIT,10/02/2026,BLUE HERON CAFE,-6.75,DEBIT_CARD,\"9,405.10\",,\nDEBIT,10/05/2026,GUSTO PAYROLL 1005,\"-3,120.00\",ACH_DEBIT,\"6,285.10\",,\nDEBIT,10/09/2026,ONLINE TRANSFER TO SAV ...4417,\"-1,000.00\",ACCT_XFER,\"5,285.10\",,\nDEBIT,10/15/2026,CITY OF MAPLE UTILITIES,-142.18,ACH_DEBIT,\"5,142.92\",,\nCREDIT,10/20/2026,STRIPE TRANSFER ST-9P3Q,\"1,975.40\",ACH_CREDIT,\"7,118.32\",,\nDEBIT,10/28/2026,AMEX EPAYMENT ACH PMT,-500.00,ACH_DEBIT,\"6,618.32\",,\nDEBIT,10/31/2026,MONTHLY SERVICE FEE,-15.00,FEE_TRANSACTION,\"6,603.32\",,\nDEBIT,11/01/2026,NORTHWIND HOSTING,-29.00,DEBIT_CARD,\"6,574.32\",,\nCREDIT,11/02/2026,STRIPE TRANSFER ST-1A7C,860.25,ACH_CREDIT,\"7,434.57\",,\nDEBIT,11/03/2026,QUIKFUEL #2231,-48.17,DEBIT_CARD,\"7,386.40\",,\n"},{"name":"chase_checking_2026-11.csv","account":"Operating Checking","text":"Details,Posting Date,Description,Amount,Type,Balance,Check or Slip #,\nDEBIT,11/01/2026,NORTHWIND HOSTING,-29.00,DEBIT_CARD,\"6,574.32\",,\nCREDIT,11/02/2026,STRIPE TRANSFER ST-1A7C,860.25,ACH_CREDIT,\"7,434.57\",,\nDEBIT,11/03/2026,QUIKFUEL #2231,-48.17,DEBIT_CARD,\"7,386.40\",,\nDEBIT,11/05/2026,GUSTO PAYROLL 1105,\"-3,120.00\",ACH_DEBIT,\"4,266.40\",,\nDEBIT,11/12/2026,ONLINE TRANSFER TO SAV ...4417,-500.00,ACCT_XFER,\"3,766.40\",,\nCREDIT,11/16/2026,STRIPE TRANSFER ST-4D2M,\"2,210.90\",ACH_CREDIT,\"5,977.30\",,\nDEBIT,11/25/2026,AMEX EPAYMENT ACH PMT,\"-1,250.00\",ACH_DEBIT,\"4,727.30\",,\nDEBIT,11/30/2026,MONTHLY SERVICE FEE,-15.00,FEE_TRANSACTION,\"4,712.30\",,\n"},{"name":"amex_business_card_2026-11.csv","account":"Business Card","text":"Date,Description,Card Member,Account #,Amount\n10/29/2026,ONLINE PAYMENT - THANK YOU,R OAK,-71004,-500.00\n11/03/2026,ADOBE *CREATIVE CLOUD,R OAK,-71004,54.99\n11/04/2026,ADOBE *CREATIVE CLOUD,R OAK,-71004,54.99\n11/08/2026,DELTA AIR 0062341,R OAK,-71004,412.30\n11/14/2026,PAPER & INK SUPPLY CO,R OAK,-71004,\"1,045.10\"\n11/18/2026,BLUE HERON CAFE,R OAK,-71004,23.75\n11/21/2026,PAPER & INK SUPPLY CO REFUND,R OAK,-71004,-120.00\n11/26/2026,ONLINE PAYMENT - THANK YOU,R OAK,-71004,\"-1,250.00\"\n"},{"name":"bofa_savings_2026-10_2026-11.csv","account":"Business Savings","text":"Description,,Summary Amt.\nBeginning balance as of 10/01/2026,,\"12,000.00\"\nTotal credits,,\"1,502.31\"\nTotal debits,,\"0.00\"\nEnding balance as of 11/30/2026,,\"13,502.31\"\n\nDate,Description,Amount,Running Bal.\n10/01/2026,Beginning balance as of 10/01/2026,,\"12,000.00\"\n10/09/2026,Online Banking transfer from CHK 8812 Conf# 4KQ2,\"1,000.00\",\"13,000.00\"\n10/31/2026,Interest Earned,1.12,\"13,001.12\"\n11/12/2026,Online Banking transfer from CHK 8812 Conf# 7TT9,500.00,\"13,501.12\"\n11/30/2026,Interest Earned,1.19,\"13,502.31\"\n"}] };
+  root.CLD02N = api;
+  if (typeof module !== "undefined" && module.exports) module.exports = api;
+})(typeof window !== "undefined" ? window : globalThis);
+</script>
+<script>
+(function () {
+  "use strict";
+  var N = window.CLD02N;
+  var $ = function (id) { return document.getElementById(id); };
+  var esc = function (s) { return String(s).replace(/[&<>"']/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]; }); };
+  var files = [], result = null, excluded = {};
+
+  // keep CLD-02 attribution on every upsell link, and pass through inbound utm_* params
+  try {
+    var inbound = new URLSearchParams(location.search);
+    document.querySelectorAll("a[data-cta]").forEach(function (a) {
+      var u = new URL(a.href);
+      u.searchParams.set("sku", "CLD-02");
+      u.searchParams.set("utm_source", "CLD-02");
+      ["utm_medium", "utm_campaign", "utm_term"].forEach(function (k) { if (inbound.get(k)) u.searchParams.set("ref_" + k, inbound.get(k)); });
+      a.href = u.toString();
+    });
+  } catch (e) { /* static links already carry sku + utm_source */ }
+
+  function uniqueName(name) {
+    var taken = files.map(function (f) { return f.name; }), base = name, n = 2;
+    while (taken.indexOf(name) >= 0) name = base.replace(/(\.[^.]*)?$/, " (" + (n++) + ")$1");
+    return name;
+  }
+  function defaultAccount(layout) {
+    if (!layout) return "Checking";
+    return N.CARD_LAYOUTS[layout] ? N.LAYOUTS[layout].label + " card" : N.LAYOUTS[layout].label + " account";
+  }
+  function addFile(name, text, account) {
+    var f = { name: uniqueName(name), text: text, layout: "auto", account: account || "" };
+    files.push(f);
+    normalizeOne(f);
+    if (!f.account) f.account = defaultAccount(f.detected);
+    if (f.res) f.res.rows.forEach(function (r) { r.account = f.account; });
+  }
+  function normalizeOne(f) {
+    f.error = ""; f.res = null;
+    try { f.res = N.normalizeText(f.text, f.name, f.account, f.layout); f.detected = f.res.summary.layout; }
+    catch (e) { f.error = e.message; f.detected = null; if (!e.inputError) console.error(e); }
+  }
+
+  function run() {
+    var rows = [];
+    files.forEach(function (f) { if (f.res) f.res.rows.forEach(function (r) { r.account = f.account; rows.push(r); }); });
+    result = rows.length ? N.analyze(rows) : null;
+    render();
+  }
+
+  function layoutSelect(f, i) {
+    var opts = '<option value="auto"' + (f.layout === "auto" ? " selected" : "") + ">Auto" + (f.layout === "auto" && f.detected ? ": " + esc(N.LAYOUTS[f.detected].label) : "") + "</option>";
+    Object.keys(N.LAYOUTS).forEach(function (k) { opts += '<option value="' + k + '"' + (f.layout === k ? " selected" : "") + ">" + esc(N.LAYOUTS[k].label) + "</option>"; });
+    return '<select data-i="' + i + '" data-k="layout" aria-label="Layout for ' + esc(f.name) + '">' + opts + "</select>";
+  }
+  function renderFiles() {
+    $("files-wrap").hidden = !files.length; $("clear").hidden = !files.length;
+    $("files-body").innerHTML = files.map(function (f, i) {
+      var s = f.res && f.res.summary;
+      var status = f.error ? '<span class="err">' + esc(f.error) + "</span>"
+        : '<span class="pill" style="background:var(--ok-bg);color:var(--ok)">OK</span>' + (s.skipped.length ? ' <small style="color:var(--ink-3)">' + s.skipped.length + " skipped</small>" : "");
+      return "<tr><td class=\"fname\">" + esc(f.name) + "</td><td>" + layoutSelect(f, i) + "</td>" +
+        '<td><input type="text" data-i="' + i + '" data-k="account" value="' + esc(f.account) + '" aria-label="Account label for ' + esc(f.name) + '"></td>' +
+        '<td class="num">' + (s ? s.rows : "") + '</td><td class="num">' + (s ? esc(s.net_total) : "") + "</td><td>" + status +
+        ' <button class="btn ghost small" type="button" data-rm="' + i + '" aria-label="Remove ' + esc(f.name) + '">&times;</button></td></tr>';
+    }).join("");
+  }
+  function rowLine(r, extra) {
+    var neg = r.amount.charAt(0) === "-";
+    return '<tr>' + (extra || "") + '<td class="mono">' + esc(r.date) + "</td><td>" + esc(r.account) + "</td><td>" + esc(r.description) +
+      '</td><td class="num' + (neg ? " neg" : "") + '">' + esc(r.amount) + '</td><td class="mono" style="color:var(--ink-3)">' + esc(r.source_file) + ":" + esc(r.source_row) + "</td></tr>";
+  }
+  function uid(r) { return r.source_file + "|" + r.source_row; }
+  function exportRows() { return result ? result.rows.filter(function (r) { return !excluded[uid(r)]; }) : []; }
+
+  function render() {
+    renderFiles();
+    $("results").hidden = $("export").hidden = !result;
+    if (!result) return;
+    var rep = result.report, sm = rep.summary;
+    $("stats").innerHTML =
+      "<div><b>" + rep.input_rows + "</b><span>rows read</span></div>" +
+      "<div><b>" + sm.overlap_duplicates_removed + "</b><span>overlap duplicates removed</span></div>" +
+      "<div><b>" + sm.possible_duplicate_groups + "</b><span>possible double charges</span></div>" +
+      "<div><b>" + (sm.transfers + sm.possible_transfers) + "</b><span>transfers paired</span></div>";
+    $("dups").innerHTML = rep.possible_duplicates.length ? rep.possible_duplicates.map(function (g) {
+      return '<div class="group"><h4><span class="pill dup">' + g.id + "</span>" + esc(g.rows[0].description) + " <small>" + g.count + " &times; " + esc(g.amount) + " in " + esc(g.rows[0].account) + "</small></h4>" +
+        '<div class="scroll"><table><tbody>' + g.rows.map(function (r) {
+          var id = uid(r);
+          return rowLine(r, '<td style="width:34px"><input type="checkbox" data-uid="' + esc(id) + '"' + (excluded[id] ? "" : " checked") + ' aria-label="Include ' + esc(r.description + " " + r.date) + ' in export"></td>');
+        }).join("") + "</tbody></table></div></div>";
+    }).join("") : '<p class="empty">None found.</p>';
+    $("ovl-n").textContent = sm.overlap_duplicates_removed;
+    $("ovl").innerHTML = rep.overlap_duplicates_removed.length ? '<div class="scroll"><table><tbody>' + rep.overlap_duplicates_removed.map(function (r) { return rowLine(r); }).join("") + "</tbody></table></div>" : '<p class="empty">None. No overlapping downloads detected.</p>';
+    $("xfer-n").textContent = rep.transfers.length;
+    $("xfer").innerHTML = rep.transfers.length ? '<div class="scroll"><table><thead><tr><th>ID</th><th>Out of</th><th>Into</th><th class="num">Amount</th><th>Kind</th></tr></thead><tbody>' + rep.transfers.map(function (t) {
+      return '<tr><td class="mono">' + t.id + "</td><td>" + esc(t.from.account) + ' <small style="color:var(--ink-3)">' + esc(t.from.date) + "</small></td><td>" + esc(t.to.account) + ' <small style="color:var(--ink-3)">' + esc(t.to.date) + '</small></td><td class="num">' + esc(t.amount) + '</td><td><span class="pill xfer">' + (t.kind === "transfer" ? "TRANSFER" : "POSSIBLE") + "</span></td></tr>";
+    }).join("") + "</tbody></table></div>" : '<p class="empty">None found.</p>';
+    var LIMIT = 300;
+    $("rows-n").textContent = result.rows.length;
+    $("rows").innerHTML = result.rows.slice(0, LIMIT).map(function (r) {
+      var pill = r.flag === "possible_duplicate" ? '<span class="pill dup">' + r.pair_id + "</span>" : r.flag ? '<span class="pill xfer">' + r.pair_id + "</span>" : "";
+      if (excluded[uid(r)]) pill += ' <span class="pill ovl">EXCLUDED</span>';
+      return '<tr><td class="mono">' + esc(r.date) + "</td><td>" + esc(r.account) + "</td><td>" + esc(r.description) + '</td><td class="num' + (r.amount.charAt(0) === "-" ? " neg" : "") + '">' + esc(r.amount) + "</td><td>" + pill + "</td></tr>";
+    }).join("");
+    $("rows-more").textContent = result.rows.length > LIMIT ? "Showing the first " + LIMIT + " rows. The download contains all of them." : "";
+
+    var accts = [], sel = $("x-account"), prev = sel.value;
+    result.rows.forEach(function (r) { if (accts.indexOf(r.account) < 0) accts.push(r.account); });
+    sel.innerHTML = accts.map(function (a) { return '<option value="' + esc(a) + '">' + esc(a) + "</option>"; }).join("") + '<option value="">All accounts</option>';
+    sel.value = accts.indexOf(prev) >= 0 || (prev === "" && sel.dataset.touched) ? prev : accts[0];
+    renderExport();
+  }
+
+  function currentExport() {
+    return N.buildExport(exportRows(), $("x-format").value, { account: $("x-account").value, dateFormat: $("x-date").value });
+  }
+  function renderExport() {
+    if (!result) return;
+    var fmt = $("x-format").value, x = currentExport();
+    $("x-date").disabled = fmt === "canonical";
+    var hint = x.rows + " rows → " + x.filename + ". ";
+    if ((fmt === "qbo3" || fmt === "qbo4" || fmt === "xero") && !$("x-account").value) hint += "QuickBooks and Xero import one bank account per file: pick a single account. ";
+    if (fmt === "qbo3" || fmt === "qbo4") hint += "In QuickBooks Online: Banking → Upload transactions → choose this file.";
+    else if (fmt === "xero") hint += "In Xero: the bank account → Manage account → Import a statement.";
+    else hint += "Feeds the CLD-02 ledger reconciler in the skill pack.";
+    $("x-hint").textContent = hint;
+    var lines = x.text.split(/\r?\n/);
+    $("peek").textContent = lines.slice(0, 8).join("\n") + (lines.length > 9 ? "\n…" : "");
+  }
+
+  function download() {
+    var x = currentExport();
+    var url = URL.createObjectURL(new Blob([x.text], { type: "text/csv;charset=utf-8" }));
+    var a = document.createElement("a");
+    a.href = url; a.download = x.filename; document.body.appendChild(a); a.click(); a.remove();
+    setTimeout(function () { URL.revokeObjectURL(url); }, 1000);
+  }
+
+  function readFiles(list) {
+    var arr = Array.prototype.slice.call(list || []);
+    Promise.all(arr.map(function (file) {
+      return file.arrayBuffer().then(function (buf) { return { name: file.name, text: N.decodeBytes(new Uint8Array(buf)) }; });
+    })).then(function (loaded) { loaded.forEach(function (l) { addFile(l.name, l.text); }); run(); });
+  }
+
+  // ---- events
+  $("files").addEventListener("change", function (e) { readFiles(e.target.files); e.target.value = ""; });
+  var drop = $("drop");
+  ["dragenter", "dragover"].forEach(function (t) { drop.addEventListener(t, function (e) { e.preventDefault(); drop.classList.add("over"); }); });
+  ["dragleave", "drop"].forEach(function (t) { drop.addEventListener(t, function (e) { e.preventDefault(); drop.classList.remove("over"); }); });
+  drop.addEventListener("drop", function (e) { readFiles(e.dataTransfer && e.dataTransfer.files); });
+  $("load-sample").addEventListener("click", function () {
+    files = []; excluded = {};
+    N.SAMPLES.forEach(function (s) { addFile(s.name, s.text, s.account); });
+    run();
+    $("results").scrollIntoView({ behavior: "smooth", block: "start" });
+  });
+  $("clear").addEventListener("click", function () { files = []; excluded = {}; run(); });
+  $("files-body").addEventListener("change", function (e) {
+    var i = +e.target.dataset.i, k = e.target.dataset.k, f = files[i];
+    if (!f) return;
+    if (k === "layout") { f.layout = e.target.value; normalizeOne(f); }
+    if (k === "account") f.account = e.target.value.trim() || defaultAccount(f.detected);
+    run();
+  });
+  $("files-body").addEventListener("click", function (e) {
+    var b = e.target.closest("[data-rm]");
+    if (b) { files.splice(+b.dataset.rm, 1); run(); }
+  });
+  $("dups").addEventListener("change", function (e) {
+    var id = e.target.dataset.uid;
+    if (!id) return;
+    if (e.target.checked) delete excluded[id]; else excluded[id] = true;
+    render();
+  });
+  ["x-format", "x-date"].forEach(function (id) { $(id).addEventListener("change", renderExport); });
+  $("x-account").addEventListener("change", function () { $("x-account").dataset.touched = "1"; renderExport(); });
+  $("download").addEventListener("click", download);
+})();
+</script>
+</body>
+</html>

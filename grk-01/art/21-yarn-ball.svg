@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 612 792" width="612" height="792" role="img" aria-labelledby="title">
+<title id="title">Yarn Ball</title>
+<rect width="612" height="792" fill="#ffffff"/>
+<path d="M 61.09 323.58 L 61.09 323.58 C 63.93 320.2 68.98 319.76 72.36 322.6 L 289.92 505.15 C 293.31 507.99 293.75 513.03 290.91 516.42 L 290.91 516.42 C 288.07 519.8 283.02 520.24 279.64 517.4 L 62.08 334.85 C 58.69 332.01 58.25 326.97 61.09 323.58 Z" fill="#ffffff" stroke="#000000" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" data-region="1"/>
+<path d="M 407.06 291.1 L 407.06 291.1 C 410.34 294.05 410.61 299.11 407.65 302.4 L 204.24 528.31 C 201.28 531.59 196.22 531.86 192.94 528.9 L 192.94 528.9 C 189.66 525.95 189.39 520.89 192.35 517.6 L 395.76 291.69 C 398.72 288.41 403.78 288.14 407.06 291.1 Z" fill="#ffffff" stroke="#000000" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" data-region="2"/>
+<path d="M 418 430 C 418 491.86 367.86 542 306 542 C 244.14 542 194 491.86 194 430 C 194 368.14 244.14 318 306 318 C 367.86 318 418 368.14 418 430 Z" fill="#ffffff" stroke="#000000" stroke-width="10" stroke-linecap="round" stroke-linejoin="round" data-region="3"/>
+<path d="M 220 400 C 277.33 366.67 334.67 369.33 392 408" fill="none" stroke="#000000" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 214 455 C 278 485 339.33 482.67 398 448" fill="none" stroke="#000000" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 248 360 C 296 332 339.33 334.67 378 368" fill="none" stroke="#000000" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 378 510 C 426 543.33 436 574.67 408 604" fill="none" stroke="#000000" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 412 616 C 412 624.84 404.84 632 396 632 C 387.16 632 380 624.84 380 616 C 380 607.16 387.16 600 396 600 C 404.84 600 412 607.16 412 616 Z" fill="#ffffff" stroke="#000000" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" data-region="4"/>
+<path d="M 48 22 L 564 22 C 575.05 22 584 30.95 584 42 L 584 750 C 584 761.05 575.05 770 564 770 L 48 770 C 36.95 770 28 761.05 28 750 L 28 42 C 28 30.95 36.95 22 48 22 Z" fill="none" stroke="#000000" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 56 36 L 556 36 C 563.73 36 570 42.27 570 50 L 570 742 C 570 749.73 563.73 756 556 756 L 56 756 C 48.27 756 42 749.73 42 742 L 42 50 C 42 42.27 48.27 36 56 36 Z" fill="none" stroke="#000000" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="64" y="64" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#000000">Bold &amp; Easy</text>
+<text x="548" y="64" text-anchor="end" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#000000">GRK-01</text>
+<text x="306" y="702" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="26" fill="#000000">Yarn Ball</text>
+<text x="306" y="732" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="15" fill="#000000">21  /  40</text>
+</svg>

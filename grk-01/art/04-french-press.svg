@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 612 792" width="612" height="792" role="img" aria-labelledby="title">
+<title id="title">French Press</title>
+<rect width="612" height="792" fill="#ffffff"/>
+<path d="M 379.15 317.12 C 408.24 311.99 437.59 324.66 453.83 349.34 C 470.06 374.02 470.06 405.98 453.83 430.66 C 437.59 455.34 408.24 468.01 379.15 462.88 L 384.01 435.3 C 402.1 438.49 420.34 430.62 430.43 415.28 C 440.52 399.94 440.52 380.06 430.43 364.72 C 420.34 349.38 402.1 341.51 384.01 344.7 Z" fill="#ffffff" stroke="#000000" stroke-width="10" stroke-linecap="round" stroke-linejoin="round" data-region="1"/>
+<path d="M 244 248 L 358 248 C 367.94 248 376 256.06 376 266 L 376 530 C 376 539.94 367.94 548 358 548 L 244 548 C 234.06 548 226 539.94 226 530 L 226 266 C 226 256.06 234.06 248 244 248 Z" fill="#ffffff" stroke="#000000" stroke-width="10" stroke-linecap="round" stroke-linejoin="round" data-region="2"/>
+<path d="M 376 248 C 376 259.05 342.42 268 301 268 C 259.58 268 226 259.05 226 248 C 226 236.95 259.58 228 301 228 C 342.42 228 376 236.95 376 248 Z" fill="#ffffff" stroke="#000000" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" data-region="3"/>
+<path d="M 359 430 C 359 438.84 333.03 446 301 446 C 268.97 446 243 438.84 243 430 C 243 421.16 268.97 414 301 414 C 333.03 414 359 421.16 359 430 Z" fill="#ffffff" stroke="#000000" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" data-region="4"/>
+<path d="M 224 196 L 378 196 C 383.52 196 388 200.48 388 206 L 388 226 C 388 231.52 383.52 236 378 236 L 224 236 C 218.48 236 214 231.52 214 226 L 214 206 C 214 200.48 218.48 196 224 196 Z" fill="#ffffff" stroke="#000000" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" data-region="5"/>
+<path d="M 296 118 L 304 118 C 307.31 118 310 120.69 310 124 L 310 202 C 310 205.31 307.31 208 304 208 L 296 208 C 292.69 208 290 205.31 290 202 L 290 124 C 290 120.69 292.69 118 296 118 Z" fill="#ffffff" stroke="#000000" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" data-region="6"/>
+<path d="M 318 108 C 318 117.94 309.94 126 300 126 C 290.06 126 282 117.94 282 108 C 282 98.06 290.06 90 300 90 C 309.94 90 318 98.06 318 108 Z" fill="#ffffff" stroke="#000000" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" data-region="7"/>
+<path d="M 218 532 L 384 532 C 388.42 532 392 535.58 392 540 L 392 550 C 392 554.42 388.42 558 384 558 L 218 558 C 213.58 558 210 554.42 210 550 L 210 540 C 210 535.58 213.58 532 218 532 Z" fill="#ffffff" stroke="#000000" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" data-region="8"/>
+<path d="M 48 22 L 564 22 C 575.05 22 584 30.95 584 42 L 584 750 C 584 761.05 575.05 770 564 770 L 48 770 C 36.95 770 28 761.05 28 750 L 28 42 C 28 30.95 36.95 22 48 22 Z" fill="none" stroke="#000000" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 56 36 L 556 36 C 563.73 36 570 42.27 570 50 L 570 742 C 570 749.73 563.73 756 556 756 L 56 756 C 48.27 756 42 749.73 42 742 L 42 50 C 42 42.27 48.27 36 56 36 Z" fill="none" stroke="#000000" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="64" y="64" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#000000">Bold &amp; Easy</text>
+<text x="548" y="64" text-anchor="end" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#000000">GRK-01</text>
+<text x="306" y="702" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="26" fill="#000000">French Press</text>
+<text x="306" y="732" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="15" fill="#000000">4  /  40</text>
+</svg>

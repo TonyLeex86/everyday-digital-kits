@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 612 792" width="612" height="792" role="img" aria-labelledby="title">
+<title id="title">Fuzzy Slippers</title>
+<rect width="612" height="792" fill="#ffffff"/>
+<path d="M 526 590 C 526 602.15 427.5 612 306 612 C 184.5 612 86 602.15 86 590 C 86 577.85 184.5 568 306 568 C 427.5 568 526 577.85 526 590 Z" fill="#ffffff" stroke="#000000" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" data-region="1"/>
+<path d="M 228 448 C 236 490 214 524 168 528 L 86 524 C 46 520 42 468 92 452 C 140 430 190 424 228 448 Z" fill="#ffffff" stroke="#000000" stroke-width="10" stroke-linecap="round" stroke-linejoin="round" data-region="2"/>
+<path d="M 384 448 C 376 490 398 524 444 528 L 526 524 C 566 520 570 468 520 452 C 472 430 422 424 384 448 Z" fill="#ffffff" stroke="#000000" stroke-width="10" stroke-linecap="round" stroke-linejoin="round" data-region="3"/>
+<path d="M 236 452 C 236 460.84 222.57 468 206 468 C 189.43 468 176 460.84 176 452 C 176 443.16 189.43 436 206 436 C 222.57 436 236 443.16 236 452 Z" fill="#ffffff" stroke="#000000" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" data-region="4"/>
+<path d="M 376 452 C 376 460.84 389.43 468 406 468 C 422.57 468 436 460.84 436 452 C 436 443.16 422.57 436 406 436 C 389.43 436 376 443.16 376 452 Z" fill="#ffffff" stroke="#000000" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" data-region="5"/>
+<path d="M 92 468 C 92 480.15 82.15 490 70 490 C 57.85 490 48 480.15 48 468 C 48 455.85 57.85 446 70 446 C 82.15 446 92 455.85 92 468 Z" fill="#ffffff" stroke="#000000" stroke-width="10" stroke-linecap="round" stroke-linejoin="round" data-region="6"/>
+<path d="M 520 468 C 520 480.15 529.85 490 542 490 C 554.15 490 564 480.15 564 468 C 564 455.85 554.15 446 542 446 C 529.85 446 520 455.85 520 468 Z" fill="#ffffff" stroke="#000000" stroke-width="10" stroke-linecap="round" stroke-linejoin="round" data-region="7"/>
+<path d="M 48 22 L 564 22 C 575.05 22 584 30.95 584 42 L 584 750 C 584 761.05 575.05 770 564 770 L 48 770 C 36.95 770 28 761.05 28 750 L 28 42 C 28 30.95 36.95 22 48 22 Z" fill="none" stroke="#000000" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 56 36 L 556 36 C 563.73 36 570 42.27 570 50 L 570 742 C 570 749.73 563.73 756 556 756 L 56 756 C 48.27 756 42 749.73 42 742 L 42 50 C 42 42.27 48.27 36 56 36 Z" fill="none" stroke="#000000" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="64" y="64" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#000000">Bold &amp; Easy</text>
+<text x="548" y="64" text-anchor="end" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#000000">GRK-01</text>
+<text x="306" y="702" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="26" fill="#000000">Fuzzy Slippers</text>
+<text x="306" y="732" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="15" fill="#000000">18  /  40</text>
+</svg>

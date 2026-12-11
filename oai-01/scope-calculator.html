@@ -1,0 +1,233 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Free Website Redesign Scope &amp; Fixed-Fee Risk Calculator</title>
+<meta name="description" content="Estimate redesign effort, check how a proposed fixed fee covers the work, and print a kickoff summary.">
+<link rel="canonical" href="https://tonyleex86.github.io/everyday-digital-kits/oai-01/scope-calculator.html">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebApplication",
+  "name": "Free Website Redesign Scope & Fixed-Fee Risk Calculator",
+  "url": "https://tonyleex86.github.io/everyday-digital-kits/oai-01/scope-calculator.html",
+  "description": "Estimate redesign effort, compare a proposed fixed fee with a risk-adjusted target, and print a kickoff summary.",
+  "applicationCategory": "BusinessApplication",
+  "operatingSystem": "Any",
+  "isAccessibleForFree": true,
+  "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" }
+}
+</script>
+<style>
+  * { box-sizing: border-box; }
+  body { margin: 0; background: #edf0ec; color: #162b27; font: 1rem/1.5 system-ui, sans-serif; }
+  main { max-width: 71rem; margin: auto; padding: clamp(1rem, 4vw, 3rem); }
+  header { background: #163a35; color: #fffdf2; padding: clamp(1.25rem, 5vw, 3.5rem); border-radius: 1rem; }
+  header a { color: #e5f3b7; }
+  h1 { font: 500 clamp(2.1rem, 5.5vw, 4.5rem)/1.05 Georgia, serif; max-width: 21ch; margin: .4em 0; }
+  h2, h3 { margin-top: 0; }
+  p { margin: .55rem 0 1rem; }
+  header p { margin-bottom: 0; }
+  .layout, .fields, .totals { display: grid; gap: 1rem; }
+  .layout { margin-top: 1rem; align-items: start; }
+  form, #summary { min-width: 0; background: #fffdf8; border: 1px solid #d8dfd6; padding: clamp(1rem, 3vw, 1.7rem); border-radius: 1rem; }
+  fieldset { margin: 0 0 1.25rem; padding: 0; border: 0; min-width: 0; }
+  legend { font-weight: 700; padding: 0; margin-bottom: .5rem; }
+  label { display: grid; gap: .25rem; font-size: .93rem; }
+  input, select, button { font: inherit; }
+  input, select { width: 100%; min-width: 0; border: 1px solid #778780; border-radius: .4rem; background: white; color: inherit; padding: .5rem; }
+  :focus-visible { outline: 3px solid #a74722; outline-offset: 3px; }
+  .totals { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .totals div { background: #eaf1e6; padding: .75rem; border-radius: .5rem; }
+  dt { font-size: .92rem; }
+  dd { margin: .15rem 0 0; font-weight: 700; overflow-wrap: anywhere; }
+  .totals dd { font-size: 1.25rem; }
+  .scope div { display: flex; justify-content: space-between; gap: 1rem; border-top: 1px solid #d8dfd6; padding: .35rem 0; }
+  .scope dd { text-align: right; }
+  ul { padding-inline-start: 1.3rem; }
+  li + li { margin-top: .35rem; }
+  details { margin: 1rem 0; }
+  summary { cursor: pointer; font-weight: 700; }
+  button, .cta { display: inline-block; border: 0; border-radius: .45rem; background: #163a35; color: white; padding: .6rem .85rem; font-weight: 700; cursor: pointer; }
+  footer { margin: 1rem 0 0; padding: 1rem; }
+  @media (min-width: 33rem) { .fields { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+  @media (min-width: 58rem) { .layout { grid-template-columns: 1fr 1fr; } }
+  @media print {
+    body, #summary, .totals div { background: white; color: black; }
+    main, #summary { padding: 0; max-width: none; }
+    header, form, footer, button, details, noscript { display: none; }
+    .layout { display: block; margin: 0; }
+    #summary { border: 0; }
+    .totals div, li, .scope div { break-inside: avoid; }
+  }
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <a href="index.html">Website Redesign Kickoff Kit</a>
+    <h1>Free Website Redesign Scope &amp; Fixed-Fee Risk Calculator</h1>
+    <p>Estimate the hours, compare your fee with a buffered target, and save the assumptions for kickoff.</p>
+  </header>
+
+  <noscript><p>Enable JavaScript to calculate and print a kickoff summary.</p></noscript>
+  <div class="layout">
+    <form id="calculator">
+      <h2>Project inputs</h2>
+      <fieldset>
+        <legend>Scope</legend>
+        <div class="fields">
+          <label>Pages <input name="pages" type="number" min="1" max="1000" value="5" required></label>
+          <label>Unique page templates <input name="templates" type="number" min="1" max="1000" value="2" required></label>
+          <label>Included revision rounds <input name="revisions" type="number" min="0" max="100" value="2" required></label>
+          <label>Integrations <input name="integrations" type="number" min="0" max="100" value="1" required></label>
+        </div>
+      </fieldset>
+      <fieldset>
+        <legend>Kickoff readiness</legend>
+        <div class="fields">
+          <label>Copy and assets
+            <select name="content">
+              <option value="0">Ready</option>
+              <option value="10" selected>Some outstanding</option>
+              <option value="20">Mostly outstanding</option>
+            </select>
+          </label>
+          <label>Approval process
+            <select name="approvals">
+              <option value="0">One named approver</option>
+              <option value="10">Several approvers</option>
+              <option value="20">Approver unconfirmed</option>
+            </select>
+          </label>
+        </div>
+      </fieldset>
+      <fieldset>
+        <legend>Pricing in USD</legend>
+        <div class="fields">
+          <label>Target hourly rate <input name="rate" type="number" min="0.01" max="10000" step="0.01" value="100" required></label>
+          <label>Proposed fixed fee (optional) <input name="fee" type="number" min="0" max="1000000000" step="0.01" placeholder="Enter a fee"></label>
+        </div>
+      </fieldset>
+      <button type="submit">Calculate scope and risk</button>
+      <details>
+        <summary>Estimation assumptions</summary>
+        <p>Base hours include 8 hours for kickoff, QA, and launch, plus 1.5 per page, 6 per unique template, 2 per revision round per template, and 4 per integration.</p>
+        <p>The buffer starts at 10%. Add 10 or 20 percentage points for each readiness risk, plus 5 points for more than two revision rounds and 10 for more than two integrations. The fee target is buffered hours times your rate, rounded up to the next dollar.</p>
+        <p>These are planning assumptions for a marketing site. Budget separately for copywriting, complex integrations, licenses, and taxes.</p>
+      </details>
+    </form>
+
+    <section id="summary" aria-labelledby="summary-title">
+      <h2 id="summary-title">Redesign kickoff summary</h2>
+      <p id="status" role="status">Calculate scope to see the estimate.</p>
+      <div id="results" hidden>
+        <dl class="totals">
+          <div><dt>Base effort</dt><dd id="base-hours"></dd></div>
+          <div><dt>Buffered effort</dt><dd id="buffered-hours"></dd></div>
+          <div><dt>Fixed-fee target</dt><dd id="target"></dd></div>
+          <div><dt>Risk buffer</dt><dd id="buffer"></dd></div>
+        </dl>
+        <dl id="assumptions" class="scope"></dl>
+        <h3>Confirm before kickoff</h3>
+        <ul id="decisions"></ul>
+        <button id="print" type="button">Print / save as PDF</button>
+      </div>
+    </section>
+  </div>
+  <footer>
+    <p>Need editable worksheets for intake, content tracking, and sign-off?</p>
+    <a class="cta" href="https://tonyleex86.gumroad.com/l/oai-01-redesign-kickoff-kit?sku=OAI-01&amp;utm_campaign=OAI-01">Get the Website Redesign Kickoff Kit</a>
+  </footer>
+</main>
+<script>
+  const form = document.getElementById('calculator');
+  const { pages, templates, revisions, integrations, content, approvals, rate, fee } = form.elements;
+  const results = document.getElementById('results');
+  const status = document.getElementById('status');
+  const money = new Intl.NumberFormat('en-US', { style: 'currency', currency: 'USD' });
+  const hours = new Intl.NumberFormat('en-US', { maximumFractionDigits: 2 });
+
+  function updateEstimate() {
+    templates.setCustomValidity(templates.valueAsNumber > pages.valueAsNumber
+      ? 'Unique templates cannot exceed the number of pages.' : '');
+    if (!form.checkValidity()) {
+      results.hidden = true;
+      status.textContent = 'Check the project inputs to calculate an estimate.';
+      return;
+    }
+
+    const pageCount = pages.valueAsNumber;
+    const templateCount = templates.valueAsNumber;
+    const revisionCount = revisions.valueAsNumber;
+    const integrationCount = integrations.valueAsNumber;
+    const base = 8 + 1.5 * pageCount + 6 * templateCount + 2 * revisionCount * templateCount + 4 * integrationCount;
+    const buffer = 10 + Number(content.value) + Number(approvals.value)
+      + (revisionCount > 2 ? 5 : 0) + (integrationCount > 2 ? 10 : 0);
+    const buffered = base * (100 + buffer) / 100;
+    const rateInCents = Math.round(rate.valueAsNumber * 100);
+    const target = Math.ceil(base * (100 + buffer) * rateInCents / 10000);
+    const proposed = fee.valueAsNumber;
+
+    document.getElementById('base-hours').textContent = hours.format(base) + ' hr';
+    document.getElementById('buffered-hours').textContent = hours.format(buffered) + ' hr';
+    document.getElementById('target').textContent = money.format(target);
+    document.getElementById('buffer').textContent = buffer + '%';
+
+    const assumptions = document.getElementById('assumptions');
+    assumptions.replaceChildren();
+    for (const [label, value] of [
+      ['Pages / templates', pageCount + ' / ' + templateCount],
+      ['Revision rounds / integrations', revisionCount + ' / ' + integrationCount],
+      ['Copy and assets', content.selectedOptions[0].text],
+      ['Approval process', approvals.selectedOptions[0].text],
+      ['Hourly rate', money.format(rate.valueAsNumber)],
+      ['Proposed fee', Number.isNaN(proposed) ? 'Pending' : money.format(proposed)]
+    ]) {
+      const row = document.createElement('div');
+      const term = document.createElement('dt');
+      const detail = document.createElement('dd');
+      term.textContent = label;
+      detail.textContent = value;
+      row.append(term, detail);
+      assumptions.append(row);
+    }
+
+    const decisions = [
+      'Confirm the page inventory, template list, and what each integration must do.',
+      'Agree on feedback deadlines and how to quote changes beyond the included scope.'
+    ];
+    if (Number(content.value)) decisions.push('Assign an owner and delivery date for outstanding copy and assets.');
+    if (Number(approvals.value)) decisions.push('Name the final approver and agree on how feedback will be consolidated.');
+    if (revisionCount > 2) decisions.push('Define what counts as a revision round and when each round closes.');
+    if (integrationCount > 2) decisions.push('Confirm access and acceptance criteria for each integration before quoting.');
+    const decisionList = document.getElementById('decisions');
+    decisionList.replaceChildren();
+    for (const decision of decisions) {
+      const item = document.createElement('li');
+      item.textContent = decision;
+      decisionList.append(item);
+    }
+
+    const gap = Math.round(proposed * 100) - target * 100;
+    let message = 'Add a proposed fee to check coverage against the buffered target.';
+    if (!Number.isNaN(gap)) {
+      if (gap === 0) message = 'The proposed fee matches the buffered target.';
+      if (gap < 0) message = 'The proposed fee is ' + money.format(-gap / 100) + ' below the buffered target.';
+      if (gap > 0) message = 'The proposed fee is ' + money.format(gap / 100) + ' above the buffered target.';
+    }
+    if (status.textContent !== message) status.textContent = message;
+    results.hidden = false;
+  }
+
+  form.addEventListener('input', updateEstimate);
+  form.addEventListener('submit', event => {
+    event.preventDefault();
+    updateEstimate();
+  });
+  document.getElementById('print').addEventListener('click', () => window.print());
+  updateEstimate();
+</script>
+</body>
+</html>

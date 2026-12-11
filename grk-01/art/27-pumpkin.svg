@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 612 792" width="612" height="792" role="img" aria-labelledby="title">
+<title id="title">Pumpkin</title>
+<rect width="612" height="792" fill="#ffffff"/>
+<path d="M 286 450 C 286 515.17 253.76 568 214 568 C 174.24 568 142 515.17 142 450 C 142 384.83 174.24 332 214 332 C 253.76 332 286 384.83 286 450 Z" fill="#ffffff" stroke="#000000" stroke-width="10" stroke-linecap="round" stroke-linejoin="round" data-region="1"/>
+<path d="M 470 450 C 470 515.17 437.76 568 398 568 C 358.24 568 326 515.17 326 450 C 326 384.83 358.24 332 398 332 C 437.76 332 470 384.83 470 450 Z" fill="#ffffff" stroke="#000000" stroke-width="10" stroke-linecap="round" stroke-linejoin="round" data-region="2"/>
+<path d="M 332 440 C 332 512.9 295.29 572 250 572 C 204.71 572 168 512.9 168 440 C 168 367.1 204.71 308 250 308 C 295.29 308 332 367.1 332 440 Z" fill="#ffffff" stroke="#000000" stroke-width="10" stroke-linecap="round" stroke-linejoin="round" data-region="3"/>
+<path d="M 444 440 C 444 512.9 407.29 572 362 572 C 316.71 572 280 512.9 280 440 C 280 367.1 316.71 308 362 308 C 407.29 308 444 367.1 444 440 Z" fill="#ffffff" stroke="#000000" stroke-width="10" stroke-linecap="round" stroke-linejoin="round" data-region="4"/>
+<path d="M 398 435 C 398 513.42 356.81 577 306 577 C 255.19 577 214 513.42 214 435 C 214 356.58 255.19 293 306 293 C 356.81 293 398 356.58 398 435 Z" fill="#ffffff" stroke="#000000" stroke-width="10" stroke-linecap="round" stroke-linejoin="round" data-region="5"/>
+<path d="M 288.6 213.39 L 296.21 210.92 C 304.61 208.19 313.64 212.79 316.37 221.19 L 333.67 274.45 C 336.4 282.85 331.81 291.88 323.4 294.61 L 315.79 297.08 C 307.39 299.81 298.36 295.21 295.63 286.81 L 278.33 233.55 C 275.6 225.15 280.19 216.12 288.6 213.39 Z" fill="#ffffff" stroke="#000000" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" data-region="6"/>
+<path d="M 348 268 C 389.75 251.36 404.94 208.01 406.78 187.1 C 387.46 195.31 350.92 223.15 348 268 Z" fill="#ffffff" stroke="#000000" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" data-region="7"/>
+<path d="M 348 268 L 398.55 198.42" fill="none" stroke="#000000" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 48 22 L 564 22 C 575.05 22 584 30.95 584 42 L 584 750 C 584 761.05 575.05 770 564 770 L 48 770 C 36.95 770 28 761.05 28 750 L 28 42 C 28 30.95 36.95 22 48 22 Z" fill="none" stroke="#000000" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 56 36 L 556 36 C 563.73 36 570 42.27 570 50 L 570 742 C 570 749.73 563.73 756 556 756 L 56 756 C 48.27 756 42 749.73 42 742 L 42 50 C 42 42.27 48.27 36 56 36 Z" fill="none" stroke="#000000" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="64" y="64" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#000000">Bold &amp; Easy</text>
+<text x="548" y="64" text-anchor="end" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#000000">GRK-01</text>
+<text x="306" y="702" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="26" fill="#000000">Pumpkin</text>
+<text x="306" y="732" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="15" fill="#000000">27  /  40</text>
+</svg>

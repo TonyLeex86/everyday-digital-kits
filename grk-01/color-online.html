@@ -1,0 +1,640 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Free Click-to-Color Cozy Canvas &amp; Printable Page Maker — GRK-01</title>
+<meta name="description" content="Color the free GRK-01 sample in the browser: Cocoa Mug, Teapot, and Teacup. Tap a color, tap a shape, then print the page or download a PNG. The 40-page pack is $6.99.">
+<link rel="canonical" href="https://tonyleex86.github.io/everyday-digital-kits/grk-01/color-online.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Everyday Digital Kits">
+<meta property="og:locale" content="en_US">
+<meta property="og:title" content="Free Click-to-Color Cozy Canvas &amp; Printable Page Maker — GRK-01">
+<meta property="og:description" content="Tap-to-fill the three free GRK-01 cozy pages, then print or download a PNG. Full 40-page pack is $6.99.">
+<meta property="og:url" content="https://tonyleex86.github.io/everyday-digital-kits/grk-01/color-online.html">
+<meta property="og:image" content="https://tonyleex86.github.io/everyday-digital-kits/grk-01/art/01-cocoa-mug.svg">
+<meta property="og:image:alt" content="Bold line drawing of a cocoa mug, the first free GRK-01 sample page">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebApplication",
+  "name": "Free Click-to-Color Cozy Canvas & Printable Page Maker",
+  "alternateName": "GRK-01 free sample colorer",
+  "url": "https://tonyleex86.github.io/everyday-digital-kits/grk-01/color-online.html",
+  "image": "https://tonyleex86.github.io/everyday-digital-kits/grk-01/art/01-cocoa-mug.svg",
+  "description": "A free in-browser canvas for the GRK-01 sample. Tap a palette color to fill Cocoa Mug, Teapot, or Teacup, then print the page or download a PNG. No account and no upload.",
+  "applicationCategory": "DesignApplication",
+  "operatingSystem": "Any",
+  "browserRequirements": "Requires JavaScript. Runs entirely in the browser with no download and no account.",
+  "isAccessibleForFree": true,
+  "inLanguage": "en",
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "USD",
+    "availability": "https://schema.org/InStock"
+  },
+  "featureList": [
+    "Palette picker",
+    "Tap to fill Cocoa Mug, Teapot, and Teacup",
+    "Print the colored page",
+    "Download a PNG"
+  ],
+  "about": {
+    "@type": "Product",
+    "name": "Bold & Easy Large-Print Cozy Objects",
+    "sku": "GRK-01",
+    "url": "https://tonyleex86.github.io/everyday-digital-kits/grk-01/"
+  }
+}
+</script>
+<style>
+  :root {
+    --paper: #f4eee4;
+    --ink: #1d1a16;
+    --card: #fffaf3;
+    --line: #e3d5c3;
+    --terra: #c4554a;
+    --sage: #2f4a3c;
+    --muted: #5e564c;
+  }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body {
+    margin: 0;
+    color: var(--ink);
+    background:
+      radial-gradient(880px 380px at 8% -12%, #fffaf3, transparent 58%),
+      var(--paper);
+    font-family: Georgia, "Iowan Old Style", Palatino, "Palatino Linotype", serif;
+    line-height: 1.45;
+  }
+  a { color: var(--sage); }
+  button, input { font: inherit; }
+  .skip {
+    position: absolute;
+    left: 12px;
+    top: -40px;
+    background: var(--ink);
+    color: white;
+    padding: 8px 12px;
+    z-index: 3;
+  }
+  .skip:focus { top: 12px; }
+  header, main, footer { width: min(1120px, calc(100% - 32px)); margin: 0 auto; }
+  header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 16px;
+    padding: 22px 0 8px;
+  }
+  .sku {
+    display: inline-block;
+    border: 1.5px solid var(--ink);
+    border-radius: 999px;
+    padding: 2px 10px;
+    font-family: "Avenir Next", "Segoe UI", sans-serif;
+    font-size: 13px;
+    letter-spacing: 0.08em;
+  }
+  .nav {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 16px;
+    font-family: "Avenir Next", "Segoe UI", sans-serif;
+    font-size: 14px;
+  }
+  h1 { font-size: clamp(36px, 5vw, 58px); line-height: 0.96; margin: 10px 0 12px; font-weight: 600; }
+  h2 { font-size: 28px; margin: 0 0 8px; }
+  .lede { font-size: 20px; max-width: 40rem; margin-top: 0; }
+  .muted { color: var(--muted); }
+  .kicker {
+    font-family: "Avenir Next", "Segoe UI", sans-serif;
+    font-size: 14px;
+    letter-spacing: 0.04em;
+    margin: 18px 0 0;
+  }
+  .studio {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(240px, 300px);
+    gap: 18px;
+    align-items: start;
+    margin: 8px 0 28px;
+  }
+  .stage-card, .controls, .upsell {
+    background: var(--card);
+    border: 1px solid var(--line);
+    border-radius: 18px;
+  }
+  .stage-card { padding: 14px; }
+  .controls { padding: 16px; position: sticky; top: 12px; }
+  .stage-head, .stage-foot {
+    display: flex;
+    justify-content: space-between;
+    gap: 12px;
+    align-items: baseline;
+    font-family: "Avenir Next", "Segoe UI", sans-serif;
+  }
+  .stage-head h2 { font-family: Georgia, serif; font-size: 28px; margin: 0; }
+  #chooser {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 8px;
+    margin-bottom: 10px;
+  }
+  .page-pick {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+    align-items: center;
+    padding: 6px 6px 8px;
+    background: white;
+    border: 1px solid var(--line);
+    border-radius: 12px;
+    cursor: pointer;
+    color: var(--ink);
+    font-family: "Avenir Next", "Segoe UI", sans-serif;
+    font-size: 13px;
+  }
+  .page-pick[aria-pressed="true"] { outline: 2px solid var(--terra); outline-offset: 1px; }
+  .page-pick svg { width: 100%; height: auto; display: block; pointer-events: none; border-radius: 6px; }
+  #stage {
+    background: white;
+    border-radius: 12px;
+    overflow: hidden;
+    border: 1px solid var(--line);
+    margin: 8px 0;
+    touch-action: manipulation;
+  }
+  #stage svg { width: 100%; height: auto; display: block; }
+  #stage [data-region] { cursor: pointer; }
+  #stage [data-region]:hover { stroke: var(--terra); }
+  #stage [data-region]:focus { outline: 3px solid var(--terra); outline-offset: 1px; }
+  .palette { display: flex; flex-wrap: wrap; gap: 8px; margin: 8px 0; }
+  .swatch {
+    width: 44px;
+    height: 44px;
+    border-radius: 50%;
+    border: 2px solid white;
+    box-shadow: 0 0 0 1px #c8b8a4;
+    cursor: pointer;
+    padding: 0;
+  }
+  .swatch[aria-checked="true"] { box-shadow: 0 0 0 2px var(--ink); }
+  .swatch:focus-visible { outline: 3px solid var(--terra); outline-offset: 2px; }
+  #color-name { margin: 0 0 8px; font-family: "Avenir Next", "Segoe UI", sans-serif; }
+  .tool-row { display: flex; flex-wrap: wrap; gap: 8px; margin: 12px 0 4px; }
+  .tool, .btn {
+    font-family: "Avenir Next", "Segoe UI", sans-serif;
+    display: inline-block;
+    text-decoration: none;
+    border-radius: 999px;
+    padding: 12px 16px;
+    border: 1.5px solid var(--ink);
+    background: white;
+    color: var(--ink);
+    cursor: pointer;
+    font-size: 15px;
+  }
+  .tool.primary, .btn.primary { background: var(--terra); color: white; border-color: var(--terra); }
+  .btn.dark { background: var(--sage); color: white; border-color: var(--sage); }
+  .upsell { padding: 18px 20px 20px; margin-bottom: 28px; }
+  .upsell .price { font-size: 32px; margin: 4px 0 8px; }
+  .query {
+    display: inline-block;
+    margin: 8px 0 12px;
+    padding: 4px 8px;
+    background: white;
+    border-radius: 8px;
+    border: 1px solid var(--line);
+    font-family: ui-monospace, "SFMono-Regular", Menlo, Consolas, monospace;
+    font-size: 13px;
+  }
+  footer { padding: 4px 0 36px; color: var(--muted); font-size: 14px; }
+  #status { min-height: 1.4em; font-family: "Avenir Next", "Segoe UI", sans-serif; font-size: 14px; }
+  @media (max-width: 800px) {
+    header { align-items: flex-start; flex-direction: column; }
+    .studio { grid-template-columns: 1fr; }
+    .controls { position: static; }
+    h1 { font-size: 40px; }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    html { scroll-behavior: auto; }
+  }
+  @media print {
+    body { background: white; }
+    body * { visibility: hidden; }
+    #stage, #stage * { visibility: visible; }
+    #stage {
+      position: absolute;
+      left: 0;
+      top: 0;
+      width: 8in;
+      border: 0;
+      margin: 0;
+    }
+  }
+  @page { size: letter; margin: 0.4in; }
+</style>
+</head>
+<body>
+<a class="skip" href="#studio">Skip to the canvas</a>
+<header>
+  <div>
+    <span class="sku" id="sku-pill">GRK-01</span>
+  </div>
+  <nav class="nav">
+    <a href="index.html?sku=GRK-01&amp;utm_source=GRK-01">All 40 pages</a>
+    <a href="cozy-habit-tracker.html?sku=GRK-01&amp;utm_source=GRK-01">Habit tracker</a>
+    <a href="GRK-01-free-3-page-sample.pdf?sku=GRK-01&amp;utm_source=GRK-01">Sample PDF</a>
+    <a href="#upsell">Full pack · $6.99</a>
+  </nav>
+</header>
+<main>
+  <p class="kicker">Free sample · colors stay in this tab</p>
+  <h1>Free Click-to-Color Cozy Canvas</h1>
+  <p class="lede">A printable page maker for the three free drawings. Tap a color, tap a shape, then print the page or save a PNG. Nothing is uploaded.</p>
+
+  <div class="studio">
+    <section class="stage-card" id="studio" aria-labelledby="page-title">
+      <div id="chooser" role="tablist" aria-label="Free sample pages">
+        <button type="button" class="page-pick" role="tab" data-slug="cocoa-mug" aria-pressed="true">Cocoa Mug</button>
+        <button type="button" class="page-pick" role="tab" data-slug="teapot" aria-pressed="false">Teapot</button>
+        <button type="button" class="page-pick" role="tab" data-slug="teacup" aria-pressed="false">Teacup</button>
+      </div>
+      <div class="stage-head">
+        <h2 id="page-title">Cocoa Mug</h2>
+        <span class="muted" id="page-count">1 / 3</span>
+      </div>
+      <p class="muted" id="page-blurb">A round mug of cocoa with marshmallows and a little heart.</p>
+      <div id="stage"></div>
+      <p class="stage-foot muted"><span id="region-note"></span><span>Tap a shape. Arrow keys change the page.</span></p>
+    </section>
+
+    <aside class="controls" aria-label="Color tools">
+      <h2>Palette</h2>
+      <div id="palette" role="radiogroup" aria-label="Color palette"></div>
+      <p id="color-name">Selected color: Terra</p>
+      <div class="tool-row">
+        <button class="tool" type="button" id="fill-all">Fill every shape</button>
+        <button class="tool" type="button" id="clear-page">Clear page</button>
+        <button class="tool" type="button" id="print-page">Print this page</button>
+        <button class="tool primary" type="button" id="download-png">Download PNG</button>
+      </div>
+      <p id="status" role="status"></p>
+    </aside>
+  </div>
+
+  <section class="upsell" id="upsell">
+    <p class="muted">The other 37 pages</p>
+    <h2>Take the full cozy book home</h2>
+    <p class="price">$6.99</p>
+    <p>Cocoa Mug, Teapot, and Teacup are the free sample. The pack is 40 thick-line objects, one per US Letter page, plus the same pages in paperback at $8.99. This checkout keeps <code class="query">?sku=GRK-01&amp;utm_source=GRK-01</code> so the sale stays on GRK-01.</p>
+    <div class="tool-row">
+      <a class="btn primary" id="upsell-cta" href="https://gumroad.com/l/grk-01?sku=GRK-01&amp;utm_source=GRK-01">Get the 40-page PDF · $6.99</a>
+      <a class="btn dark" href="https://www.amazon.com/s?k=GRK-01+bold+easy+cozy+objects&amp;sku=GRK-01&amp;utm_source=GRK-01">Paperback · $8.99</a>
+      <a class="btn" href="https://ko-fi.com/s/grk-01?sku=GRK-01&amp;utm_source=GRK-01">Same PDF on Ko-fi</a>
+    </div>
+  </section>
+</main>
+<footer>
+  <p>GRK-01 · Free Click-to-Color Cozy Canvas &amp; Printable Page Maker · original line art · colors never leave this browser.</p>
+</footer>
+<noscript>
+  <p>Coloring runs in the browser. The free sample still opens without it:
+    <a href="GRK-01-free-3-page-sample.pdf">PDF</a>,
+    <a href="art/01-cocoa-mug.svg">Cocoa Mug</a>,
+    <a href="art/02-teapot.svg">Teapot</a>,
+    <a href="art/03-teacup.svg">Teacup</a>.
+  </p>
+</noscript>
+<template id="src-cocoa-mug">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 612 792" width="612" height="792" role="img" aria-labelledby="title">
+<title id="title">Cocoa Mug</title>
+<rect width="612" height="792" fill="#ffffff"/>
+<path d="M 374.32 356.7 C 406.71 344.92 442.99 355.78 463.57 383.42 C 484.14 411.06 484.14 448.94 463.57 476.58 C 442.99 504.22 406.71 515.08 374.32 503.3 L 384.58 475.11 C 404.51 482.36 426.84 475.67 439.5 458.66 C 452.17 441.65 452.17 418.35 439.5 401.34 C 426.84 384.33 404.51 377.64 384.58 384.89 Z" fill="#ffffff" stroke="#000000" stroke-width="10" stroke-linecap="round" stroke-linejoin="round" data-region="1"/>
+<path d="M 211 300 L 211 470 C 211 516.94 249.06 555 296 555 L 316 555 C 362.94 555 401 516.94 401 470 L 401 300 Z" fill="#ffffff" stroke="#000000" stroke-width="10" stroke-linecap="round" stroke-linejoin="round" data-region="2"/>
+<path d="M 402 300 C 402 315.46 359.02 328 306 328 C 252.98 328 210 315.46 210 300 C 210 284.54 252.98 272 306 272 C 359.02 272 402 284.54 402 300 Z" fill="#ffffff" stroke="#000000" stroke-width="10" stroke-linecap="round" stroke-linejoin="round" data-region="3"/>
+<path d="M 376 308 C 376 316.84 344.66 324 306 324 C 267.34 324 236 316.84 236 308 C 236 299.16 267.34 292 306 292 C 344.66 292 376 299.16 376 308 Z" fill="#ffffff" stroke="#000000" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" data-region="4"/>
+<path d="M 374 336 C 374 344.84 343.56 352 306 352 C 268.44 352 238 344.84 238 336 C 238 327.16 268.44 320 306 320 C 343.56 320 374 327.16 374 336 Z" fill="#ffffff" stroke="#000000" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" data-region="5"/>
+<path d="M 290 328 C 290 336.84 282.84 344 274 344 C 265.16 344 258 336.84 258 328 C 258 319.16 265.16 312 274 312 C 282.84 312 290 319.16 290 328 Z" fill="#ffffff" stroke="#000000" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" data-region="6"/>
+<path d="M 324 322 C 324 331.94 315.94 340 306 340 C 296.06 340 288 331.94 288 322 C 288 312.06 296.06 304 306 304 C 315.94 304 324 312.06 324 322 Z" fill="#ffffff" stroke="#000000" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" data-region="7"/>
+<path d="M 355 330 C 355 338.28 348.28 345 340 345 C 331.72 345 325 338.28 325 330 C 325 321.72 331.72 315 340 315 C 348.28 315 355 321.72 355 330 Z" fill="#ffffff" stroke="#000000" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" data-region="8"/>
+<path d="M 306 473 C 306 473 275 454.33 275 435.67 C 275 424 285.33 417 295.67 417 C 300.83 417 306 421.67 306 421.67 C 306 421.67 311.17 417 316.33 417 C 326.67 417 337 424 337 435.67 C 337 454.33 306 473 306 473 Z" fill="#ffffff" stroke="#000000" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" data-region="9"/>
+<path d="M 262 270 C 275.33 245.73 275.33 223.2 262 202.4 C 248.67 181.6 249.67 160.8 265 140" fill="none" stroke="#000000" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 306 262 C 294 234.93 294 209.8 306 186.6 C 318 163.4 317.1 140.2 303.3 117" fill="none" stroke="#000000" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 348 274 C 358.67 251.6 358.67 230.8 348 211.6 C 337.33 192.4 338.13 173.2 350.4 154" fill="none" stroke="#000000" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 48 22 L 564 22 C 575.05 22 584 30.95 584 42 L 584 750 C 584 761.05 575.05 770 564 770 L 48 770 C 36.95 770 28 761.05 28 750 L 28 42 C 28 30.95 36.95 22 48 22 Z" fill="none" stroke="#000000" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 56 36 L 556 36 C 563.73 36 570 42.27 570 50 L 570 742 C 570 749.73 563.73 756 556 756 L 56 756 C 48.27 756 42 749.73 42 742 L 42 50 C 42 42.27 48.27 36 56 36 Z" fill="none" stroke="#000000" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="64" y="64" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#000000">Bold &amp; Easy</text>
+<text x="548" y="64" text-anchor="end" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#000000">GRK-01</text>
+<text x="306" y="702" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="26" fill="#000000">Cocoa Mug</text>
+<text x="306" y="732" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="15" fill="#000000">1  /  40</text>
+</svg>
+</template>
+<template id="src-teapot">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 612 792" width="612" height="792" role="img" aria-labelledby="title">
+<title id="title">Teapot</title>
+<rect width="612" height="792" fill="#ffffff"/>
+<path d="M 415.07 345.31 C 449.77 339.19 484.7 354.86 503.2 384.85 C 521.7 414.84 520.03 453.09 498.98 481.36 C 477.94 509.62 441.78 522.19 407.74 513.07 L 416.02 482.16 C 437.4 487.89 460.1 480 473.31 462.25 C 486.53 444.5 487.58 420.48 475.96 401.65 C 464.34 382.82 442.41 372.98 420.62 376.82 Z" fill="#ffffff" stroke="#000000" stroke-width="10" stroke-linecap="round" stroke-linejoin="round" data-region="1"/>
+<path d="M 434 445 C 434 504.65 376.69 553 306 553 C 235.31 553 178 504.65 178 445 C 178 385.35 235.31 337 306 337 C 376.69 337 434 385.35 434 445 Z" fill="#ffffff" stroke="#000000" stroke-width="10" stroke-linecap="round" stroke-linejoin="round" data-region="2"/>
+<path d="M 378 548 C 378 556.84 345.76 564 306 564 C 266.24 564 234 556.84 234 548 C 234 539.16 266.24 532 306 532 C 345.76 532 378 539.16 378 548 Z" fill="#ffffff" stroke="#000000" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" data-region="3"/>
+<path d="M 200 420 C 130 400 108 330 138 286 L 168 274 C 154 330 176 392 230 430 Z" fill="#ffffff" stroke="#000000" stroke-width="10" stroke-linecap="round" stroke-linejoin="round" data-region="4"/>
+<path d="M 392 330 C 392 342.15 353.5 352 306 352 C 258.5 352 220 342.15 220 330 C 220 317.85 258.5 308 306 308 C 353.5 308 392 317.85 392 330 Z" fill="#ffffff" stroke="#000000" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" data-region="5"/>
+<path d="M 236 328 C 236 301.49 267.34 280 306 280 C 344.66 280 376 301.49 376 328 Z" fill="#ffffff" stroke="#000000" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" data-region="6"/>
+<path d="M 322 262 C 322 270.84 314.84 278 306 278 C 297.16 278 290 270.84 290 262 C 290 253.16 297.16 246 306 246 C 314.84 246 322 253.16 322 262 Z" fill="#ffffff" stroke="#000000" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" data-region="7"/>
+<path d="M 138 250 C 127.33 231.33 127.33 214 138 198 C 148.67 182 147.87 166 135.6 150" fill="none" stroke="#000000" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 48 22 L 564 22 C 575.05 22 584 30.95 584 42 L 584 750 C 584 761.05 575.05 770 564 770 L 48 770 C 36.95 770 28 761.05 28 750 L 28 42 C 28 30.95 36.95 22 48 22 Z" fill="none" stroke="#000000" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 56 36 L 556 36 C 563.73 36 570 42.27 570 50 L 570 742 C 570 749.73 563.73 756 556 756 L 56 756 C 48.27 756 42 749.73 42 742 L 42 50 C 42 42.27 48.27 36 56 36 Z" fill="none" stroke="#000000" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="64" y="64" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#000000">Bold &amp; Easy</text>
+<text x="548" y="64" text-anchor="end" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#000000">GRK-01</text>
+<text x="306" y="702" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="26" fill="#000000">Teapot</text>
+<text x="306" y="732" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="15" fill="#000000">2  /  40</text>
+</svg>
+</template>
+<template id="src-teacup">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 612 792" width="612" height="792" role="img" aria-labelledby="title">
+<title id="title">Teacup</title>
+<rect width="612" height="792" fill="#ffffff"/>
+<path d="M 494 575 C 494 593.78 409.83 609 306 609 C 202.17 609 118 593.78 118 575 C 118 556.22 202.17 541 306 541 C 409.83 541 494 556.22 494 575 Z" fill="#ffffff" stroke="#000000" stroke-width="10" stroke-linecap="round" stroke-linejoin="round" data-region="1"/>
+<path d="M 448 562 C 448 571.94 384.42 580 306 580 C 227.58 580 164 571.94 164 562 C 164 552.06 227.58 544 306 544 C 384.42 544 448 552.06 448 562 Z" fill="#ffffff" stroke="#000000" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" data-region="2"/>
+<path d="M 375.95 370.11 C 401.13 363.37 427.84 373.09 442.79 394.44 C 457.74 415.79 457.74 444.21 442.79 465.56 C 427.84 486.91 401.13 496.63 375.95 489.89 L 382.16 466.71 C 397.6 470.84 413.96 464.88 423.13 451.8 C 432.29 438.71 432.29 421.29 423.13 408.2 C 413.96 395.12 397.6 389.16 382.16 393.29 Z" fill="#ffffff" stroke="#000000" stroke-width="10" stroke-linecap="round" stroke-linejoin="round" data-region="3"/>
+<path d="M 214 330 L 214 462 C 214 505.08 248.92 540 292 540 L 320 540 C 363.08 540 398 505.08 398 462 L 398 330 Z" fill="#ffffff" stroke="#000000" stroke-width="10" stroke-linecap="round" stroke-linejoin="round" data-region="4"/>
+<path d="M 398 330 C 398 343.25 356.81 354 306 354 C 255.19 354 214 343.25 214 330 C 214 316.75 255.19 306 306 306 C 356.81 306 398 316.75 398 330 Z" fill="#ffffff" stroke="#000000" stroke-width="10" stroke-linecap="round" stroke-linejoin="round" data-region="5"/>
+<path d="M 372 348 C 372 355.73 342.45 362 306 362 C 269.55 362 240 355.73 240 348 C 240 340.27 269.55 334 306 334 C 342.45 334 372 340.27 372 348 Z" fill="#ffffff" stroke="#000000" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" data-region="6"/>
+<path d="M 360 318 L 438 236" fill="none" stroke="#000000" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 426 188 L 464 188 C 468.42 188 472 191.58 472 196 L 472 244 C 472 248.42 468.42 252 464 252 L 426 252 C 421.58 252 418 248.42 418 244 L 418 196 C 418 191.58 421.58 188 426 188 Z" fill="#ffffff" stroke="#000000" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" data-region="7"/>
+<path d="M 445 235 C 445 235 431 226.33 431 217.67 C 431 212.25 435.67 209 440.33 209 C 442.67 209 445 211.17 445 211.17 C 445 211.17 447.33 209 449.67 209 C 454.33 209 459 212.25 459 217.67 C 459 226.33 445 235 445 235 Z" fill="#ffffff" stroke="#000000" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" data-region="8"/>
+<path d="M 48 22 L 564 22 C 575.05 22 584 30.95 584 42 L 584 750 C 584 761.05 575.05 770 564 770 L 48 770 C 36.95 770 28 761.05 28 750 L 28 42 C 28 30.95 36.95 22 48 22 Z" fill="none" stroke="#000000" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 56 36 L 556 36 C 563.73 36 570 42.27 570 50 L 570 742 C 570 749.73 563.73 756 556 756 L 56 756 C 48.27 756 42 749.73 42 742 L 42 50 C 42 42.27 48.27 36 56 36 Z" fill="none" stroke="#000000" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="64" y="64" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#000000">Bold &amp; Easy</text>
+<text x="548" y="64" text-anchor="end" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#000000">GRK-01</text>
+<text x="306" y="702" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="26" fill="#000000">Teacup</text>
+<text x="306" y="732" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="15" fill="#000000">3  /  40</text>
+</svg>
+</template>
+<script>
+(function () {
+  var PAGES = [
+    { slug: "cocoa-mug", title: "Cocoa Mug", blurb: "A round mug of cocoa with marshmallows and a little heart." },
+    { slug: "teapot", title: "Teapot", blurb: "A plump teapot with a curved spout and a lid knob." },
+    { slug: "teacup", title: "Teacup", blurb: "A teacup on its saucer with a dangling tea tag." }
+  ];
+  var PALETTE = [
+    { name: "Terra", hex: "#c4554a" },
+    { name: "Amber", hex: "#e39b4d" },
+    { name: "Honey", hex: "#f0c96a" },
+    { name: "Blush", hex: "#f3c1b8" },
+    { name: "Rose", hex: "#d4708a" },
+    { name: "Leaf", hex: "#6e8b74" },
+    { name: "Pine", hex: "#2f4a3c" },
+    { name: "Sky", hex: "#8eb8c4" },
+    { name: "Lilac", hex: "#b7a4d6" },
+    { name: "Cream", hex: "#f7f1e6" },
+    { name: "Paper", hex: "#ffffff" },
+    { name: "Ink", hex: "#1d1a16" }
+  ];
+  var STORE = "grk01-free-canvas-v1";
+  var selected = PALETTE[0];
+  var index = 0;
+  var focusRegion = null;
+  var state = loadState();
+  var stage = document.getElementById("stage");
+  var palette = document.getElementById("palette");
+  var params = new URLSearchParams(window.location.search);
+  document.getElementById("sku-pill").textContent = params.get("sku") || "GRK-01";
+
+  function loadState() {
+    try {
+      var raw = JSON.parse(sessionStorage.getItem(STORE) || "{}");
+      var clean = {};
+      PAGES.forEach(function (page) {
+        var regions = raw[page.slug];
+        if (!regions || typeof regions !== "object") return;
+        clean[page.slug] = {};
+        Object.keys(regions).forEach(function (id) {
+          if (/^\d+$/.test(id) && /^#[0-9a-fA-F]{6}$/.test(regions[id])) {
+            clean[page.slug][id] = regions[id].toLowerCase();
+          }
+        });
+      });
+      return clean;
+    } catch (error) {
+      return {};
+    }
+  }
+
+  function persist() {
+    try { sessionStorage.setItem(STORE, JSON.stringify(state)); } catch (error) {}
+  }
+
+  function say(text) {
+    document.getElementById("status").textContent = text;
+  }
+
+  function cloneArt(page, interactive) {
+    var source = document.getElementById("src-" + page.slug);
+    var svg = source.content.querySelector("svg").cloneNode(true);
+    var title = svg.querySelector("title");
+    if (title) title.removeAttribute("id");
+    svg.removeAttribute("aria-labelledby");
+    if (interactive) svg.setAttribute("aria-label", page.title);
+    else svg.setAttribute("aria-hidden", "true");
+    var saved = state[page.slug] || {};
+    svg.querySelectorAll("[data-region]").forEach(function (node) {
+      var regionId = node.getAttribute("data-region");
+      if (saved[regionId]) node.setAttribute("fill", saved[regionId]);
+      if (!interactive) return;
+      node.setAttribute("tabindex", "0");
+      node.setAttribute("role", "button");
+      node.setAttribute("aria-label", "Fill shape " + regionId + " with " + selected.name);
+      node.addEventListener("click", function (event) {
+        event.preventDefault();
+        fill(page, regionId);
+      });
+      node.addEventListener("keydown", function (event) {
+        if (event.key !== "Enter" && event.key !== " ") return;
+        event.preventDefault();
+        fill(page, regionId);
+      });
+    });
+    return svg;
+  }
+
+  function fill(page, regionId) {
+    state[page.slug] = state[page.slug] || {};
+    state[page.slug][regionId] = selected.hex;
+    persist();
+    focusRegion = regionId;
+    say(page.title + ", shape " + regionId + ", " + selected.name + ".");
+    paint();
+  }
+
+  function paint() {
+    var page = PAGES[index];
+    document.getElementById("page-title").textContent = page.title;
+    document.getElementById("page-blurb").textContent = page.blurb;
+    document.getElementById("page-count").textContent = (index + 1) + " / " + PAGES.length;
+    document.title = page.title + " — Free Click-to-Color Cozy Canvas — GRK-01";
+    stage.replaceChildren(cloneArt(page, true));
+    var regions = stage.querySelectorAll("[data-region]").length;
+    document.getElementById("region-note").textContent = regions + " shapes · ";
+    document.querySelectorAll("#chooser .page-pick").forEach(function (button, i) {
+      var current = i === index;
+      button.setAttribute("aria-pressed", current ? "true" : "false");
+      button.setAttribute("aria-selected", current ? "true" : "false");
+      var preview = button.querySelector("svg");
+      if (!preview) {
+        button.insertBefore(cloneArt(PAGES[i], false), button.firstChild);
+        return;
+      }
+      var saved = state[PAGES[i].slug] || {};
+      preview.querySelectorAll("[data-region]").forEach(function (node) {
+        node.setAttribute("fill", saved[node.getAttribute("data-region")] || "#ffffff");
+      });
+    });
+    if (focusRegion) {
+      var again = stage.querySelector('[data-region="' + focusRegion + '"]');
+      if (again) again.focus();
+      focusRegion = null;
+    }
+  }
+
+  function setPage(next) {
+    index = (next + PAGES.length) % PAGES.length;
+    var page = PAGES[index];
+    try {
+      history.replaceState(null, "", window.location.pathname + window.location.search + "#" + page.slug);
+    } catch (error) {}
+    say(page.title + ".");
+    paint();
+  }
+
+  PALETTE.forEach(function (color) {
+    var button = document.createElement("button");
+    button.type = "button";
+    button.className = "swatch";
+    button.style.background = color.hex;
+    button.setAttribute("role", "radio");
+    button.setAttribute("aria-label", color.name + " " + color.hex);
+    button.setAttribute("aria-checked", color.hex === selected.hex ? "true" : "false");
+    button.addEventListener("click", function () {
+      selected = color;
+      document.getElementById("color-name").textContent = "Selected color: " + color.name;
+      palette.querySelectorAll(".swatch").forEach(function (swatch) {
+        swatch.setAttribute("aria-checked", swatch === button ? "true" : "false");
+      });
+      stage.querySelectorAll("[data-region]").forEach(function (node) {
+        node.setAttribute("aria-label", "Fill shape " + node.getAttribute("data-region") + " with " + color.name);
+      });
+    });
+    palette.appendChild(button);
+  });
+
+  palette.addEventListener("keydown", function (event) {
+    var buttons = Array.prototype.slice.call(palette.querySelectorAll(".swatch"));
+    var current = buttons.findIndex(function (button) {
+      return button.getAttribute("aria-checked") === "true";
+    });
+    var next = current;
+    if (event.key === "ArrowRight" || event.key === "ArrowDown") next = (current + 1) % buttons.length;
+    else if (event.key === "ArrowLeft" || event.key === "ArrowUp") next = (current - 1 + buttons.length) % buttons.length;
+    else return;
+    event.preventDefault();
+    event.stopPropagation();
+    buttons[next].click();
+    buttons[next].focus();
+  });
+
+  document.querySelectorAll("#chooser .page-pick").forEach(function (button, i) {
+    button.addEventListener("click", function () { setPage(i); });
+  });
+
+  document.getElementById("fill-all").addEventListener("click", function () {
+    var page = PAGES[index];
+    var source = document.getElementById("src-" + page.slug).content.querySelector("svg");
+    var next = {};
+    source.querySelectorAll("[data-region]").forEach(function (node) {
+      next[node.getAttribute("data-region")] = selected.hex;
+    });
+    state[page.slug] = next;
+    persist();
+    say(page.title + " filled with " + selected.name + ".");
+    paint();
+  });
+
+  document.getElementById("clear-page").addEventListener("click", function () {
+    var page = PAGES[index];
+    state[page.slug] = {};
+    persist();
+    say(page.title + " cleared.");
+    paint();
+  });
+
+  document.getElementById("print-page").addEventListener("click", function () {
+    say("Print dialog open. Use US Letter at 100 percent scale.");
+    window.print();
+  });
+
+  document.getElementById("download-png").addEventListener("click", function () {
+    var page = PAGES[index];
+    var svg = stage.querySelector("svg");
+    if (!svg) return;
+    var clone = svg.cloneNode(true);
+    if (!clone.getAttribute("xmlns")) clone.setAttribute("xmlns", "http://www.w3.org/2000/svg");
+    var xml = new XMLSerializer().serializeToString(clone);
+    var blob = new Blob([xml], { type: "image/svg+xml;charset=utf-8" });
+    var url = URL.createObjectURL(blob);
+    var image = new Image();
+    var button = document.getElementById("download-png");
+    button.disabled = true;
+    say("Drawing the PNG…");
+    image.onload = function () {
+      var scale = 3;
+      var canvas = document.createElement("canvas");
+      canvas.width = 612 * scale;
+      canvas.height = 792 * scale;
+      var context = canvas.getContext("2d");
+      context.fillStyle = "#ffffff";
+      context.fillRect(0, 0, canvas.width, canvas.height);
+      context.drawImage(image, 0, 0, canvas.width, canvas.height);
+      URL.revokeObjectURL(url);
+      var finish = function (pngBlob) {
+        var href = pngBlob ? URL.createObjectURL(pngBlob) : canvas.toDataURL("image/png");
+        var link = document.createElement("a");
+        link.href = href;
+        link.download = "GRK-01-" + page.slug + ".png";
+        document.body.appendChild(link);
+        link.click();
+        link.remove();
+        if (pngBlob) setTimeout(function () { URL.revokeObjectURL(href); }, 1500);
+        button.disabled = false;
+        say("Saved GRK-01-" + page.slug + ".png.");
+      };
+      if (canvas.toBlob) canvas.toBlob(finish, "image/png");
+      else finish(null);
+    };
+    image.onerror = function () {
+      URL.revokeObjectURL(url);
+      button.disabled = false;
+      say("This browser could not draw the PNG. Use Print this page instead.");
+    };
+    image.src = url;
+  });
+
+  document.addEventListener("keydown", function (event) {
+    if (event.target.closest && event.target.closest("#palette")) return;
+    if (event.target.closest && event.target.closest("a, button, [role='button']") && event.target.closest("#stage") === null && (event.key === "ArrowLeft" || event.key === "ArrowRight")) return;
+    if (event.key === "ArrowRight") { event.preventDefault(); setPage(index + 1); }
+    if (event.key === "ArrowLeft") { event.preventDefault(); setPage(index - 1); }
+  });
+
+  var hash = window.location.hash.replace("#", "");
+  var hashed = PAGES.findIndex(function (page) { return page.slug === hash; });
+  if (hashed >= 0) index = hashed;
+  paint();
+})();
+</script>
+</body>
+</html>

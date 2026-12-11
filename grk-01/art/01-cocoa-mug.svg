@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 612 792" width="612" height="792" role="img" aria-labelledby="title">
+<title id="title">Cocoa Mug</title>
+<rect width="612" height="792" fill="#ffffff"/>
+<path d="M 374.32 356.7 C 406.71 344.92 442.99 355.78 463.57 383.42 C 484.14 411.06 484.14 448.94 463.57 476.58 C 442.99 504.22 406.71 515.08 374.32 503.3 L 384.58 475.11 C 404.51 482.36 426.84 475.67 439.5 458.66 C 452.17 441.65 452.17 418.35 439.5 401.34 C 426.84 384.33 404.51 377.64 384.58 384.89 Z" fill="#ffffff" stroke="#000000" stroke-width="10" stroke-linecap="round" stroke-linejoin="round" data-region="1"/>
+<path d="M 211 300 L 211 470 C 211 516.94 249.06 555 296 555 L 316 555 C 362.94 555 401 516.94 401 470 L 401 300 Z" fill="#ffffff" stroke="#000000" stroke-width="10" stroke-linecap="round" stroke-linejoin="round" data-region="2"/>
+<path d="M 402 300 C 402 315.46 359.02 328 306 328 C 252.98 328 210 315.46 210 300 C 210 284.54 252.98 272 306 272 C 359.02 272 402 284.54 402 300 Z" fill="#ffffff" stroke="#000000" stroke-width="10" stroke-linecap="round" stroke-linejoin="round" data-region="3"/>
+<path d="M 376 308 C 376 316.84 344.66 324 306 324 C 267.34 324 236 316.84 236 308 C 236 299.16 267.34 292 306 292 C 344.66 292 376 299.16 376 308 Z" fill="#ffffff" stroke="#000000" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" data-region="4"/>
+<path d="M 374 336 C 374 344.84 343.56 352 306 352 C 268.44 352 238 344.84 238 336 C 238 327.16 268.44 320 306 320 C 343.56 320 374 327.16 374 336 Z" fill="#ffffff" stroke="#000000" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" data-region="5"/>
+<path d="M 290 328 C 290 336.84 282.84 344 274 344 C 265.16 344 258 336.84 258 328 C 258 319.16 265.16 312 274 312 C 282.84 312 290 319.16 290 328 Z" fill="#ffffff" stroke="#000000" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" data-region="6"/>
+<path d="M 324 322 C 324 331.94 315.94 340 306 340 C 296.06 340 288 331.94 288 322 C 288 312.06 296.06 304 306 304 C 315.94 304 324 312.06 324 322 Z" fill="#ffffff" stroke="#000000" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" data-region="7"/>
+<path d="M 355 330 C 355 338.28 348.28 345 340 345 C 331.72 345 325 338.28 325 330 C 325 321.72 331.72 315 340 315 C 348.28 315 355 321.72 355 330 Z" fill="#ffffff" stroke="#000000" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" data-region="8"/>
+<path d="M 306 473 C 306 473 275 454.33 275 435.67 C 275 424 285.33 417 295.67 417 C 300.83 417 306 421.67 306 421.67 C 306 421.67 311.17 417 316.33 417 C 326.67 417 337 424 337 435.67 C 337 454.33 306 473 306 473 Z" fill="#ffffff" stroke="#000000" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" data-region="9"/>
+<path d="M 262 270 C 275.33 245.73 275.33 223.2 262 202.4 C 248.67 181.6 249.67 160.8 265 140" fill="none" stroke="#000000" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 306 262 C 294 234.93 294 209.8 306 186.6 C 318 163.4 317.1 140.2 303.3 117" fill="none" stroke="#000000" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 348 274 C 358.67 251.6 358.67 230.8 348 211.6 C 337.33 192.4 338.13 173.2 350.4 154" fill="none" stroke="#000000" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 48 22 L 564 22 C 575.05 22 584 30.95 584 42 L 584 750 C 584 761.05 575.05 770 564 770 L 48 770 C 36.95 770 28 761.05 28 750 L 28 42 C 28 30.95 36.95 22 48 22 Z" fill="none" stroke="#000000" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 56 36 L 556 36 C 563.73 36 570 42.27 570 50 L 570 742 C 570 749.73 563.73 756 556 756 L 56 756 C 48.27 756 42 749.73 42 742 L 42 50 C 42 42.27 48.27 36 56 36 Z" fill="none" stroke="#000000" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="64" y="64" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#000000">Bold &amp; Easy</text>
+<text x="548" y="64" text-anchor="end" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#000000">GRK-01</text>
+<text x="306" y="702" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="26" fill="#000000">Cocoa Mug</text>
+<text x="306" y="732" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="15" fill="#000000">1  /  40</text>
+</svg>

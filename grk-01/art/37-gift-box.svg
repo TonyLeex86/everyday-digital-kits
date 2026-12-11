@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 612 792" width="612" height="792" role="img" aria-labelledby="title">
+<title id="title">Gift Box</title>
+<rect width="612" height="792" fill="#ffffff"/>
+<path d="M 168 310 L 444 310 C 450.63 310 456 315.37 456 322 L 456 548 C 456 554.63 450.63 560 444 560 L 168 560 C 161.37 560 156 554.63 156 548 L 156 322 C 156 315.37 161.37 310 168 310 Z" fill="#ffffff" stroke="#000000" stroke-width="10" stroke-linecap="round" stroke-linejoin="round" data-region="1"/>
+<path d="M 152 262 L 460 262 C 465.52 262 470 266.48 470 272 L 470 310 C 470 315.52 465.52 320 460 320 L 152 320 C 146.48 320 142 315.52 142 310 L 142 272 C 142 266.48 146.48 262 152 262 Z" fill="#ffffff" stroke="#000000" stroke-width="10" stroke-linecap="round" stroke-linejoin="round" data-region="2"/>
+<path d="M 292 230 L 320 230 C 323.31 230 326 232.69 326 236 L 326 554 C 326 557.31 323.31 560 320 560 L 292 560 C 288.69 560 286 557.31 286 554 L 286 236 C 286 232.69 288.69 230 292 230 Z" fill="#ffffff" stroke="#000000" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" data-region="3"/>
+<path d="M 162 400 L 450 400 C 453.31 400 456 402.69 456 406 L 456 434 C 456 437.31 453.31 440 450 440 L 162 440 C 158.69 440 156 437.31 156 434 L 156 406 C 156 402.69 158.69 400 162 400 Z" fill="#ffffff" stroke="#000000" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" data-region="4"/>
+<path d="M 304 230 C 304 249.88 279.82 266 250 266 C 220.18 266 196 249.88 196 230 C 196 210.12 220.18 194 250 194 C 279.82 194 304 210.12 304 230 Z M 274 230 C 274 237.73 263.25 244 250 244 C 236.75 244 226 237.73 226 230 C 226 222.27 236.75 216 250 216 C 263.25 216 274 222.27 274 230 Z" fill="#ffffff" stroke="#000000" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" fill-rule="evenodd" data-region="5"/>
+<path d="M 416 230 C 416 249.88 391.82 266 362 266 C 332.18 266 308 249.88 308 230 C 308 210.12 332.18 194 362 194 C 391.82 194 416 210.12 416 230 Z M 386 230 C 386 237.73 375.25 244 362 244 C 348.75 244 338 237.73 338 230 C 338 222.27 348.75 216 362 216 C 375.25 216 386 222.27 386 230 Z" fill="#ffffff" stroke="#000000" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" fill-rule="evenodd" data-region="6"/>
+<path d="M 324 248 C 324 257.94 315.94 266 306 266 C 296.06 266 288 257.94 288 248 C 288 238.06 296.06 230 306 230 C 315.94 230 324 238.06 324 248 Z" fill="#ffffff" stroke="#000000" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" data-region="7"/>
+<path d="M 292 250 L 220 360 L 248 368 L 306 276 Z" fill="#ffffff" stroke="#000000" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" data-region="8"/>
+<path d="M 320 250 L 398 370 L 370 376 L 306 276 Z" fill="#ffffff" stroke="#000000" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" data-region="9"/>
+<path d="M 48 22 L 564 22 C 575.05 22 584 30.95 584 42 L 584 750 C 584 761.05 575.05 770 564 770 L 48 770 C 36.95 770 28 761.05 28 750 L 28 42 C 28 30.95 36.95 22 48 22 Z" fill="none" stroke="#000000" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 56 36 L 556 36 C 563.73 36 570 42.27 570 50 L 570 742 C 570 749.73 563.73 756 556 756 L 56 756 C 48.27 756 42 749.73 42 742 L 42 50 C 42 42.27 48.27 36 56 36 Z" fill="none" stroke="#000000" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="64" y="64" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#000000">Bold &amp; Easy</text>
+<text x="548" y="64" text-anchor="end" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#000000">GRK-01</text>
+<text x="306" y="702" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="26" fill="#000000">Gift Box</text>
+<text x="306" y="732" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="15" fill="#000000">37  /  40</text>
+</svg>

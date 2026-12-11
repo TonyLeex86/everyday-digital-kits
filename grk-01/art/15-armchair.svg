@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 612 792" width="612" height="792" role="img" aria-labelledby="title">
+<title id="title">Armchair</title>
+<rect width="612" height="792" fill="#ffffff"/>
+<path d="M 186 470 L 426 470 C 435.94 470 444 478.06 444 488 L 444 582 C 444 591.94 435.94 600 426 600 L 186 600 C 176.06 600 168 591.94 168 582 L 168 488 C 168 478.06 176.06 470 186 470 Z" fill="#ffffff" stroke="#000000" stroke-width="10" stroke-linecap="round" stroke-linejoin="round" data-region="1"/>
+<path d="M 246 168 L 366 168 C 404.66 168 436 199.34 436 238 L 436 378 C 436 416.66 404.66 448 366 448 L 246 448 C 207.34 448 176 416.66 176 378 L 176 238 C 176 199.34 207.34 168 246 168 Z" fill="#ffffff" stroke="#000000" stroke-width="10" stroke-linecap="round" stroke-linejoin="round" data-region="2"/>
+<path d="M 166 300 L 184 300 C 200.57 300 214 313.43 214 330 L 214 460 C 214 476.57 200.57 490 184 490 L 166 490 C 149.43 490 136 476.57 136 460 L 136 330 C 136 313.43 149.43 300 166 300 Z" fill="#ffffff" stroke="#000000" stroke-width="10" stroke-linecap="round" stroke-linejoin="round" data-region="3"/>
+<path d="M 428 300 L 446 300 C 462.57 300 476 313.43 476 330 L 476 460 C 476 476.57 462.57 490 446 490 L 428 490 C 411.43 490 398 476.57 398 460 L 398 330 C 398 313.43 411.43 300 428 300 Z" fill="#ffffff" stroke="#000000" stroke-width="10" stroke-linecap="round" stroke-linejoin="round" data-region="4"/>
+<path d="M 434 455 C 434 478.2 376.69 497 306 497 C 235.31 497 178 478.2 178 455 C 178 431.8 235.31 413 306 413 C 376.69 413 434 431.8 434 455 Z" fill="#ffffff" stroke="#000000" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" data-region="5"/>
+<path d="M 248 330 L 364 330 C 376.15 330 386 339.85 386 352 L 386 418 C 386 430.15 376.15 440 364 440 L 248 440 C 235.85 440 226 430.15 226 418 L 226 352 C 226 339.85 235.85 330 248 330 Z" fill="#ffffff" stroke="#000000" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" data-region="6"/>
+<path d="M 306 405 C 306 405 280 389.67 280 374.33 C 280 364.75 288.67 359 297.33 359 C 301.67 359 306 362.83 306 362.83 C 306 362.83 310.33 359 314.67 359 C 323.33 359 332 364.75 332 374.33 C 332 389.67 306 405 306 405 Z" fill="#ffffff" stroke="#000000" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" data-region="7"/>
+<path d="M 48 22 L 564 22 C 575.05 22 584 30.95 584 42 L 584 750 C 584 761.05 575.05 770 564 770 L 48 770 C 36.95 770 28 761.05 28 750 L 28 42 C 28 30.95 36.95 22 48 22 Z" fill="none" stroke="#000000" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 56 36 L 556 36 C 563.73 36 570 42.27 570 50 L 570 742 C 570 749.73 563.73 756 556 756 L 56 756 C 48.27 756 42 749.73 42 742 L 42 50 C 42 42.27 48.27 36 56 36 Z" fill="none" stroke="#000000" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="64" y="64" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#000000">Bold &amp; Easy</text>
+<text x="548" y="64" text-anchor="end" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#000000">GRK-01</text>
+<text x="306" y="702" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="26" fill="#000000">Armchair</text>
+<text x="306" y="732" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="15" fill="#000000">15  /  40</text>
+</svg>

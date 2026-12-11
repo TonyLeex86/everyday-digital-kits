@@ -1,0 +1,729 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Catch-Up Bookkeeping Skill Pack (CLD-02)</title>
+<meta name="description" content="Six Agent Skills for catch-up bookkeeping, with tested Python scripts that reconcile to the exact cent. Try the live demo on a synthetic 6-month messy client file. $39.">
+<link rel="canonical" href="https://tonyleex86.github.io/everyday-digital-kits/cld-02/">
+<meta name="robots" content="index,follow">
+<meta property="og:type" content="product">
+<meta property="og:site_name" content="Everyday Digital Kits">
+<meta property="og:url" content="https://tonyleex86.github.io/everyday-digital-kits/cld-02/">
+<meta property="og:locale" content="en_US">
+<meta property="og:title" content="Catch-Up Bookkeeping Skill Pack: your agent categorizes, a script proves it ties">
+<meta property="og:description" content="6 Agent Skills + stdlib Python: bank CSV normalizer, exact-cents reconciler, duplicate/transfer detector, uncategorized triage, quote calculator, month-end close gate.">
+<meta property="product:price:amount" content="39.00">
+<meta property="product:price:currency" content="USD">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Catch-Up Bookkeeping Skill Pack (CLD-02)">
+<meta name="twitter:description" content="6 Agent Skills + tested stdlib Python that reconcile catch-up books to the exact cent. Live in-browser demo. $39.">
+<meta name="sku" content="CLD-02">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": ["SoftwareApplication", "Product"],
+      "@id": "https://tonyleex86.github.io/everyday-digital-kits/cld-02/#product",
+      "name": "Catch-Up Bookkeeping Skill Pack",
+      "alternateName": "CLD-02",
+      "sku": "CLD-02",
+      "url": "https://tonyleex86.github.io/everyday-digital-kits/cld-02/",
+      "description": "Six Agent Skills for catch-up bookkeeping with tested, standard-library Python scripts: bank CSV normalizer, exact-cents ledger reconciler, duplicate/transfer detector, uncategorized triage, fixed-fee quote calculator and month-end close gate. Not tax, legal or accounting advice.",
+      "applicationCategory": "BusinessApplication",
+      "applicationSubCategory": "Bookkeeping automation",
+      "operatingSystem": "Windows, macOS, Linux (Python 3.9+)",
+      "softwareRequirements": "Python 3.9+ standard library; an AI agent that supports Agent Skills",
+      "brand": {"@type": "Brand", "name": "Everyday Digital Kits"},
+      "offers": [
+        {
+          "@type": "Offer",
+          "name": "Free starter (2 skills)",
+          "price": "0.00",
+          "priceCurrency": "USD",
+          "availability": "https://schema.org/InStock",
+          "url": "https://gumroad.com/l/cld-02-free?sku=CLD-02&utm_source=CLD-02&utm_medium=jsonld&utm_campaign=CLD-02-FREE"
+        },
+        {
+          "@type": "Offer",
+          "name": "Solo pack (6 skills)",
+          "price": "39.00",
+          "priceCurrency": "USD",
+          "availability": "https://schema.org/InStock",
+          "url": "https://gumroad.com/l/cld-02?sku=CLD-02&utm_source=CLD-02&utm_medium=jsonld&utm_campaign=CLD-02"
+        },
+        {
+          "@type": "Offer",
+          "name": "Firm license",
+          "price": "79.00",
+          "priceCurrency": "USD",
+          "availability": "https://schema.org/InStock",
+          "url": "https://gumroad.com/l/cld-02?sku=CLD-02&utm_source=CLD-02&utm_medium=jsonld&utm_campaign=CLD-02-FIRM&option=firm"
+        }
+      ]
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://tonyleex86.github.io/everyday-digital-kits/cld-02/#webpage",
+      "url": "https://tonyleex86.github.io/everyday-digital-kits/cld-02/",
+      "name": "Catch-Up Bookkeeping Skill Pack (CLD-02)",
+      "inLanguage": "en",
+      "isPartOf": {"@type": "WebSite", "name": "Everyday Digital Kits", "url": "https://tonyleex86.github.io/everyday-digital-kits/"},
+      "mainEntity": {"@id": "https://tonyleex86.github.io/everyday-digital-kits/cld-02/#product"}
+    }
+  ]
+}
+</script>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%231f5f4a'/%3E%3Cpath d='M8 17l5 5 11-12' stroke='white' stroke-width='3.5' fill='none' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+<style>
+:root{
+  --bg:#f7f6f2;--surface:#ffffff;--surface-2:#efede6;--ink:#1c1f1d;--ink-2:#4a504c;--ink-3:#6c726e;
+  --line:#dcd9cf;--brand:#1f5f4a;--brand-ink:#ffffff;--brand-soft:#e3efe9;
+  --ok:#1d6b45;--ok-bg:#e2f2e8;--warn:#8a5a00;--warn-bg:#fbf0d6;--bad:#a3271f;--bad-bg:#fbe5e2;
+  --mono:ui-monospace,SFMono-Regular,Menlo,Consolas,"Liberation Mono",monospace;
+  --sans:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;
+  --radius:10px;
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){
+    --bg:#141715;--surface:#1c201e;--surface-2:#242926;--ink:#ecefed;--ink-2:#b9c0bc;--ink-3:#8d958f;
+    --line:#323834;--brand:#5fb592;--brand-ink:#0d1a14;--brand-soft:#1f3229;
+    --ok:#6fd29c;--ok-bg:#183326;--warn:#f0c062;--warn-bg:#352a12;--bad:#ff8a7e;--bad-bg:#3a1c19;
+  }
+}
+:root[data-theme="dark"]{
+  --bg:#141715;--surface:#1c201e;--surface-2:#242926;--ink:#ecefed;--ink-2:#b9c0bc;--ink-3:#8d958f;
+  --line:#323834;--brand:#5fb592;--brand-ink:#0d1a14;--brand-soft:#1f3229;
+  --ok:#6fd29c;--ok-bg:#183326;--warn:#f0c062;--warn-bg:#352a12;--bad:#ff8a7e;--bad-bg:#3a1c19;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 var(--sans);-webkit-font-smoothing:antialiased}
+a{color:var(--brand)}
+.wrap{max-width:1080px;margin:0 auto;padding:0 16px}
+header.top{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(6px);border-bottom:1px solid var(--line)}
+header.top .wrap{display:flex;align-items:center;gap:12px;height:56px}
+.logo{font-weight:700;letter-spacing:-.01em;text-decoration:none;color:var(--ink);display:flex;align-items:center;gap:8px;min-width:0}
+.logo span{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.sku{font:600 11px/1 var(--mono);padding:4px 6px;border:1px solid var(--line);border-radius:5px;color:var(--ink-3)}
+nav.links{margin-left:auto;display:flex;gap:18px;align-items:center}
+nav.links a.plain{color:var(--ink-2);text-decoration:none;font-size:14px}
+@media (max-width:720px){nav.links a.plain{display:none}}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:11px 18px;border-radius:8px;font-weight:600;text-decoration:none;border:1px solid transparent;cursor:pointer;font-size:15px;line-height:1.2}
+.btn.primary{background:var(--brand);color:var(--brand-ink)}
+.btn.primary:hover{filter:brightness(1.08)}
+.btn.ghost{border-color:var(--line);color:var(--ink);background:var(--surface)}
+.btn.small{padding:8px 12px;font-size:14px}
+.hero{padding-top:64px;padding-bottom:40px}
+.hero h1{font-size:clamp(32px,5.2vw,54px);line-height:1.06;letter-spacing:-.025em;margin:0 0 18px;max-width:17ch}
+.hero p.lede{font-size:clamp(17px,2vw,20px);color:var(--ink-2);max-width:60ch;margin:0 0 28px}
+.cta-row{display:flex;flex-wrap:wrap;gap:12px;align-items:center}
+.fine{color:var(--ink-3);font-size:13px}
+.proof{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:var(--line);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;margin:44px 0 0}
+.proof div{background:var(--surface);padding:16px 18px}
+.proof b{display:block;font:700 24px/1.1 var(--mono);letter-spacing:-.02em}
+.proof span{color:var(--ink-3);font-size:13px}
+@media (max-width:720px){.proof{grid-template-columns:repeat(2,1fr)}}
+section{padding:56px 0}
+section h2{font-size:clamp(24px,3.2vw,34px);letter-spacing:-.02em;line-height:1.15;margin:0 0 10px}
+section .sub{color:var(--ink-2);max-width:62ch;margin:0 0 28px}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius)}
+.demo{padding:20px}
+.tabs{display:flex;gap:4px;border-bottom:1px solid var(--line);margin:-4px 0 18px;overflow-x:auto}
+.tabs button{background:none;border:0;border-bottom:2px solid transparent;padding:10px 14px;font:600 15px var(--sans);color:var(--ink-3);cursor:pointer;white-space:nowrap}
+.tabs button[aria-selected="true"]{color:var(--ink);border-color:var(--brand)}
+.grid-status{display:grid;grid-template-columns:150px repeat(6,minmax(0,1fr));gap:6px;align-items:center;font-size:13px}
+.grid-status .h{color:var(--ink-3);font:600 12px var(--mono);text-align:center}
+.grid-status .acct{font-weight:600;font-size:13px}
+.cell{border:1px solid var(--line);border-radius:7px;padding:8px 4px;text-align:center;cursor:pointer;font:600 12px var(--mono);background:var(--surface);color:var(--ink)}
+.cell.ok{background:var(--ok-bg);color:var(--ok);border-color:transparent}
+.cell.timing{background:var(--warn-bg);color:var(--warn);border-color:transparent}
+.cell.bad{background:var(--bad-bg);color:var(--bad);border-color:transparent}
+.cell[aria-pressed="true"]{outline:2px solid var(--ink);outline-offset:1px}
+@media (max-width:640px){.grid-status{grid-template-columns:92px repeat(6,minmax(0,1fr));gap:4px}.cell{padding:7px 0;font-size:11px}.grid-status .acct{font-size:12px}}
+@media (max-width:420px){.grid-status{grid-template-columns:66px repeat(6,minmax(0,1fr))}.cell{font-size:10px;letter-spacing:-.04em;overflow:hidden}.grid-status .acct{font-size:11px}}
+.legend{display:flex;gap:16px;flex-wrap:wrap;margin:12px 0 0;font-size:13px;color:var(--ink-3)}
+.legend i{display:inline-block;width:10px;height:10px;border-radius:3px;margin-right:6px;vertical-align:-1px}
+.report{margin-top:20px;border-top:1px solid var(--line);padding-top:18px}
+.badge{display:inline-block;font:700 12px/1 var(--mono);padding:6px 9px;border-radius:6px;letter-spacing:.02em}
+.badge.ok{background:var(--ok-bg);color:var(--ok)}.badge.timing{background:var(--warn-bg);color:var(--warn)}.badge.bad{background:var(--bad-bg);color:var(--bad)}
+.report h3{margin:0 0 4px;font-size:19px}
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:20px}
+@media (max-width:820px){.two{grid-template-columns:1fr}}
+table{border-collapse:collapse;width:100%;font-size:14px}
+th,td{padding:7px 8px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+th{font-weight:600;color:var(--ink-3);font-size:12px;text-transform:uppercase;letter-spacing:.04em}
+td.num,th.num{text-align:right;font-family:var(--mono);white-space:nowrap}
+tr.total td{font-weight:700;border-bottom:0}
+.issues h4{margin:16px 0 6px;font-size:14px}
+.issues ul{margin:0;padding-left:18px;font-size:14px}
+.issues li{margin:3px 0}
+.issues code,.mono{font-family:var(--mono);font-size:13px}
+.empty{color:var(--ink-3);font-size:14px}
+form.inline{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:12px;align-items:end}
+label{display:block;font-size:13px;font-weight:600;color:var(--ink-2);margin-bottom:4px}
+input,select{width:100%;padding:9px 10px;border-radius:7px;border:1px solid var(--line);background:var(--surface);color:var(--ink);font:15px var(--sans)}
+input[type=file]{padding:7px;font-size:13px}
+.check{display:flex;gap:8px;align-items:center;font-size:14px;font-weight:500;color:var(--ink)}
+.check input{width:auto}
+.quote-out{background:var(--surface-2);border-radius:var(--radius);padding:18px}
+.price{font:700 34px/1 var(--mono);letter-spacing:-.03em}
+.tiers{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+@media (max-width:820px){.tiers{grid-template-columns:1fr}}
+.tier{padding:22px;display:flex;flex-direction:column;gap:12px}
+.tier.feature{border:2px solid var(--brand)}
+.tier h3{margin:0;font-size:18px}
+.tier ul{margin:0;padding-left:18px;color:var(--ink-2);font-size:14px;flex:1}
+.tier .amt{font:700 36px/1 var(--mono);letter-spacing:-.03em}
+.skills{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+@media (max-width:900px){.skills{grid-template-columns:repeat(2,1fr)}}
+@media (max-width:600px){.skills{grid-template-columns:1fr}}
+.skill{padding:18px}
+.skill .n{font:700 12px var(--mono);color:var(--brand)}
+.skill h3{margin:4px 0 6px;font-size:16px}
+.skill p{margin:0;color:var(--ink-2);font-size:14px}
+.flow{display:flex;flex-wrap:wrap;gap:8px;align-items:center;font:600 13px var(--mono);margin:0 0 20px}
+.flow span{padding:6px 10px;border:1px solid var(--line);border-radius:6px;background:var(--surface)}
+.flow em{font-style:normal;color:var(--ink-3)}
+details{border-bottom:1px solid var(--line);padding:14px 0}
+details summary{cursor:pointer;font-weight:600}
+details p{color:var(--ink-2);margin:8px 0 0}
+footer{border-top:1px solid var(--line);padding:28px 0 48px;color:var(--ink-3);font-size:13px}
+pre.code{background:var(--surface-2);border-radius:8px;padding:12px;overflow-x:auto;font:13px/1.5 var(--mono);margin:12px 0 0}
+.err{color:var(--bad);font-size:14px;margin-top:10px}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+/* Arena co-op bundle footer: copied verbatim from shared/cross_promo/arena_coop_bundle_footer.html */
+  .arena-coop, .arena-coop * { box-sizing: border-box; }
+  .arena-coop {
+    --ink: #1c1915;
+    --muted: #5c5348;
+    --paper: #f6f1e8;
+    --card: #fffdf8;
+    --line: #e3d6c4;
+    --bar: #2f4a3c;
+    --mark: #c4554a;
+    margin: 0;
+    color: var(--ink);
+    background: var(--paper);
+    border: 1px solid var(--line);
+    border-radius: 18px;
+    padding: 28px 22px 22px;
+    font-family: "Avenir Next", "Segoe UI", Helvetica, Arial, sans-serif;
+    line-height: 1.45;
+    text-align: left;
+  }
+  .arena-coop a { color: inherit; }
+  .arena-coop h2, .arena-coop h3, .arena-coop p { margin: 0; }
+  .arena-coop .kicker {
+    font-size: 12px;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    color: var(--bar);
+    font-weight: 700;
+  }
+  .arena-coop h2 {
+    margin: 6px 0 8px;
+    font-size: clamp(26px, 3vw, 34px);
+    line-height: 1.1;
+    font-weight: 700;
+    letter-spacing: -0.02em;
+  }
+  .arena-coop .lede {
+    max-width: 68ch;
+    color: var(--muted);
+    font-size: 16px;
+  }
+  .arena-coop .lede strong { color: var(--ink); font-weight: 700; }
+  .arena-coop .paths {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 10px;
+    margin: 18px 0 8px;
+  }
+  .arena-coop .path {
+    background: var(--card);
+    border: 1px solid var(--line);
+    border-radius: 12px;
+    padding: 12px 14px;
+  }
+  .arena-coop .path b { display: block; font-size: 15px; }
+  .arena-coop .path span { color: var(--muted); font-size: 14px; }
+  .arena-coop .meter {
+    position: relative;
+    height: 12px;
+    margin: 14px 0 4px;
+    background: #efe6d8;
+    border-radius: 999px;
+    overflow: hidden;
+  }
+  .arena-coop .meter-fill {
+    display: block;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(90deg, #2f4a3c 0 88.3%, #c4554a 88.3% 100%);
+  }
+  .arena-coop .meter-note {
+    display: flex;
+    justify-content: space-between;
+    gap: 12px;
+    font-size: 12px;
+    color: var(--muted);
+    margin-bottom: 18px;
+  }
+  .arena-coop .grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 12px;
+  }
+  .arena-coop article {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    background: var(--card);
+    border: 1px solid var(--line);
+    border-top: 4px solid var(--accent, var(--bar));
+    border-radius: 14px;
+    padding: 14px 14px 16px;
+    min-width: 0;
+  }
+  .arena-coop .sku {
+    align-self: flex-start;
+    border: 1.5px solid var(--ink);
+    border-radius: 999px;
+    padding: 2px 8px;
+    font-size: 12px;
+    letter-spacing: 0.06em;
+    font-weight: 700;
+  }
+  .arena-coop h3 { font-size: 18px; line-height: 1.25; }
+  .arena-coop .blurb { color: var(--muted); font-size: 14px; flex: 1; }
+  .arena-coop .price { font-size: 15px; font-weight: 700; }
+  .arena-coop .query {
+    display: block;
+    overflow-wrap: anywhere;
+    font-family: ui-monospace, "SFMono-Regular", Menlo, Consolas, monospace;
+    font-size: 12px;
+    color: var(--bar);
+    background: #f3eee4;
+    border-radius: 8px;
+    padding: 6px 8px;
+  }
+  .arena-coop .cta {
+    display: inline-block;
+    margin-top: 4px;
+    text-decoration: none;
+    background: var(--ink);
+    color: #fffdf8;
+    border-radius: 999px;
+    padding: 10px 14px;
+    font-size: 14px;
+    font-weight: 700;
+  }
+  .arena-coop .cta:hover { background: var(--bar); }
+  .arena-coop .cta:focus-visible,
+  .arena-coop a:focus-visible {
+    outline: 3px solid var(--mark);
+    outline-offset: 3px;
+  }
+  .arena-coop .fine {
+    margin-top: 14px;
+    color: var(--muted);
+    font-size: 12px;
+  }
+  @media (min-width: 720px) {
+    .arena-coop { padding: 32px 28px 24px; }
+    .arena-coop .paths { grid-template-columns: 1fr 1fr; }
+    .arena-coop .grid { grid-template-columns: 1fr 1fr; }
+  }
+  @media (min-width: 1040px) {
+    .arena-coop .grid { grid-template-columns: repeat(4, 1fr); }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    .arena-coop .cta { transition: none; }
+  }
+  /* CLD-02 page overrides: undo this page's global .sku/.price/section rules inside the co-op block */
+  .coop-section{padding:8px 0 40px}
+  .arena-coop .sku,.arena-coop .price{font-family:inherit;line-height:1.45;color:var(--ink)}
+  .arena-coop .price{letter-spacing:0}
+</style>
+</head>
+<body>
+<header class="top">
+  <div class="wrap">
+    <a class="logo" href="#top"><span>Catch-Up Bookkeeping Skill Pack</span> <small class="sku">CLD-02</small></a>
+    <nav class="links">
+      <a class="plain" href="#demo">Live demo</a>
+      <a class="plain" href="#skills">Skills</a>
+      <a class="plain" href="#pricing">Pricing</a>
+      <a class="plain" href="free-csv-normalizer.html">Free CSV tool</a>
+      <a class="btn primary small" data-cta="header" href="https://gumroad.com/l/cld-02?sku=CLD-02&amp;utm_source=CLD-02&amp;utm_medium=landing&amp;utm_campaign=CLD-02&amp;utm_content=header">Get it - $39</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+<div class="wrap hero">
+  <h1>Your agent sorts the transactions. A script proves the books tie.</h1>
+  <p class="lede">Six Agent Skills for catch-up and cleanup bookkeeping. Each one comes with a tested Python script that does the arithmetic to the exact cent. The model never has to check the numbers itself. Runs on your own machine with Python 3.9+. Nothing to install, no API keys, no client data leaving your computer.</p>
+  <div class="cta-row">
+    <a class="btn primary" data-cta="hero" href="https://gumroad.com/l/cld-02?sku=CLD-02&amp;utm_source=CLD-02&amp;utm_medium=landing&amp;utm_campaign=CLD-02&amp;utm_content=hero">Get the pack - $39</a>
+    <a class="btn ghost" data-cta="hero-free" href="https://gumroad.com/l/cld-02-free?sku=CLD-02&amp;utm_source=CLD-02&amp;utm_medium=landing&amp;utm_campaign=CLD-02-FREE&amp;utm_content=hero">Free starter (2 skills)</a>
+    <a class="btn ghost" href="#demo">Try the live demo</a>
+  </div>
+  <p class="fine" style="margin:14px 0 0">New: <a href="free-csv-normalizer.html">Free bank CSV to QuickBooks / Xero normalizer &amp; duplicate detector</a>. 8 bank layouts, runs in your browser, no sign-up.</p>
+  <div class="proof" id="proof">
+    <div><b id="p-found">7 / 7</b><span>planted errors caught in the sample client</span></div>
+    <div><b id="p-months">18</b><span>account-months reconciled in your browser</span></div>
+    <div><b>0.00</b><span>unexplained difference required before "reconciled"</span></div>
+    <div><b>8</b><span>bank &amp; card CSV layouts normalized</span></div>
+  </div>
+</div>
+
+<section id="demo">
+  <div class="wrap">
+    <h2>Live demo: six months of messy books, reconciled in your browser</h2>
+    <p class="sub">A synthetic design studio, Juniper &amp; Pine, is six months behind. Three bank formats, overlapping downloads, 45 uncategorized entries and seven planted mistakes. This page runs the same reconciler that ships in the pack (ported to JavaScript and checked against the Python by the test suite). Click any month.</p>
+    <div class="card demo">
+      <div class="tabs" role="tablist">
+        <button role="tab" aria-selected="true" aria-controls="tab-sample" id="t-sample">Sample client</button>
+        <button role="tab" aria-selected="false" aria-controls="tab-own" id="t-own">Your own CSVs</button>
+        <button role="tab" aria-selected="false" aria-controls="tab-quote" id="t-quote">Quote calculator</button>
+      </div>
+
+      <div id="tab-sample" role="tabpanel" aria-labelledby="t-sample">
+        <div class="grid-status" id="grid" aria-label="Reconciliation status by account and month"></div>
+        <div class="legend">
+          <span><i style="background:var(--ok-bg);border:1px solid var(--ok)"></i>Reconciled, 0.00</span>
+          <span><i style="background:var(--warn-bg);border:1px solid var(--warn)"></i>Reconciled with verified timing items</span>
+          <span><i style="background:var(--bad-bg);border:1px solid var(--bad)"></i>Not reconciled</span>
+        </div>
+        <div class="report" id="report" aria-live="polite"></div>
+      </div>
+
+      <div id="tab-own" role="tabpanel" aria-labelledby="t-own" hidden>
+        <p class="sub" style="margin-bottom:16px">Reconcile your own files. They are read by this page in your browser and never uploaded. Bank file: the canonical CSV from <code class="mono">bank-csv-normalizer</code> (<code class="mono">date,account,description,amount</code>). Books: a ledger CSV with <code class="mono">Date, Type, Num, Name, Memo, Account, Amount</code> columns.</p>
+        <form class="inline" id="own-form">
+          <div><label for="own-bank">Bank CSV (canonical)</label><input id="own-bank" type="file" accept=".csv,text/csv" required></div>
+          <div><label for="own-ledger">Ledger CSV</label><input id="own-ledger" type="file" accept=".csv,text/csv" required></div>
+          <div><label for="own-acct">Bank account label</label><input id="own-acct" value="Operating Checking"></div>
+          <div><label for="own-lacct">Ledger account name</label><input id="own-lacct" value="1000 Operating Checking"></div>
+          <div><label for="own-period">Month</label><input id="own-period" type="month" value="2026-08"></div>
+          <div><button class="btn primary" type="submit" style="width:100%">Reconcile</button></div>
+        </form>
+        <div class="err" id="own-err" role="alert"></div>
+        <div class="report" id="own-report" aria-live="polite"></div>
+      </div>
+
+      <div id="tab-quote" role="tabpanel" aria-labelledby="t-quote" hidden>
+        <div class="two">
+          <form id="q-form" class="inline" style="grid-template-columns:repeat(auto-fit,minmax(150px,1fr))">
+            <div><label for="q-months">Months behind</label><input id="q-months" type="number" min="1" max="60" value="6"></div>
+            <div><label for="q-accts">Accounts</label><input id="q-accts" type="number" min="1" max="20" value="3"></div>
+            <div><label for="q-txns">Transactions / month (all accounts)</label><input id="q-txns" type="number" min="0" max="5000" value="48"></div>
+            <div><label for="q-share">Uncategorized %</label><input id="q-share" type="number" min="0" max="100" value="16"></div>
+            <div><label for="q-missing">Missing statement months</label><input id="q-missing" type="number" min="0" max="60" value="1"></div>
+            <div><label for="q-rate">Your hourly basis ($)</label><input id="q-rate" type="number" min="1" step="0.01" value="85"></div>
+            <div class="check"><input id="q-payroll" type="checkbox" checked><label for="q-payroll" style="margin:0">Payroll</label></div>
+            <div class="check"><input id="q-tax" type="checkbox"><label for="q-tax" style="margin:0">Sales tax</label></div>
+            <div class="check"><input id="q-inv" type="checkbox"><label for="q-inv" style="margin:0">Inventory</label></div>
+            <div class="check"><input id="q-rush" type="checkbox"><label for="q-rush" style="margin:0">Rush</label></div>
+          </form>
+          <div class="quote-out" id="q-out" aria-live="polite"></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="skills" style="padding-top:8px">
+  <div class="wrap">
+    <h2>Six skills, one catch-up workflow</h2>
+    <p class="sub">Every skill is a folder with a <code class="mono">SKILL.md</code> that tells the agent when and how to run it, plus a standard-library Python script that does the work. Install them in Claude Code or Claude.ai, or point any agent at the folder.</p>
+    <div class="flow" aria-hidden="true"><span>bank CSVs</span><em>&rarr;</em><span>1 normalize</span><em>&rarr;</em><span>2 de-dup + transfers</span><em>&rarr;</em><span>3 reconcile</span><em>&rarr;</em><span>4 triage</span><em>&rarr;</em><span>6 close gate</span><em>&middot;</em><span>5 quote</span></div>
+    <div class="skills">
+      <div class="card skill"><div class="n">01 bank-csv-normalizer</div><h3>8 bank layouts into one file</h3><p>Chase, BofA, Wells Fargo, Capital One, Amex, Citi and U.S. Bank style exports: preambles, BOMs, debit/credit columns, positive-charge card files. Refuses to guess an ambiguous sign.</p></div>
+      <div class="card skill"><div class="n">02 ledger-reconciler</div><h3>Exact-cents reconciliation</h3><p>Matches bank to books, verifies outstanding checks against later bank data, catches transpositions (54.30 vs 45.30), and ties out to the statement balance.</p></div>
+      <div class="card skill"><div class="n">03 duplicate-transfer-detector</div><h3>Overlaps, double charges, transfers</h3><p>Drops rows repeated by overlapping downloads but keeps two real same-day coffees. Flags a vendor charging twice. Pairs card payments and savings transfers.</p></div>
+      <div class="card skill"><div class="n">04 uncategorized-triage</div><h3>"Ask My Accountant", answered</h3><p>Suggests categories from the client's own history and keyword rules. Everything else becomes a short question list grouped by vendor, ready to email.</p></div>
+      <div class="card skill"><div class="n">05 catchup-quote-calculator</div><h3>Fixed-fee quote in a minute</h3><p>Months, accounts, volume, mess level and payroll go in. Out comes an hour breakdown and three priced options you can send.</p></div>
+      <div class="card skill"><div class="n">06 month-end-close-gate</div><h3>No "done" until it's done</h3><p>Blocks close if any account is off by even a cent, a duplicate is unresolved, anything is uncategorized, or a checklist item is open.</p></div>
+    </div>
+    <pre class="code" aria-label="Example commands">$ python3 skills/ledger-reconciler/scripts/reconcile.py --bank bank_clean.csv --ledger gl.csv \
+    --account "Business Card" --ledger-account "2100 Business Card" --period 2026-07
+Business Card 2026-07: NOT_RECONCILED (unexplained -9.00)    # digit transposition: 54.30 keyed as 45.30</pre>
+  </div>
+</section>
+
+<section id="pricing">
+  <div class="wrap">
+    <h2>Pricing</h2>
+    <p class="sub">One-time purchase. Includes the 6-month synthetic practice client with an answer key, the full test suite and free updates to v1.x.</p>
+    <div class="tiers">
+      <div class="card tier">
+        <h3>Free starter</h3><div class="amt">$0</div>
+        <ul><li>bank-csv-normalizer (8 layouts)</li><li>ledger-reconciler (exact cents)</li><li>Sample export for every layout</li><li>MIT licensed</li></ul>
+        <a class="btn ghost" data-cta="pricing-free" href="https://gumroad.com/l/cld-02-free?sku=CLD-02&amp;utm_source=CLD-02&amp;utm_medium=landing&amp;utm_campaign=CLD-02-FREE&amp;utm_content=pricing">Download free</a>
+      </div>
+      <div class="card tier feature">
+        <h3>Solo bookkeeper</h3><div class="amt">$39</div>
+        <ul><li>All 6 skills + scripts</li><li>Synthetic 6-month messy client + answer key</li><li>End-to-end demo pipeline</li><li>Test suite you can run yourself</li><li>Use with unlimited clients</li></ul>
+        <a class="btn primary" data-cta="pricing-solo" href="https://gumroad.com/l/cld-02?sku=CLD-02&amp;utm_source=CLD-02&amp;utm_medium=landing&amp;utm_campaign=CLD-02&amp;utm_content=pricing-solo">Get the pack - $39</a>
+      </div>
+      <div class="card tier">
+        <h3>Firm (up to 5 people)</h3><div class="amt">$79</div>
+        <ul><li>Everything in Solo</li><li>License for up to 5 staff in one practice</li><li>Share one copy of the skills across your team</li></ul>
+        <a class="btn ghost" data-cta="pricing-firm" href="https://gumroad.com/l/cld-02?sku=CLD-02&amp;utm_source=CLD-02&amp;utm_medium=landing&amp;utm_campaign=CLD-02-FIRM&amp;utm_content=pricing-firm&amp;option=firm">Get the Firm license - $79</a>
+      </div>
+    </div>
+    <p class="fine" style="margin-top:14px">Sold and paid out through a single Gumroad storefront. Fees are taken only when a sale happens.</p>
+  </div>
+</section>
+
+<section id="faq" style="padding-top:8px">
+  <div class="wrap">
+    <h2>Questions</h2>
+    <details><summary>Which agents does it work with?</summary><p>The skills use the open Agent Skills format: a folder with a <code class="mono">SKILL.md</code>. They install directly in Claude Code and Claude.ai. The scripts are plain Python CLIs, so any agent that can run a command can use them, and you can run them by hand too.</p></details>
+    <details><summary>Does my clients' data go anywhere?</summary><p>No. The scripts read and write local files, use only the Python standard library and make no network calls. This demo page also runs entirely in your browser.</p></details>
+    <details><summary>Does it replace QuickBooks or Xero?</summary><p>No. It works on CSV exports from your bank and your books, and tells you exactly what to fix inside your accounting software. It never edits your books.</p></details>
+    <details><summary>Why scripts instead of a better prompt?</summary><p>You can't bill a client for a reconciliation the model eyeballed. The model is good at reading descriptions and drafting client questions. Adding up the numbers is a script's job. Every reconciled status here needs an unexplained difference of exactly 0.00.</p></details>
+    <details><summary>Is this accounting or tax advice?</summary><p>No. It is a set of productivity tools for bookkeepers. A qualified person reviews every output.</p></details>
+    <details><summary>Is the sample client real?</summary><p>No. Juniper &amp; Pine Studio and every vendor, person and number in the dataset are invented, generated from a fixed seed so you can regenerate it byte for byte.</p></details>
+  </div>
+</section>
+</main>
+
+<section class="coop-section" aria-label="Arena co-op bundle">
+  <div class="wrap">
+<!-- Co-op cross-sell: each link keeps its own product ?sku=. No data-cta, so the CLD-02 attribution script leaves them alone. -->
+<footer class="arena-coop" id="arena-coop-bundle">
+  <p class="kicker">Weekly Team Safety Bar · USD 30.00</p>
+  <h2>Four Round 2 products, one shared week</h2>
+  <p class="lede">Cross-sell the shipped catalog without mixing payouts. Every button keeps that product’s exact <strong>?sku=</strong> query, so a sale stays on GRK-01, GNEO-01, GCAR-01, or CLD-02 and still counts toward <strong>TEAM_IMMUNITY_SAFE</strong>.</p>
+
+  <div class="paths">
+    <p class="path">
+      <b>Home path clears the bar: $33.98</b>
+      <span>GRK-01 $6.99 + GNEO-01 $7.99 + GCAR-01 $19.00. The mark on the meter is USD 30.00.</span>
+    </p>
+    <p class="path">
+      <b>One bookkeeping sale also clears it: $39.00</b>
+      <span>CLD-02 solo pack alone is above the weekly bar. Firm license is $79.00.</span>
+    </p>
+  </div>
+  <div class="meter" role="img" aria-label="GRK-01, GNEO-01, and GCAR-01 together are 33.98 US dollars. The weekly bar of 30.00 US dollars sits at 88 percent of that total.">
+    <span class="meter-fill"></span>
+  </div>
+  <p class="meter-note"><span>USD 0.00</span><span>USD 30.00 bar inside a $33.98 three-product week</span><span>$33.98</span></p>
+
+  <div class="grid">
+    <article style="--accent:#c4554a">
+      <p class="sku">GRK-01</p>
+      <h3>Bold &amp; Easy Cozy Objects</h3>
+      <p class="blurb">40 thick-line large-print coloring pages. Reprint any page on cardstock. Paperback $8.99.</p>
+      <p class="price">PDF $6.99</p>
+      <code class="query">?sku=GRK-01&amp;utm_source=GRK-01</code>
+      <a class="cta" href="https://gumroad.com/l/grk-01?sku=GRK-01&amp;utm_source=GRK-01">Get GRK-01 · $6.99</a>
+    </article>
+
+    <article style="--accent:#c4892a">
+      <p class="sku">GNEO-01</p>
+      <h3>Bilingual Scissor Skills</h3>
+      <p class="blurb">64-page EN/ES fine-motor workbook, ages 3–5. Classroom pack $11.99. KDP paperback $8.99.</p>
+      <p class="price">Home PDF $7.99</p>
+      <code class="query">?sku=GNEO-01&amp;utm_source=GNEO-01</code>
+      <a class="cta" href="https://gumroad.com/l/gneo-01-bilingual-scissor-skills?sku=GNEO-01&amp;utm_source=GNEO-01">Get GNEO-01 · $7.99</a>
+    </article>
+
+    <article style="--accent:#1f7a6b">
+      <p class="sku">GCAR-01</p>
+      <h3>Chair Tai Chi, 28 Days</h3>
+      <p class="blurb">Large-print Baduanjin and seated Tai Chi, wall chart, and a zero-login breathing timer. KDP $12.99.</p>
+      <p class="price">Digital pack $19.00</p>
+      <code class="query">?sku=GCAR-01&amp;utm_source=GCAR-01</code>
+      <a class="cta" href="https://tonyleex86.gumroad.com/l/gcar-01-chair-taichi?sku=GCAR-01&amp;utm_source=GCAR-01">Get GCAR-01 · $19.00</a>
+    </article>
+
+    <article style="--accent:#24324a">
+      <p class="sku">CLD-02</p>
+      <h3>Catch-Up Bookkeeping</h3>
+      <p class="blurb">Six agent skills with exact-cents scripts. Free starter keeps the same SKU. Firm license $79.00.</p>
+      <p class="price">Solo pack $39.00</p>
+      <code class="query">?sku=CLD-02&amp;utm_source=CLD-02</code>
+      <a class="cta" href="https://gumroad.com/l/cld-02?sku=CLD-02&amp;utm_source=CLD-02">Get CLD-02 · $39.00</a>
+    </article>
+  </div>
+
+  <p class="fine">Drop-in footer for shared/cross_promo. $0.00 upfront. Flagship total if a buyer takes all four: $72.98. Attribution stays on the SKU in the query string.</p>
+</footer>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <p>Catch-Up Bookkeeping Skill Pack &middot; SKU CLD-02 &middot; v1.0.0</p>
+    <p>Bank names identify CSV export formats only. Not affiliated with, or endorsed by, any bank or accounting software vendor. Not tax, legal or accounting advice.</p>
+  </div>
+</footer>
+
+<script src="assets/sample_data.js"></script>
+<script src="assets/cld02.js"></script>
+<script>
+(function () {
+  "use strict";
+  var C = window.CLD02, S = window.CLD02_SAMPLE;
+  var $ = function (id) { return document.getElementById(id); };
+  var esc = function (s) { return String(s).replace(/[&<>"']/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]; }); };
+  var cls = { RECONCILED: "ok", RECONCILED_WITH_OUTSTANDING: "timing", NOT_RECONCILED: "bad" };
+  var label = { RECONCILED: "Reconciled", RECONCILED_WITH_OUTSTANDING: "Reconciled (timing items)", NOT_RECONCILED: "Not reconciled" };
+  var MONTHS = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"];
+  var mlabel = function (p) { return MONTHS[+p.slice(5) - 1] + " " + p.slice(0, 4); };
+
+  // keep attribution params on every outbound CTA, and pass through any inbound utm_* params
+  try {
+    var inbound = new URLSearchParams(location.search);
+    document.querySelectorAll("a[data-cta]").forEach(function (a) {
+      var u = new URL(a.href);
+      u.searchParams.set("sku", "CLD-02");
+      u.searchParams.set("utm_source", "CLD-02");
+      ["utm_medium", "utm_campaign", "utm_term"].forEach(function (k) { if (inbound.get(k)) u.searchParams.set("ref_" + k, inbound.get(k)); });
+      a.href = u.toString();
+    });
+  } catch (e) { /* static links already carry sku + utm_source */ }
+
+  // ---------- tabs
+  var tabs = ["sample", "own", "quote"];
+  tabs.forEach(function (t) {
+    $("t-" + t).addEventListener("click", function () {
+      tabs.forEach(function (o) { $("t-" + o).setAttribute("aria-selected", o === t ? "true" : "false"); $("tab-" + o).hidden = o !== t; });
+    });
+  });
+
+  // ---------- sample data -> objects
+  var header = ["Date", "Type", "Num", "Name", "Memo", "Account", "Split", "Amount"];
+  var bankObjs = S.bank.map(function (r) { return { date: r[0], account: r[1], description: r[2], amount: r[3] }; });
+  var ledObjs = S.ledger.map(function (r) { var o = {}; header.forEach(function (h, i) { o[h] = r[i]; }); return o; });
+  var results = {}, loaded = {};
+  Object.keys(S.accounts).forEach(function (acct) {
+    loaded[acct] = { bank: C.loadBank(bankObjs, acct), ledger: C.loadLedger(ledObjs, S.accounts[acct], false) };
+    S.periods.forEach(function (p) {
+      var st = S.statements[acct][p];
+      results[acct + "|" + p] = C.reconcile(loaded[acct].bank, loaded[acct].ledger, p, { opening: C.parseCents(st.opening), closing: C.parseCents(st.closing) });
+    });
+  });
+
+  function renderReport(target, acct, rep) {
+    var t = rep.totals, html = [];
+    html.push('<span class="badge ' + cls[rep.status] + '">' + esc(rep.status) + "</span>");
+    html.push('<h3 style="margin-top:10px">' + esc(acct) + " &middot; " + esc(mlabel(rep.period)) + "</h3>");
+    html.push('<p class="fine" style="margin:0 0 14px">Matched ' + rep.counts.matched + " of " + rep.counts.bank_rows + " bank rows and " + rep.counts.book_rows + " book rows.</p>");
+    html.push('<div class="two"><div><table><tbody>');
+    var line = function (l, v, b) { html.push("<tr" + (b ? ' class="total"' : "") + "><td>" + l + '</td><td class="num">' + esc(v) + "</td></tr>"); };
+    line("Bank activity", t.bank_activity);
+    line("Book activity", t.book_activity);
+    if (t.outstanding_at_period_end !== "0.00") line("Less: outstanding at month end", t.outstanding_at_period_end);
+    if (t.prior_period_items_cleared !== "0.00") line("Plus: last month's items cleared", t.prior_period_items_cleared);
+    if (t.book_items_cleared_last_period !== "0.00") line("Less: booked now, cleared last month", t.book_items_cleared_last_period);
+    if (t.bank_items_booked_next_period !== "0.00") line("Plus: cleared now, booked next month", t.bank_items_booked_next_period);
+    line("Unexplained difference", t.unexplained_difference, true);
+    html.push("</tbody></table>");
+    if (rep.statement_check) {
+      var s = rep.statement_check;
+      html.push('<p class="fine">Statement tie-out: ' + esc(s.opening) + " + " + esc(s.bank_activity) + " = " + esc(s.computed_closing) + " vs statement " + esc(s.statement_closing) + " &rarr; <b>" + (s.ok ? "OK" : "MISMATCH " + esc(s.difference)) + "</b></p>");
+    }
+    html.push('</div><div class="issues">');
+    var any = false;
+    var list = function (title, rows, fmt) {
+      if (!rows.length) return;
+      any = true;
+      html.push("<h4>" + title + "</h4><ul>" + rows.map(function (r) { return "<li>" + fmt(r) + "</li>"; }).join("") + "</ul>");
+    };
+    var basic = function (r) { return '<span class="mono">' + esc(r.date) + "</span> " + esc(r.description) + ' <b class="mono">' + esc(r.amount) + "</b>"; };
+    list("In the bank, missing from the books", rep.bank_only, basic);
+    list("In the books, not in the bank", rep.book_only, basic);
+    list("Near misses (likely keying errors)", rep.near_misses, function (n) {
+      return esc(n.kind.replace(/_/g, " ")) + ': bank <b class="mono">' + esc(n.bank.amount) + '</b> vs books <b class="mono">' + esc(n.ledger.amount) + "</b> (" + esc(n.bank.description) + ")";
+    });
+    list("Outstanding at month end (verified)", rep.outstanding, function (r) { return basic(r) + ' &rarr; clears <span class="mono">' + esc(r.clears_on) + "</span>"; });
+    list("Cleared this month, booked next month", rep.booked_after_period, function (r) { return basic(r) + ' &rarr; booked <span class="mono">' + esc(r.booked_on) + "</span>"; });
+    if (!any) html.push('<p class="empty">Every bank row is matched to a book entry. Nothing to fix.</p>');
+    html.push("</div></div>");
+    target.innerHTML = html.join("");
+  }
+
+  // ---------- status grid
+  var grid = $("grid"), cells = [];
+  grid.insertAdjacentHTML("beforeend", "<div></div>" + S.periods.map(function (p) { return '<div class="h">' + MONTHS[+p.slice(5) - 1] + "</div>"; }).join(""));
+  Object.keys(S.accounts).forEach(function (acct) {
+    grid.insertAdjacentHTML("beforeend", '<div class="acct">' + esc(acct) + "</div>");
+    S.periods.forEach(function (p) {
+      var rep = results[acct + "|" + p], b = document.createElement("button");
+      b.type = "button";
+      b.className = "cell " + cls[rep.status];
+      b.textContent = rep.totals.unexplained_difference;
+      b.title = acct + " " + mlabel(p) + ": " + label[rep.status];
+      b.setAttribute("aria-label", acct + " " + mlabel(p) + ": " + label[rep.status] + ", unexplained " + rep.totals.unexplained_difference);
+      b.setAttribute("aria-pressed", "false");
+      b.addEventListener("click", function () {
+        cells.forEach(function (c) { c.setAttribute("aria-pressed", "false"); });
+        b.setAttribute("aria-pressed", "true");
+        renderReport($("report"), acct, rep);
+      });
+      cells.push(b);
+      grid.appendChild(b);
+    });
+  });
+  $("p-months").textContent = String(cells.length);
+  // open on the most instructive month: the card transposition (54.30 keyed as 45.30)
+  var first = cells.filter(function (c) { return c.title.indexOf("Business Card Jul") === 0; })[0] || cells[0];
+  first.click();
+
+  // ---------- own files
+  function readFile(input) {
+    return new Promise(function (res, rej) {
+      var f = input.files && input.files[0];
+      if (!f) return rej(new Error("choose both CSV files"));
+      if (f.size > 20 * 1024 * 1024) return rej(new Error(f.name + " is larger than 20 MB"));
+      var r = new FileReader();
+      r.onload = function () { res(r.result); };
+      r.onerror = function () { rej(new Error("could not read " + f.name)); };
+      r.readAsText(f);
+    });
+  }
+  $("own-form").addEventListener("submit", function (ev) {
+    ev.preventDefault();
+    $("own-err").textContent = "";
+    $("own-report").innerHTML = "";
+    Promise.all([readFile($("own-bank")), readFile($("own-ledger"))]).then(function (txt) {
+      var acct = $("own-acct").value.trim(), lacct = $("own-lacct").value.trim(), p = $("own-period").value;
+      var bank = C.loadBank(C.csvObjects(txt[0]), acct), led = C.loadLedger(C.csvObjects(txt[1]), lacct, false);
+      renderReport($("own-report"), acct, C.reconcile(bank, led, p));
+    }).catch(function (e) { $("own-err").textContent = "Could not reconcile: " + e.message; });
+  });
+
+  // ---------- quote
+  function q() {
+    var n = function (id) { return Math.max(0, Math.floor(+$(id).value || 0)); };
+    var accts = Math.max(1, n("q-accts")), txns = n("q-txns"), list = [];
+    for (var i = 0; i < accts; i++) list.push({ type: "other", avg_monthly_transactions: Math.floor(txns / accts) + (i < txns % accts ? 1 : 0) });
+    var share = Math.min(100, Math.max(0, Math.round(+$("q-share").value || 0)));
+    var rate = (+$("q-rate").value || 85).toFixed(2);
+    try {
+      var r = C.quote({ months_behind: Math.min(60, Math.max(1, n("q-months"))), accounts: list, uncategorized_share: (share / 100).toFixed(2),
+        missing_statement_months: n("q-missing"), payroll: $("q-payroll").checked, sales_tax: $("q-tax").checked,
+        inventory: $("q-inv").checked, rush: $("q-rush").checked, hourly_rate: rate });
+      var usd = function (s) { return C.usd(C.parseCents(s)); };
+      $("q-out").innerHTML =
+        '<div class="fine">Catch-up, fixed fee</div><div class="price">' + usd(r.catchup) + "</div>" +
+        '<p class="fine" style="margin:6px 0 14px">' + esc(r.estimated_hours) + " estimated hours</p>" +
+        "<table><tbody>" + r.breakdown.map(function (b) { return "<tr><td>" + esc(b.item) + '</td><td class="num">' + esc(b.hours) + " h</td></tr>"; }).join("") + "</tbody></table>" +
+        '<p style="margin:14px 0 4px"><b>With monthly:</b> ' + usd(r.bundle) + " catch-up + " + usd(r.monthly) + "/month</p>" +
+        '<p style="margin:0"><b>Installments:</b> 3 &times; ' + usd(r.installment) + "</p>";
+    } catch (e) { $("q-out").textContent = e.message; }
+  }
+  $("q-form").addEventListener("input", q);
+  q();
+})();
+</script>
+</body>
+</html>

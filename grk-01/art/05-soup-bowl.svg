@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 612 792" width="612" height="792" role="img" aria-labelledby="title">
+<title id="title">Soup Bowl</title>
+<rect width="612" height="792" fill="#ffffff"/>
+<path d="M 122 300 C 122 442.6 169.04 530 290 530 C 410.96 530 458 442.6 458 300 Z" fill="#ffffff" stroke="#000000" stroke-width="10" stroke-linecap="round" stroke-linejoin="round" data-region="1"/>
+<path d="M 468 300 C 468 317.67 388.31 332 290 332 C 191.69 332 112 317.67 112 300 C 112 282.33 191.69 268 290 268 C 388.31 268 468 282.33 468 300 Z" fill="#ffffff" stroke="#000000" stroke-width="10" stroke-linecap="round" stroke-linejoin="round" data-region="2"/>
+<path d="M 426 314 C 426 323.94 365.11 332 290 332 C 214.89 332 154 323.94 154 314 C 154 304.06 214.89 296 290 296 C 365.11 296 426 304.06 426 314 Z" fill="#ffffff" stroke="#000000" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" data-region="3"/>
+<path d="M 402 342 C 402 350.84 351.86 358 290 358 C 228.14 358 178 350.84 178 342 C 178 333.16 228.14 326 290 326 C 351.86 326 402 333.16 402 342 Z" fill="#ffffff" stroke="#000000" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" data-region="4"/>
+<path d="M 424 360 C 424 372.15 408.78 382 390 382 C 371.22 382 356 372.15 356 360 C 356 347.85 371.22 338 390 338 C 408.78 338 424 347.85 424 360 Z" fill="#ffffff" stroke="#000000" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" data-region="5"/>
+<path d="M 306.99 282.8 L 308.14 281.16 C 310.67 277.54 315.66 276.66 319.28 279.2 L 429.05 356.06 C 432.66 358.59 433.54 363.58 431.01 367.2 L 429.86 368.84 C 427.33 372.46 422.34 373.34 418.72 370.8 L 308.95 293.94 C 305.34 291.41 304.46 286.42 306.99 282.8 Z" fill="#ffffff" stroke="#000000" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" data-region="6"/>
+<path d="M 230 270 C 242 247.6 242 226.8 230 207.6 C 218 188.4 218.9 169.2 232.7 150" fill="none" stroke="#000000" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 300 258 C 289.33 233.73 289.33 211.2 300 190.4 C 310.67 169.6 309.87 148.8 297.6 128" fill="none" stroke="#000000" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 48 22 L 564 22 C 575.05 22 584 30.95 584 42 L 584 750 C 584 761.05 575.05 770 564 770 L 48 770 C 36.95 770 28 761.05 28 750 L 28 42 C 28 30.95 36.95 22 48 22 Z" fill="none" stroke="#000000" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 56 36 L 556 36 C 563.73 36 570 42.27 570 50 L 570 742 C 570 749.73 563.73 756 556 756 L 56 756 C 48.27 756 42 749.73 42 742 L 42 50 C 42 42.27 48.27 36 56 36 Z" fill="none" stroke="#000000" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="64" y="64" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#000000">Bold &amp; Easy</text>
+<text x="548" y="64" text-anchor="end" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#000000">GRK-01</text>
+<text x="306" y="702" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="26" fill="#000000">Soup Bowl</text>
+<text x="306" y="732" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="15" fill="#000000">5  /  40</text>
+</svg>

@@ -1,0 +1,291 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Free Freelance SOW &amp; Milestone Payment Clause Generator</title>
+<meta name="description" content="Draft a freelance statement of work with milestone payment terms. Copy Markdown or HTML, or print the finished draft.">
+<link rel="canonical" href="https://tonyleex86.github.io/everyday-digital-kits/oai-01/sow-generator.html">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebApplication",
+  "name": "Free Freelance SOW & Milestone Payment Clause Generator",
+  "url": "https://tonyleex86.github.io/everyday-digital-kits/oai-01/sow-generator.html",
+  "description": "Draft a freelance statement of work and milestone payment clause, then copy Markdown or HTML or print the draft.",
+  "applicationCategory": "BusinessApplication",
+  "operatingSystem": "Any",
+  "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}
+}
+</script>
+<style>
+  * { box-sizing: border-box; }
+  [hidden] { display: none; }
+  body { margin: 0; background: #edf0ec; color: #162b27; font: 1rem/1.55 system-ui, sans-serif; }
+  main { max-width: 64rem; margin: auto; padding: clamp(1rem, 4vw, 3rem); }
+  header, form, #output, aside { padding: clamp(1rem, 4vw, 2rem); border-radius: 1rem; margin-bottom: 1rem; }
+  header { background: #163a35; color: #fffdf2; }
+  header a { color: #e5f3b7; }
+  h1 { font: 500 clamp(2rem, 5vw, 3.5rem)/1.05 Georgia, serif; margin: .45em 0; max-width: 22ch; }
+  h2 { margin-top: 0; }
+  form, #output { background: #fff; }
+  aside { background: #e5f3b7; }
+  a { color: #163a35; font-weight: 700; }
+  .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 15rem), 1fr)); gap: .8rem; }
+  label { display: block; font-weight: 650; }
+  input, textarea, select { display: block; width: 100%; margin: .2rem 0 .7rem; padding: .55rem; border: 1px solid #698079; border-radius: .35rem; background: #fff; color: inherit; font: inherit; }
+  textarea { resize: vertical; }
+  fieldset { min-width: 0; margin: 0 0 .8rem; padding: .8rem; border: 1px solid #698079; border-radius: .5rem; }
+  legend { padding: 0 .4rem; font-weight: 700; }
+  button { padding: .55rem .85rem; border: 1px solid #163a35; border-radius: .45rem; background: white; color: #163a35; font: inherit; font-weight: 700; cursor: pointer; }
+  button[type="submit"] { background: #163a35; color: #fff; }
+  button:disabled { opacity: .55; cursor: default; }
+  :focus-visible { outline: 3px solid #a7522d; outline-offset: 2px; }
+  .actions { display: flex; flex-wrap: wrap; gap: .55rem; align-items: center; }
+  #draft { margin-top: 1rem; border-top: 1px solid #698079; padding-top: 1rem; overflow-wrap: anywhere; }
+  #draft p, #draft li { white-space: pre-wrap; }
+  #status { min-height: 1.55em; margin: .6rem 0 0; }
+  @media print {
+    body { background: white; color: black; }
+    main { max-width: none; margin: 0; padding: 0; }
+    main > :not(#output), #output > :not(#draft) { display: none; }
+    #output, #draft { margin: 0; padding: 0; border: 0; }
+    #draft h2, #draft h3 { break-after: avoid; }
+  }
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <a href="index.html">Website Redesign Kickoff Kit</a>
+    <h1>Free Freelance SOW &amp; Milestone Payment Clause Generator</h1>
+    <p>Agree on what you’ll deliver, how the client will approve it, and when each payment is due. Your entries stay on this page.</p>
+  </header>
+
+  <noscript><p>Enable JavaScript to generate and copy your draft.</p></noscript>
+  <form id="sow" autocomplete="off">
+    <h2>Project details</h2>
+    <div class="grid">
+      <label>Project name <input name="project" required></label>
+      <label>Client <input name="client" required></label>
+      <label>Freelancer <input name="freelancer" required></label>
+      <label>Start date <input name="start" type="date" required></label>
+    </div>
+    <label>Scope and deliverables <textarea name="scope" rows="3" required placeholder="List the work and files the client will receive"></textarea></label>
+    <label>Out of scope (optional) <textarea name="exclusions" rows="2"></textarea></label>
+    <div class="grid">
+      <label>Currency
+        <select name="currency">
+          <option>USD</option><option>EUR</option><option>GBP</option><option>CAD</option><option>AUD</option><option>SGD</option>
+        </select>
+      </label>
+      <label>Client review window (calendar days)
+        <input name="reviewDays" type="number" min="1" max="365" value="5" required>
+      </label>
+      <label>Payment due after invoice (calendar days)
+        <input name="paymentDays" type="number" min="1" max="365" value="14" required>
+      </label>
+    </div>
+
+    <h2>Milestones</h2>
+    <div id="milestones"></div>
+    <div class="actions">
+      <button id="add" type="button">Add milestone</button>
+      <button type="submit">Generate SOW</button>
+    </div>
+  </form>
+
+  <section id="output" aria-labelledby="output-heading" hidden>
+    <h2 id="output-heading">SOW draft</h2>
+    <div class="actions">
+      <button id="copy-markdown" type="button">Copy Markdown</button>
+      <button id="copy-html" type="button">Copy HTML</button>
+      <button id="print" type="button">Print / Save PDF</button>
+    </div>
+    <p id="status" role="status"></p>
+    <label id="manual-copy" hidden>Copy this text manually
+      <textarea id="copy-text" rows="6" readonly></textarea>
+    </label>
+    <article id="draft"></article>
+  </section>
+
+  <aside>
+    <h2>Planning a website redesign?</h2>
+    <p>Use the kickoff kit to collect page assets and track client decisions and sign-off.</p>
+    <a href="https://tonyleex86.gumroad.com/l/oai-01-redesign-kickoff-kit?sku=OAI-01&amp;utm_campaign=OAI-01">Get the Website Redesign Kickoff Kit · $12</a>
+  </aside>
+</main>
+
+<template id="milestone-template">
+  <fieldset>
+    <legend>Milestone</legend>
+    <div class="grid">
+      <label>Deliverable <input name="deliverable" required></label>
+      <label>Delivery date <input name="delivery" type="date" required></label>
+      <label>Payment amount <input name="amount" type="number" min="0.01" max="99999999.99" step="0.01" required></label>
+    </div>
+    <label>Acceptance criteria <textarea name="criteria" rows="2" required></textarea></label>
+    <button type="button">Remove milestone</button>
+  </fieldset>
+</template>
+
+<script>
+  const form = document.querySelector('#sow');
+  const milestones = document.querySelector('#milestones');
+  const template = document.querySelector('#milestone-template');
+  const output = document.querySelector('#output');
+  const draft = document.querySelector('#draft');
+  const status = document.querySelector('#status');
+  const manualCopy = document.querySelector('#manual-copy');
+  const copyText = document.querySelector('#copy-text');
+  const exports = {};
+
+  function renumberMilestones() {
+    Array.from(milestones.children).forEach((row, index) => {
+      row.querySelector('legend').textContent = 'Milestone ' + (index + 1);
+      const remove = row.querySelector('button');
+      remove.disabled = milestones.children.length === 1;
+      remove.setAttribute('aria-label', 'Remove milestone ' + (index + 1));
+    });
+  }
+
+  function invalidateDraft() {
+    output.hidden = true;
+    manualCopy.hidden = true;
+    status.textContent = '';
+  }
+
+  function addMilestone(focus = false) {
+    const row = template.content.firstElementChild.cloneNode(true);
+    row.querySelector('button').addEventListener('click', () => {
+      const neighbor = row.nextElementSibling || row.previousElementSibling;
+      row.remove();
+      renumberMilestones();
+      invalidateDraft();
+      neighbor.querySelector('input').focus();
+    });
+    milestones.append(row);
+    renumberMilestones();
+    invalidateDraft();
+    if (focus) row.querySelector('input').focus();
+  }
+
+  function escapeMarkdown(value) {
+    return value.replace(/[!-\/:-@\[-`{-~]/g, '\\$&');
+  }
+
+  function generateSow(event) {
+    event.preventDefault();
+    for (const field of form.querySelectorAll('input[required], textarea[required]')) {
+      if (!field.value.trim()) {
+        field.setCustomValidity('Enter a value.');
+        field.reportValidity();
+        return;
+      }
+    }
+
+    const value = name => form.elements.namedItem(name).value.trim();
+    const start = value('start');
+    const schedule = [];
+    for (const row of milestones.children) {
+      const field = name => row.querySelector('[name="' + name + '"]');
+      const delivery = field('delivery');
+      if (delivery.valueAsNumber < form.elements.start.valueAsNumber) {
+        delivery.setCustomValidity('Choose a date on or after the project start.');
+        delivery.reportValidity();
+        return;
+      }
+      schedule.push({
+        deliverable: field('deliverable').value.trim(),
+        delivery: delivery.value,
+        cents: Math.round(field('amount').valueAsNumber * 100),
+        criteria: field('criteria').value.trim()
+      });
+    }
+
+    const money = new Intl.NumberFormat('en', {
+      style: 'currency', currency: value('currency'), currencyDisplay: 'code'
+    });
+    const title = 'Statement of Work — ' + value('project');
+    const sections = [
+      ['Project', ['Client — ' + value('client'), 'Freelancer — ' + value('freelancer'), 'Start date — ' + start]],
+      ['Scope and deliverables', [value('scope')]]
+    ];
+    if (value('exclusions')) sections.push(['Out of scope', [value('exclusions')]]);
+    sections.push(
+      ['Milestone schedule', schedule.flatMap((item, index) => [
+        (index + 1) + '. ' + item.deliverable + ' — delivery ' + item.delivery + ' — ' + money.format(item.cents / 100),
+        'Acceptance criteria — ' + item.criteria
+      ])],
+      ['Milestone payment clause', [
+        'Total project fee — ' + money.format(schedule.reduce((total, item) => total + item.cents, 0) / 100) + '.',
+        'The client will review each delivered milestone within ' + value('reviewDays') + ' calendar days of delivery and either approve it in writing or identify in writing which acceptance criteria remain unmet. The freelancer will address unmet criteria and resubmit the milestone for review under the same review window.',
+        'The freelancer may invoice the listed milestone amount once the client approves that milestone in writing. Payment is due within ' + value('paymentDays') + ' calendar days after the client receives the invoice.'
+      ]],
+      ['Scope changes', ['Both parties will approve any changes to deliverables, dates, acceptance criteria, or fees in writing before the changed work begins.']],
+      ['Sign-off', ['Client signature ____________________  Date __________', 'Freelancer signature ____________________  Date __________']]
+    );
+
+    const append = (tag, content) => {
+      const element = document.createElement(tag);
+      element.textContent = content;
+      draft.append(element);
+    };
+    draft.replaceChildren();
+    append('h2', title);
+    for (const [heading, paragraphs] of sections) {
+      append('h3', heading);
+      for (const paragraph of paragraphs) append('p', paragraph);
+    }
+
+    exports.markdown = [
+      '# ' + escapeMarkdown(title),
+      ...sections.flatMap(([heading, paragraphs]) => [
+        '## ' + heading,
+        ...paragraphs.map(paragraph => escapeMarkdown(paragraph).replace(/\n/g, '  \n'))
+      ])
+    ].join('\n\n') + '\n';
+
+    exports.html = '<!doctype html>\n<html lang="en"><head><meta charset="utf-8">' +
+      '<meta name="viewport" content="width=device-width, initial-scale=1">' +
+      '<title>Statement of Work</title><style>body{font:1rem/1.55 system-ui,sans-serif;' +
+      'max-width:48rem;margin:auto;padding:1rem;overflow-wrap:anywhere}p{white-space:pre-wrap}' +
+      '@media print{h1,h2{break-after:avoid}}</style></head><body><main>\n' +
+      Array.from(draft.children, element => {
+        const tag = element.localName === 'p' ? 'p' : 'h' + (Number(element.localName[1]) - 1);
+        return '<' + tag + '>' + element.innerHTML + '</' + tag + '>';
+      }).join('\n') + '\n</main></body></html>\n';
+
+    output.hidden = false;
+    output.scrollIntoView({block: 'start'});
+    document.querySelector('#copy-markdown').focus({preventScroll: true});
+    status.textContent = 'Draft generated.';
+  }
+
+  async function copy(format) {
+    try {
+      await navigator.clipboard.writeText(exports[format]);
+      manualCopy.hidden = true;
+      status.textContent = format === 'html' ? 'HTML copied.' : 'Markdown copied.';
+    } catch {
+      copyText.value = exports[format];
+      manualCopy.hidden = false;
+      copyText.focus();
+      copyText.select();
+      status.textContent = 'Clipboard access is unavailable. Copy the selected text.';
+    }
+  }
+
+  form.addEventListener('input', () => {
+    for (const field of form.querySelectorAll('input, textarea')) field.setCustomValidity('');
+    invalidateDraft();
+  });
+  form.addEventListener('submit', generateSow);
+  document.querySelector('#add').addEventListener('click', () => addMilestone(true));
+  document.querySelector('#copy-markdown').addEventListener('click', () => copy('markdown'));
+  document.querySelector('#copy-html').addEventListener('click', () => copy('html'));
+  document.querySelector('#print').addEventListener('click', () => window.print());
+  addMilestone();
+</script>
+</body>
+</html>

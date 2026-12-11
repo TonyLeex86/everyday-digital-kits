@@ -1,0 +1,4 @@
+﻿Page,Current URL,Target URL,Content or asset,Owner,Due date,Status,File or source,Acceptance criteria,Notes
+Home,/,/,Hero photo,Sam Reed,2026-12-14,Approved,hero-bike.jpg,Licensed landscape image with alt text,Rights confirmed by Maya
+Services,/repairs,/services,Tune-up prices and inclusions,Maya Ortiz,2026-12-14,Approved,services-copy-v2.md,Match shop price list and redirect /repairs,
+Book,/book,/book,Hosted form and confirmation copy,Alex Chen,2026-12-14,In review,booking-copy-v1.md,Confirm successful mobile submission and show next steps,Test before launch sign-off

@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 612 792" width="612" height="792" role="img" aria-labelledby="title">
+<title id="title">Cozy Lantern</title>
+<rect width="612" height="792" fill="#ffffff"/>
+<path d="M 222 248 C 222 201.61 259.61 164 306 164 C 352.39 164 390 201.61 390 248 L 362 248 C 362 217.07 336.93 192 306 192 C 275.07 192 250 217.07 250 248 Z" fill="#ffffff" stroke="#000000" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" data-region="1"/>
+<path d="M 222 214 L 390 214 C 394.42 214 398 217.58 398 222 L 398 242 C 398 246.42 394.42 250 390 250 L 222 250 C 217.58 250 214 246.42 214 242 L 214 222 C 214 217.58 217.58 214 222 214 Z" fill="#ffffff" stroke="#000000" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" data-region="2"/>
+<path d="M 320 200 C 320 207.73 313.73 214 306 214 C 298.27 214 292 207.73 292 200 C 292 192.27 298.27 186 306 186 C 313.73 186 320 192.27 320 200 Z" fill="#ffffff" stroke="#000000" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" data-region="3"/>
+<path d="M 220 248 L 392 248 C 403.05 248 412 256.95 412 268 L 412 528 C 412 539.05 403.05 548 392 548 L 220 548 C 208.95 548 200 539.05 200 528 L 200 268 C 200 256.95 208.95 248 220 248 Z" fill="#ffffff" stroke="#000000" stroke-width="10" stroke-linecap="round" stroke-linejoin="round" data-region="4"/>
+<path d="M 238 286 L 290 286 C 294.42 286 298 289.58 298 294 L 298 374 C 298 378.42 294.42 382 290 382 L 238 382 C 233.58 382 230 378.42 230 374 L 230 294 C 230 289.58 233.58 286 238 286 Z" fill="#ffffff" stroke="#000000" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" data-region="5"/>
+<path d="M 322 286 L 374 286 C 378.42 286 382 289.58 382 294 L 382 374 C 382 378.42 378.42 382 374 382 L 322 382 C 317.58 382 314 378.42 314 374 L 314 294 C 314 289.58 317.58 286 322 286 Z" fill="#ffffff" stroke="#000000" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" data-region="6"/>
+<path d="M 238 400 L 290 400 C 294.42 400 298 403.58 298 408 L 298 488 C 298 492.42 294.42 496 290 496 L 238 496 C 233.58 496 230 492.42 230 488 L 230 408 C 230 403.58 233.58 400 238 400 Z" fill="#ffffff" stroke="#000000" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" data-region="7"/>
+<path d="M 322 400 L 374 400 C 378.42 400 382 403.58 382 408 L 382 488 C 382 492.42 378.42 496 374 496 L 322 496 C 317.58 496 314 492.42 314 488 L 314 408 C 314 403.58 317.58 400 322 400 Z" fill="#ffffff" stroke="#000000" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" data-region="8"/>
+<path d="M 306 422 L 313.03 438.32 L 330.73 439.97 L 317.37 451.7 L 321.28 469.03 L 306 459.96 L 290.72 469.03 L 294.63 451.7 L 281.27 439.97 L 298.97 438.32 Z" fill="#ffffff" stroke="#000000" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" data-region="9"/>
+<path d="M 194 540 L 418 540 C 422.42 540 426 543.58 426 548 L 426 562 C 426 566.42 422.42 570 418 570 L 194 570 C 189.58 570 186 566.42 186 562 L 186 548 C 186 543.58 189.58 540 194 540 Z" fill="#ffffff" stroke="#000000" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" data-region="10"/>
+<path d="M 48 22 L 564 22 C 575.05 22 584 30.95 584 42 L 584 750 C 584 761.05 575.05 770 564 770 L 48 770 C 36.95 770 28 761.05 28 750 L 28 42 C 28 30.95 36.95 22 48 22 Z" fill="none" stroke="#000000" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 56 36 L 556 36 C 563.73 36 570 42.27 570 50 L 570 742 C 570 749.73 563.73 756 556 756 L 56 756 C 48.27 756 42 749.73 42 742 L 42 50 C 42 42.27 48.27 36 56 36 Z" fill="none" stroke="#000000" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="64" y="64" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#000000">Bold &amp; Easy</text>
+<text x="548" y="64" text-anchor="end" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#000000">GRK-01</text>
+<text x="306" y="702" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="26" fill="#000000">Cozy Lantern</text>
+<text x="306" y="732" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="15" fill="#000000">12  /  40</text>
+</svg>

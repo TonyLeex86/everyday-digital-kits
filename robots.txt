@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://tonyleex86.github.io/everyday-digital-kits/sitemap.xml

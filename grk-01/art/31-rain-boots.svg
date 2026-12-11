@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 612 792" width="612" height="792" role="img" aria-labelledby="title">
+<title id="title">Rain Boots</title>
+<rect width="612" height="792" fill="#ffffff"/>
+<path d="M 526 575 C 526 590.46 427.5 603 306 603 C 184.5 603 86 590.46 86 575 C 86 559.54 184.5 547 306 547 C 427.5 547 526 559.54 526 575 Z" fill="#ffffff" stroke="#000000" stroke-width="10" stroke-linecap="round" stroke-linejoin="round" data-region="1"/>
+<path d="M 150 186.3 C 152.8 172 164 153.3 164 148.9 C 164 137.9 157.73 128 150 128 C 142.27 128 136 137.9 136 148.9 C 136 153.3 147.2 172 150 186.3 Z" fill="#ffffff" stroke="#000000" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" data-region="2"/>
+<path d="M 300 153 C 302.4 140 312 123 312 119 C 312 109 306.63 100 300 100 C 293.37 100 288 109 288 119 C 288 123 297.6 140 300 153 Z" fill="#ffffff" stroke="#000000" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" data-region="3"/>
+<path d="M 470 181.3 C 472.6 167 483 148.3 483 143.9 C 483 132.9 477.18 123 470 123 C 462.82 123 457 132.9 457 143.9 C 457 148.3 467.4 167 470 181.3 Z" fill="#ffffff" stroke="#000000" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" data-region="4"/>
+<path d="M 176 250 L 176 418 C 158 450 118 462 78 482 C 46 498 48 536 100 538 L 246 538 C 262 535.33 265.33 520 256 492 L 252 250 Z" fill="#ffffff" stroke="#000000" stroke-width="10" stroke-linecap="round" stroke-linejoin="round" data-region="5"/>
+<path d="M 436 250 L 436 418 C 454 450 494 462 534 482 C 566 498 564 536 512 538 L 366 538 C 350 535.33 346.67 520 356 492 L 360 250 Z" fill="#ffffff" stroke="#000000" stroke-width="10" stroke-linecap="round" stroke-linejoin="round" data-region="6"/>
+<path d="M 256 258 C 256 266.84 237.2 274 214 274 C 190.8 274 172 266.84 172 258 C 172 249.16 190.8 242 214 242 C 237.2 242 256 249.16 256 258 Z" fill="#ffffff" stroke="#000000" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" data-region="7"/>
+<path d="M 356 258 C 356 266.84 374.8 274 398 274 C 421.2 274 440 266.84 440 258 C 440 249.16 421.2 242 398 242 C 374.8 242 356 249.16 356 258 Z" fill="#ffffff" stroke="#000000" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" data-region="8"/>
+<path d="M 214 366 C 214 366 196 355.33 196 344.67 C 196 338 202 334 208 334 C 211 334 214 336.67 214 336.67 C 214 336.67 217 334 220 334 C 226 334 232 338 232 344.67 C 232 355.33 214 366 214 366 Z" fill="#ffffff" stroke="#000000" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" data-region="9"/>
+<path d="M 398 366 C 398 366 416 355.33 416 344.67 C 416 338 410 334 404 334 C 401 334 398 336.67 398 336.67 C 398 336.67 395 334 392 334 C 386 334 380 338 380 344.67 C 380 355.33 398 366 398 366 Z" fill="#ffffff" stroke="#000000" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" data-region="10"/>
+<path d="M 48 22 L 564 22 C 575.05 22 584 30.95 584 42 L 584 750 C 584 761.05 575.05 770 564 770 L 48 770 C 36.95 770 28 761.05 28 750 L 28 42 C 28 30.95 36.95 22 48 22 Z" fill="none" stroke="#000000" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 56 36 L 556 36 C 563.73 36 570 42.27 570 50 L 570 742 C 570 749.73 563.73 756 556 756 L 56 756 C 48.27 756 42 749.73 42 742 L 42 50 C 42 42.27 48.27 36 56 36 Z" fill="none" stroke="#000000" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="64" y="64" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#000000">Bold &amp; Easy</text>
+<text x="548" y="64" text-anchor="end" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#000000">GRK-01</text>
+<text x="306" y="702" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="26" fill="#000000">Rain Boots</text>
+<text x="306" y="732" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="15" fill="#000000">31  /  40</text>
+</svg>

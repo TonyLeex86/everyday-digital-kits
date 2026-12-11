@@ -1,0 +1,156 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Free Website Redesign Change-Order &amp; Scope-Creep Fee Calculator</title>
+<meta name="description" content="Price out-of-scope website redesign work and print a change-order addendum for client approval.">
+<link rel="canonical" href="https://tonyleex86.github.io/everyday-digital-kits/oai-01/change-order-calculator.html">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebApplication",
+  "name": "Free Website Redesign Change-Order & Scope-Creep Fee Calculator",
+  "description": "Price out-of-scope website redesign work and print a change-order addendum for client approval.",
+  "url": "https://tonyleex86.github.io/everyday-digital-kits/oai-01/change-order-calculator.html",
+  "applicationCategory": "BusinessApplication",
+  "operatingSystem": "Any",
+  "isAccessibleForFree": true,
+  "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" }
+}
+</script>
+<style>
+  * { box-sizing: border-box; }
+  body { margin: 0; background: #edf0ec; color: #162b27; font: 1rem/1.5 system-ui, sans-serif; }
+  main { max-width: 70rem; margin: auto; padding: clamp(1rem, 4vw, 3rem); }
+  header { padding: clamp(1.25rem, 5vw, 3rem); background: #163a35; color: #fffdf2; border-radius: 1rem; }
+  header a { color: #e5f3b7; }
+  h1, h2 { font-family: Georgia, serif; line-height: 1.12; font-weight: 500; }
+  h1 { font-size: clamp(2rem, 5vw, 4rem); max-width: 22ch; margin: .45em 0; }
+  h2 { margin-top: 0; font-size: 1.65rem; }
+  .workspace { display: grid; gap: 1rem; margin: 1rem 0; align-items: start; }
+  @media (min-width: 52rem) { .workspace { grid-template-columns: 1fr 1fr; } }
+  form, article { min-width: 0; padding: clamp(1rem, 3vw, 1.7rem); background: #fff; border-radius: 1rem; }
+  .fields { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 11rem), 1fr)); gap: 1rem; }
+  label { display: block; font-weight: 650; }
+  form > label { margin-top: 1rem; }
+  input, textarea { display: block; width: 100%; padding: .6rem; border: 1px solid #7c918a; border-radius: .35rem; font: inherit; color: inherit; }
+  textarea { resize: vertical; }
+  button, .cta { display: inline-block; border: 0; border-radius: .5rem; background: #163a35; color: white; padding: .65rem 1rem; font: inherit; font-weight: 700; cursor: pointer; }
+  button:disabled { opacity: .55; cursor: default; }
+  :focus-visible { outline: 3px solid #a4552b; outline-offset: 3px; }
+  p { margin: .6rem 0 1rem; }
+  dl { margin: 1rem 0; }
+  dl div { display: flex; justify-content: space-between; gap: .75rem; padding: .35rem 0; }
+  dd { margin: 0; text-align: right; }
+  .total { border-top: 1px solid #7c918a; font-weight: 750; }
+  .details { white-space: pre-wrap; overflow-wrap: anywhere; }
+  .signatures { display: grid; gap: 1.7rem; margin-top: 2.5rem; break-inside: avoid; }
+  .signatures span { border-top: 1px solid; padding-top: .3rem; }
+  @media print {
+    @page { margin: 18mm; }
+    body, article { background: #fff; color: #000; font-size: 11pt; }
+    main, article { max-width: none; padding: 0; }
+    .workspace { display: block; margin: 0; }
+    header, form, footer, .screen-only { display: none; }
+    dl { break-inside: avoid; }
+  }
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <a href="index.html">Website Redesign Kickoff Kit</a>
+    <h1>Website Redesign Change-Order &amp; Scope-Creep Fee Calculator</h1>
+    <p>Estimate the fee for an out-of-scope request and print an addendum for your client to sign. Free to use. Your entries stay on this page.</p>
+  </header>
+  <noscript><p>Enable JavaScript to calculate fees and prepare the addendum.</p></noscript>
+  <div class="workspace">
+    <form id="change-form" aria-labelledby="form-title">
+      <h2 id="form-title">Change details</h2>
+      <div class="fields">
+        <label>Client <input id="client" maxlength="120"></label>
+        <label>Project or agreement reference <input id="project" maxlength="160"></label>
+      </div>
+      <label>Added work and acceptance criteria
+        <textarea id="scope" rows="3" maxlength="2500"></textarea>
+      </label>
+      <label>Schedule impact or revised delivery date
+        <input id="schedule" maxlength="180">
+      </label>
+      <h3>Fee estimate in USD</h3>
+      <div class="fields" aria-describedby="fee-method">
+        <label>Additional hours <input id="hours" type="number" min="0" max="10000" step=".01" value="0" required></label>
+        <label>Hourly rate ($) <input id="rate" type="number" min="0" max="1000000" step=".01" value="0" required></label>
+        <label>Fixed costs ($) <input id="costs" type="number" min="0" max="1000000" step=".01" value="0" required></label>
+        <label>Contingency (%) <input id="contingency" type="number" min="0" max="100" step=".01" value="0" required></label>
+      </div>
+      <p id="fee-method">Contingency applies to labor plus fixed costs. Fees are before tax.</p>
+      <p id="status" role="status"></p>
+      <button id="print" type="submit" disabled>Print or save as PDF</button>
+    </form>
+    <article id="addendum" aria-labelledby="addendum-title" hidden>
+      <h2 id="addendum-title">Website redesign change-order addendum</h2>
+      <p><strong>Client</strong><br><span class="details" id="out-client"></span></p>
+      <p><strong>Project or agreement reference</strong><br><span class="details" id="out-project"></span></p>
+      <p><strong>Approved scope and acceptance criteria</strong><br><span class="details" id="out-scope"></span></p>
+      <p><strong>Schedule impact</strong><br><span class="details" id="out-schedule"></span></p>
+      <dl aria-label="Additional fee breakdown in US dollars">
+        <div><dt id="labor-label">Labor</dt><dd id="labor"></dd></div>
+        <div><dt>Fixed costs</dt><dd id="fixed"></dd></div>
+        <div><dt id="contingency-label">Contingency</dt><dd id="buffer"></dd></div>
+        <div class="total"><dt>Additional fee (USD, before tax)</dt><dd id="total"></dd></div>
+      </dl>
+      <p>By signing below, the client and provider approve the added work, additional fee, and schedule impact shown above.</p>
+      <div class="signatures">
+        <span>Client signature / date</span>
+        <span>Provider signature / date</span>
+      </div>
+    </article>
+  </div>
+  <footer>
+    <p>Starting a redesign? Use the kit’s editable worksheets to agree on scope, collect page assets, and record client decisions.</p>
+    <a class="cta" href="https://tonyleex86.gumroad.com/l/oai-01-redesign-kickoff-kit?sku=OAI-01&amp;utm_campaign=OAI-01">Get the Website Redesign Kickoff Kit</a>
+  </footer>
+</main>
+<script>
+  const byId = (id) => document.getElementById(id);
+  const form = byId("change-form");
+  const numericFields = ["hours", "rate", "costs", "contingency"].map(byId);
+  const currency = new Intl.NumberFormat("en-US", { style: "currency", currency: "USD" });
+  const dollars = (cents) => currency.format(cents / 100);
+  const hundredths = (field) => Math.round(field.valueAsNumber * 100);
+
+  function update() {
+    const valid = numericFields.every((field) => field.validity.valid);
+    byId("print").disabled = !valid;
+    byId("addendum").hidden = !valid;
+    byId("status").textContent = valid ? "" : "Enter a valid, nonnegative amount in each fee field.";
+    if (!valid) return;
+
+    const [hours, rate, fixed, contingency] = numericFields.map(hundredths);
+    const labor = Math.round(hours * rate / 100);
+    const buffer = Math.round((labor + fixed) * contingency / 10000);
+
+    for (const id of ["client", "project", "scope", "schedule"]) {
+      byId("out-" + id).textContent = byId(id).value.trim() || "________________________";
+    }
+    byId("labor-label").textContent = `Labor (${hours / 100} hr × ${dollars(rate)})`;
+    byId("contingency-label").textContent = `Contingency (${contingency / 100}%)`;
+    byId("labor").textContent = dollars(labor);
+    byId("fixed").textContent = dollars(fixed);
+    byId("buffer").textContent = dollars(buffer);
+    byId("total").textContent = dollars(labor + fixed + buffer);
+  }
+
+  form.addEventListener("input", update);
+  form.addEventListener("submit", (event) => {
+    event.preventDefault();
+    update();
+    if (!byId("print").disabled) window.print();
+  });
+  window.addEventListener("beforeprint", update);
+  update();
+</script>
+</body>
+</html>

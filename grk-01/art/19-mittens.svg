@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 612 792" width="612" height="792" role="img" aria-labelledby="title">
+<title id="title">Mittens</title>
+<rect width="612" height="792" fill="#ffffff"/>
+<path d="M 150 168 L 462 168" fill="none" stroke="#000000" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 214 168 L 214 214" fill="none" stroke="#000000" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 398 168 L 398 214" fill="none" stroke="#000000" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 184 360 C 184 385.41 171.46 406 156 406 C 140.54 406 128 385.41 128 360 C 128 334.59 140.54 314 156 314 C 171.46 314 184 334.59 184 360 Z" fill="#ffffff" stroke="#000000" stroke-width="10" stroke-linecap="round" stroke-linejoin="round" data-region="1"/>
+<path d="M 428 360 C 428 385.41 440.54 406 456 406 C 471.46 406 484 385.41 484 360 C 484 334.59 471.46 314 456 314 C 440.54 314 428 334.59 428 360 Z" fill="#ffffff" stroke="#000000" stroke-width="10" stroke-linecap="round" stroke-linejoin="round" data-region="2"/>
+<path d="M 218 236 L 226 236 C 251.41 236 272 256.59 272 282 L 272 380 C 272 405.41 251.41 426 226 426 L 218 426 C 192.59 426 172 405.41 172 380 L 172 282 C 172 256.59 192.59 236 218 236 Z" fill="#ffffff" stroke="#000000" stroke-width="10" stroke-linecap="round" stroke-linejoin="round" data-region="3"/>
+<path d="M 394 236 L 386 236 C 360.59 236 340 256.59 340 282 L 340 380 C 340 405.41 360.59 426 386 426 L 394 426 C 419.41 426 440 405.41 440 380 L 440 282 C 440 256.59 419.41 236 394 236 Z" fill="#ffffff" stroke="#000000" stroke-width="10" stroke-linecap="round" stroke-linejoin="round" data-region="4"/>
+<path d="M 176 214 L 268 214 C 274.63 214 280 219.37 280 226 L 280 254 C 280 260.63 274.63 266 268 266 L 176 266 C 169.37 266 164 260.63 164 254 L 164 226 C 164 219.37 169.37 214 176 214 Z" fill="#ffffff" stroke="#000000" stroke-width="10" stroke-linecap="round" stroke-linejoin="round" data-region="5"/>
+<path d="M 436 214 L 344 214 C 337.37 214 332 219.37 332 226 L 332 254 C 332 260.63 337.37 266 344 266 L 436 266 C 442.63 266 448 260.63 448 254 L 448 226 C 448 219.37 442.63 214 436 214 Z" fill="#ffffff" stroke="#000000" stroke-width="10" stroke-linecap="round" stroke-linejoin="round" data-region="6"/>
+<path d="M 222 360 C 222 360 200 346.67 200 333.33 C 200 325 207.33 320 214.67 320 C 218.33 320 222 323.33 222 323.33 C 222 323.33 225.67 320 229.33 320 C 236.67 320 244 325 244 333.33 C 244 346.67 222 360 222 360 Z" fill="#ffffff" stroke="#000000" stroke-width="10" stroke-linecap="round" stroke-linejoin="round" data-region="7"/>
+<path d="M 390 360 C 390 360 412 346.67 412 333.33 C 412 325 404.67 320 397.33 320 C 393.67 320 390 323.33 390 323.33 C 390 323.33 386.33 320 382.67 320 C 375.33 320 368 325 368 333.33 C 368 346.67 390 360 390 360 Z" fill="#ffffff" stroke="#000000" stroke-width="10" stroke-linecap="round" stroke-linejoin="round" data-region="8"/>
+<path d="M 48 22 L 564 22 C 575.05 22 584 30.95 584 42 L 584 750 C 584 761.05 575.05 770 564 770 L 48 770 C 36.95 770 28 761.05 28 750 L 28 42 C 28 30.95 36.95 22 48 22 Z" fill="none" stroke="#000000" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 56 36 L 556 36 C 563.73 36 570 42.27 570 50 L 570 742 C 570 749.73 563.73 756 556 756 L 56 756 C 48.27 756 42 749.73 42 742 L 42 50 C 42 42.27 48.27 36 56 36 Z" fill="none" stroke="#000000" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="64" y="64" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#000000">Bold &amp; Easy</text>
+<text x="548" y="64" text-anchor="end" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#000000">GRK-01</text>
+<text x="306" y="702" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="26" fill="#000000">Mittens</text>
+<text x="306" y="732" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="15" fill="#000000">19  /  40</text>
+</svg>
