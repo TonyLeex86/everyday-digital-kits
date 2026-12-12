@@ -1,0 +1,426 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bank Statement Date-Gap &amp; Duplicate Import Checker</title>
+<meta name="description" content="Audit monthly bank CSV exports for missing statement dates, overlapping periods, and probable duplicate transactions. Free, private, and runs in your browser.">
+<link rel="canonical" href="https://tonyleex86.github.io/everyday-digital-kits/cld-02/statement-gap-finder.html">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Bank Statement Date-Gap &amp; Duplicate Import Checker">
+<meta property="og:description" content="Find gaps, overlaps, and probable duplicates in bank CSV exports before importing.">
+<meta property="og:url" content="https://tonyleex86.github.io/everyday-digital-kits/cld-02/statement-gap-finder.html">
+<meta name="twitter:card" content="summary">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebApplication",
+  "name": "Bank Statement Date-Gap & Duplicate Import Checker",
+  "url": "https://tonyleex86.github.io/everyday-digital-kits/cld-02/statement-gap-finder.html",
+  "description": "Audit bank CSV exports for date coverage gaps, overlapping ranges, and probable duplicate transactions.",
+  "applicationCategory": "FinanceApplication",
+  "operatingSystem": "Any",
+  "isAccessibleForFree": true,
+  "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}
+}
+</script>
+<style>
+  * { box-sizing: border-box; }
+  body { margin: 0; background: #f4f6f2; color: #172c27; font: 1rem/1.55 system-ui, sans-serif; }
+  header { background: #123d34; color: #fff; padding: 3rem 0 2.5rem; }
+  .wrap, main { width: min(70rem, calc(100% - 2rem)); margin: auto; }
+  h1 { max-width: 22ch; font-size: clamp(2rem, 5vw, 3.6rem); line-height: 1.08; margin: 0; letter-spacing: -.035em; }
+  h2 { margin-top: 0; }
+  main { padding: 1.5rem 0 3rem; }
+  section { background: white; border: 1px solid #d6dfd8; border-radius: .8rem; padding: clamp(1rem, 3vw, 1.75rem); margin-bottom: 1rem; }
+  fieldset { border: 1px solid #c3d1c7; border-radius: .5rem; margin: 1rem 0; min-width: 0; }
+  legend, label { font-weight: 600; }
+  .row { display: flex; gap: .75rem; flex-wrap: wrap; align-items: end; }
+  label { display: block; }
+  input, textarea, button, select { font: inherit; }
+  input:not([type=file]), textarea, select { border: 1px solid #778d81; border-radius: .35rem; padding: .45rem; }
+  textarea { width: 100%; min-height: 7rem; font-family: ui-monospace, monospace; resize: vertical; }
+  .file { margin-top: .75rem; }
+  input[type=file] { max-width: 100%; }
+  button { border: 1px solid #225b4d; border-radius: .35rem; background: white; color: #194e41; padding: .45rem .8rem; cursor: pointer; }
+  button.primary { background: #194e41; color: white; }
+  button:disabled { opacity: .55; cursor: default; }
+  a { color: #194e41; font-weight: 600; }
+  :focus-visible { outline: 3px solid #b45915; outline-offset: 2px; }
+  .scroll { overflow-x: auto; }
+  table { width: 100%; border-collapse: collapse; }
+  th, td { text-align: left; vertical-align: top; padding: .55rem; border-bottom: 1px solid #d6dfd8; overflow-wrap: anywhere; }
+  th { background: #eef4ef; }
+  #status { min-height: 1.55em; }
+</style>
+</head>
+<body>
+<header><div class="wrap">
+  <h1>Bank Statement Date-Gap &amp; Duplicate Import Checker</h1>
+  <p>Check monthly bank exports before a catch-up import. Transaction data stays in this browser tab.</p>
+</div></header>
+<main>
+  <section aria-labelledby="input-heading">
+    <h2 id="input-heading">Statement exports</h2>
+    <p>Use one box per export from the same account and currency. Paste CSV or choose a file. Include headers such as <code>Date,Amount,Payee</code> or <code>Posting Date,Amount,Description</code>. Use signed amounts with a decimal point.</p>
+    <p>Enter the dates printed on each statement for exact coverage. With blank dates, coverage is estimated from the first and last transactions, and quiet days at the edges can look like gaps. Optional audit dates let you check for missing coverage at either end.</p>
+    <div class="row">
+      <label>Slash date order <select id="date-order"><option value="mdy">Month/day/year</option><option value="dmy">Day/month/year</option></select></label>
+      <label>Audit start <input id="audit-start" type="date"></label>
+      <label>Audit end <input id="audit-end" type="date"></label>
+    </div>
+    <div id="statements"></div>
+    <div class="row">
+      <button id="add" type="button">Add statement</button>
+      <button id="sample" type="button">Load sample</button>
+      <button id="run" type="button" class="primary">Check statements</button>
+    </div>
+    <p id="status" role="status"></p>
+  </section>
+  <section id="results" hidden aria-labelledby="results-heading">
+    <h2 id="results-heading">Audit results</h2>
+    <p id="counts"></p>
+    <p>Review the source rows before removing any transactions. Matching charges can be legitimate.</p>
+    <div class="row">
+      <button id="markdown" type="button">Download Markdown</button>
+      <button id="csv" type="button">Download CSV</button>
+    </div>
+    <div class="scroll" tabindex="0" role="region" aria-label="Audit findings">
+      <table>
+        <thead><tr><th scope="col">Finding</th><th scope="col">Start</th><th scope="col">End</th><th scope="col">Details</th></tr></thead>
+        <tbody id="findings"></tbody>
+      </table>
+    </div>
+  </section>
+  <section aria-labelledby="kits-heading">
+    <h2 id="kits-heading">Workflow kits</h2>
+    <ul>
+      <li><a href="https://gumroad.com/l/cld-02?sku=CLD-02&amp;utm_source=CLD-02">Catch-Up Bookkeeping Skill Pack</a> for organizing cleanup and reconciliation work.</li>
+      <li><a href="https://tonyleex86.gumroad.com/l/oai-01-redesign-kickoff-kit?sku=OAI-01&amp;utm_campaign=OAI-01">Website Redesign Kickoff Kit</a> for agency scope, content collection, and client decisions.</li>
+    </ul>
+  </section>
+</main>
+<template id="statement-template">
+  <fieldset>
+    <legend></legend>
+    <div class="row">
+      <label>Statement start <input class="start" type="date"></label>
+      <label>Statement end <input class="end" type="date"></label>
+      <button class="remove" type="button">Remove statement</button>
+    </div>
+    <label class="file">Load CSV <input type="file" accept=".csv,text/csv"></label>
+    <label>CSV transactions <textarea spellcheck="false" placeholder="Date,Amount,Payee"></textarea></label>
+  </fieldset>
+</template>
+<script>
+"use strict";
+const byId = id => document.getElementById(id);
+const dayMs = 86400000;
+const showDate = day => new Date(day * dayMs).toISOString().slice(0, 10);
+
+function parseDay(value, order) {
+  const iso = /^(\d{4})-(\d{2})-(\d{2})$/.exec(value.trim());
+  const slash = /^(\d{1,2})\/(\d{1,2})\/(\d{4})$/.exec(value.trim());
+  if (!iso && !slash) return null;
+  const [year, month, day] = iso ? iso.slice(1) :
+    [slash[3], slash[order === "dmy" ? 2 : 1], slash[order === "dmy" ? 1 : 2]];
+  const canonical = [year, month.padStart(2, "0"), day.padStart(2, "0")].join("-");
+  const parsed = Date.parse(canonical) / dayMs;
+  return year !== "0000" && Number.isFinite(parsed) && showDate(parsed) === canonical ? parsed : null;
+}
+
+function parseCsv(text) {
+  const rows = [];
+  let fields = [], field = "", quoted = false, closed = false;
+  let line = 1, rowLine = 1;
+  function finishField() {
+    fields.push(field);
+    field = "";
+    closed = false;
+  }
+  function finishRow() {
+    finishField();
+    if (fields.some(value => value.trim())) rows.push({line: rowLine, fields});
+    fields = [];
+  }
+  text = text.replace(/^\uFEFF/, "").replace(/\r\n?/g, "\n");
+  for (let index = 0; index < text.length; index++) {
+    const char = text[index];
+    if (quoted) {
+      if (char === '"' && text[index + 1] === '"') {
+        field += '"';
+        index++;
+      } else if (char === '"') {
+        quoted = false;
+        closed = true;
+      } else {
+        field += char;
+      }
+    } else if (char === ",") {
+      finishField();
+    } else if (char === "\n") {
+      finishRow();
+      rowLine = line + 1;
+    } else if (closed || (char === '"' && field !== "")) {
+      throw new Error(`Invalid CSV quoting on line ${line}.`);
+    } else if (char === '"') {
+      quoted = true;
+    } else {
+      field += char;
+    }
+    if (char === "\n") line++;
+  }
+  if (quoted) throw new Error(`Unclosed quoted field starting on or after line ${rowLine}.`);
+  finishRow();
+  return rows;
+}
+
+function normalizeAmount(value) {
+  const match = /^([+-]?)(\d{1,3}(?:,\d{3})+|\d+)(?:\.(\d+))?$/.exec(value.trim());
+  if (!match) return null;
+  const whole = match[2].replace(/,/g, "").replace(/^0+(?=\d)/, "");
+  const fraction = (match[3] || "").replace(/0+$/, "");
+  const sign = match[1] === "-" && (whole !== "0" || fraction) ? "-" : "";
+  return sign + whole + (fraction ? "." + fraction : "");
+}
+
+function readStatement(input, order, addFinding) {
+  const {name, text, start, end} = input;
+  const rows = parseCsv(text);
+  const transactions = [];
+  if (rows.length) {
+    const headers = rows.shift().fields.map(value => value.trim().toLowerCase().replace(/[ _-]+/g, ""));
+    const columns = [
+      ["date", "postingdate", "posteddate", "transactiondate"],
+      ["amount", "transactionamount"],
+      ["payee", "description", "merchant", "name"]
+    ].map(aliases => aliases.map(alias => headers.indexOf(alias)).find(index => index >= 0));
+    if (columns.includes(undefined)) throw new Error("Expected Date, Amount, and Payee or Description headers.");
+    for (const {line, fields} of rows) {
+      const [dateInput, amountInput, payeeInput] = columns.map(index => fields[index] || "");
+      const date = parseDay(dateInput, order);
+      const amount = normalizeAmount(amountInput);
+      const payee = payeeInput.normalize("NFKC").toLowerCase()
+        .replace(/[^\p{L}\p{N}\p{M}]+/gu, " ").trim();
+      if (fields.length !== headers.length || date === null || amount === null || !payee) {
+        addFinding("Skipped row", null, null, `${name}, line ${line}: check column count, date, signed amount, and payee.`);
+        continue;
+      }
+      transactions.push({date, amount, payee, source: `${name}, line ${line}`});
+    }
+  }
+
+  if (Boolean(start) !== Boolean(end)) throw new Error("Enter both statement dates or leave both blank.");
+  if (start) {
+    const first = parseDay(start, order);
+    const last = parseDay(end, order);
+    if (first === null || last === null || first > last) throw new Error("Enter a valid statement date range.");
+    const outside = transactions.filter(({date}) => date < first || date > last);
+    if (outside.length) {
+      addFinding("Outside statement range", first, last, outside.map(row => row.source).join("; "));
+    }
+    return {name, first, last, transactions, basis: "entered dates"};
+  }
+  if (!transactions.length) throw new Error("Add valid transactions or enter both dates for a statement with no activity.");
+  let first = transactions[0].date;
+  let last = first;
+  for (const {date} of transactions) {
+    first = Math.min(first, date);
+    last = Math.max(last, date);
+  }
+  return {name, first, last, transactions, basis: "transaction dates"};
+}
+
+function fullMonths(first, last) {
+  const start = showDate(first);
+  const end = showDate(last);
+  const firstMonth = Number(start.slice(0, 4)) * 12 + Number(start.slice(5, 7)) - 1;
+  const lastMonth = Number(end.slice(0, 4)) * 12 + Number(end.slice(5, 7)) - 1;
+  const nextDay = new Date((last + 1) * dayMs).getUTCDate();
+  return Math.max(0, lastMonth - firstMonth + 1 - Number(!start.endsWith("-01")) - Number(nextDay !== 1));
+}
+
+function audit(inputs, order, start, end) {
+  const findings = [];
+  const addFinding = (type, first, last, detail) => findings.push([
+    type, first === null ? "" : showDate(first), last === null ? "" : showDate(last), detail
+  ]);
+  const statements = inputs.map(input => {
+    try {
+      return readStatement(input, order, addFinding);
+    } catch (error) {
+      throw new Error(`${input.name}: ${error.message}`);
+    }
+  }).sort((a, b) => a.first - b.first);
+  const first = start ? parseDay(start, order) : statements[0].first;
+  const last = end ? parseDay(end, order) : Math.max(...statements.map(statement => statement.last));
+  if (first === null || last === null || first > last) throw new Error("Enter a valid audit date range.");
+  const counts = {gaps: 0, months: 0, overlaps: 0, duplicates: 0, transactions: 0, skipped: findings.filter(([type]) => type === "Skipped row").length};
+  function gap(from, to) {
+    const months = fullMonths(from, to);
+    counts.gaps++;
+    counts.months += months;
+    addFinding("Coverage gap", from, to, `${to - from + 1} uncovered day(s), including ${months} full calendar month(s).`);
+  }
+
+  const active = [];
+  const seen = new Map();
+  let coveredThrough = first - 1;
+  for (const statement of statements) {
+    addFinding("Statement range", statement.first, statement.last, `${statement.name} (${statement.basis})`);
+    for (let index = active.length - 1; index >= 0; index--) {
+      const previous = active[index];
+      if (previous.last < statement.first) {
+        active.splice(index, 1);
+      } else {
+        counts.overlaps++;
+        addFinding("Overlapping ranges", statement.first, Math.min(statement.last, previous.last),
+          `${previous.name} and ${statement.name}`);
+      }
+    }
+    active.push(statement);
+    if (statement.last >= first && statement.first <= last) {
+      if (statement.first > coveredThrough + 1) gap(coveredThrough + 1, statement.first - 1);
+      coveredThrough = Math.max(coveredThrough, Math.min(statement.last, last));
+    }
+    for (const transaction of statement.transactions) {
+      counts.transactions++;
+      const key = JSON.stringify([transaction.date, transaction.amount, transaction.payee]);
+      if (!seen.has(key)) seen.set(key, []);
+      seen.get(key).push(transaction);
+    }
+  }
+  if (coveredThrough < last) gap(coveredThrough + 1, last);
+  for (const matches of seen.values()) {
+    if (matches.length < 2) continue;
+    counts.duplicates++;
+    const {date, amount, payee} = matches[0];
+    addFinding("Probable duplicate", date, date,
+      `${payee} · ${amount} · ${matches.length} rows · ${matches.map(row => row.source).join("; ")}`);
+  }
+  addFinding("Audit coverage window", first, last, "Coverage gaps are checked within this window. Overlaps and duplicates use all supplied data.");
+  return {findings, counts, statements: statements.length};
+}
+
+const statementsPanel = byId("statements");
+let report = null;
+let statementNumber = 0;
+
+function invalidate() {
+  report = null;
+  byId("results").hidden = true;
+  byId("status").textContent = "";
+}
+
+function addStatement({text = "", start = "", end = ""} = {}) {
+  const box = byId("statement-template").content.firstElementChild.cloneNode(true);
+  box.querySelector("legend").textContent = `Statement ${++statementNumber}`;
+  const area = box.querySelector("textarea");
+  area.value = text;
+  box.querySelector(".start").value = start;
+  box.querySelector(".end").value = end;
+  box.querySelector(".remove").onclick = () => {
+    box.remove();
+    if (!statementsPanel.children.length) addStatement();
+    invalidate();
+    byId("run").disabled = Boolean(statementsPanel.querySelector("textarea:disabled"));
+  };
+  const fileInput = box.querySelector("[type=file]");
+  fileInput.onchange = async () => {
+    const file = fileInput.files[0];
+    if (!file) return;
+    area.disabled = true;
+    byId("run").disabled = true;
+    try {
+      const csv = await file.text();
+      if (box.isConnected && fileInput.files[0] === file) area.value = csv;
+    } catch {
+      if (box.isConnected) byId("status").textContent = "Could not read the selected file. Try pasting its CSV.";
+    } finally {
+      if (fileInput.files[0] === file) {
+        fileInput.value = "";
+        area.disabled = false;
+      }
+      byId("run").disabled = Boolean(statementsPanel.querySelector("textarea:disabled"));
+    }
+  };
+  statementsPanel.append(box);
+  return area;
+}
+
+byId("input-heading").parentElement.addEventListener("input", invalidate);
+byId("add").onclick = () => addStatement().focus();
+byId("sample").onclick = () => {
+  statementsPanel.replaceChildren();
+  statementNumber = 0;
+  addStatement({start: "2025-01-01", end: "2025-01-31",
+    text: 'Date,Amount,Payee\n2025-01-04,-25.00,"Print, Co."\n2025-01-28,-12.50,CLOUD HOST'});
+  addStatement({start: "2025-01-25", end: "2025-01-31",
+    text: "Date,Amount,Description\n2025-01-28,-12.5,Cloud Host!\n2025-01-30,850,Client payment"});
+  addStatement({start: "2025-03-01", end: "2025-03-31",
+    text: "Date,Amount,Payee\n2025-03-14,-19,Office supplies"});
+  byId("audit-start").value = "";
+  byId("audit-end").value = "";
+  byId("run").disabled = false;
+  runAudit();
+};
+
+function summary({counts, statements}) {
+  return `${statements} exports · ${counts.transactions} valid transactions · ${counts.skipped} skipped rows · ${counts.gaps} coverage gaps · ${counts.months} full missing months · ${counts.overlaps} overlapping pairs · ${counts.duplicates} probable duplicate groups`;
+}
+
+function runAudit() {
+  invalidate();
+  try {
+    const inputs = Array.from(statementsPanel.children, box => ({
+      name: box.querySelector("legend").textContent,
+      text: box.querySelector("textarea").value.trim(),
+      start: box.querySelector(".start").value,
+      end: box.querySelector(".end").value
+    })).filter(input => input.text || input.start || input.end);
+    if (!inputs.length) throw new Error("Paste a CSV, load a file, or try the sample.");
+    report = audit(inputs, byId("date-order").value, byId("audit-start").value, byId("audit-end").value);
+    const fragment = document.createDocumentFragment();
+    for (const finding of report.findings) {
+      const row = document.createElement("tr");
+      for (const value of finding) row.insertCell().textContent = value;
+      fragment.append(row);
+    }
+    byId("findings").replaceChildren(fragment);
+    byId("counts").textContent = summary(report);
+    byId("results").hidden = false;
+    byId("status").textContent = "Audit complete. " + summary(report);
+  } catch (error) {
+    byId("status").textContent = error.message;
+  }
+}
+byId("run").onclick = runAudit;
+
+function download(extension, mime, content) {
+  const url = URL.createObjectURL(new Blob([content], {type: mime + ";charset=utf-8"}));
+  const link = document.createElement("a");
+  link.href = url;
+  link.download = "statement-audit." + extension;
+  link.click();
+  setTimeout(() => URL.revokeObjectURL(url), 1000);
+}
+
+const headings = ["Finding", "Start", "End", "Details"];
+byId("csv").onclick = () => {
+  const rows = [headings, ["Summary", "", "", summary(report)], ...report.findings];
+  const cell = value => '"' + value.replace(/^[\t\r\n ]*[=+\-@]/, match => "'" + match).replaceAll('"', '""') + '"';
+  download("csv", "text/csv", rows.map(row => row.map(cell).join(",")).join("\r\n") + "\r\n");
+};
+byId("markdown").onclick = () => {
+  const cell = value => value.replace(/[&<>]/g, char => ({"&": "&amp;", "<": "&lt;", ">": "&gt;"}[char]))
+    .replace(/[\\|`*_~\[\]]/g, "\\$&").replace(/\r?\n/g, " ");
+  const rows = [headings, headings.map(() => "---"), ...report.findings];
+  download("md", "text/markdown",
+    "# Bank statement audit\n\n" + summary(report) + "\n\n" +
+    "Review probable duplicates against the original exports before removing rows.\n\n" +
+    rows.map(row => "| " + row.map(cell).join(" | ") + " |").join("\n") + "\n");
+};
+addStatement();
+</script>
+</body>
+</html>
