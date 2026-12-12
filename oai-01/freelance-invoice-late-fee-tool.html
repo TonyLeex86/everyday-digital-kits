@@ -1,0 +1,390 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Freelance Invoice, Deposit &amp; Late-Fee Reminder Generator</title>
+<meta name="description" content="Build an invoice, split project payments, estimate overdue interest and draft payment reminders in your browser.">
+<style>
+  * { box-sizing: border-box; }
+  body { margin: 0; background: #f4f6f2; color: #172c27; font: 1rem/1.5 system-ui, sans-serif; }
+  header { background: #123d34; color: white; padding: 2.75rem 0 2rem; }
+  .wrap, main { width: min(68rem, calc(100% - 2rem)); margin: auto; }
+  h1 { max-width: 26ch; margin: 0; font: 700 clamp(2rem, 5vw, 3.5rem)/1.1 Georgia, serif; }
+  h2 { margin: 0 0 .65rem; }
+  p { margin: .65rem 0; overflow-wrap: anywhere; }
+  main { padding: 1.5rem 0 3rem; display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; }
+  section { min-width: 0; background: white; border: 1px solid #d6dfd8; border-radius: .8rem; padding: clamp(1rem, 3vw, 1.6rem); }
+  .full { grid-column: 1 / -1; }
+  .fields, .actions { display: flex; flex-wrap: wrap; align-items: end; gap: .75rem; margin: .75rem 0; }
+  label { display: block; font-weight: 650; min-width: 0; }
+  .fields label { flex: 1 1 13rem; }
+  input, select, textarea, button { font: inherit; color: inherit; }
+  input, select, textarea { width: 100%; border: 1px solid #778d81; border-radius: .35rem; padding: .45rem; background: #fbfdfb; }
+  textarea { resize: vertical; }
+  button, .cta { display: inline-block; border: 1px solid #225b4d; border-radius: .35rem; padding: .45rem .8rem; background: white; color: #194e41; cursor: pointer; text-decoration: none; }
+  .primary { background: #194e41; color: white; }
+  :focus-visible { outline: 3px solid #b45915; outline-offset: 2px; }
+  .line { display: grid; grid-template-columns: minmax(0, 3fr) 1fr 1.25fr 1fr auto; align-items: end; gap: .65rem; padding: .75rem 0; border-bottom: 1px solid #d6dfd8; }
+  .line output { padding: .45rem 0; font-weight: 650; overflow-wrap: anywhere; }
+  .amount { text-align: right; font-variant-numeric: tabular-nums; }
+  table { width: 100%; border-collapse: collapse; text-align: left; table-layout: fixed; }
+  th, td { padding: .45rem; border-bottom: 1px solid #d6dfd8; overflow-wrap: anywhere; }
+  th:first-child { width: 43%; }
+  dl { display: grid; grid-template-columns: 1fr auto; gap: .35rem 1rem; }
+  dd { margin: 0; text-align: right; font-weight: 700; }
+  #payment-preview { white-space: pre-wrap; }
+  #status { color: #194e41; }
+  @media (max-width: 44rem) {
+    main { grid-template-columns: 1fr; }
+    .line { grid-template-columns: 1fr 1fr; }
+    .line label:first-child { grid-column: 1 / -1; }
+  }
+  @media print {
+    body { background: white; color: black; }
+    header, main > :not(#invoice), .screen-only { display: none !important; }
+    main { display: block; width: auto; padding: 0; }
+    #invoice { border: 0; padding: 0; }
+    thead { display: table-header-group; }
+    tr { break-inside: avoid; }
+  }
+</style>
+</head>
+<body>
+<header><div class="wrap">
+  <h1>Freelance Invoice, Deposit &amp; Late-Fee Reminder Generator</h1>
+  <p>Build an invoice, plan milestone payments, and follow up on overdue balances.</p>
+</div></header>
+<main>
+  <section class="full" aria-labelledby="details-heading">
+    <h2 id="details-heading">Invoice details</h2>
+    <div class="fields">
+      <label>From <input id="sender" maxlength="120" autocomplete="organization"></label>
+      <label>Bill to <input id="client" maxlength="120"></label>
+      <label>Invoice number <input id="number" maxlength="50"></label>
+      <label>Currency <select id="currency"><option>USD</option><option>EUR</option><option>GBP</option><option>CAD</option><option>AUD</option><option>NZD</option><option>CHF</option><option>SGD</option><option>CNY</option><option>INR</option></select></label>
+      <label>Issue date <input id="issued" type="date"></label>
+      <label>Due date <input id="due" type="date"></label>
+      <label>Payments received <input id="paid" type="number" min="0" max="1000000000" step=".01" value="0"></label>
+    </div>
+    <label>Payment instructions <textarea id="payment" rows="2" maxlength="1500" placeholder="How the client should pay"></textarea></label>
+  </section>
+  <section class="full" aria-labelledby="lines-heading">
+    <h2 id="lines-heading">Line items</h2>
+    <div id="lines"></div>
+    <div class="actions"><button id="add" type="button">Add line item</button></div>
+  </section>
+  <section aria-labelledby="milestones-heading">
+    <h2 id="milestones-heading">Project milestones</h2>
+    <p>Split the full invoice total before any payments.</p>
+    <dl id="milestones"></dl>
+  </section>
+  <section aria-labelledby="interest-heading">
+    <h2 id="interest-heading">Late-fee interest</h2>
+    <div class="fields">
+      <label>Rate basis <select id="basis"><option value="contractual">Contractual</option><option value="statutory">Statutory</option></select></label>
+      <label>Annual rate (%) <input id="rate" type="number" min="0" max="1000" step=".0001" value="0"></label>
+      <label>Calculate through <input id="asOf" type="date"></label>
+    </div>
+    <p>Enter the applicable annual rate. This estimate uses simple interest on the current unpaid balance for all calendar days after the due date, divided by 365. If the balance or rate changed, this estimate assumes both stayed constant.</p>
+    <label><input id="includeInterest" type="checkbox" style="width:auto"> Include estimated interest in the reminder amount</label>
+    <dl id="interest"></dl>
+  </section>
+  <section id="invoice" class="full" aria-labelledby="invoice-heading">
+    <h2 id="invoice-heading">Invoice <span id="invoice-number"></span></h2>
+    <p id="parties"></p>
+    <p id="dates"></p>
+    <table>
+      <thead><tr><th scope="col">Description</th><th scope="col" class="amount">Qty</th><th scope="col" class="amount">Unit price</th><th scope="col" class="amount">Amount</th></tr></thead>
+      <tbody id="invoice-lines"></tbody>
+    </table>
+    <dl id="invoice-totals"></dl>
+    <p id="payment-preview"></p>
+    <div class="actions screen-only">
+      <button id="print" class="primary" type="button">Print / Save as PDF</button>
+      <button id="csv" type="button">Download CSV</button>
+      <button id="json" type="button">Download JSON</button>
+    </div>
+  </section>
+  <section class="full" aria-labelledby="reminder-heading">
+    <h2 id="reminder-heading">Overdue reminder</h2>
+    <div class="fields">
+      <label>Tone <select id="tone"><option value="polite">Polite</option><option value="firm">Firm</option><option value="final">Final</option></select></label>
+    </div>
+    <label>Email draft <textarea id="reminder" rows="11" readonly></textarea></label>
+    <div class="actions"><button id="copy" type="button">Copy email draft</button></div>
+  </section>
+  <section class="full" aria-labelledby="save-heading">
+    <h2 id="save-heading">Saved draft</h2>
+    <p>Changes save in this browser when local storage is available. Download a copy to keep a separate record.</p>
+    <button id="reset" type="button">Reset saved draft</button>
+    <p id="status" role="status"></p>
+  </section>
+  <section class="full" aria-labelledby="kits-heading">
+    <h2 id="kits-heading">Workflow kits</h2>
+    <div class="actions">
+      <a class="cta primary" href="https://tonyleex86.gumroad.com/l/oai-01-redesign-kickoff-kit?sku=OAI-01&amp;utm_campaign=OAI-01">Get the Website Redesign Kickoff Kit</a>
+      <a class="cta" href="https://gumroad.com/l/cld-02?sku=CLD-02&amp;utm_source=CLD-02">Get the Catch-Up Bookkeeping Skill Pack</a>
+    </div>
+  </section>
+</main>
+<template id="line-template">
+  <div class="line">
+    <label>Description <input data-field="description" maxlength="250"></label>
+    <label>Quantity <input data-field="quantity" type="number" min="0" max="10000" step=".001" required></label>
+    <label>Unit price <input data-field="price" type="number" min="0" max="1000000" step=".01" required></label>
+    <output aria-label="Line amount"></output>
+    <button type="button">Remove</button>
+  </div>
+</template>
+<script>
+"use strict";
+
+const $ = id => document.getElementById(id);
+const storageKey = "arena.freelance-invoice.v1";
+const fields = ["sender", "client", "number", "currency", "issued", "due", "paid", "payment", "basis", "rate", "asOf", "includeInterest", "tone"];
+const lineFields = ["description", "quantity", "price"];
+const milestoneLabels = ["Kickoff deposit (50%)", "Midpoint (25%)", "Final delivery (25%)"];
+
+function today() {
+  const now = new Date();
+  return [now.getFullYear(), now.getMonth() + 1, now.getDate()]
+    .map(part => String(part).padStart(2, "0")).join("-");
+}
+
+function lineCents(quantity, price) {
+  return Math.round(Math.round(quantity * 1000) * Math.round(price * 100) / 1000);
+}
+
+function milestoneCents(total) {
+  // Round cumulative milestones so the installments always sum to the invoice total.
+  const kickoff = Math.round(total / 2);
+  const throughMidpoint = Math.round(total * .75);
+  return [kickoff, throughMidpoint - kickoff, total - throughMidpoint];
+}
+
+function daysPastDue(due, asOf) {
+  if (!due || !asOf) return 0;
+  return Math.max(0, (Date.parse(asOf) - Date.parse(due)) / 86400000);
+}
+
+function interestCents(balance, rate, days) {
+  return Math.round(balance * (rate / 100) * (days / 365));
+}
+
+function addLine(values = {}, focus = false) {
+  const row = $("line-template").content.firstElementChild.cloneNode(true);
+  const defaults = { description: "", quantity: "1", price: "0" };
+  for (const key of lineFields) {
+    row.querySelector('[data-field="' + key + '"]').value = values[key] ?? defaults[key];
+  }
+  row.querySelector("button").addEventListener("click", () => {
+    const next = row.nextElementSibling || row.previousElementSibling;
+    row.remove();
+    render(true);
+    (next ? next.querySelector("input") : $("add")).focus();
+  });
+  $("lines").append(row);
+  if (focus) row.querySelector("input").focus();
+}
+
+function readDraft() {
+  const draft = {};
+  for (const key of fields) {
+    draft[key] = key === "includeInterest" ? $(key).checked : $(key).value;
+  }
+  draft.lines = Array.from($("lines").children, row =>
+    Object.fromEntries(Array.from(row.querySelectorAll("input"), input => [input.dataset.field, input.value]))
+  );
+  return draft;
+}
+
+function writeDraft(saved = {}) {
+  for (const key of fields) {
+    const input = $(key);
+    if (key === "includeInterest") input.checked = saved[key] === true;
+    else if (typeof saved[key] === "string") input.value = saved[key];
+    else if (key === "issued" || key === "asOf") input.value = today();
+  }
+  $("lines").replaceChildren();
+  const lines = Array.isArray(saved.lines) ? saved.lines : [{}];
+  for (const line of lines) {
+    if (line && typeof line === "object") addLine(line);
+  }
+}
+
+function money(cents, currency) {
+  return new Intl.NumberFormat(undefined, { style: "currency", currency, currencyDisplay: "code" })
+    .format(cents / 100);
+}
+
+function fillList(id, pairs) {
+  $(id).replaceChildren();
+  for (const [label, value] of pairs) {
+    const term = document.createElement("dt");
+    const detail = document.createElement("dd");
+    term.textContent = label;
+    detail.textContent = value;
+    $(id).append(term, detail);
+  }
+}
+
+function reminderText(draft, balance, fee, format) {
+  const invoice = draft.number ? "invoice " + draft.number : "the invoice";
+  const amount = format(balance + fee);
+  const feeNote = fee ? " This includes " + format(fee) + " in estimated " + draft.basis + " interest through " + draft.asOf + "." : "";
+  const opening = {
+    polite: "A quick reminder that " + invoice + " was due on " + draft.due + ". Could you let me know when I can expect payment?",
+    firm: "Payment for " + invoice + " was due on " + draft.due + ". Please arrange payment promptly or reply with a payment date.",
+    final: "This is my final payment reminder for " + invoice + ", due on " + draft.due + ". Please settle the balance or contact me promptly to resolve it."
+  };
+  const subject = { polite: "Payment reminder", firm: "Overdue payment", final: "Final payment reminder" };
+  return [
+    "Subject: " + subject[draft.tone] + (draft.number ? " | Invoice " + draft.number : ""),
+    "Hi " + (draft.client.trim() || "there") + ",",
+    opening[draft.tone],
+    "Amount due: " + amount + "." + feeNote,
+    draft.payment.trim(),
+    "Thank you," + (draft.sender.trim() ? "\n" + draft.sender.trim() : "")
+  ].filter(Boolean).join("\n\n");
+}
+
+function render(save = false) {
+  const draft = readDraft();
+  if (save) {
+    try {
+      localStorage.setItem(storageKey, JSON.stringify(draft));
+      $("status").textContent = "Draft saved in this browser.";
+    } catch {
+      $("status").textContent = "Could not save locally. Export a copy to keep your work.";
+    }
+  }
+
+  const validInvoice = Boolean(draft.currency) &&
+    [...$("lines").querySelectorAll("input"), $("paid")].every(input => input.validity.valid) &&
+    (!draft.issued || !draft.due || draft.due >= draft.issued);
+  const validInterest = Boolean(draft.due && draft.asOf && draft.rate !== "" && $("rate").validity.valid);
+  const format = cents => validInvoice ? money(cents, draft.currency) : "—";
+  const lines = draft.lines.map(line => ({ ...line, amountCents: lineCents(line.quantity, line.price) }));
+  const total = lines.reduce((sum, line) => sum + line.amountCents, 0);
+  const paid = Math.round(Number(draft.paid) * 100);
+  const balance = Math.max(0, total - paid);
+  const days = daysPastDue(draft.due, draft.asOf);
+  const fee = validInterest ? interestCents(balance, Number(draft.rate), days) : null;
+  const installments = milestoneCents(total);
+
+  $("invoice-number").textContent = draft.number;
+  $("parties").textContent = [draft.sender && "From " + draft.sender, draft.client && "Bill to " + draft.client].filter(Boolean).join(" · ");
+  $("dates").textContent = [draft.issued && "Issued " + draft.issued, draft.due && "Due " + draft.due, draft.currency].filter(Boolean).join(" · ");
+  $("payment-preview").textContent = draft.payment;
+  $("invoice-lines").replaceChildren();
+  lines.forEach((line, index) => {
+    $("lines").children[index].querySelector("output").textContent = format(line.amountCents);
+    const row = document.createElement("tr");
+    [line.description || "—", line.quantity, format(Math.round(line.price * 100)), format(line.amountCents)].forEach((value, column) => {
+      const cell = row.insertCell();
+      cell.textContent = value;
+      if (column > 0) cell.className = "amount";
+    });
+    $("invoice-lines").append(row);
+  });
+
+  const totals = [["Invoice total", total], ["Payments received", paid], ["Balance due", balance]];
+  if (paid > total) totals.push(["Overpayment", paid - total]);
+  fillList("invoice-totals", totals.map(([label, cents]) => [label, format(cents)]));
+  fillList("milestones", milestoneLabels.map((label, index) => [label, format(installments[index])]));
+  fillList("interest", [
+    ["Days overdue", draft.due && draft.asOf ? days : "—"],
+    ["Estimated interest", fee === null ? "—" : format(fee)],
+    ["Balance with interest", fee === null ? "—" : format(balance + fee)]
+  ]);
+
+  const canRemind = validInvoice && validInterest && lines.length && days > 0 && balance > 0;
+  $("reminder").value = canRemind ? reminderText(draft, balance, draft.includeInterest ? fee : 0, format)
+    : "Enter a due date, a later calculation date, a valid rate, and line items with an unpaid balance to generate an overdue reminder.";
+  $("copy").disabled = !canRemind;
+  for (const id of ["print", "csv", "json"]) $(id).disabled = !validInvoice || !lines.length;
+  if (!validInvoice) $("status").textContent = "Check the line quantities, unit prices, payments, and invoice dates.";
+  return { ...draft, lines, total, paidCents: paid, balance, installments, days, fee };
+}
+
+function csvCell(value) {
+  let content = String(value);
+  if (typeof value === "string" && /^(?:[\t\r\n]|\s*[=+@-])/.test(content)) content = "'" + content;
+  return '"' + content.replaceAll('"', '""') + '"';
+}
+
+function makeCsv(invoice) {
+  const rows = [
+    ["Field", "Value"],
+    ["Invoice number", invoice.number], ["From", invoice.sender], ["Bill to", invoice.client],
+    ["Issue date", invoice.issued], ["Due date", invoice.due], ["Currency", invoice.currency],
+    ["Payment instructions", invoice.payment], [],
+    ["Description", "Quantity", "Unit price", "Line total"],
+    ...invoice.lines.map(line => [line.description, Number(line.quantity), Number(line.price), line.amountCents / 100]),
+    [], ["Invoice total", invoice.total / 100], ["Payments received", invoice.paidCents / 100],
+    ["Balance due", invoice.balance / 100],
+    ...milestoneLabels.map((label, index) => [label, invoice.installments[index] / 100]),
+    [], ["Rate basis", invoice.basis], ["Annual rate (%)", invoice.rate], ["Calculate through", invoice.asOf],
+    ["Days overdue", invoice.due && invoice.asOf ? invoice.days : ""],
+    ["Estimated interest", invoice.fee === null ? "" : invoice.fee / 100]
+  ];
+  return rows.map(row => row.map(csvCell).join(",")).join("\r\n");
+}
+
+function download(extension, type, content) {
+  const link = document.createElement("a");
+  const url = URL.createObjectURL(new Blob([content], { type }));
+  link.href = url;
+  link.download = "invoice-" + ($("number").value.replace(/[^a-z0-9_-]+/gi, "-") || "draft") + "." + extension;
+  document.body.append(link);
+  link.click();
+  link.remove();
+  setTimeout(() => URL.revokeObjectURL(url), 1000);
+}
+
+for (const id of [...fields, "lines"]) $(id).addEventListener("input", () => render(true));
+$("add").addEventListener("click", () => { addLine({}, true); render(true); });
+$("print").addEventListener("click", () => window.print());
+$("csv").addEventListener("click", () => download("csv", "text/csv;charset=utf-8", makeCsv(render())));
+$("json").addEventListener("click", () => download("json", "application/json", JSON.stringify(render(), null, 2)));
+$("copy").addEventListener("click", async () => {
+  try {
+    await navigator.clipboard.writeText($("reminder").value);
+    $("status").textContent = "Email draft copied.";
+  } catch {
+    $("reminder").focus();
+    $("reminder").select();
+    $("status").textContent = "Email draft selected. Use your copy shortcut.";
+  }
+});
+$("reset").addEventListener("click", () => {
+  if (!window.confirm("Clear the invoice and its saved draft?")) return;
+  for (const key of fields) {
+    const input = $(key);
+    if (input.tagName === "SELECT") input.selectedIndex = 0;
+    else if (input.type === "checkbox") input.checked = input.defaultChecked;
+    else input.value = input.defaultValue;
+  }
+  writeDraft();
+  render();
+  try {
+    localStorage.removeItem(storageKey);
+    $("status").textContent = "Saved draft cleared.";
+  } catch {
+    $("status").textContent = "Form cleared. Browser storage could not be accessed.";
+  }
+  $("sender").focus();
+});
+
+let saved;
+try {
+  saved = JSON.parse(localStorage.getItem(storageKey));
+} catch {
+  $("status").textContent = "Could not load the saved draft. You can still use the invoice tool.";
+}
+writeDraft(saved || {});
+render();
+</script>
+</body>
+</html>

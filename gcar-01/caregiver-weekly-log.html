@@ -1,0 +1,2534 @@
+<!DOCTYPE html>
+<html lang="en" data-font="normal" data-theme="warm">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>18pt Large-Print Caregiver Weekly Pain, Balance &amp; Energy Check-In Sheet (GCAR-01)</title>
+  <meta name="description" content="Free 18pt Large-Print Caregiver Weekly Pain, Balance &amp; Energy Check-In Sheet. Log or pre-fill 7-day comfort, balance &amp; breath ratings, add physical therapist notes, preview a US Letter summary sheet with SVG trend chart, and print or save PDF locally.">
+  <link rel="canonical" href="https://tonyleex86.github.io/everyday-digital-kits/gcar-01/caregiver-weekly-log.html">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="18pt Large-Print Caregiver Weekly Pain, Balance &amp; Energy Check-In Sheet (GCAR-01)">
+  <meta property="og:description" content="Log or pre-fill 7-day senior joint comfort, balance &amp; breath/energy ratings with PT notes and a printable US Letter SVG trend summary. 100% free &amp; zero login.">
+  <meta property="og:url" content="https://tonyleex86.github.io/everyday-digital-kits/gcar-01/caregiver-weekly-log.html">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="18pt Large-Print Caregiver Weekly Pain, Balance &amp; Energy Check-In Sheet">
+  <meta name="twitter:description" content="100% client-side 18pt US Letter printable doctor/PT mobility check-in summary &amp; SVG trend chart for seniors and caregivers.">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebApplication",
+  "name": "18pt Large-Print Caregiver Weekly Pain, Balance & Energy Check-In Sheet",
+  "alternateName": "GCAR-01 Caregiver & Physical Therapist 7-Day Comfort, Balance & Breath Summary Tool",
+  "url": "https://tonyleex86.github.io/everyday-digital-kits/gcar-01/caregiver-weekly-log.html",
+  "applicationCategory": "HealthApplication",
+  "operatingSystem": "Any (100% Client-Side HTML5 Browser)",
+  "browserRequirements": "Requires HTML5 and JavaScript. Runs 100% offline-ready in browser.",
+  "isAccessibleForFree": true,
+  "inLanguage": "en",
+  "description": "Standalone, zero-dependency 18pt+ large-print caregiver weekly pain-free comfort, balance, and breath/energy check-in sheet. Seniors and caregivers can log or pre-fill 7-day ratings, add notes and safety checks for physical therapists or doctors, preview a 1-page US Letter summary sheet with a high-contrast vector SVG trend chart, and print or save PDF locally.",
+  "offers": {
+    "@type": "Offer",
+    "price": "0.00",
+    "priceCurrency": "USD",
+    "availability": "https://schema.org/InStock"
+  },
+  "featureList": [
+    "True 18pt+ accessible UI with 20pt/22pt magnification and high-contrast themes",
+    "Interactive 7-day logging or pre-fill presets for Joint Comfort, Balance, and Breath & Energy (1–5)",
+    "Structured Physical Therapist & Physician observation notes plus clinical safety checklist",
+    "Live 1-page US Letter printable doctor/PT summary sheet with color- and shape-coded SVG trend chart",
+    "Zero-login local Print / Save as PDF, offline HTML export, and localStorage persistence"
+  ],
+  "isPartOf": {
+    "@type": "Product",
+    "name": "Chair Tai Chi & Baduanjin: 28-Day Joint-Safe Mobility Pack",
+    "sku": "GCAR-01",
+    "offers": {
+      "@type": "Offer",
+      "price": "19.00",
+      "priceCurrency": "USD",
+      "url": "https://tonyleex86.gumroad.com/l/gcar-01-chair-taichi?sku=GCAR-01&utm_source=GCAR-01&utm_medium=caregiver_log_schema&utm_campaign=gcar01_bundle"
+    }
+  }
+}
+  </script>
+  <style>
+    :root {
+      --bg: #fffdf8;
+      --surface: #ffffff;
+      --surface-alt: #f0fdfa;
+      --ink: #0f172a;
+      --muted: #475569;
+      --teal: #0f766e;
+      --teal-dark: #115e59;
+      --teal-light: #ccfbf1;
+      --amber: #b45309;
+      --amber-bg: #fffbeb;
+      --blue: #1d4ed8;
+      --border: #cbd5e1;
+      --shadow: 0 10px 28px rgba(15, 23, 42, 0.07);
+      --base-size: 18pt;
+    }
+    html[data-font="large"] { --base-size: 20pt; }
+    html[data-font="xlarge"] { --base-size: 22pt; }
+    html[data-theme="contrast"] {
+      --bg: #ffffff;
+      --surface: #ffffff;
+      --surface-alt: #f1f5f9;
+      --ink: #020617;
+      --muted: #1e293b;
+      --teal: #0f766e;
+      --teal-dark: #042f2e;
+      --border: #1e293b;
+    }
+    html[data-theme="evening"] {
+      --bg: #0f172a;
+      --surface: #1e293b;
+      --surface-alt: #134e4a;
+      --ink: #f8fafc;
+      --muted: #cbd5e1;
+      --teal: #2dd4bf;
+      --teal-dark: #99f6e4;
+      --teal-light: #115e59;
+      --amber: #fbbf24;
+      --amber-bg: #272011;
+      --blue: #93c5fd;
+      --border: #334155;
+      --shadow: 0 12px 32px rgba(0, 0, 0, 0.35);
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      font-size: var(--base-size);
+      line-height: 1.48;
+      background: var(--bg);
+      color: var(--ink);
+    }
+    .container {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 0 20px;
+    }
+    .sr-only {
+      position: absolute;
+      width: 1px;
+      height: 1px;
+      padding: 0;
+      margin: -1px;
+      overflow: hidden;
+      clip: rect(0, 0, 0, 0);
+      white-space: nowrap;
+      border: 0;
+    }
+    .topbar {
+      background: var(--surface);
+      border-bottom: 2px solid var(--border);
+      padding: 10px 0;
+      position: sticky;
+      top: 0;
+      z-index: 40;
+    }
+    .topbar-inner {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 10px;
+    }
+    .brand-row {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 8px;
+    }
+    .sku-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      font-size: 0.72rem;
+      font-weight: 800;
+      background: var(--surface-alt);
+      color: var(--teal-dark);
+      border: 1.5px solid var(--teal);
+      padding: 5px 12px;
+      border-radius: 999px;
+      text-decoration: none;
+    }
+    .nav-link {
+      font-size: 0.74rem;
+      font-weight: 700;
+      color: var(--teal-dark);
+      text-decoration: none;
+      padding: 5px 8px;
+      border-radius: 8px;
+    }
+    .nav-link:hover { text-decoration: underline; }
+    .a11y-controls {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 6px;
+    }
+    .chip-btn {
+      background: var(--surface);
+      color: var(--ink);
+      border: 1.5px solid var(--border);
+      border-radius: 10px;
+      padding: 7px 12px;
+      font-size: 0.74rem;
+      font-weight: 700;
+      cursor: pointer;
+      font-family: inherit;
+      min-height: 42px;
+    }
+    .chip-btn.active, .chip-btn[aria-pressed="true"] {
+      background: var(--teal);
+      color: #ffffff;
+      border-color: var(--teal);
+    }
+    html[data-theme="evening"] .chip-btn.active,
+    html[data-theme="evening"] .chip-btn[aria-pressed="true"] {
+      color: #042f2e;
+    }
+    .chip-btn:focus-visible, .btn:focus-visible, .rate-pill:focus-visible, input:focus-visible, select:focus-visible, textarea:focus-visible, a:focus-visible, button:focus-visible {
+      outline: 3px solid var(--amber);
+      outline-offset: 2px;
+    }
+    .hero {
+      padding: 24px 0 16px;
+    }
+    .eyebrow {
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      font-weight: 800;
+      font-size: 0.72rem;
+      color: var(--teal);
+      margin: 0 0 6px;
+    }
+    h1 {
+      font-size: clamp(1.45rem, 2.8vw, 2.05rem);
+      line-height: 1.18;
+      margin: 0 0 10px;
+    }
+    .hero-lead {
+      color: var(--muted);
+      max-width: 980px;
+      margin: 0 0 14px;
+      font-size: 0.95rem;
+    }
+    .meta-badges {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      font-size: 0.74rem;
+      font-weight: 700;
+      color: var(--muted);
+    }
+    .meta-badges span {
+      background: var(--surface);
+      border: 1.5px solid var(--border);
+      border-radius: 999px;
+      padding: 5px 13px;
+    }
+    /* Ready / Print Upsell Banner */
+    .ready-banner {
+      display: none;
+      background: var(--surface-alt);
+      border: 2.5px solid var(--teal);
+      border-radius: 20px;
+      padding: 20px 24px;
+      margin-bottom: 22px;
+      box-shadow: var(--shadow);
+    }
+    .ready-banner.visible { display: block; }
+    /* Builder Studio Shell */
+    .builder-shell {
+      background: var(--surface);
+      border: 2px solid var(--teal);
+      border-radius: 22px;
+      padding: 24px;
+      box-shadow: var(--shadow);
+      margin-bottom: 26px;
+    }
+    .section-step-title {
+      margin: 0 0 6px;
+      font-size: 1.18rem;
+      line-height: 1.25;
+    }
+    .section-step-sub {
+      margin: 0 0 16px;
+      font-size: 0.84rem;
+      color: var(--muted);
+    }
+    .template-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(225px, 1fr));
+      gap: 10px;
+      margin-bottom: 20px;
+    }
+    .template-btn {
+      text-align: left;
+      background: var(--bg);
+      color: var(--ink);
+      border: 2px solid var(--border);
+      border-radius: 14px;
+      padding: 12px 14px;
+      cursor: pointer;
+      font-family: inherit;
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+    }
+    .template-btn.active {
+      background: var(--surface-alt);
+      border-color: var(--teal);
+    }
+    .template-kicker {
+      font-size: 0.68rem;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: var(--teal);
+    }
+    .template-name {
+      font-size: 0.86rem;
+      font-weight: 800;
+      line-height: 1.25;
+    }
+    .template-aud {
+      font-size: 0.72rem;
+      color: var(--muted);
+    }
+    .form-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(265px, 1fr));
+      gap: 16px;
+      margin-bottom: 18px;
+      padding-bottom: 18px;
+      border-bottom: 1.5px solid var(--border);
+    }
+    .field-group {
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+    }
+    .field-group.wide {
+      grid-column: 1 / -1;
+    }
+    .field-group label {
+      font-size: 0.74rem;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      color: var(--muted);
+    }
+    .field-group input[type="text"],
+    .field-group input[type="date"],
+    .field-group select,
+    .field-group textarea {
+      width: 100%;
+      padding: 11px 13px;
+      font-size: 0.9rem;
+      font-weight: 600;
+      border-radius: 12px;
+      border: 1.8px solid var(--border);
+      background: var(--bg);
+      color: var(--ink);
+      font-family: inherit;
+    }
+    .field-group textarea {
+      min-height: 104px;
+      resize: vertical;
+      line-height: 1.42;
+    }
+    .preset-row {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 8px;
+      margin-top: 4px;
+    }
+    .preset-label {
+      font-size: 0.74rem;
+      font-weight: 700;
+      color: var(--muted);
+    }
+    /* Scale Legend Box */
+    .scale-legend-strip {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 10px;
+      margin-bottom: 16px;
+      padding: 12px 14px;
+      border-radius: 14px;
+      background: var(--bg);
+      border: 1.5px solid var(--border);
+      font-size: 0.76rem;
+    }
+    .scale-legend-item strong {
+      display: block;
+      font-size: 0.8rem;
+      margin-bottom: 2px;
+    }
+    /* 7-Day Interactive Rating Cards */
+    .days-logger-list {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+      margin-bottom: 20px;
+    }
+    .day-log-card {
+      background: var(--bg);
+      border: 1.8px solid var(--border);
+      border-radius: 15px;
+      padding: 14px 16px;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+    .day-log-card.is-practiced {
+      border-color: var(--teal);
+      background: var(--surface);
+    }
+    .day-log-top {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 10px;
+    }
+    .day-log-heading {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 10px;
+    }
+    .day-num-pill {
+      background: var(--teal);
+      color: #ffffff;
+      font-size: 0.74rem;
+      font-weight: 900;
+      padding: 4px 11px;
+      border-radius: 999px;
+    }
+    html[data-theme="evening"] .day-num-pill { color: #042f2e; }
+    .day-date-text {
+      font-size: 0.9rem;
+      font-weight: 800;
+    }
+    .day-practice-controls {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 8px;
+    }
+    .day-practice-controls select {
+      padding: 7px 11px;
+      font-size: 0.78rem;
+      font-weight: 700;
+      border-radius: 10px;
+      border: 1.5px solid var(--border);
+      background: var(--surface);
+      color: var(--ink);
+      font-family: inherit;
+      min-height: 42px;
+    }
+    .ratings-row-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 12px;
+    }
+    .rating-group-box {
+      background: var(--surface);
+      border: 1.5px solid var(--border);
+      border-radius: 12px;
+      padding: 9px 11px;
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+    }
+    .rating-group-label {
+      font-size: 0.72rem;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.03em;
+      color: var(--muted);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+    .rating-pills {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 5px;
+    }
+    .rate-pill {
+      min-width: 42px;
+      min-height: 42px;
+      border-radius: 10px;
+      border: 1.8px solid var(--border);
+      background: var(--bg);
+      color: var(--ink);
+      font-size: 0.82rem;
+      font-weight: 800;
+      cursor: pointer;
+      font-family: inherit;
+      padding: 4px 8px;
+    }
+    .rate-pill.active-comfort {
+      background: #0f766e;
+      color: #ffffff;
+      border-color: #042f2e;
+    }
+    .rate-pill.active-balance {
+      background: #b45309;
+      color: #ffffff;
+      border-color: #78350f;
+    }
+    .rate-pill.active-breath {
+      background: #1d4ed8;
+      color: #ffffff;
+      border-color: #1e3a8a;
+    }
+    .rate-pill.active-blank {
+      background: var(--surface-alt);
+      color: var(--teal-dark);
+      border-color: var(--teal);
+    }
+    .day-note-row input[type="text"] {
+      width: 100%;
+      padding: 9px 12px;
+      font-size: 0.82rem;
+      font-weight: 600;
+      border-radius: 10px;
+      border: 1.5px solid var(--border);
+      background: var(--surface);
+      color: var(--ink);
+      font-family: inherit;
+    }
+    .btn-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      align-items: center;
+    }
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      text-decoration: none;
+      font-weight: 800;
+      font-size: 0.86rem;
+      padding: 13px 20px;
+      border-radius: 13px;
+      border: 2px solid transparent;
+      cursor: pointer;
+      font-family: inherit;
+      min-height: 48px;
+    }
+    .btn-primary {
+      background: #0f766e;
+      color: #ffffff;
+    }
+    .btn-secondary {
+      background: var(--surface-alt);
+      color: var(--teal-dark);
+      border-color: var(--teal);
+    }
+    .btn-outline {
+      background: var(--surface);
+      color: var(--ink);
+      border-color: var(--border);
+    }
+    .status-toast {
+      font-size: 0.82rem;
+      font-weight: 700;
+      color: var(--teal);
+      min-height: 1.3em;
+      margin: 10px 0 0;
+    }
+    /* Live US Letter Printable Doctor / PT Summary Sheet */
+    .preview-section {
+      margin-bottom: 28px;
+    }
+    .preview-toolbar {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 10px;
+      margin-bottom: 12px;
+      font-size: 0.82rem;
+      color: var(--muted);
+      font-weight: 600;
+    }
+    .printable-checkin-sheet {
+      background: #ffffff;
+      color: #0f172a;
+      border: 2.5px solid #0f172a;
+      border-radius: 18px;
+      padding: 24px 26px;
+      box-shadow: var(--shadow);
+    }
+    .cl-header {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 16px;
+      border-bottom: 3px solid #0f766e;
+      padding-bottom: 12px;
+      margin-bottom: 14px;
+    }
+    .cl-kicker {
+      font-size: 0.7rem;
+      font-weight: 900;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: #0f766e;
+      margin: 0 0 4px;
+    }
+    .cl-title {
+      font-size: clamp(1.3rem, 2.25vw, 1.72rem);
+      font-weight: 900;
+      line-height: 1.15;
+      color: #0f172a;
+      margin: 0 0 5px;
+    }
+    .cl-focus-line {
+      font-size: 0.84rem;
+      font-weight: 700;
+      color: #334155;
+      margin: 0;
+    }
+    .cl-meta-box {
+      background: #f8fafc;
+      border: 1.8px solid #334155;
+      border-radius: 12px;
+      padding: 9px 13px;
+      min-width: 280px;
+      font-size: 0.78rem;
+      line-height: 1.38;
+      color: #0f172a;
+    }
+    .cl-meta-box div { margin: 2px 0; }
+    /* 4-KPI Summary Strip */
+    .cl-kpi-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 10px;
+      margin-bottom: 14px;
+    }
+    @media (max-width: 860px) {
+      .cl-kpi-grid { grid-template-columns: repeat(2, 1fr); }
+    }
+    .cl-kpi-card {
+      border: 1.8px solid #334155;
+      border-radius: 12px;
+      padding: 9px 12px;
+      background: #f8fafc;
+    }
+    .cl-kpi-label {
+      font-size: 0.68rem;
+      font-weight: 900;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      color: #0f766e;
+      display: block;
+      margin-bottom: 2px;
+    }
+    .cl-kpi-val {
+      font-size: 1.02rem;
+      font-weight: 900;
+      color: #0f172a;
+      display: block;
+    }
+    .cl-kpi-delta {
+      font-size: 0.72rem;
+      font-weight: 700;
+      color: #475569;
+      display: block;
+    }
+    /* SVG Trend Chart + Seated Posture Cue Row */
+    .cl-visual-row {
+      display: grid;
+      grid-template-columns: 1fr 225px;
+      gap: 12px;
+      align-items: stretch;
+      margin-bottom: 14px;
+    }
+    @media (max-width: 900px) {
+      .cl-visual-row { grid-template-columns: 1fr; }
+    }
+    .cl-chart-box {
+      border: 2px solid #1e293b;
+      border-radius: 13px;
+      padding: 8px 10px;
+      background: #ffffff;
+    }
+    .cl-chart-box svg {
+      width: 100%;
+      height: auto;
+      display: block;
+    }
+    .cl-pose-box {
+      border: 2px solid #1e293b;
+      border-radius: 13px;
+      padding: 8px 10px;
+      background: #f8fafc;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      align-items: center;
+      text-align: center;
+      gap: 4px;
+    }
+    .cl-pose-svg-wrap {
+      width: 138px;
+      height: 120px;
+      background: #ffffff;
+      border: 1.5px solid #cbd5e1;
+      border-radius: 10px;
+      padding: 2px;
+    }
+    .cl-pose-svg-wrap svg {
+      width: 100%;
+      height: 100%;
+      display: block;
+    }
+    .cl-pose-caption {
+      font-size: 0.72rem;
+      line-height: 1.28;
+      color: #0f172a;
+    }
+    /* 7-Day Printable Summary Table */
+    .table-scroll { overflow-x: auto; }
+    .cl-table {
+      width: 100%;
+      border-collapse: collapse;
+      border: 2px solid #0f172a;
+      font-size: 0.8rem;
+      color: #0f172a;
+      background: #ffffff;
+      margin-bottom: 14px;
+    }
+    .cl-table th {
+      background: #0f172a;
+      color: #ffffff;
+      text-align: left;
+      padding: 8px 9px;
+      font-size: 0.7rem;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      border: 1.5px solid #0f172a;
+    }
+    .cl-table td {
+      padding: 7px 9px;
+      border: 1.5px solid #334155;
+      vertical-align: middle;
+    }
+    .cl-table tr.row-practiced {
+      background: #f0fdfa;
+    }
+    .cl-score-badge {
+      display: inline-block;
+      font-weight: 900;
+      padding: 2px 8px;
+      border-radius: 999px;
+      border: 1.5px solid #334155;
+      background: #ffffff;
+      font-size: 0.76rem;
+      white-space: nowrap;
+    }
+    .cl-blank-circles {
+      font-weight: 800;
+      letter-spacing: 0.08em;
+      color: #475569;
+      font-size: 0.78rem;
+      white-space: nowrap;
+    }
+    /* Doctor / PT Notes & Safety Sign-Off Box */
+    .cl-clinical-grid {
+      display: grid;
+      grid-template-columns: 1.35fr 1fr;
+      gap: 12px;
+    }
+    @media (max-width: 860px) {
+      .cl-clinical-grid { grid-template-columns: 1fr; }
+    }
+    .cl-pt-notes-box {
+      border: 2px solid #0f766e;
+      border-radius: 12px;
+      padding: 10px 13px;
+      background: #f0fdfa;
+      font-size: 0.78rem;
+      line-height: 1.38;
+      color: #0f172a;
+    }
+    .cl-pt-notes-box strong {
+      display: block;
+      text-transform: uppercase;
+      font-size: 0.7rem;
+      letter-spacing: 0.04em;
+      color: #0f766e;
+      margin-bottom: 4px;
+    }
+    .cl-safety-box {
+      border: 2px solid #b45309;
+      border-radius: 12px;
+      padding: 10px 13px;
+      background: #fffbeb;
+      font-size: 0.75rem;
+      line-height: 1.36;
+      color: #451a03;
+    }
+    .cl-safety-box strong {
+      display: block;
+      text-transform: uppercase;
+      font-size: 0.7rem;
+      letter-spacing: 0.04em;
+      color: #78350f;
+      margin-bottom: 4px;
+    }
+    .cl-signoff-line {
+      margin-top: 10px;
+      padding-top: 8px;
+      border-top: 1.5px dashed #64748b;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 10px;
+      font-size: 0.75rem;
+      font-weight: 700;
+      color: #1e293b;
+    }
+    .cl-print-footer {
+      margin-top: 10px;
+      padding-top: 7px;
+      border-top: 1.5px solid #94a3b8;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 8px;
+      font-size: 0.7rem;
+      color: #334155;
+    }
+    .cl-inline-cta {
+      margin-top: 14px;
+      padding: 14px 16px;
+      border-radius: 13px;
+      background: #f0fdfa;
+      border: 2px dashed #0f766e;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+      color: #0f172a;
+      font-size: 0.82rem;
+    }
+    /* Safety & Upsell Sections */
+    .safety-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+      gap: 12px;
+      margin-bottom: 26px;
+    }
+    .safety-card {
+      background: var(--surface);
+      border: 1.5px solid var(--border);
+      border-radius: 14px;
+      padding: 14px 16px;
+      font-size: 0.82rem;
+    }
+    .safety-card strong {
+      display: block;
+      color: var(--teal);
+      margin-bottom: 4px;
+    }
+    .upsell-card {
+      background: var(--surface);
+      border: 2px solid var(--border);
+      border-radius: 22px;
+      padding: 28px;
+      margin-bottom: 28px;
+      box-shadow: var(--shadow);
+    }
+    .upsell-tiers {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(235px, 1fr));
+      gap: 14px;
+      margin-top: 18px;
+    }
+    .tier-box {
+      background: var(--bg);
+      border: 1.5px solid var(--border);
+      border-radius: 16px;
+      padding: 18px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 12px;
+    }
+    .tier-box.featured {
+      border: 2.5px solid var(--teal);
+      background: var(--surface-alt);
+    }
+    .tier-price {
+      font-size: 1.55rem;
+      font-weight: 900;
+      color: var(--teal);
+      margin: 4px 0;
+    }
+    .tier-box ul {
+      margin: 6px 0;
+      padding-left: 18px;
+      font-size: 0.82rem;
+    }
+    .tier-box li { margin-bottom: 5px; }
+    footer.tool-footer {
+      padding: 22px 0;
+      border-top: 1.5px solid var(--border);
+      font-size: 0.8rem;
+      color: var(--muted);
+    }
+    @page {
+      size: letter portrait;
+      margin: 0.28in;
+    }
+    @media print {
+      .topbar, .hero, .ready-banner, .builder-shell, .preview-toolbar, .cl-inline-cta, .safety-section, .upsell-card, footer.tool-footer, .arena-coop-wrap {
+        display: none !important;
+      }
+      body {
+        background: #ffffff !important;
+        color: #000000 !important;
+        font-size: 10.5pt !important;
+        line-height: 1.28 !important;
+      }
+      .container {
+        max-width: 100% !important;
+        padding: 0 !important;
+        margin: 0 !important;
+      }
+      .preview-section {
+        margin: 0 !important;
+      }
+      .printable-checkin-sheet {
+        border: 2px solid #000000 !important;
+        border-radius: 10px !important;
+        padding: 11px 13px !important;
+        box-shadow: none !important;
+      }
+      .cl-header {
+        padding-bottom: 7px !important;
+        margin-bottom: 8px !important;
+      }
+      .cl-title {
+        font-size: 16.5pt !important;
+      }
+      .cl-focus-line {
+        font-size: 9.2pt !important;
+      }
+      .cl-meta-box {
+        padding: 6px 9px !important;
+        font-size: 8.5pt !important;
+        min-width: 220px !important;
+      }
+      .cl-kpi-grid {
+        grid-template-columns: repeat(4, 1fr) !important;
+        gap: 6px !important;
+        margin-bottom: 8px !important;
+      }
+      .cl-kpi-card {
+        padding: 5px 8px !important;
+      }
+      .cl-kpi-val {
+        font-size: 10.5pt !important;
+      }
+      .cl-visual-row {
+        grid-template-columns: 1fr 175px !important;
+        gap: 8px !important;
+        margin-bottom: 8px !important;
+      }
+      .cl-chart-box, .cl-pose-box {
+        padding: 5px 7px !important;
+      }
+      .cl-pose-svg-wrap {
+        width: 104px !important;
+        height: 90px !important;
+      }
+      .cl-table {
+        margin-bottom: 8px !important;
+      }
+      .cl-table th {
+        background: #e2e8f0 !important;
+        color: #000000 !important;
+        padding: 4px 6px !important;
+        font-size: 7.8pt !important;
+        -webkit-print-color-adjust: exact;
+        print-color-adjust: exact;
+      }
+      .cl-table td {
+        padding: 4.5px 6px !important;
+        font-size: 8.6pt !important;
+      }
+      .cl-clinical-grid {
+        grid-template-columns: 1.35fr 1fr !important;
+        gap: 8px !important;
+      }
+      .cl-pt-notes-box, .cl-safety-box {
+        padding: 6px 9px !important;
+        font-size: 8.4pt !important;
+        -webkit-print-color-adjust: exact;
+        print-color-adjust: exact;
+      }
+      .cl-signoff-line {
+        margin-top: 6px !important;
+        padding-top: 5px !important;
+        font-size: 8.2pt !important;
+      }
+      .cl-print-footer {
+        margin-top: 6px !important;
+        padding-top: 5px !important;
+        font-size: 7.6pt !important;
+      }
+    }
+    /* Arena Co-op Cross-Promotion Bundle Footer */
+    .arena-coop-wrap {
+      padding: 0 20px 44px;
+    }
+    .arena-coop, .arena-coop * { box-sizing: border-box; }
+    .arena-coop {
+      --ink: #1c1915;
+      --muted: #5c5348;
+      --paper: #f6f1e8;
+      --card: #fffdf8;
+      --line: #e3d6c4;
+      --bar: #2f4a3c;
+      --mark: #c4554a;
+      margin: 0;
+      color: var(--ink);
+      background: var(--paper);
+      border: 1px solid var(--line);
+      border-radius: 18px;
+      padding: 28px 22px 22px;
+      font-family: "Avenir Next", "Segoe UI", Helvetica, Arial, sans-serif;
+      font-size: 16px;
+      line-height: 1.45;
+      text-align: left;
+    }
+    .arena-coop a { color: inherit; }
+    .arena-coop h2, .arena-coop h3, .arena-coop p { margin: 0; }
+    .arena-coop .kicker {
+      font-size: 12px;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--bar);
+      font-weight: 700;
+    }
+    .arena-coop h2 {
+      margin: 6px 0 8px;
+      font-size: clamp(26px, 3vw, 34px);
+      line-height: 1.1;
+      font-weight: 700;
+      letter-spacing: -0.02em;
+    }
+    .arena-coop .lede {
+      max-width: 68ch;
+      color: var(--muted);
+      font-size: 16px;
+    }
+    .arena-coop .lede strong { color: var(--ink); font-weight: 700; }
+    .arena-coop .paths {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 10px;
+      margin: 18px 0 8px;
+    }
+    .arena-coop .path {
+      background: var(--card);
+      border: 1px solid var(--line);
+      border-radius: 12px;
+      padding: 12px 14px;
+    }
+    .arena-coop .path b { display: block; font-size: 15px; }
+    .arena-coop .path span { color: var(--muted); font-size: 14px; }
+    .arena-coop .meter {
+      position: relative;
+      height: 12px;
+      margin: 14px 0 4px;
+      background: #efe6d8;
+      border-radius: 999px;
+      overflow: hidden;
+    }
+    .arena-coop .meter-fill {
+      display: block;
+      width: 100%;
+      height: 100%;
+      background: linear-gradient(90deg, #2f4a3c 0 88.3%, #c4554a 88.3% 100%);
+    }
+    .arena-coop .meter-note {
+      display: flex;
+      justify-content: space-between;
+      gap: 12px;
+      font-size: 12px;
+      color: var(--muted);
+      margin-bottom: 18px;
+    }
+    .arena-coop .grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 12px;
+    }
+    .arena-coop article {
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      background: var(--card);
+      border: 1px solid var(--line);
+      border-top: 4px solid var(--accent, var(--bar));
+      border-radius: 14px;
+      padding: 14px 14px 16px;
+      min-width: 0;
+    }
+    .arena-coop .sku {
+      align-self: flex-start;
+      border: 1.5px solid var(--ink);
+      border-radius: 999px;
+      padding: 2px 8px;
+      font-size: 12px;
+      letter-spacing: 0.06em;
+      font-weight: 700;
+    }
+    .arena-coop h3 { font-size: 18px; line-height: 1.25; }
+    .arena-coop .blurb { color: var(--muted); font-size: 14px; flex: 1; }
+    .arena-coop .price { font-size: 15px; font-weight: 700; }
+    .arena-coop .query {
+      display: block;
+      overflow-wrap: anywhere;
+      font-family: ui-monospace, "SFMono-Regular", Menlo, Consolas, monospace;
+      font-size: 12px;
+      color: var(--bar);
+      background: #f3eee4;
+      border-radius: 8px;
+      padding: 6px 8px;
+    }
+    .arena-coop .cta {
+      display: inline-block;
+      margin-top: 4px;
+      text-decoration: none;
+      background: var(--ink);
+      color: #fffdf8;
+      border-radius: 999px;
+      padding: 10px 14px;
+      font-size: 14px;
+      font-weight: 700;
+    }
+    .arena-coop .cta:hover { background: var(--bar); }
+    .arena-coop .cta:focus-visible,
+    .arena-coop a:focus-visible {
+      outline: 3px solid var(--mark);
+      outline-offset: 3px;
+    }
+    .arena-coop .fine {
+      margin-top: 14px;
+      color: var(--muted);
+      font-size: 12px;
+    }
+    @media (min-width: 720px) {
+      .arena-coop { padding: 32px 28px 24px; }
+      .arena-coop .paths { grid-template-columns: 1fr 1fr; }
+      .arena-coop .grid { grid-template-columns: 1fr 1fr; }
+    }
+    @media (min-width: 1040px) {
+      .arena-coop .grid { grid-template-columns: repeat(4, 1fr); }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .arena-coop .cta { transition: none; }
+    }
+  </style>
+</head>
+<body>
+  <div class="topbar">
+    <div class="container topbar-inner">
+      <div class="brand-row">
+        <a class="sku-pill" href="index.html?sku=GCAR-01&amp;utm_source=GCAR-01&amp;utm_medium=caregiver_log_nav&amp;utm_campaign=gcar01_preview">
+          <span>GCAR-01</span>
+          <span>&middot;</span>
+          <span>18pt Caregiver Weekly Log</span>
+        </a>
+        <a class="nav-link" href="index.html?sku=GCAR-01&amp;utm_source=GCAR-01&amp;utm_medium=caregiver_log_nav&amp;utm_campaign=gcar01_preview">&larr; 28-Day Breathing Timer</a>
+        <a class="nav-link" href="desk-reset-timer.html?sku=GCAR-01&amp;utm_source=GCAR-01&amp;utm_medium=caregiver_log_nav&amp;utm_campaign=gcar01_desk_reset">3-Min Desk Reset</a>
+        <a class="nav-link" href="mobility-tracker.html?sku=GCAR-01&amp;utm_source=GCAR-01&amp;utm_medium=caregiver_log_nav&amp;utm_campaign=gcar01_mobility_tracker">7-Day Tracker Sheet</a>
+        <a class="nav-link" href="routine-card-maker.html?sku=GCAR-01&amp;utm_source=GCAR-01&amp;utm_medium=caregiver_log_nav&amp;utm_campaign=gcar01_routine_card">18pt Routine Card Maker</a>
+        <a class="nav-link" href="https://tonyleex86.gumroad.com/l/gcar-01-chair-taichi?sku=GCAR-01&amp;utm_source=GCAR-01&amp;utm_medium=caregiver_log_nav&amp;utm_campaign=gcar01_bundle">Get 28-Day Chair Tai Chi Kit ($19)</a>
+      </div>
+      <div class="a11y-controls" role="group" aria-label="18pt Text Size and Contrast Controls">
+        <button type="button" class="chip-btn active" data-set-font="normal">18pt Standard</button>
+        <button type="button" class="chip-btn" data-set-font="large">20pt Large A+</button>
+        <button type="button" class="chip-btn" data-set-font="xlarge">22pt Extra A++</button>
+        <button type="button" class="chip-btn active" data-set-theme="warm">Warm Paper</button>
+        <button type="button" class="chip-btn" data-set-theme="contrast">High Contrast</button>
+        <button type="button" class="chip-btn" data-set-theme="evening">Evening Dark</button>
+      </div>
+    </div>
+  </div>
+
+  <header class="hero">
+    <div class="container">
+      <p class="eyebrow">100% Free Client-Side Caregiver &amp; PT Micro-Tool &middot; True 18pt+ Accessible UI &middot; Zero Login</p>
+      <h1>18pt Large-Print Caregiver Weekly Pain, Balance &amp; Energy Check-In Sheet</h1>
+      <p class="hero-lead">
+        Log or pre-fill <strong>7-day pain-free joint comfort, seated/standing balance, and breath &amp; energy ratings (1&ndash;5)</strong>,
+        record observations for a <strong>physical therapist or physician</strong>, and print or save a clean
+        <strong>1-Page US Letter Doctor/PT Summary Sheet with an SVG 7-Day Trend Chart</strong>.
+      </p>
+      <div class="meta-badges">
+        <span>&#10003; Accessible 18pt / 20pt / 22pt Large Print</span>
+        <span>&#10003; 7-Day Comfort, Balance &amp; Breath Logger</span>
+        <span>&#10003; Vector SVG Trend Chart for Doctor / PT Visits</span>
+        <span>&#10003; Print / Save PDF Locally ($0, 100% Private)</span>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <div id="sr-announcer" class="sr-only" aria-live="polite"></div>
+
+    <div class="ready-banner" id="ready-banner" role="region" aria-label="28-Day Chair Tai Chi Kit Upgrade">
+      <p class="eyebrow" style="margin-bottom:4px;">Your US Letter Caregiver &amp; PT Summary Sheet Is Ready!</p>
+      <h2 style="margin:0 0 8px; font-size:1.3rem;">Pair your weekly check-in log with the complete 28-Day Chair Tai Chi &amp; Baduanjin Kit</h2>
+      <p style="margin:0 0 14px; color:var(--muted); font-size:0.86rem;">
+        Give seniors, caregivers, and physical therapists all <strong>16 full-page 18pt+ vector pose sheets</strong>, the
+        <strong>16-Pose Wall Chart</strong>, and <strong>28 progressive 8&ndash;16 minute daily seated plans</strong> in
+        <strong>Chair Tai Chi &amp; Baduanjin: 28-Day Joint-Safe Mobility Pack (GCAR-01)</strong> ($19 one-time ownership, $0/month forever).
+      </p>
+      <div class="btn-row">
+        <a class="btn btn-primary" href="https://tonyleex86.gumroad.com/l/gcar-01-chair-taichi?sku=GCAR-01&amp;utm_source=GCAR-01&amp;utm_medium=caregiver_log_ready&amp;utm_campaign=gcar01_bundle">Get Complete 28-Day Chair Tai Chi Kit &mdash; $19 (GCAR-01)</a>
+        <a class="btn btn-secondary" href="https://www.amazon.com/s?k=GCAR-01+chair+tai+chi&amp;sku=GCAR-01&amp;utm_source=GCAR-01&amp;utm_medium=caregiver_log_ready&amp;utm_campaign=gcar01_kdp">Large-Print Paperback &mdash; $12.99 on KDP</a>
+        <a class="btn btn-outline" href="https://tonyleex86.gumroad.com/l/gcar-01-free-7day-sample?sku=GCAR-01&amp;utm_source=GCAR-01&amp;utm_medium=caregiver_log_ready&amp;utm_campaign=gcar01_sample">Free 7-Day Sample PDF ($0)</a>
+      </div>
+    </div>
+
+    <section class="builder-shell" aria-labelledby="builder-heading">
+      <h2 class="section-step-title" id="builder-heading">1. Pre-Fill a Scenario or Log 7-Day Comfort, Balance &amp; Breath Check-Ins</h2>
+      <p class="section-step-sub">
+        Pick a pre-filled clinical/home check-in template or switch to the <strong>Blank 7-Day Pen &amp; Clipboard Form</strong> to print a clean paper sheet. All entries stay 100% private in your browser&rsquo;s local storage.
+      </p>
+
+      <div class="template-grid" id="template-buttons" role="group" aria-label="7-Day Caregiver Check-In Presets"></div>
+
+      <div class="form-grid">
+        <div class="field-group">
+          <label for="input-sheet-title">Check-In Sheet Title</label>
+          <input type="text" id="input-sheet-title" maxlength="78" value="Weekly Pain-Free Comfort, Balance &amp; Energy Check-In">
+        </div>
+
+        <div class="field-group">
+          <label for="input-senior-name">Senior / Participant Name</label>
+          <input type="text" id="input-senior-name" maxlength="48" placeholder="e.g., Margaret, Dad (Robert), or Blank Line" value="Margaret">
+          <div class="preset-row" aria-label="Quick Senior Name Presets">
+            <span class="preset-label">Quick fill:</span>
+            <button type="button" class="chip-btn" data-fill-senior="Margaret">Margaret</button>
+            <button type="button" class="chip-btn" data-fill-senior="Dad (Robert)">Dad (Robert)</button>
+            <button type="button" class="chip-btn" data-fill-senior="Mom (Evelyn)">Mom (Evelyn)</button>
+            <button type="button" class="chip-btn" data-fill-senior="">Blank Line</button>
+          </div>
+        </div>
+
+        <div class="field-group">
+          <label for="input-week-start">Week Starting Date</label>
+          <input type="date" id="input-week-start" value="2026-05-04">
+        </div>
+
+        <div class="field-group">
+          <label for="input-caregiver-name">Caregiver / Family Helper (Optional)</label>
+          <input type="text" id="input-caregiver-name" maxlength="64" placeholder="e.g., Daughter Sarah (Home Caregiver)" value="Daughter Sarah (Home Caregiver)">
+        </div>
+
+        <div class="field-group">
+          <label for="input-clinician-name">Physical Therapist / Doctor / Clinic (Optional)</label>
+          <input type="text" id="input-clinician-name" maxlength="68" placeholder="e.g., Dr. Lin / Outpatient Physical Therapy" value="Dr. Lin / Outpatient Physical Therapy">
+        </div>
+
+        <div class="field-group">
+          <label for="select-focus-track">Seated Mobility Focus Track</label>
+          <select id="select-focus-track"></select>
+        </div>
+
+        <div class="field-group wide">
+          <label>Verified Chair &amp; Clinical Safety Checks (Printed for PT / Physician)</label>
+          <div class="preset-row" id="safety-check-chips" role="group" aria-label="Verified Seated Safety Checks"></div>
+        </div>
+
+        <div class="field-group wide">
+          <label for="textarea-pt-notes">Notes &amp; Questions for Physical Therapist or Physician</label>
+          <textarea id="textarea-pt-notes" maxlength="460" placeholder="Record weekly mobility wins, joint range notes, sit-to-stand steadiness, or questions for the next PT/doctor visit..."></textarea>
+          <div class="preset-row" id="pt-snippet-chips" aria-label="Quick Physical Therapist Note Snippets">
+            <span class="preset-label">Tap to add note:</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="scale-legend-strip" aria-label="1 to 5 Rating Scale Guide">
+        <div class="scale-legend-item">
+          <strong style="color:var(--teal);">Joint Comfort (Pain-Free Ease, 1&ndash;5)</strong>
+          <span>1 = Stiff/Sore &middot; 3 = Manageable &middot; 5 = Loose &amp; Pain-Free (70% Rule)</span>
+        </div>
+        <div class="scale-legend-item">
+          <strong style="color:var(--amber);">Seated &amp; Standing Balance (1&ndash;5)</strong>
+          <span>1 = Unsteady &middot; 3 = Steady Seated &middot; 5 = Very Confident Transfer</span>
+        </div>
+        <div class="scale-legend-item">
+          <strong style="color:var(--blue);">Breath Ease &amp; Daily Energy (1&ndash;5)</strong>
+          <span>1 = Short/Tired &middot; 3 = Calm Breath &middot; 5 = Refreshed &amp; Bright</span>
+        </div>
+      </div>
+
+      <div class="days-logger-list" id="days-logger-list" aria-label="7-Day Comfort, Balance and Breath Rating Logger"></div>
+
+      <div class="btn-row">
+        <button type="button" class="btn btn-primary" id="btn-print-sheet">Print / Save as PDF (US Letter)</button>
+        <button type="button" class="btn btn-secondary" id="btn-download-sheet">Download Offline PT Summary (.html)</button>
+        <button type="button" class="btn btn-outline" id="btn-copy-link">Copy Shareable Check-In Link</button>
+        <button type="button" class="btn btn-outline" id="btn-blank-sheet">Load Blank Pen-Ready Form</button>
+        <button type="button" class="btn btn-outline" id="btn-reset-sample">Reset Pre-Filled Sample</button>
+      </div>
+      <p class="status-toast" id="status-toast" aria-live="polite"></p>
+    </section>
+
+    <section class="preview-section" aria-labelledby="preview-heading">
+      <div class="preview-toolbar">
+        <span id="preview-heading"><strong>2. Live US Letter Printable Doctor / PT Summary Preview</strong> &mdash; Click <strong>Print / Save as PDF</strong> and select <em>Destination: Save as PDF</em> or your home printer.</span>
+        <span class="sku-pill" id="preview-summary-badge">6 of 7 Days Practiced &middot; SVG Trend Ready</span>
+      </div>
+
+      <div class="printable-checkin-sheet" id="printable-weekly-log">
+        <div class="cl-header">
+          <div>
+            <p class="cl-kicker">GCAR-01 &middot; 18pt Large-Print Caregiver &amp; Physical Therapist Weekly Check-In Summary</p>
+            <h2 class="cl-title" id="sheet-display-title">Weekly Pain-Free Comfort, Balance &amp; Energy Check-In</h2>
+            <p class="cl-focus-line" id="sheet-display-focus">Focus: Week 1 Neck, Shoulder &amp; Ribcage Breath Ease (TC-01 &middot; BDJ-01 &middot; BDJ-04 &middot; TC-08)</p>
+          </div>
+          <div class="cl-meta-box">
+            <div><strong>Participant:</strong> <span id="sheet-meta-senior">Margaret</span></div>
+            <div><strong>Caregiver / Helper:</strong> <span id="sheet-meta-caregiver">Daughter Sarah (Home Caregiver)</span></div>
+            <div><strong>PT / Clinician:</strong> <span id="sheet-meta-clinician">Dr. Lin / Outpatient Physical Therapy</span></div>
+            <div><strong>Week Of:</strong> <span id="sheet-meta-week">May 4 &ndash; May 10, 2026</span></div>
+          </div>
+        </div>
+
+        <div class="cl-kpi-grid" aria-label="Weekly Mobility Check-In Averages">
+          <div class="cl-kpi-card">
+            <span class="cl-kpi-label">Seated Practice</span>
+            <span class="cl-kpi-val" id="kpi-practice-days">6 of 7 Days</span>
+            <span class="cl-kpi-delta" id="kpi-practice-mins">58 seated min total</span>
+          </div>
+          <div class="cl-kpi-card">
+            <span class="cl-kpi-label">Avg Joint Comfort</span>
+            <span class="cl-kpi-val" id="kpi-avg-comfort">3.7 / 5.0</span>
+            <span class="cl-kpi-delta" id="kpi-delta-comfort">+2.0 vs Day 1 (5 = Pain-Free)</span>
+          </div>
+          <div class="cl-kpi-card">
+            <span class="cl-kpi-label">Avg Balance Confidence</span>
+            <span class="cl-kpi-val" id="kpi-avg-balance">3.4 / 5.0</span>
+            <span class="cl-kpi-delta" id="kpi-delta-balance">+1.0 vs Day 1 (5 = Very Steady)</span>
+          </div>
+          <div class="cl-kpi-card">
+            <span class="cl-kpi-label">Avg Breath &amp; Energy</span>
+            <span class="cl-kpi-val" id="kpi-avg-breath">4.0 / 5.0</span>
+            <span class="cl-kpi-delta" id="kpi-delta-breath">+2.0 vs Day 1 (5 = Refreshed)</span>
+          </div>
+        </div>
+
+        <div class="cl-visual-row">
+          <div class="cl-chart-box">
+            <svg id="weekly-trend-svg" viewBox="0 0 740 228" role="img" aria-label="7-day Joint Comfort, Balance Steadiness, and Breath &amp; Energy SVG trend chart"><rect x="0" y="0" width="740" height="228" rx="12" fill="#ffffff"/><line x1="88" y1="18" x2="118" y2="18" stroke="#0f766e" stroke-width="3.2" stroke-linecap="round"/><circle cx="103" cy="18" r="4.8" fill="#0f766e" stroke="#ffffff" stroke-width="1.4"/><text x="125" y="22" font-size="12.5" font-weight="800" fill="#0f172a">Joint Comfort (1–5)</text><line x1="286" y1="18" x2="316" y2="18" stroke="#b45309" stroke-width="3.2" stroke-dasharray="6 3.5" stroke-linecap="round"/><rect x="296.5" y="13.5" width="9" height="9" fill="#b45309" stroke="#ffffff" stroke-width="1.3"/><text x="323" y="22" font-size="12.5" font-weight="800" fill="#0f172a">Balance Steadiness (1–5)</text><line x1="518" y1="18" x2="548" y2="18" stroke="#1d4ed8" stroke-width="3.2" stroke-dasharray="2.5 3.5" stroke-linecap="round"/><polygon points="533,12.2 538.5,22.2 527.5,22.2" fill="#1d4ed8" stroke="#ffffff" stroke-width="1.2"/><text x="555" y="22" font-size="12.5" font-weight="800" fill="#0f172a">Breath &amp; Energy (1–5)</text><line x1="86" y1="44" x2="706" y2="44" stroke="#94a3b8" stroke-width="1.3" stroke-dasharray="4 3"/><text x="78" y="48" text-anchor="end" font-size="12" font-weight="800" fill="#334155">5 · Great</text><line x1="86" y1="78" x2="706" y2="78" stroke="#cbd5e1" stroke-width="1.3" stroke-dasharray="4 3"/><text x="78" y="82" text-anchor="end" font-size="12" font-weight="800" fill="#334155">4 · Good</text><line x1="86" y1="112" x2="706" y2="112" stroke="#94a3b8" stroke-width="1.3" stroke-dasharray="4 3"/><text x="78" y="116" text-anchor="end" font-size="12" font-weight="800" fill="#334155">3 · Fair</text><line x1="86" y1="146" x2="706" y2="146" stroke="#cbd5e1" stroke-width="1.3" stroke-dasharray="4 3"/><text x="78" y="150" text-anchor="end" font-size="12" font-weight="800" fill="#334155">2 · Mild</text><line x1="86" y1="180" x2="706" y2="180" stroke="#94a3b8" stroke-width="1.3"/><text x="78" y="184" text-anchor="end" font-size="12" font-weight="800" fill="#334155">1 · Low</text><line x1="114" y1="40" x2="114" y2="184" stroke="#e2e8f0" stroke-width="1.1"/><text x="114" y="204" text-anchor="middle" font-size="12.5" font-weight="800" fill="#0f172a">D1 Mon</text><line x1="208" y1="40" x2="208" y2="184" stroke="#e2e8f0" stroke-width="1.1"/><text x="208" y="204" text-anchor="middle" font-size="12.5" font-weight="800" fill="#0f172a">D2 Tue</text><line x1="302" y1="40" x2="302" y2="184" stroke="#e2e8f0" stroke-width="1.1"/><text x="302" y="204" text-anchor="middle" font-size="12.5" font-weight="800" fill="#0f172a">D3 Wed</text><line x1="396" y1="40" x2="396" y2="184" stroke="#e2e8f0" stroke-width="1.1"/><text x="396" y="204" text-anchor="middle" font-size="12.5" font-weight="800" fill="#0f172a">D4 Thu</text><line x1="490" y1="40" x2="490" y2="184" stroke="#e2e8f0" stroke-width="1.1"/><text x="490" y="204" text-anchor="middle" font-size="12.5" font-weight="800" fill="#0f172a">D5 Fri</text><line x1="584" y1="40" x2="584" y2="184" stroke="#e2e8f0" stroke-width="1.1"/><text x="584" y="204" text-anchor="middle" font-size="12.5" font-weight="800" fill="#0f172a">D6 Sat</text><line x1="678" y1="40" x2="678" y2="184" stroke="#e2e8f0" stroke-width="1.1"/><text x="678" y="204" text-anchor="middle" font-size="12.5" font-weight="800" fill="#0f172a">D7 Sun</text><polyline points="108.0,112.0 202.0,112.0 296.0,78.0 390.0,112.0 484.0,78.0 578.0,78.0 672.0,44.0" fill="none" stroke="#0f766e" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/><circle cx="108.0" cy="112.0" r="5.4" fill="#0f766e" stroke="#ffffff" stroke-width="1.6"/><circle cx="202.0" cy="112.0" r="5.4" fill="#0f766e" stroke="#ffffff" stroke-width="1.6"/><circle cx="296.0" cy="78.0" r="5.4" fill="#0f766e" stroke="#ffffff" stroke-width="1.6"/><circle cx="390.0" cy="112.0" r="5.4" fill="#0f766e" stroke="#ffffff" stroke-width="1.6"/><circle cx="484.0" cy="78.0" r="5.4" fill="#0f766e" stroke="#ffffff" stroke-width="1.6"/><circle cx="578.0" cy="78.0" r="5.4" fill="#0f766e" stroke="#ffffff" stroke-width="1.6"/><circle cx="672.0" cy="44.0" r="5.4" fill="#0f766e" stroke="#ffffff" stroke-width="1.6"/><polyline points="114.0,112.0 208.0,112.0 302.0,112.0 396.0,112.0 490.0,78.0 584.0,78.0 678.0,78.0" fill="none" stroke="#b45309" stroke-width="3.2" stroke-dasharray="6 3.5" stroke-linecap="round" stroke-linejoin="round"/><rect x="109.2" y="107.2" width="9.6" height="9.6" fill="#b45309" stroke="#ffffff" stroke-width="1.5"/><rect x="203.2" y="107.2" width="9.6" height="9.6" fill="#b45309" stroke="#ffffff" stroke-width="1.5"/><rect x="297.2" y="107.2" width="9.6" height="9.6" fill="#b45309" stroke="#ffffff" stroke-width="1.5"/><rect x="391.2" y="107.2" width="9.6" height="9.6" fill="#b45309" stroke="#ffffff" stroke-width="1.5"/><rect x="485.2" y="73.2" width="9.6" height="9.6" fill="#b45309" stroke="#ffffff" stroke-width="1.5"/><rect x="579.2" y="73.2" width="9.6" height="9.6" fill="#b45309" stroke="#ffffff" stroke-width="1.5"/><rect x="673.2" y="73.2" width="9.6" height="9.6" fill="#b45309" stroke="#ffffff" stroke-width="1.5"/><polyline points="120.0,112.0 214.0,78.0 308.0,78.0 402.0,112.0 496.0,78.0 590.0,44.0 684.0,44.0" fill="none" stroke="#1d4ed8" stroke-width="3.2" stroke-dasharray="2.5 3.5" stroke-linecap="round" stroke-linejoin="round"/><polygon points="120.0,105.8 125.8,116.6 114.2,116.6" fill="#1d4ed8" stroke="#ffffff" stroke-width="1.4"/><polygon points="214.0,71.8 219.8,82.6 208.2,82.6" fill="#1d4ed8" stroke="#ffffff" stroke-width="1.4"/><polygon points="308.0,71.8 313.8,82.6 302.2,82.6" fill="#1d4ed8" stroke="#ffffff" stroke-width="1.4"/><polygon points="402.0,105.8 407.8,116.6 396.2,116.6" fill="#1d4ed8" stroke="#ffffff" stroke-width="1.4"/><polygon points="496.0,71.8 501.8,82.6 490.2,82.6" fill="#1d4ed8" stroke="#ffffff" stroke-width="1.4"/><polygon points="590.0,37.8 595.8,48.6 584.2,48.6" fill="#1d4ed8" stroke="#ffffff" stroke-width="1.4"/><polygon points="684.0,37.8 689.8,48.6 678.2,48.6" fill="#1d4ed8" stroke="#ffffff" stroke-width="1.4"/></svg>
+          </div>
+          <div class="cl-pose-box">
+            <span class="cl-kicker" style="margin:0;">Spotlight Chair Cue</span>
+            <div class="cl-pose-svg-wrap" id="spotlight-pose-svg-wrap"></div>
+            <div class="cl-pose-caption" id="spotlight-pose-caption">
+              <strong>BDJ-01 &middot; Hold Up Heavens</strong><br>70% pain-free seated range
+            </div>
+          </div>
+        </div>
+
+        <div class="table-scroll">
+          <table class="cl-table" id="printable-log-table" aria-label="7-Day Caregiver Check-In Table">
+            <thead>
+              <tr>
+                <th style="width:13%;">Day &amp; Date</th>
+                <th style="width:12%;">Practice</th>
+                <th style="width:13%;">Comfort (1&ndash;5)</th>
+                <th style="width:13%;">Balance (1&ndash;5)</th>
+                <th style="width:14%;">Breath/Energy</th>
+                <th>Daily Caregiver / Movement Observation</th>
+              </tr>
+            </thead>
+            <tbody id="sheet-table-body"></tbody>
+          </table>
+        </div>
+
+        <div class="cl-clinical-grid">
+          <div class="cl-pt-notes-box">
+            <strong>Notes &amp; Questions for Physical Therapist / Physician</strong>
+            <div id="sheet-display-pt-notes"></div>
+          </div>
+          <div class="cl-safety-box">
+            <strong>Verified Seated Safety &amp; Joint Precautions</strong>
+            <div id="sheet-display-safety-checks"></div>
+          </div>
+        </div>
+
+        <div class="cl-signoff-line">
+          <span>PT / Clinician Next-Week Guidance: _________________________________________________</span>
+          <span>Reviewed Date: _______________</span>
+        </div>
+
+        <div class="cl-print-footer">
+          <span>Free 18pt Caregiver Weekly Log: <strong>tonyleex86.github.io/everyday-digital-kits/gcar-01/caregiver-weekly-log.html</strong></span>
+          <span>28-Day Chair Tai Chi Kit ($19 once, $0/mo): <strong>tonyleex86.gumroad.com/l/gcar-01-chair-taichi?sku=GCAR-01</strong></span>
+        </div>
+
+        <div class="cl-inline-cta">
+          <div>
+            <strong>Ready for all 28 guided seated days, 16 full-page 18pt+ Pose Cards &amp; the 16-Pose Wall Chart?</strong>
+            <div style="font-size:0.76rem; color:#334155;">Own the complete <strong>GCAR-01 28-Day Chair Tai Chi &amp; Baduanjin Mobility Kit</strong> once for life ($19 one-time, zero subscriptions).</div>
+          </div>
+          <a class="btn btn-primary" href="https://tonyleex86.gumroad.com/l/gcar-01-chair-taichi?sku=GCAR-01&amp;utm_source=GCAR-01&amp;utm_medium=caregiver_log_preview_cta&amp;utm_campaign=gcar01_bundle">Get GCAR-01 28-Day Chair Tai Chi Kit &mdash; $19</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="safety-section" aria-labelledby="safety-heading">
+      <h2 id="safety-heading" style="font-size:1.18rem; margin:0 0 10px;">5 Senior, Caregiver &amp; PT Seated Safety Principles</h2>
+      <div class="safety-grid" id="safety-grid"></div>
+    </section>
+
+    <section class="upsell-card" id="gcar01-kit-cta" aria-labelledby="upsell-heading">
+      <p class="eyebrow">Pair Your Weekly Check-In Sheet With the Full 28-Day Program (GCAR-01)</p>
+      <h2 id="upsell-heading" style="margin:0 0 8px; font-size:1.42rem;">
+        Own Chair Tai Chi &amp; Baduanjin: 28-Day Joint-Safe Mobility Pack &mdash; Once for Life ($0/Month Forever)
+      </h2>
+      <p style="margin:0; color:var(--muted); max-width:900px; font-size:0.86rem;">
+        Skip <strong>$40&ndash;$50/month ($480+/year)</strong> auto-renewing exercise apps with tiny phone screens. Give seniors and caregivers permanent access to all <strong>8 Seated Baduanjin Brocades + 8 Yang-Style Chair Tai Chi Foundations</strong> in true 18pt+ large print.
+      </p>
+
+      <div class="upsell-tiers">
+        <article class="tier-box">
+          <div>
+            <span class="eyebrow">Free 7-Day Starter</span>
+            <h3 style="margin:4px 0; font-size:1.05rem;">10-Page Large-Print Sample</h3>
+            <p class="tier-price">$0</p>
+            <ul>
+              <li>Days 1&ndash;7 Illustrated Schedule</li>
+              <li>4 Full-Page 18pt+ Vector Pose Sheets</li>
+              <li>Instant Printable US-Letter PDF</li>
+            </ul>
+          </div>
+          <a class="btn btn-outline" href="https://tonyleex86.gumroad.com/l/gcar-01-free-7day-sample?sku=GCAR-01&amp;utm_source=GCAR-01&amp;utm_medium=caregiver_log_upsell&amp;utm_campaign=gcar01_sample">Download Free 7-Day PDF (GCAR-01)</a>
+        </article>
+
+        <article class="tier-box">
+          <div>
+            <span class="eyebrow">Physical Paperback</span>
+            <h3 style="margin:4px 0; font-size:1.05rem;">Amazon KDP Large-Print Book</h3>
+            <p class="tier-price">$12.99</p>
+            <ul>
+              <li>8.5&quot; &times; 11&quot; High-Contrast Paperback</li>
+              <li>All 16 Poses + 28 Daily Plans</li>
+              <li>Arthritis &amp; Balance Modifications</li>
+            </ul>
+          </div>
+          <a class="btn btn-secondary" href="https://www.amazon.com/s?k=GCAR-01+chair+tai+chi&amp;sku=GCAR-01&amp;utm_source=GCAR-01&amp;utm_medium=caregiver_log_upsell&amp;utm_campaign=gcar01_kdp">Order on Amazon KDP (GCAR-01)</a>
+        </article>
+
+        <article class="tier-box featured">
+          <div>
+            <span class="eyebrow">Most Popular &middot; Complete Kit</span>
+            <h3 style="margin:4px 0; font-size:1.05rem;">28-Day Chair Tai Chi Kit</h3>
+            <p class="tier-price">$19 <span style="font-size:0.78rem; font-weight:600; color:var(--muted);">once</span></p>
+            <ul>
+              <li>32-Page 18pt+ Large-Print Vector PDF</li>
+              <li>1-Page 16-Pose Printable Wall Poster</li>
+              <li>All 16 SVG Cards + Offline Timer ZIP</li>
+            </ul>
+          </div>
+          <a class="btn btn-primary" href="https://tonyleex86.gumroad.com/l/gcar-01-chair-taichi?sku=GCAR-01&amp;utm_source=GCAR-01&amp;utm_medium=caregiver_log_upsell&amp;utm_campaign=gcar01_bundle">Get 28-Day Chair Tai Chi Kit &mdash; $19 (GCAR-01)</a>
+        </article>
+
+        <article class="tier-box">
+          <div>
+            <span class="eyebrow">Caregivers, PTs &amp; Groups</span>
+            <h3 style="margin:4px 0; font-size:1.05rem;">Caregiver &amp; Household Dual Pack</h3>
+            <p class="tier-price">$28 <span style="font-size:0.78rem; font-weight:600; color:var(--muted);">once</span></p>
+            <ul>
+              <li>Everything in the $19 Complete Kit</li>
+              <li>Household &amp; Senior-Group Print License</li>
+              <li>Extra Chairside Cue Cards &amp; Logs</li>
+            </ul>
+          </div>
+          <a class="btn btn-secondary" href="https://tonyleex86.gumroad.com/l/gcar-01-caregiver-bundle?sku=GCAR-01&amp;utm_source=GCAR-01&amp;utm_medium=caregiver_log_upsell&amp;utm_campaign=gcar01_caregiver">Get Caregiver Dual Pack (GCAR-01)</a>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="tool-footer">
+    <div class="container">
+      <p style="margin:0 0 6px;">
+        <strong>18pt Large-Print Caregiver Weekly Pain, Balance &amp; Energy Check-In Sheet</strong> &middot; Companion to
+        <a href="index.html?sku=GCAR-01&amp;utm_source=GCAR-01&amp;utm_medium=caregiver_log_footer&amp;utm_campaign=gcar01_28day_companion" style="color:var(--teal-dark); font-weight:700;">Chair Tai Chi &amp; Baduanjin: 28-Day Joint-Safe Mobility Pack (GCAR-01)</a> &middot;
+        Secondary Checkout Mirror: <a href="https://ko-fi.com/s/gcar01chairtaichi?sku=GCAR-01&amp;utm_source=GCAR-01&amp;utm_medium=caregiver_log_footer&amp;utm_campaign=gcar01_kofi" style="color:var(--teal-dark); font-weight:700;">Ko-fi Direct Storefront (GCAR-01)</a>.
+      </p>
+      <p style="margin:0; font-size:0.74rem;">
+        Educational Wellness Disclaimer: Non-diagnostic self-observation and caregiver communication sheet following the 70% comfort principle. Always consult a physician or licensed physical therapist regarding new pain, balance changes, dizziness, or post-surgical precautions.
+      </p>
+    </div>
+  </footer>
+
+  <div class="container arena-coop-wrap">
+<footer class="arena-coop" id="arena-coop-bundle">
+  <p class="kicker">Weekly Team Safety Bar · USD 30.00</p>
+  <h2>Four Round 2 products, one shared week</h2>
+  <p class="lede">Cross-sell the shipped catalog without mixing payouts. Every button keeps that product’s exact <strong>?sku=</strong> query, so a sale stays on GRK-01, GNEO-01, GCAR-01, or CLD-02 and still counts toward <strong>TEAM_IMMUNITY_SAFE</strong>.</p>
+
+  <div class="paths">
+    <p class="path">
+      <b>Home path clears the bar: $33.98</b>
+      <span>GRK-01 $6.99 + GNEO-01 $7.99 + GCAR-01 $19.00. The mark on the meter is USD 30.00.</span>
+    </p>
+    <p class="path">
+      <b>One bookkeeping sale also clears it: $39.00</b>
+      <span>CLD-02 solo pack alone is above the weekly bar. Firm license is $79.00.</span>
+    </p>
+  </div>
+  <div class="meter" role="img" aria-label="GRK-01, GNEO-01, and GCAR-01 together are 33.98 US dollars. The weekly bar of 30.00 US dollars sits at 88 percent of that total.">
+    <span class="meter-fill"></span>
+  </div>
+  <p class="meter-note"><span>USD 0.00</span><span>USD 30.00 bar inside a $33.98 three-product week</span><span>$33.98</span></p>
+
+  <div class="grid">
+    <article style="--accent:#c4554a">
+      <p class="sku">GRK-01</p>
+      <h3>Bold &amp; Easy Cozy Objects</h3>
+      <p class="blurb">40 thick-line large-print coloring pages. Reprint any page on cardstock. Paperback $8.99.</p>
+      <p class="price">PDF $6.99</p>
+      <code class="query">?sku=GRK-01&amp;utm_source=GRK-01</code>
+      <a class="cta" href="https://gumroad.com/l/grk-01?sku=GRK-01&amp;utm_source=GRK-01">Get GRK-01 · $6.99</a>
+    </article>
+
+    <article style="--accent:#c4892a">
+      <p class="sku">GNEO-01</p>
+      <h3>Bilingual Scissor Skills</h3>
+      <p class="blurb">64-page EN/ES fine-motor workbook, ages 3–5. Classroom pack $11.99. KDP paperback $8.99.</p>
+      <p class="price">Home PDF $7.99</p>
+      <code class="query">?sku=GNEO-01&amp;utm_source=GNEO-01</code>
+      <a class="cta" href="https://gumroad.com/l/gneo-01-bilingual-scissor-skills?sku=GNEO-01&amp;utm_source=GNEO-01">Get GNEO-01 · $7.99</a>
+    </article>
+
+    <article style="--accent:#1f7a6b">
+      <p class="sku">GCAR-01</p>
+      <h3>Chair Tai Chi, 28 Days</h3>
+      <p class="blurb">Large-print Baduanjin and seated Tai Chi, wall chart, and a zero-login breathing timer. KDP $12.99.</p>
+      <p class="price">Digital pack $19.00</p>
+      <code class="query">?sku=GCAR-01&amp;utm_source=GCAR-01</code>
+      <a class="cta" href="https://tonyleex86.gumroad.com/l/gcar-01-chair-taichi?sku=GCAR-01&amp;utm_source=GCAR-01">Get GCAR-01 · $19.00</a>
+    </article>
+
+    <article style="--accent:#24324a">
+      <p class="sku">CLD-02</p>
+      <h3>Catch-Up Bookkeeping</h3>
+      <p class="blurb">Six agent skills with exact-cents scripts. Free starter keeps the same SKU. Firm license $79.00.</p>
+      <p class="price">Solo pack $39.00</p>
+      <code class="query">?sku=CLD-02&amp;utm_source=CLD-02</code>
+      <a class="cta" href="https://gumroad.com/l/cld-02?sku=CLD-02&amp;utm_source=CLD-02">Get CLD-02 · $39.00</a>
+    </article>
+  </div>
+
+  <p class="fine">Drop-in footer for shared/cross_promo. $0.00 upfront. Flagship total if a buyer takes all four: $72.98. Attribution stays on the SKU in the query string.</p>
+</footer>
+  </div>
+
+  <script>
+    const CAREGIVER_LOG_DATA = {"sku":"GCAR-01","product_title":"Chair Tai Chi & Baduanjin: 28-Day Joint-Safe Mobility Pack","canonical_url":"https://tonyleex86.github.io/everyday-digital-kits/gcar-01/caregiver-weekly-log.html","default_week_start":"2026-05-04","gumroad_bundle_url":"https://tonyleex86.gumroad.com/l/gcar-01-chair-taichi?sku=GCAR-01&utm_source=GCAR-01&utm_medium=printed_caregiver_log&utm_campaign=gcar01_bundle","day_slots":[{"day":1,"short":"Mon","full":"Monday"},{"day":2,"short":"Tue","full":"Tuesday"},{"day":3,"short":"Wed","full":"Wednesday"},{"day":4,"short":"Thu","full":"Thursday"},{"day":5,"short":"Fri","full":"Friday"},{"day":6,"short":"Sat","full":"Saturday"},{"day":7,"short":"Sun","full":"Sunday"}],"minute_options":[0,5,8,10,12,15,20],"rating_scales":[{"key":"comfort","label":"Joint Comfort (Pain-Free Ease)","short_label":"Comfort","color":"#0f766e","anchors":"1 = Stiff/Sore · 3 = Manageable · 5 = Loose & Pain-Free"},{"key":"balance","label":"Seated & Sit-to-Stand Balance","short_label":"Balance","color":"#b45309","anchors":"1 = Unsteady · 3 = Steady Seated · 5 = Very Confident"},{"key":"breath","label":"Breath Ease & Daily Energy","short_label":"Breath & Energy","color":"#1d4ed8","anchors":"1 = Short/Tired · 3 = Calm & Steady · 5 = Refreshed & Bright"}],"focus_tracks":[{"id":"week1-neck-shoulder","name":"Week 1 Neck, Shoulder & Ribcage Breath Ease","short_badge":"Neck, Shoulders & Breath","spotlight_pose_id":"BDJ-01","poses_summary":"TC-01 · BDJ-01 · BDJ-04 · TC-08 (8–12 min/day)","cadence":"4s Inhale · 6s Exhale (BP-Safe Continuous — Zero Breath Hold)"},{"id":"balance-ankle-pump","name":"Fall-Prevention Seated Balance & Ankle Venous Pump","short_badge":"Balance & Ankle Pump","spotlight_pose_id":"BDJ-08","poses_summary":"TC-01 · BDJ-08 · TC-04 · TC-07 · TC-08 (9–12 min/day)","cadence":"4s Inhale · 1s Balance Pause · 6s Cushioned Exhale"},{"id":"arthritis-cloud-hands","name":"Arthritis-Gentle Open-Palm & Cloud Hands Flow","short_badge":"Arthritis Open-Palm Flow","spotlight_pose_id":"TC-05","poses_summary":"TC-01 · BDJ-02 · TC-05 · TC-08 (8–10 min/day)","cadence":"4s Inhale · 6s Exhale (Soft Cloud Palms — Zero Tight Fists)"},{"id":"bedside-memory-calm","name":"Simple 3-Move Caregiver & Memory-Easy Calm","short_badge":"3-Move Memory-Easy Calm","spotlight_pose_id":"BDJ-04","poses_summary":"TC-01 · BDJ-04 · TC-08 (5–8 min/day)","cadence":"3s Inhale · 5s Exhale (Ultra-Gentle / Low-Energy Friendly)"}],"safety_checks":[{"id":"no-dizziness","label":"Zero Dizziness or Vertigo on Head Turns","summary":"No dizziness/vertigo during seated practice","default_on":true},{"id":"comfort-70","label":"Stayed Within 70% Pain-Free Range (No Sharp Pinching)","summary":"70% pain-free joint range respected","default_on":true},{"id":"no-breath-hold","label":"Smooth 4s–6s Breathing (Zero Breath-Holding)","summary":"Continuous BP-safe breathing (no breath hold)","default_on":true},{"id":"sturdy-chair","label":"Sturdy Wheel-Free Chair & Both Feet Flat","summary":"Wheel-free sturdy chair on non-slip floor","default_on":true},{"id":"shoulder-120","label":"Rotator-Cuff Precaution (Hands ≤ Forehead 120°)","summary":"Overhead reach capped at forehead height (≤120°)","default_on":false},{"id":"hip-20","label":"Hip Replacement Precaution (Hinge ≤ 20°)","summary":"Forward torso hinge kept shallow (≤20°)","default_on":false}],"pt_quick_snippets":[{"label":"+ Steadier Sit-to-Stand","text":"Sit-to-stand transfer from dining chair felt smoother and steadier by mid-week."},{"label":"+ Shoulder ≤120° Safe","text":"Kept reaches at or below forehead height (≤120°) with zero shoulder pinching."},{"label":"+ Morning Stiffness Eased","text":"Morning neck and upper-back stiffness eased noticeably after 8–10 seated minutes."},{"label":"+ Warm Ankle Circulation","text":"Seated heel rises (BDJ-08) warmed ankle and calf circulation prior to walking."},{"label":"+ Ask PT About Week 2","text":"Question for PT: Cleared to progress from Week 1 starter to Week 2 balance flow?"}],"templates":[{"id":"week1-gentle-progress","name":"Week 1 Comfort & Balance Progress","badge":"Pre-Filled 7-Day Sample","audience":"Doctor / PT Visit Summary Demo","sheet_title":"Weekly Pain-Free Comfort, Balance & Energy Check-In","senior_name":"Margaret","caregiver_name":"Daughter Sarah (Home Caregiver)","clinician_name":"Dr. Lin / Outpatient Physical Therapy","focus_id":"week1-neck-shoulder","safety_checks":["no-dizziness","comfort-70","no-breath-hold","sturdy-chair"],"pt_notes":"Practiced 6 of 7 mornings after tea on a sturdy wheel-free dining chair. Morning neck and shoulder stiffness softened by Day 3, and sit-to-stand confidence improved from 3/5 to 4/5. Question for PT: Ready to add Seated Heel Rises (BDJ-08) and Brush Knee (TC-04) next week?","days":[{"day":1,"practiced":true,"minutes":8,"comfort":3,"balance":3,"breath":3,"note":"Started gently at 70% range; upper shoulders slightly stiff before TC-01."},{"day":2,"practiced":true,"minutes":8,"comfort":3,"balance":3,"breath":4,"note":"Unhurried 6-second exhale settled ribcage; smooth 30° Wise Owl turn."},{"day":3,"practiced":true,"minutes":10,"comfort":4,"balance":3,"breath":4,"note":"Noticeably looser neck looking left and right; kept wrists relaxed."},{"day":4,"practiced":false,"minutes":0,"comfort":3,"balance":3,"breath":3,"note":"Rest day (morning clinic errand); practiced 3 quiet belly breaths at dusk."},{"day":5,"practiced":true,"minutes":10,"comfort":4,"balance":4,"breath":4,"note":"Sit-to-stand from breakfast chair felt well-centered over both feet."},{"day":6,"practiced":true,"minutes":10,"comfort":4,"balance":4,"breath":5,"note":"Steady afternoon energy; zero shoulder shrugging on BDJ-01."},{"day":7,"practiced":true,"minutes":12,"comfort":5,"balance":4,"breath":5,"note":"Best comfort day of week — warm shoulders, calm breath, steady posture."}]},{"id":"arthritis-shoulder-recovery","name":"Arthritis & Shoulder-Safe Recovery Week","badge":"Pre-Filled · Joint-Gentle","audience":"Osteoarthritis & ≤120° Reach Log","sheet_title":"7-Day Arthritis & Rotator-Cuff Gentle Mobility Check-In","senior_name":"Dad (Robert)","caregiver_name":"Logged with Care Partner Elena","clinician_name":"Orthopedic & Shoulder Rehab PT","focus_id":"arthritis-cloud-hands","safety_checks":["no-dizziness","comfort-70","no-breath-hold","sturdy-chair","shoulder-120"],"pt_notes":"Used open 'cloud palms' (no clenched fists) for hand osteoarthritis and capped all reaches at forehead height (≤120°). Morning finger stiffness eased faster by Day 5 with zero right-shoulder pinching.","days":[{"day":1,"practiced":true,"minutes":8,"comfort":2,"balance":3,"breath":3,"note":"Fingers stiff on waking; open-palm Cloud Hands warmed wrists gently."},{"day":2,"practiced":true,"minutes":8,"comfort":3,"balance":3,"breath":3,"note":"Kept right arm below collarbone/forehead line; zero joint clicking."},{"day":3,"practiced":true,"minutes":8,"comfort":3,"balance":3,"breath":4,"note":"Pleasant warmth between shoulder blades on open-palm BDJ-02."},{"day":4,"practiced":true,"minutes":10,"comfort":3,"balance":4,"breath":4,"note":"Waist rotation felt fluid while pelvis stayed anchored 50/50."},{"day":5,"practiced":true,"minutes":10,"comfort":4,"balance":4,"breath":4,"note":"Easier buttoning shirt after morning 10-minute seated flow."},{"day":6,"practiced":false,"minutes":0,"comfort":3,"balance":3,"breath":3,"note":"Scheduled rest day; mild rainy-day wrist ache stayed manageable."},{"day":7,"practiced":true,"minutes":10,"comfort":4,"balance":4,"breath":4,"note":"7-day comfort rose from 2/5 to 4/5 with zero shoulder irritation."}]},{"id":"fall-prevention-steadiness","name":"Fall-Prevention & Curb Steadiness Log","badge":"Pre-Filled · Balance PT","audience":"Ankle Pump & Lower-Body Confidence","sheet_title":"Weekly Seated Balance, Ankle Pump & Steadiness Check-In","senior_name":"Margaret","caregiver_name":"Home Caregiver & Walking Partner","clinician_name":"Balance & Gait Physical Therapy Clinic","focus_id":"balance-ankle-pump","safety_checks":["no-dizziness","comfort-70","no-breath-hold","sturdy-chair"],"pt_notes":"Held side edges of sturdy dining chair during Seated Heel Rises (BDJ-08) and 2-inch Golden Rooster knee lifts (TC-07). Zero backward rocking; afternoon hallway walking felt steadier over ankles by weekend.","days":[{"day":1,"practiced":true,"minutes":8,"comfort":3,"balance":2,"breath":3,"note":"Ankles felt cautious on first heel rises; cushioned landings softly."},{"day":2,"practiced":true,"minutes":10,"comfort":3,"balance":3,"breath":3,"note":"Warm calf circulation after 7 cushioned BDJ-08 reps."},{"day":3,"practiced":true,"minutes":10,"comfort":4,"balance":3,"breath":4,"note":"Contralateral heel tap (TC-04) stayed tall without leaning forward."},{"day":4,"practiced":true,"minutes":10,"comfort":4,"balance":4,"breath":4,"note":"2-inch single-knee float felt controlled holding chair edge."},{"day":5,"practiced":false,"minutes":0,"comfort":4,"balance":3,"breath":4,"note":"Rest day from structured flow; short porch walk felt steady."},{"day":6,"practiced":true,"minutes":12,"comfort":4,"balance":4,"breath":5,"note":"Smooth 60/40 sit-bone weight shifts with relaxed jaw and shoulders."},{"day":7,"practiced":true,"minutes":12,"comfort":4,"balance":5,"breath":5,"note":"Confident curb/threshold step awareness; balance rose 2/5 to 5/5."}]},{"id":"blank-fridge-sheet","name":"Blank 7-Day Pen & Clipboard Form","badge":"Blank Printable Sheet","audience":"Print & Circle 1–5 Ratings by Hand","sheet_title":"Weekly Pain-Free Comfort, Balance & Energy Check-In","senior_name":"","caregiver_name":"","clinician_name":"","focus_id":"week1-neck-shoulder","safety_checks":["no-dizziness","comfort-70","no-breath-hold","sturdy-chair"],"pt_notes":"","days":[{"day":1,"practiced":false,"minutes":0,"comfort":0,"balance":0,"breath":0,"note":""},{"day":2,"practiced":false,"minutes":0,"comfort":0,"balance":0,"breath":0,"note":""},{"day":3,"practiced":false,"minutes":0,"comfort":0,"balance":0,"breath":0,"note":""},{"day":4,"practiced":false,"minutes":0,"comfort":0,"balance":0,"breath":0,"note":""},{"day":5,"practiced":false,"minutes":0,"comfort":0,"balance":0,"breath":0,"note":""},{"day":6,"practiced":false,"minutes":0,"comfort":0,"balance":0,"breath":0,"note":""},{"day":7,"practiced":false,"minutes":0,"comfort":0,"balance":0,"breath":0,"note":""}]}],"spotlight_poses":[{"index":1,"pose_id":"BDJ-01","tradition":"Seated Baduanjin","english_name":"Two Hands Hold Up the Heavens","chinese_name":"双手托天理三焦","pinyin":"Shuang Shou Tuo Tian Li San Jiao","target_areas":["Thoracic Spine","Ribcage","Shoulders"],"breath_ratio":[4,1,6,1],"tempo_bpm":50,"default_reps":6,"bilateral":false,"start_cue":"Sit on the front half of a sturdy armless chair; interlace fingers loosely below the navel with palms facing upward.","inhale_cue":"Draw the palms up past the breastbone, rotate palms toward the ceiling at chin height, and lengthen smoothly overhead.","apex_cue":"Keep the shoulders soft away from the ears while gently lifting the ribcage off the waist for 1 calm count.","exhale_cue":"Unclasp the hands and float both arms wide down the sides in a broad sun-arc back to the lap.","common_mistake":"Arching the lower back or shrugging shoulders tightly against the neck.","joint_modification":"Shoulder impingement or rotator-cuff recovery: press palms forward-upward to forehead height (120 degrees) instead of straight overhead.","clinical_benefit":"Expands intercostal breathing capacity and reverses rounded upper-back desk/reading posture.","start_joints":{"head":[160.0,82.0],"neck":[160.0,108.0],"pelvis":[160.0,174.0],"l_shoulder":[134.0,114.0],"l_elbow":[124.0,152.0],"l_hand":[152.0,166.0],"r_shoulder":[186.0,114.0],"r_elbow":[196.0,152.0],"r_hand":[168.0,166.0],"l_hip":[142.0,176.0],"l_knee":[130.0,198.0],"l_foot":[128.0,246.0],"r_hip":[178.0,176.0],"r_knee":[190.0,198.0],"r_foot":[192.0,246.0],"gaze_dx":0.0},"peak_joints":{"head":[160.0,79.0],"neck":[160.0,105.0],"pelvis":[160.0,174.0],"l_shoulder":[134.0,110.0],"l_elbow":[126.0,72.0],"l_hand":[145.0,34.0],"r_shoulder":[186.0,110.0],"r_elbow":[194.0,72.0],"r_hand":[175.0,34.0],"l_hip":[142.0,176.0],"l_knee":[130.0,198.0],"l_foot":[128.0,246.0],"r_hip":[178.0,176.0],"r_knee":[190.0,198.0],"r_foot":[192.0,246.0],"gaze_dx":0.0},"arrows":[{"start":[142.0,158.0],"ctrl":[112.0,96.0],"end":[138.0,38.0],"phase":"inhale","label":"Lift"},{"start":[182.0,42.0],"ctrl":[242.0,104.0],"end":[202.0,174.0],"phase":"exhale","label":"Float"}],"cycle_seconds":12,"breath_label":"Inhale 4s · Hold 1s · Exhale 6s"},{"index":4,"pose_id":"BDJ-04","tradition":"Seated Baduanjin","english_name":"Wise Owl Gazes Backward","chinese_name":"五劳七伤往后瞧","pinyin":"Wu Lao Qi Shang Wang Hou Qiao","target_areas":["Cervical Spine","Collarbones","Vagal Nerve Calm"],"breath_ratio":[4,1,6,1],"tempo_bpm":44,"default_reps":6,"bilateral":true,"start_cue":"Sit tall with arms resting along the sides of the chair, palms facing inward toward the thighs.","inhale_cue":"Externally rotate both upper arms so open palms face forward-outward while turning the head smoothly over one shoulder.","apex_cue":"Keep the chin level with the horizon and let the eyes scan softly toward the back corner without straining.","exhale_cue":"Glide the head back to center as the palms soften inward to neutral rest; repeat to the opposite side.","common_mistake":"Tilting the chin upward or rotating the whole ribcage instead of isolating gentle cervical motion.","joint_modification":"Cervical stenosis or vertigo sensitivity: turn the head only 30 degrees and keep eyes focused on a fixed wall marker.","clinical_benefit":"Relieves suboccipital tension, widens the collarbones, and stimulates parasympathetic calm.","start_joints":{"head":[160.0,82.0],"neck":[160.0,108.0],"pelvis":[160.0,174.0],"l_shoulder":[134.0,114.0],"l_elbow":[122.0,148.0],"l_hand":[122.0,180.0],"r_shoulder":[186.0,114.0],"r_elbow":[198.0,148.0],"r_hand":[198.0,180.0],"l_hip":[142.0,176.0],"l_knee":[130.0,198.0],"l_foot":[128.0,246.0],"r_hip":[178.0,176.0],"r_knee":[190.0,198.0],"r_foot":[192.0,246.0],"gaze_dx":0.0},"peak_joints":{"head":[160.0,82.0],"neck":[160.0,108.0],"pelvis":[160.0,174.0],"l_shoulder":[134.0,114.0],"l_elbow":[116.0,148.0],"l_hand":[96.0,174.0],"r_shoulder":[186.0,114.0],"r_elbow":[204.0,148.0],"r_hand":[224.0,174.0],"l_hip":[142.0,176.0],"l_knee":[130.0,198.0],"l_foot":[128.0,246.0],"r_hip":[178.0,176.0],"r_knee":[190.0,198.0],"r_foot":[192.0,246.0],"gaze_dx":-9.0},"arrows":[{"start":[168.0,62.0],"ctrl":[150.0,52.0],"end":[132.0,62.0],"phase":"inhale","label":"Gaze"},{"start":[120.0,178.0],"ctrl":[104.0,184.0],"end":[94.0,172.0],"phase":"inhale","label":"Open"}],"cycle_seconds":12,"breath_label":"Inhale 4s · Hold 1s · Exhale 6s"},{"index":8,"pose_id":"BDJ-08","tradition":"Seated Baduanjin","english_name":"Seated Heel Rise & Gentle Settle","chinese_name":"背后七颠百病消","pinyin":"Bei Hou Qi Dian Bai Bing Xiao","target_areas":["Ankles","Calf Venous Pump","Foot Proprioception"],"breath_ratio":[3,1,5,1],"tempo_bpm":54,"default_reps":7,"bilateral":false,"start_cue":"Walk ankles directly beneath the knees; hold the side edges of the chair seat lightly for extra confidence.","inhale_cue":"Press smoothly through the balls of both feet to float the heels as high as comfortable while lifting the crown.","apex_cue":"Pause for 1 balanced count at the top, feeling calf engagement and ankle alignment.","exhale_cue":"Lower the heels back to the floor with a soft, cushioned tap that sends a gentle soothing wave up the legs.","common_mistake":"Slamming heels harshly onto hard tile or leaning backward into the backrest.","joint_modification":"Plantar sensitivity or neuropathy: wear cushioned supportive shoes or place a folded towel beneath the heels.","clinical_benefit":"Activates the lower-leg calf muscle pump to support venous return and ankle balance reflexes.","start_joints":{"head":[160.0,82.0],"neck":[160.0,108.0],"pelvis":[160.0,174.0],"l_shoulder":[134.0,114.0],"l_elbow":[120.0,148.0],"l_hand":[112.0,180.0],"r_shoulder":[186.0,114.0],"r_elbow":[200.0,148.0],"r_hand":[208.0,180.0],"l_hip":[142.0,176.0],"l_knee":[130.0,198.0],"l_foot":[128.0,246.0],"r_hip":[178.0,176.0],"r_knee":[190.0,198.0],"r_foot":[192.0,246.0],"gaze_dx":0.0},"peak_joints":{"head":[160.0,79.0],"neck":[160.0,105.0],"pelvis":[160.0,174.0],"l_shoulder":[134.0,114.0],"l_elbow":[120.0,148.0],"l_hand":[112.0,180.0],"r_shoulder":[186.0,114.0],"r_elbow":[200.0,148.0],"r_hand":[208.0,180.0],"l_hip":[142.0,176.0],"l_knee":[130.0,188.0],"l_foot":[128.0,234.0],"r_hip":[178.0,176.0],"r_knee":[190.0,188.0],"r_foot":[192.0,234.0],"gaze_dx":0.0},"arrows":[{"start":[116.0,246.0],"ctrl":[110.0,238.0],"end":[116.0,228.0],"phase":"inhale","label":"Lift"},{"start":[204.0,246.0],"ctrl":[210.0,238.0],"end":[204.0,228.0],"phase":"inhale","label":"Lift"}],"cycle_seconds":10,"breath_label":"Inhale 3s · Hold 1s · Exhale 5s"},{"index":13,"pose_id":"TC-05","tradition":"Chair Tai Chi","english_name":"Wave Hands Like Clouds","chinese_name":"云手","pinyin":"Yun Shou","target_areas":["Waist Rotation","Visual-Vestibular Tracking","Shoulders"],"breath_ratio":[5,0,5,0],"tempo_bpm":42,"default_reps":8,"bilateral":true,"start_cue":"Float one open palm at heart-throat height facing inward while the other palm rests below the navel.","inhale_cue":"Turn slowly from the waist toward one side as the upper hand drifts across like a cloud and eyes follow softly.","apex_cue":"At the gentle edge of rotation, let the upper hand sink while the lower hand rises vertically in seamless exchange.","exhale_cue":"Turn the waist smoothly back across center to the opposite side, sustaining continuous silk-like motion.","common_mistake":"Swinging the arms side-to-side while the torso sits frozen.","joint_modification":"Motion sensitivity: keep your gaze soft on the horizon straight ahead rather than tracking the moving palm.","clinical_benefit":"Harmonizes vestibular eye-head-torso coordination and melts chronic shoulder guarding.","start_joints":{"head":[160.0,82.0],"neck":[160.0,108.0],"pelvis":[160.0,174.0],"l_shoulder":[134.0,114.0],"l_elbow":[118.0,132.0],"l_hand":[148.0,116.0],"r_shoulder":[186.0,114.0],"r_elbow":[198.0,152.0],"r_hand":[172.0,162.0],"l_hip":[142.0,176.0],"l_knee":[130.0,198.0],"l_foot":[128.0,246.0],"r_hip":[178.0,176.0],"r_knee":[190.0,198.0],"r_foot":[192.0,246.0],"gaze_dx":4.0},"peak_joints":{"head":[160.0,82.0],"neck":[160.0,108.0],"pelvis":[160.0,174.0],"l_shoulder":[134.0,114.0],"l_elbow":[118.0,154.0],"l_hand":[162.0,162.0],"r_shoulder":[186.0,114.0],"r_elbow":[192.0,126.0],"r_hand":[136.0,114.0],"l_hip":[142.0,176.0],"l_knee":[130.0,198.0],"l_foot":[128.0,246.0],"r_hip":[178.0,176.0],"r_knee":[190.0,198.0],"r_foot":[192.0,246.0],"gaze_dx":-6.0},"arrows":[{"start":[182.0,134.0],"ctrl":[162.0,102.0],"end":[136.0,112.0],"phase":"inhale","label":"Upper Cloud"},{"start":[132.0,146.0],"ctrl":[148.0,174.0],"end":[168.0,162.0],"phase":"exhale","label":"Lower Cloud"}],"cycle_seconds":10,"breath_label":"Inhale 5s · Exhale 5s"}],"safety_rules":[{"heading":"Choose a Sturdy Armless Chair","detail":"Use a solid dining or folding chair (17–19 in seat height) with no wheels/casters, placed on a non-slip floor or yoga mat."},{"heading":"Sit on the Front Half of the Seat","detail":"Leave 3–4 inches of space behind your tailbone so your spine stacks naturally and your thighs can move freely without backrest slouching."},{"heading":"90-Degree Knees & Grounded Feet","detail":"Plant both feet hip-width apart directly beneath your knees. If your feet dangle, place a firm folded blanket or footrest underneath them."},{"heading":"The 70% Comfort Rule","detail":"Traditional Tai Chi & Qigong follow the 70% rule: move to 70% of your maximum stretch or effort—never push into sharp, pinching, or radiating pain."},{"heading":"Never Lock Your Breath","detail":"If an apex hold feels tense or if you have elevated blood pressure, skip the hold and transition smoothly from inhale directly into a soft exhale."}]};
+
+    (function () {
+      "use strict";
+
+      const STORAGE_KEY = "gcar01_caregiver_weekly_log_v1";
+      const A11Y_KEY = "gcar01_caregiver_weekly_a11y_v1";
+
+      const poseById = {};
+      CAREGIVER_LOG_DATA.spotlight_poses.forEach(function (p) { poseById[p.pose_id] = p; });
+
+      const focusById = {};
+      CAREGIVER_LOG_DATA.focus_tracks.forEach(function (f) { focusById[f.id] = f; });
+
+      const safetyById = {};
+      CAREGIVER_LOG_DATA.safety_checks.forEach(function (s) { safetyById[s.id] = s; });
+
+      const templateById = {};
+      CAREGIVER_LOG_DATA.templates.forEach(function (t) { templateById[t.id] = t; });
+
+      // --- Populate 5 Safety Principle Cards ---
+      const safetyGrid = document.getElementById("safety-grid");
+      CAREGIVER_LOG_DATA.safety_rules.forEach(function (rule, idx) {
+        const div = document.createElement("div");
+        div.className = "safety-card";
+        const st = document.createElement("strong");
+        st.textContent = (idx + 1) + ". " + rule.heading;
+        const span = document.createElement("span");
+        span.textContent = rule.detail;
+        div.appendChild(st);
+        div.appendChild(span);
+        safetyGrid.appendChild(div);
+      });
+
+      // --- Accessibility Font & Theme Controls ---
+      let a11yPref = { font: "normal", theme: "warm" };
+      try {
+        const savedA11y = JSON.parse(window.localStorage.getItem(A11Y_KEY) || "null");
+        if (savedA11y && typeof savedA11y === "object") {
+          if (savedA11y.font) a11yPref.font = savedA11y.font;
+          if (savedA11y.theme) a11yPref.theme = savedA11y.theme;
+        }
+      } catch (_e) {}
+
+      function applyA11y() {
+        document.documentElement.setAttribute("data-font", a11yPref.font);
+        document.documentElement.setAttribute("data-theme", a11yPref.theme);
+        document.querySelectorAll("[data-set-font]").forEach(function (b) {
+          const on = b.getAttribute("data-set-font") === a11yPref.font;
+          b.classList.toggle("active", on);
+          b.setAttribute("aria-pressed", on ? "true" : "false");
+        });
+        document.querySelectorAll("[data-set-theme]").forEach(function (b) {
+          const on = b.getAttribute("data-set-theme") === a11yPref.theme;
+          b.classList.toggle("active", on);
+          b.setAttribute("aria-pressed", on ? "true" : "false");
+        });
+        try { window.localStorage.setItem(A11Y_KEY, JSON.stringify(a11yPref)); } catch (_e) {}
+      }
+
+      document.querySelectorAll("[data-set-font]").forEach(function (btn) {
+        btn.addEventListener("click", function () {
+          a11yPref.font = btn.getAttribute("data-set-font") || "normal";
+          applyA11y();
+        });
+      });
+      document.querySelectorAll("[data-set-theme]").forEach(function (btn) {
+        btn.addEventListener("click", function () {
+          a11yPref.theme = btn.getAttribute("data-set-theme") || "warm";
+          applyA11y();
+        });
+      });
+      applyA11y();
+
+      // --- Deterministic Seated SVG Posture Renderer (320x280 Canvas) ---
+      function arrowHead(ctrl, end, size) {
+        const angle = Math.atan2(end[1] - ctrl[1], end[0] - ctrl[0]);
+        const wing = 0.52;
+        const x1 = end[0] - size * Math.cos(angle - wing);
+        const y1 = end[1] - size * Math.sin(angle - wing);
+        const x2 = end[0] - size * Math.cos(angle + wing);
+        const y2 = end[1] - size * Math.sin(angle + wing);
+        return end[0].toFixed(1) + "," + end[1].toFixed(1) + " " +
+               x1.toFixed(1) + "," + y1.toFixed(1) + " " +
+               x2.toFixed(1) + "," + y2.toFixed(1);
+      }
+
+      function buildPoseSvgInner(pose) {
+        const p = [];
+        p.push('<circle cx="160" cy="128" r="104" fill="#f0fdfa" stroke="#99f6e4" stroke-width="1.6"/>');
+        p.push('<ellipse cx="160" cy="249" rx="88" ry="6.5" fill="#e2e8f0"/>');
+        p.push('<line x1="44" y1="248" x2="276" y2="248" stroke="#94a3b8" stroke-width="2" stroke-linecap="round"/>');
+        p.push('<line x1="116" y1="90" x2="114" y2="242" stroke="#64748b" stroke-width="4.2" stroke-linecap="round"/>');
+        p.push('<line x1="204" y1="90" x2="206" y2="242" stroke="#64748b" stroke-width="4.2" stroke-linecap="round"/>');
+        p.push('<rect x="114" y="92" width="92" height="24" rx="5" fill="#cbd5e1" stroke="#475569" stroke-width="1.8"/>');
+        p.push('<line x1="108" y1="184" x2="104" y2="247" stroke="#475569" stroke-width="5" stroke-linecap="round"/>');
+        p.push('<line x1="212" y1="184" x2="216" y2="247" stroke="#475569" stroke-width="5" stroke-linecap="round"/>');
+        p.push('<polygon points="114,173 206,173 218,185 102,185" fill="#dbeafe" stroke="#334155" stroke-width="2.2" stroke-linejoin="round"/>');
+
+        const jGhost = pose.start_joints;
+        const jNow = pose.peak_joints;
+        const gPairs = [
+          [jGhost.neck, jGhost.pelvis], [jGhost.l_shoulder, jGhost.r_shoulder],
+          [jGhost.l_hip, jGhost.l_knee], [jGhost.l_knee, jGhost.l_foot],
+          [jGhost.r_hip, jGhost.r_knee], [jGhost.r_knee, jGhost.r_foot],
+          [jGhost.l_shoulder, jGhost.l_elbow], [jGhost.l_elbow, jGhost.l_hand],
+          [jGhost.r_shoulder, jGhost.r_elbow], [jGhost.r_elbow, jGhost.r_hand]
+        ];
+        p.push('<g opacity="0.38" stroke="#64748b" stroke-dasharray="4.5 3.5" stroke-linecap="round">');
+        gPairs.forEach(function (seg) {
+          p.push('<line x1="' + seg[0][0].toFixed(1) + '" y1="' + seg[0][1].toFixed(1) +
+                 '" x2="' + seg[1][0].toFixed(1) + '" y2="' + seg[1][1].toFixed(1) + '" stroke-width="4.5"/>');
+        });
+        p.push('<circle cx="' + jGhost.head[0].toFixed(1) + '" cy="' + jGhost.head[1].toFixed(1) + '" r="14.5" fill="none" stroke-width="2.2"/>');
+        p.push('</g>');
+
+        const torso = jNow.l_shoulder[0].toFixed(1) + "," + jNow.l_shoulder[1].toFixed(1) + " " +
+                      jNow.r_shoulder[0].toFixed(1) + "," + jNow.r_shoulder[1].toFixed(1) + " " +
+                      (jNow.r_hip[0] + 3).toFixed(1) + "," + jNow.r_hip[1].toFixed(1) + " " +
+                      (jNow.l_hip[0] - 3).toFixed(1) + "," + jNow.l_hip[1].toFixed(1);
+        p.push('<polygon points="' + torso + '" fill="#0f766e" fill-opacity="0.2" stroke="#115e59" stroke-width="2.5" stroke-linejoin="round"/>');
+        p.push('<line x1="' + jNow.neck[0].toFixed(1) + '" y1="' + jNow.neck[1].toFixed(1) +
+               '" x2="' + jNow.pelvis[0].toFixed(1) + '" y2="' + jNow.pelvis[1].toFixed(1) +
+               '" stroke="#115e59" stroke-width="4.2" stroke-linecap="round"/>');
+
+        [[jNow.l_hip, jNow.l_knee, jNow.l_foot, -1], [jNow.r_hip, jNow.r_knee, jNow.r_foot, 1]].forEach(function (leg) {
+          const hp = leg[0], kn = leg[1], ft = leg[2], dir = leg[3];
+          p.push('<polyline points="' + hp[0].toFixed(1) + ',' + hp[1].toFixed(1) + ' ' +
+                 kn[0].toFixed(1) + ',' + kn[1].toFixed(1) + ' ' + ft[0].toFixed(1) + ',' + ft[1].toFixed(1) +
+                 '" fill="none" stroke="#0f172a" stroke-width="8.5" stroke-linecap="round" stroke-linejoin="round"/>');
+          p.push('<line x1="' + (ft[0] - dir * 3).toFixed(1) + '" y1="' + ft[1].toFixed(1) +
+                 '" x2="' + (ft[0] + dir * 8.5).toFixed(1) + '" y2="' + ft[1].toFixed(1) +
+                 '" stroke="#0f172a" stroke-width="6.5" stroke-linecap="round"/>');
+        });
+
+        p.push('<line x1="' + jNow.l_shoulder[0].toFixed(1) + '" y1="' + jNow.l_shoulder[1].toFixed(1) +
+               '" x2="' + jNow.r_shoulder[0].toFixed(1) + '" y2="' + jNow.r_shoulder[1].toFixed(1) +
+               '" stroke="#115e59" stroke-width="6.5" stroke-linecap="round"/>');
+
+        [[jNow.l_shoulder, jNow.l_elbow, jNow.l_hand], [jNow.r_shoulder, jNow.r_elbow, jNow.r_hand]].forEach(function (arm) {
+          p.push('<polyline points="' + arm[0][0].toFixed(1) + ',' + arm[0][1].toFixed(1) + ' ' +
+                 arm[1][0].toFixed(1) + ',' + arm[1][1].toFixed(1) + ' ' +
+                 arm[2][0].toFixed(1) + ',' + arm[2][1].toFixed(1) +
+                 '" fill="none" stroke="#0f766e" stroke-width="7.5" stroke-linecap="round" stroke-linejoin="round"/>');
+          p.push('<circle cx="' + arm[2][0].toFixed(1) + '" cy="' + arm[2][1].toFixed(1) +
+                 '" r="5.8" fill="#fef3c7" stroke="#b45309" stroke-width="2.4"/>');
+        });
+
+        p.push('<line x1="' + jNow.neck[0].toFixed(1) + '" y1="' + jNow.neck[1].toFixed(1) +
+               '" x2="' + jNow.head[0].toFixed(1) + '" y2="' + jNow.head[1].toFixed(1) +
+               '" stroke="#0f172a" stroke-width="5.2" stroke-linecap="round"/>');
+        p.push('<circle cx="' + jNow.head[0].toFixed(1) + '" cy="' + jNow.head[1].toFixed(1) +
+               '" r="15.5" fill="#fef3c7" stroke="#0f172a" stroke-width="2.6"/>');
+        const gx = jNow.head[0] + (jNow.gaze_dx || 0);
+        const ey = jNow.head[1] - 1.5;
+        p.push('<circle cx="' + (gx - 3.4).toFixed(1) + '" cy="' + ey.toFixed(1) + '" r="1.6" fill="#0f172a"/>');
+        p.push('<circle cx="' + (gx + 3.4).toFixed(1) + '" cy="' + ey.toFixed(1) + '" r="1.6" fill="#0f172a"/>');
+
+        pose.arrows.forEach(function (arr) {
+          const col = arr.phase === "inhale" ? "#0d9488" : "#d97706";
+          p.push('<path d="M ' + arr.start[0] + ' ' + arr.start[1] + ' Q ' + arr.ctrl[0] + ' ' + arr.ctrl[1] +
+                 ' ' + arr.end[0] + ' ' + arr.end[1] + '" fill="none" stroke="' + col +
+                 '" stroke-width="3" stroke-dasharray="5 2.8" stroke-linecap="round"/>');
+          p.push('<polygon points="' + arrowHead(arr.ctrl, arr.end, 9.5) + '" fill="' + col + '"/>');
+        });
+        return p.join("");
+      }
+
+      // --- 7-Day SVG Trend Chart Renderer (740x228 Canvas) ---
+      function buildTrendSvgInner(days) {
+        const parts = [];
+        parts.push('<rect x="0" y="0" width="740" height="228" rx="12" fill="#ffffff"/>');
+        parts.push('<line x1="88" y1="18" x2="118" y2="18" stroke="#0f766e" stroke-width="3.2" stroke-linecap="round"/>');
+        parts.push('<circle cx="103" cy="18" r="4.8" fill="#0f766e" stroke="#ffffff" stroke-width="1.4"/>');
+        parts.push('<text x="125" y="22" font-size="12.5" font-weight="800" fill="#0f172a">Joint Comfort (1–5)</text>');
+        parts.push('<line x1="286" y1="18" x2="316" y2="18" stroke="#b45309" stroke-width="3.2" stroke-dasharray="6 3.5" stroke-linecap="round"/>');
+        parts.push('<rect x="296.5" y="13.5" width="9" height="9" fill="#b45309" stroke="#ffffff" stroke-width="1.3"/>');
+        parts.push('<text x="323" y="22" font-size="12.5" font-weight="800" fill="#0f172a">Balance Steadiness (1–5)</text>');
+        parts.push('<line x1="518" y1="18" x2="548" y2="18" stroke="#1d4ed8" stroke-width="3.2" stroke-dasharray="2.5 3.5" stroke-linecap="round"/>');
+        parts.push('<polygon points="533,12.2 538.5,22.2 527.5,22.2" fill="#1d4ed8" stroke="#ffffff" stroke-width="1.2"/>');
+        parts.push('<text x="555" y="22" font-size="12.5" font-weight="800" fill="#0f172a">Breath &amp; Energy (1–5)</text>');
+
+        const scoreLabels = { 5: "5 · Great", 4: "4 · Good", 3: "3 · Fair", 2: "2 · Mild", 1: "1 · Low" };
+        [5, 4, 3, 2, 1].forEach(function (sc) {
+          const y = 180 - (sc - 1) * 34;
+          const stroke = (sc === 1 || sc === 3 || sc === 5) ? "#94a3b8" : "#cbd5e1";
+          const dash = sc === 1 ? "" : ' stroke-dasharray="4 3"';
+          parts.push('<line x1="86" y1="' + y + '" x2="706" y2="' + y + '" stroke="' + stroke + '" stroke-width="1.3"' + dash + '/>');
+          parts.push('<text x="78" y="' + (y + 4) + '" text-anchor="end" font-size="12" font-weight="800" fill="#334155">' + scoreLabels[sc] + '</text>');
+        });
+
+        const dayXs = [];
+        CAREGIVER_LOG_DATA.day_slots.forEach(function (slot, idx) {
+          const x = 114 + idx * 94;
+          dayXs.push(x);
+          parts.push('<line x1="' + x + '" y1="40" x2="' + x + '" y2="184" stroke="#e2e8f0" stroke-width="1.1"/>');
+          parts.push('<text x="' + x + '" y="204" text-anchor="middle" font-size="12.5" font-weight="800" fill="#0f172a">D' + slot.day + ' ' + slot.short + '</text>');
+        });
+
+        const anyRated = days.some(function (d) {
+          return (d.comfort > 0) || (d.balance > 0) || (d.breath > 0);
+        });
+
+        if (!anyRated) {
+          dayXs.forEach(function (x) {
+            [1, 2, 3, 4, 5].forEach(function (sc) {
+              const y = 180 - (sc - 1) * 34;
+              parts.push('<circle cx="' + x + '" cy="' + y + '" r="4.2" fill="#ffffff" stroke="#94a3b8" stroke-width="1.4"/>');
+            });
+          });
+          parts.push('<rect x="190" y="94" width="414" height="32" rx="8" fill="#f8fafc" stroke="#64748b" stroke-width="1.3"/>');
+          parts.push('<text x="397" y="114" text-anchor="middle" font-size="12.5" font-weight="800" fill="#334155">Pen-Ready Chart: Plot &amp; Connect Daily 1–5 Comfort / Balance / Energy Dots</text>');
+          return parts.join("");
+        }
+
+        const seriesSpecs = [
+          { key: "comfort", color: "#0f766e", dash: "", dx: -6, shape: "circle" },
+          { key: "balance", color: "#b45309", dash: ' stroke-dasharray="6 3.5"', dx: 0, shape: "square" },
+          { key: "breath", color: "#1d4ed8", dash: ' stroke-dasharray="2.5 3.5"', dx: 6, shape: "triangle" }
+        ];
+
+        seriesSpecs.forEach(function (spec) {
+          const pts = [];
+          days.slice(0, 7).forEach(function (d, idx) {
+            const val = Number(d[spec.key]) || 0;
+            if (val >= 1 && val <= 5) {
+              pts.push([dayXs[idx] + spec.dx, 180 - (val - 1) * 34]);
+            }
+          });
+          if (pts.length >= 2) {
+            const poly = pts.map(function (pt) { return pt[0].toFixed(1) + "," + pt[1].toFixed(1); }).join(" ");
+            parts.push('<polyline points="' + poly + '" fill="none" stroke="' + spec.color + '" stroke-width="3.2"' + spec.dash + ' stroke-linecap="round" stroke-linejoin="round"/>');
+          }
+          pts.forEach(function (pt) {
+            const px = pt[0], py = pt[1];
+            if (spec.shape === "circle") {
+              parts.push('<circle cx="' + px.toFixed(1) + '" cy="' + py.toFixed(1) + '" r="5.4" fill="' + spec.color + '" stroke="#ffffff" stroke-width="1.6"/>');
+            } else if (spec.shape === "square") {
+              parts.push('<rect x="' + (px - 4.8).toFixed(1) + '" y="' + (py - 4.8).toFixed(1) + '" width="9.6" height="9.6" fill="' + spec.color + '" stroke="#ffffff" stroke-width="1.5"/>');
+            } else {
+              parts.push('<polygon points="' + px.toFixed(1) + ',' + (py - 6.2).toFixed(1) + ' ' +
+                         (px + 5.8).toFixed(1) + ',' + (py + 4.6).toFixed(1) + ' ' +
+                         (px - 5.8).toFixed(1) + ',' + (py + 4.6).toFixed(1) +
+                         '" fill="' + spec.color + '" stroke="#ffffff" stroke-width="1.4"/>');
+            }
+          });
+        });
+        return parts.join("");
+      }
+
+      // --- State Management ---
+      function clampScore(v) {
+        const n = parseInt(v, 10);
+        if (isNaN(n) || n < 0) return 0;
+        if (n > 5) return 5;
+        return n;
+      }
+
+      function sanitizeDayEntry(raw, idx) {
+        const dayNum = idx + 1;
+        const practiced = Boolean(raw && raw.practiced);
+        const rawMin = raw ? parseInt(raw.minutes, 10) : 0;
+        const minutes = practiced ? (rawMin > 0 ? rawMin : 8) : 0;
+        return {
+          day: dayNum,
+          practiced: practiced,
+          minutes: minutes,
+          comfort: clampScore(raw ? raw.comfort : 0),
+          balance: clampScore(raw ? raw.balance : 0),
+          breath: clampScore(raw ? raw.breath : 0),
+          note: (raw && typeof raw.note === "string") ? raw.note.slice(0, 130) : ""
+        };
+      }
+
+      function buildStateFromTemplate(tpl, keepWeekStart) {
+        return {
+          templateId: tpl.id,
+          sheetTitle: tpl.sheet_title,
+          seniorName: tpl.senior_name,
+          weekStart: keepWeekStart || CAREGIVER_LOG_DATA.default_week_start,
+          caregiverName: tpl.caregiver_name,
+          clinicianName: tpl.clinician_name,
+          focusId: tpl.focus_id,
+          safetyChecks: tpl.safety_checks.slice(),
+          ptNotes: tpl.pt_notes,
+          days: tpl.days.map(function (d, idx) { return sanitizeDayEntry(d, idx); })
+        };
+      }
+
+      let state = buildStateFromTemplate(CAREGIVER_LOG_DATA.templates[0], CAREGIVER_LOG_DATA.default_week_start);
+
+      function loadSavedState() {
+        try {
+          const raw = window.localStorage.getItem(STORAGE_KEY);
+          if (!raw) return;
+          const parsed = JSON.parse(raw);
+          if (!parsed || typeof parsed !== "object") return;
+          if (typeof parsed.templateId === "string") state.templateId = parsed.templateId;
+          if (typeof parsed.sheetTitle === "string" && parsed.sheetTitle.trim()) state.sheetTitle = parsed.sheetTitle;
+          if (typeof parsed.seniorName === "string") state.seniorName = parsed.seniorName;
+          if (typeof parsed.weekStart === "string") state.weekStart = parsed.weekStart;
+          if (typeof parsed.caregiverName === "string") state.caregiverName = parsed.caregiverName;
+          if (typeof parsed.clinicianName === "string") state.clinicianName = parsed.clinicianName;
+          if (parsed.focusId && focusById[parsed.focusId]) state.focusId = parsed.focusId;
+          if (Array.isArray(parsed.safetyChecks)) {
+            state.safetyChecks = parsed.safetyChecks.filter(function (id) { return Boolean(safetyById[id]); });
+          }
+          if (typeof parsed.ptNotes === "string") state.ptNotes = parsed.ptNotes;
+          if (Array.isArray(parsed.days) && parsed.days.length === 7) {
+            state.days = parsed.days.map(function (d, idx) { return sanitizeDayEntry(d, idx); });
+          }
+        } catch (_e) {}
+      }
+
+      function saveState() {
+        try {
+          window.localStorage.setItem(STORAGE_KEY, JSON.stringify(state));
+        } catch (_e) {}
+      }
+
+      function showToast(msg) {
+        document.getElementById("status-toast").textContent = msg;
+        const sr = document.getElementById("sr-announcer");
+        if (sr) sr.textContent = msg;
+      }
+
+      // --- Date Formatting Helpers ---
+      const MONTHS_SHORT = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"];
+
+      function parseIsoDate(iso) {
+        if (!iso || !/^\d{4}-\d{2}-\d{2}$/.test(iso)) return null;
+        const parts = iso.split("-");
+        const dt = new Date(Number(parts[0]), Number(parts[1]) - 1, Number(parts[2]));
+        return isNaN(dt.getTime()) ? null : dt;
+      }
+
+      function formatDayDate(weekStartIso, dayOffset) {
+        const base = parseIsoDate(weekStartIso);
+        if (!base) return "";
+        const d = new Date(base.getFullYear(), base.getMonth(), base.getDate() + dayOffset);
+        return MONTHS_SHORT[d.getMonth()] + " " + d.getDate();
+      }
+
+      function formatWeekRange(weekStartIso) {
+        const base = parseIsoDate(weekStartIso);
+        if (!base) return "______________________";
+        const end = new Date(base.getFullYear(), base.getMonth(), base.getDate() + 6);
+        return MONTHS_SHORT[base.getMonth()] + " " + base.getDate() + " – " +
+               MONTHS_SHORT[end.getMonth()] + " " + end.getDate() + ", " + end.getFullYear();
+      }
+
+      // --- Populate Focus Track Dropdown & PT Quick Note Snippets ---
+      const focusSelect = document.getElementById("select-focus-track");
+      CAREGIVER_LOG_DATA.focus_tracks.forEach(function (ft) {
+        const opt = document.createElement("option");
+        opt.value = ft.id;
+        opt.textContent = ft.name + " — " + ft.poses_summary;
+        focusSelect.appendChild(opt);
+      });
+
+      const snippetWrap = document.getElementById("pt-snippet-chips");
+      CAREGIVER_LOG_DATA.pt_quick_snippets.forEach(function (sn) {
+        const btn = document.createElement("button");
+        btn.type = "button";
+        btn.className = "chip-btn";
+        btn.textContent = sn.label;
+        btn.addEventListener("click", function () {
+          const cur = state.ptNotes.trim();
+          state.ptNotes = cur ? (cur + " " + sn.text) : sn.text;
+          document.getElementById("textarea-pt-notes").value = state.ptNotes;
+          state.templateId = "custom";
+          saveState();
+          renderPreviewSheet();
+          showToast("Added PT note: " + sn.label);
+        });
+        snippetWrap.appendChild(btn);
+      });
+
+      function renderTemplateButtons() {
+        const wrap = document.getElementById("template-buttons");
+        wrap.innerHTML = "";
+        CAREGIVER_LOG_DATA.templates.forEach(function (tpl) {
+          const btn = document.createElement("button");
+          btn.type = "button";
+          const isAct = state.templateId === tpl.id;
+          btn.className = "template-btn" + (isAct ? " active" : "");
+          btn.setAttribute("aria-pressed", isAct ? "true" : "false");
+
+          const k = document.createElement("span");
+          k.className = "template-kicker";
+          k.textContent = tpl.badge;
+          const nm = document.createElement("span");
+          nm.className = "template-name";
+          nm.textContent = tpl.name;
+          const aud = document.createElement("span");
+          aud.className = "template-aud";
+          aud.textContent = tpl.audience;
+
+          btn.appendChild(k);
+          btn.appendChild(nm);
+          btn.appendChild(aud);
+          btn.addEventListener("click", function () {
+            state = buildStateFromTemplate(tpl, state.weekStart);
+            syncFormControls();
+            saveState();
+            renderAll();
+            showToast("Loaded check-in sheet: " + tpl.name);
+          });
+          wrap.appendChild(btn);
+        });
+      }
+
+      function renderSafetyCheckChips() {
+        const wrap = document.getElementById("safety-check-chips");
+        wrap.innerHTML = "";
+        CAREGIVER_LOG_DATA.safety_checks.forEach(function (sc) {
+          const btn = document.createElement("button");
+          btn.type = "button";
+          const on = state.safetyChecks.indexOf(sc.id) !== -1;
+          btn.className = "chip-btn" + (on ? " active" : "");
+          btn.setAttribute("aria-pressed", on ? "true" : "false");
+          btn.textContent = (on ? "✓ " : "+ ") + sc.label;
+          btn.addEventListener("click", function () {
+            const idx = state.safetyChecks.indexOf(sc.id);
+            if (idx !== -1) {
+              state.safetyChecks.splice(idx, 1);
+            } else {
+              state.safetyChecks.push(sc.id);
+            }
+            saveState();
+            renderSafetyCheckChips();
+            renderPreviewSheet();
+          });
+          wrap.appendChild(btn);
+        });
+      }
+
+      function renderDaysLogger() {
+        const wrap = document.getElementById("days-logger-list");
+        wrap.innerHTML = "";
+
+        state.days.forEach(function (dEntry, idx) {
+          const slot = CAREGIVER_LOG_DATA.day_slots[idx];
+          const dateLabel = formatDayDate(state.weekStart, idx);
+          const card = document.createElement("div");
+          card.className = "day-log-card" + (dEntry.practiced ? " is-practiced" : "");
+
+          // Top bar: Day pill + Practiced toggle + Minutes dropdown
+          const top = document.createElement("div");
+          top.className = "day-log-top";
+
+          const heading = document.createElement("div");
+          heading.className = "day-log-heading";
+          const pill = document.createElement("span");
+          pill.className = "day-num-pill";
+          pill.textContent = "DAY " + slot.day;
+          const dText = document.createElement("span");
+          dText.className = "day-date-text";
+          dText.textContent = slot.full + (dateLabel ? (" · " + dateLabel) : "");
+          heading.appendChild(pill);
+          heading.appendChild(dText);
+
+          const pControls = document.createElement("div");
+          pControls.className = "day-practice-controls";
+
+          const doneBtn = document.createElement("button");
+          doneBtn.type = "button";
+          doneBtn.className = "chip-btn" + (dEntry.practiced ? " active" : "");
+          doneBtn.setAttribute("aria-pressed", dEntry.practiced ? "true" : "false");
+          doneBtn.textContent = dEntry.practiced ? "✓ Seated Practice Done" : "○ Rest / Not Logged";
+          doneBtn.addEventListener("click", function () {
+            dEntry.practiced = !dEntry.practiced;
+            if (dEntry.practiced && dEntry.minutes === 0) dEntry.minutes = 8;
+            if (!dEntry.practiced) dEntry.minutes = 0;
+            state.templateId = "custom";
+            saveState();
+            renderDaysLogger();
+            renderPreviewSheet();
+          });
+
+          const minSel = document.createElement("select");
+          minSel.setAttribute("aria-label", "Day " + slot.day + " seated practice minutes");
+          CAREGIVER_LOG_DATA.minute_options.forEach(function (mVal) {
+            const opt = document.createElement("option");
+            opt.value = String(mVal);
+            opt.textContent = mVal === 0 ? "0 min (Rest / Blank)" : (mVal + " min seated");
+            if (dEntry.minutes === mVal) opt.selected = true;
+            minSel.appendChild(opt);
+          });
+          minSel.addEventListener("change", function () {
+            const m = parseInt(minSel.value, 10) || 0;
+            dEntry.minutes = m;
+            dEntry.practiced = m > 0;
+            state.templateId = "custom";
+            saveState();
+            renderDaysLogger();
+            renderPreviewSheet();
+          });
+
+          pControls.appendChild(doneBtn);
+          pControls.appendChild(minSel);
+          top.appendChild(heading);
+          top.appendChild(pControls);
+
+          // 3 Rating columns: Comfort, Balance, Breath & Energy
+          const rGrid = document.createElement("div");
+          rGrid.className = "ratings-row-grid";
+
+          [
+            { key: "comfort", title: "Joint Comfort", cls: "active-comfort" },
+            { key: "balance", title: "Balance Steadiness", cls: "active-balance" },
+            { key: "breath", title: "Breath & Energy", cls: "active-breath" }
+          ].forEach(function (metric) {
+            const box = document.createElement("div");
+            box.className = "rating-group-box";
+
+            const lbl = document.createElement("div");
+            lbl.className = "rating-group-label";
+            const nameSpan = document.createElement("span");
+            nameSpan.textContent = metric.title;
+            const valSpan = document.createElement("span");
+            valSpan.textContent = dEntry[metric.key] > 0 ? (dEntry[metric.key] + " / 5") : "Blank";
+            lbl.appendChild(nameSpan);
+            lbl.appendChild(valSpan);
+
+            const pills = document.createElement("div");
+            pills.className = "rating-pills";
+            pills.setAttribute("role", "group");
+            pills.setAttribute("aria-label", "Day " + slot.day + " " + metric.title + " rating");
+
+            [1, 2, 3, 4, 5, 0].forEach(function (scoreVal) {
+              const b = document.createElement("button");
+              b.type = "button";
+              const isSelected = dEntry[metric.key] === scoreVal;
+              let activeClass = "";
+              if (isSelected) {
+                activeClass = scoreVal === 0 ? " active-blank" : (" " + metric.cls);
+              }
+              b.className = "rate-pill" + activeClass;
+              b.textContent = scoreVal === 0 ? "—" : String(scoreVal);
+              b.title = scoreVal === 0
+                ? ("Leave Day " + slot.day + " " + metric.title + " blank for pen circling")
+                : ("Rate Day " + slot.day + " " + metric.title + " " + scoreVal + " out of 5");
+              b.setAttribute("aria-pressed", isSelected ? "true" : "false");
+              b.addEventListener("click", function () {
+                dEntry[metric.key] = scoreVal;
+                state.templateId = "custom";
+                saveState();
+                renderDaysLogger();
+                renderPreviewSheet();
+              });
+              pills.appendChild(b);
+            });
+
+            box.appendChild(lbl);
+            box.appendChild(pills);
+            rGrid.appendChild(box);
+          });
+
+          // Daily caregiver / movement note input
+          const noteRow = document.createElement("div");
+          noteRow.className = "day-note-row";
+          const noteInp = document.createElement("input");
+          noteInp.type = "text";
+          noteInp.maxLength = 130;
+          noteInp.value = dEntry.note;
+          noteInp.placeholder = "Day " + slot.day + " caregiver or PT observation (e.g., morning stiffness, transfer steadiness, Modification used)...";
+          noteInp.setAttribute("aria-label", "Day " + slot.day + " caregiver or physical therapist note");
+          noteInp.addEventListener("input", function () {
+            dEntry.note = noteInp.value;
+            state.templateId = "custom";
+            saveState();
+            renderPreviewSheet();
+          });
+          noteRow.appendChild(noteInp);
+
+          card.appendChild(top);
+          card.appendChild(rGrid);
+          card.appendChild(noteRow);
+          wrap.appendChild(card);
+        });
+      }
+
+      function computeMetricStats(key, highLabel) {
+        const vals = [];
+        state.days.forEach(function (d) {
+          if (d[key] >= 1 && d[key] <= 5) vals.push(d[key]);
+        });
+        if (vals.length === 0) {
+          return { avgText: "___ / 5.0", deltaText: "Circle 1–5 daily (" + highLabel + ")" };
+        }
+        const sum = vals.reduce(function (a, b) { return a + b; }, 0);
+        const avg = (sum / vals.length).toFixed(1);
+        if (vals.length >= 2) {
+          const diff = vals[vals.length - 1] - vals[0];
+          const sign = diff > 0 ? "+" : "";
+          return {
+            avgText: avg + " / 5.0",
+            deltaText: sign + diff.toFixed(1) + " latest vs first (" + vals.length + "d rated)"
+          };
+        }
+        return { avgText: avg + " / 5.0", deltaText: "1 day logged (" + highLabel + ")" };
+      }
+
+      function renderPreviewSheet() {
+        const cleanTitle = state.sheetTitle.trim() || "Weekly Pain-Free Comfort, Balance & Energy Check-In";
+        const focus = focusById[state.focusId] || CAREGIVER_LOG_DATA.focus_tracks[0];
+        const pose = poseById[focus.spotlight_pose_id] || CAREGIVER_LOG_DATA.spotlight_poses[0];
+
+        document.getElementById("sheet-display-title").textContent = cleanTitle;
+        document.getElementById("sheet-display-focus").textContent =
+          "Focus: " + focus.name + " (" + focus.poses_summary + ") · " + focus.cadence;
+        document.getElementById("sheet-meta-senior").textContent =
+          state.seniorName.trim() || "______________________";
+        document.getElementById("sheet-meta-caregiver").textContent =
+          state.caregiverName.trim() || "______________________";
+        document.getElementById("sheet-meta-clinician").textContent =
+          state.clinicianName.trim() || "______________________";
+        document.getElementById("sheet-meta-week").textContent = formatWeekRange(state.weekStart);
+
+        const practicedDays = state.days.filter(function (d) { return d.practiced; }).length;
+        const totalMins = state.days.reduce(function (acc, d) { return acc + (d.practiced ? d.minutes : 0); }, 0);
+        const anyRated = state.days.some(function (d) { return d.comfort > 0 || d.balance > 0 || d.breath > 0; });
+
+        if (!anyRated && practicedDays === 0) {
+          document.getElementById("kpi-practice-days").textContent = "___ of 7 Days";
+          document.getElementById("kpi-practice-mins").textContent = "_____ seated min total";
+          document.getElementById("preview-summary-badge").textContent = "Blank Pen-Ready US Letter Form";
+        } else {
+          document.getElementById("kpi-practice-days").textContent = practicedDays + " of 7 Days";
+          document.getElementById("kpi-practice-mins").textContent = totalMins + " seated min total";
+          document.getElementById("preview-summary-badge").textContent =
+            practicedDays + " of 7 Days Practiced · SVG Trend Ready";
+        }
+
+        const cStats = computeMetricStats("comfort", "5 = Pain-Free");
+        const bStats = computeMetricStats("balance", "5 = Very Steady");
+        const eStats = computeMetricStats("breath", "5 = Refreshed");
+
+        document.getElementById("kpi-avg-comfort").textContent = cStats.avgText;
+        document.getElementById("kpi-delta-comfort").textContent = cStats.deltaText;
+        document.getElementById("kpi-avg-balance").textContent = bStats.avgText;
+        document.getElementById("kpi-delta-balance").textContent = bStats.deltaText;
+        document.getElementById("kpi-avg-breath").textContent = eStats.avgText;
+        document.getElementById("kpi-delta-breath").textContent = eStats.deltaText;
+
+        // Render SVG Trend Chart & Spotlight Seated Posture SVG
+        document.getElementById("weekly-trend-svg").innerHTML = buildTrendSvgInner(state.days);
+        document.getElementById("spotlight-pose-svg-wrap").innerHTML =
+          '<svg viewBox="0 0 320 280" width="100%" height="100%" role="img" aria-label="Seated posture reference diagram for ' +
+          pose.english_name.replace(/"/g, "&quot;") + '">' + buildPoseSvgInner(pose) + "</svg>";
+        const capEl = document.getElementById("spotlight-pose-caption");
+        capEl.innerHTML = "";
+        const capStrong = document.createElement("strong");
+        capStrong.textContent = pose.pose_id + " · " + pose.english_name;
+        capEl.appendChild(capStrong);
+        capEl.appendChild(document.createElement("br"));
+        capEl.appendChild(document.createTextNode("70% pain-free chair range"));
+
+        // Render 7-Day Table Rows
+        const tbody = document.getElementById("sheet-table-body");
+        tbody.innerHTML = "";
+        state.days.forEach(function (d, idx) {
+          const slot = CAREGIVER_LOG_DATA.day_slots[idx];
+          const dateStr = formatDayDate(state.weekStart, idx);
+          const tr = document.createElement("tr");
+          if (d.practiced) tr.className = "row-practiced";
+
+          const tdDay = document.createElement("td");
+          const dayStrong = document.createElement("strong");
+          dayStrong.textContent = "D" + slot.day + " · " + slot.short;
+          tdDay.appendChild(dayStrong);
+          if (dateStr) {
+            tdDay.appendChild(document.createElement("br"));
+            const sub = document.createElement("span");
+            sub.style.fontSize = "0.72rem";
+            sub.style.color = "#475569";
+            sub.textContent = dateStr;
+            tdDay.appendChild(sub);
+          }
+
+          const tdPrac = document.createElement("td");
+          if (d.practiced) {
+            tdPrac.textContent = "✓ " + d.minutes + " min";
+            tdPrac.style.fontWeight = "800";
+          } else if (!anyRated && practicedDays === 0) {
+            tdPrac.textContent = "☐ ___ min";
+            tdPrac.style.color = "#475569";
+          } else {
+            tdPrac.textContent = "Rest / 0m";
+            tdPrac.style.color = "#475569";
+          }
+
+          function buildScoreCell(val, colorHex) {
+            const td = document.createElement("td");
+            if (val >= 1 && val <= 5) {
+              const badge = document.createElement("span");
+              badge.className = "cl-score-badge";
+              badge.style.borderColor = colorHex;
+              badge.textContent = val + " / 5";
+              td.appendChild(badge);
+            } else {
+              const circles = document.createElement("span");
+              circles.className = "cl-blank-circles";
+              circles.textContent = "1  2  3  4  5";
+              td.appendChild(circles);
+            }
+            return td;
+          }
+
+          const tdComfort = buildScoreCell(d.comfort, "#0f766e");
+          const tdBalance = buildScoreCell(d.balance, "#b45309");
+          const tdBreath = buildScoreCell(d.breath, "#1d4ed8");
+
+          const tdNote = document.createElement("td");
+          if (d.note.trim()) {
+            tdNote.textContent = d.note.trim();
+          } else {
+            tdNote.textContent = "__________________________________________";
+            tdNote.style.color = "#94a3b8";
+          }
+
+          tr.appendChild(tdDay);
+          tr.appendChild(tdPrac);
+          tr.appendChild(tdComfort);
+          tr.appendChild(tdBalance);
+          tr.appendChild(tdBreath);
+          tr.appendChild(tdNote);
+          tbody.appendChild(tr);
+        });
+
+        // Render PT Notes & Safety Checks
+        const ptNotesEl = document.getElementById("sheet-display-pt-notes");
+        if (state.ptNotes.trim()) {
+          ptNotesEl.textContent = state.ptNotes.trim();
+        } else {
+          ptNotesEl.innerHTML =
+            "1. _________________________________________________________________<br>" +
+            "2. _________________________________________________________________<br>" +
+            "3. _________________________________________________________________";
+        }
+
+        const safetyEl = document.getElementById("sheet-display-safety-checks");
+        if (state.safetyChecks.length > 0) {
+          const items = state.safetyChecks.map(function (id) {
+            return safetyById[id] ? ("✓ " + safetyById[id].summary) : "";
+          }).filter(Boolean);
+          safetyEl.textContent = items.join(" · ");
+        } else {
+          safetyEl.textContent = "☐ Sturdy wheel-free chair · ☐ 70% pain-free range · ☐ Zero dizziness · ☐ Continuous 4s–6s breath";
+        }
+      }
+
+      function syncFormControls() {
+        document.getElementById("input-sheet-title").value = state.sheetTitle;
+        document.getElementById("input-senior-name").value = state.seniorName;
+        document.getElementById("input-week-start").value = state.weekStart;
+        document.getElementById("input-caregiver-name").value = state.caregiverName;
+        document.getElementById("input-clinician-name").value = state.clinicianName;
+        focusSelect.value = state.focusId;
+        document.getElementById("textarea-pt-notes").value = state.ptNotes;
+      }
+
+      function renderAll() {
+        renderTemplateButtons();
+        renderSafetyCheckChips();
+        renderDaysLogger();
+        renderPreviewSheet();
+      }
+
+      // --- Wire Form Inputs ---
+      document.getElementById("input-sheet-title").addEventListener("input", function (ev) {
+        state.sheetTitle = ev.target.value;
+        saveState();
+        renderPreviewSheet();
+      });
+
+      document.getElementById("input-senior-name").addEventListener("input", function (ev) {
+        state.seniorName = ev.target.value;
+        saveState();
+        renderPreviewSheet();
+      });
+
+      document.querySelectorAll("[data-fill-senior]").forEach(function (btn) {
+        btn.addEventListener("click", function () {
+          const val = btn.getAttribute("data-fill-senior") || "";
+          state.seniorName = val;
+          document.getElementById("input-senior-name").value = val;
+          saveState();
+          renderPreviewSheet();
+        });
+      });
+
+      document.getElementById("input-week-start").addEventListener("change", function (ev) {
+        state.weekStart = ev.target.value;
+        saveState();
+        renderDaysLogger();
+        renderPreviewSheet();
+      });
+
+      document.getElementById("input-caregiver-name").addEventListener("input", function (ev) {
+        state.caregiverName = ev.target.value;
+        saveState();
+        renderPreviewSheet();
+      });
+
+      document.getElementById("input-clinician-name").addEventListener("input", function (ev) {
+        state.clinicianName = ev.target.value;
+        saveState();
+        renderPreviewSheet();
+      });
+
+      focusSelect.addEventListener("change", function () {
+        state.focusId = focusSelect.value;
+        saveState();
+        renderPreviewSheet();
+      });
+
+      document.getElementById("textarea-pt-notes").addEventListener("input", function (ev) {
+        state.ptNotes = ev.target.value;
+        saveState();
+        renderPreviewSheet();
+      });
+
+      // --- Print / Save PDF, Offline HTML Export, Share Link & Presets ---
+      document.getElementById("btn-print-sheet").addEventListener("click", function () {
+        document.getElementById("ready-banner").classList.add("visible");
+        showToast("Opening Print / Save as PDF dialog — choose US Letter Portrait.");
+        window.print();
+      });
+
+      function slugify(raw) {
+        const s = (raw || "Caregiver_Log").trim().replace(/[^a-zA-Z0-9]+/g, "_").replace(/^_+|_+$/g, "");
+        return s ? s.slice(0, 28) : "Caregiver_Log";
+      }
+
+      function buildStandaloneSummaryHtml() {
+        const sheetClone = document.getElementById("printable-weekly-log").cloneNode(true);
+        const inlineCta = sheetClone.querySelector(".cl-inline-cta");
+        if (inlineCta) inlineCta.remove();
+        const titleText = document.getElementById("sheet-display-title").textContent || "Caregiver Weekly Check-In";
+        const styleEl = document.querySelector("head style");
+        const cssText = styleEl ? styleEl.textContent : "";
+
+        return (
+          "<!DOCTYPE html>\n<html lang=\"en\">\n<head>\n<meta charset=\"utf-8\">\n" +
+          "<meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\n" +
+          "<title>" + titleText.replace(/</g, "&lt;") + " (GCAR-01)</title>\n" +
+          "<style>" + cssText +
+          "\nbody{background:#ffffff;padding:18px;font-size:16pt;}\n.printable-checkin-sheet{max-width:1060px;margin:0 auto;}\n" +
+          ".print-bar{max-width:1060px;margin:0 auto 14px;display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;}" +
+          "\n@media print{.print-bar{display:none!important;}body{padding:0;}}\n</style>\n</head>\n<body>\n" +
+          "<div class=\"print-bar\">" +
+          "<button type=\"button\" class=\"btn btn-primary\" onclick=\"window.print()\">Print / Save as PDF (US Letter)</button>" +
+          "<a class=\"btn btn-secondary\" href=\"" + CAREGIVER_LOG_DATA.gumroad_bundle_url + "\">Get GCAR-01 28-Day Chair Tai Chi Kit — $19</a>" +
+          "</div>\n" +
+          sheetClone.outerHTML +
+          "\n</body>\n</html>\n"
+        );
+      }
+
+      document.getElementById("btn-download-sheet").addEventListener("click", function () {
+        const blob = new Blob([buildStandaloneSummaryHtml()], { type: "text/html;charset=utf-8" });
+        const dlUrl = URL.createObjectURL(blob);
+        const a = document.createElement("a");
+        a.href = dlUrl;
+        a.download = "GCAR-01_Caregiver_PT_Weekly_Log_" + slugify(state.seniorName || state.sheetTitle) + ".html";
+        document.body.appendChild(a);
+        a.click();
+        document.body.removeChild(a);
+        window.setTimeout(function () { URL.revokeObjectURL(dlUrl); }, 1500);
+        document.getElementById("ready-banner").classList.add("visible");
+        showToast("Saved standalone Doctor/PT summary sheet: " + a.download);
+      });
+
+      function buildShareUrl() {
+        const q = new URLSearchParams();
+        q.set("sku", CAREGIVER_LOG_DATA.sku);
+        q.set("utm_source", CAREGIVER_LOG_DATA.sku);
+        q.set("focus", state.focusId);
+        q.set("week", state.weekStart);
+        q.set("c", state.days.map(function (d) { return d.comfort; }).join(""));
+        q.set("b", state.days.map(function (d) { return d.balance; }).join(""));
+        q.set("e", state.days.map(function (d) { return d.breath; }).join(""));
+        q.set("m", state.days.map(function (d) { return d.practiced ? d.minutes : 0; }).join(","));
+        if (state.seniorName.trim()) q.set("name", state.seniorName.trim());
+        if (state.caregiverName.trim()) q.set("caregiver", state.caregiverName.trim());
+        if (state.clinicianName.trim()) q.set("pt", state.clinicianName.trim());
+        return CAREGIVER_LOG_DATA.canonical_url + "?" + q.toString();
+      }
+
+      function fallbackCopy(text) {
+        const ta = document.createElement("textarea");
+        ta.value = text;
+        ta.setAttribute("readonly", "");
+        ta.style.position = "fixed";
+        ta.style.left = "-9999px";
+        document.body.appendChild(ta);
+        ta.select();
+        let ok = false;
+        try { ok = document.execCommand("copy"); } catch (_e) { ok = false; }
+        document.body.removeChild(ta);
+        return ok;
+      }
+
+      document.getElementById("btn-copy-link").addEventListener("click", function () {
+        const url = buildShareUrl();
+        if (navigator.clipboard && navigator.clipboard.writeText) {
+          navigator.clipboard.writeText(url).then(function () {
+            showToast("Copied shareable GCAR-01 caregiver check-in link to clipboard!");
+          }, function () {
+            showToast(fallbackCopy(url) ? "Copied shareable GCAR-01 caregiver check-in link!" : ("Share URL: " + url));
+          });
+        } else {
+          showToast(fallbackCopy(url) ? "Copied shareable GCAR-01 caregiver check-in link!" : ("Share URL: " + url));
+        }
+      });
+
+      document.getElementById("btn-blank-sheet").addEventListener("click", function () {
+        const blankTpl = templateById["blank-fridge-sheet"];
+        state = buildStateFromTemplate(blankTpl, state.weekStart);
+        syncFormControls();
+        saveState();
+        renderAll();
+        showToast("Loaded Blank 7-Day Pen & Clipboard Form — ready to print!");
+      });
+
+      document.getElementById("btn-reset-sample").addEventListener("click", function () {
+        state = buildStateFromTemplate(CAREGIVER_LOG_DATA.templates[0], CAREGIVER_LOG_DATA.default_week_start);
+        syncFormControls();
+        saveState();
+        renderAll();
+        showToast("Reset to Week 1 Comfort & Balance pre-filled sample.");
+      });
+
+      // --- Load LocalStorage & Apply Optional URL Query Params ---
+      loadSavedState();
+      const params = new URLSearchParams(window.location.search);
+      if (params.get("tpl") && templateById[params.get("tpl")]) {
+        state = buildStateFromTemplate(templateById[params.get("tpl")], state.weekStart);
+      }
+      if (params.get("focus") && focusById[params.get("focus")]) {
+        state.focusId = params.get("focus");
+      }
+      if (params.get("week") && /^\d{4}-\d{2}-\d{2}$/.test(params.get("week"))) {
+        state.weekStart = params.get("week");
+      }
+      if (params.has("name")) state.seniorName = params.get("name") || "";
+      if (params.has("caregiver")) state.caregiverName = params.get("caregiver") || "";
+      if (params.has("pt")) state.clinicianName = params.get("pt") || "";
+      if (params.get("c") && params.get("c").length === 7) {
+        params.get("c").split("").forEach(function (ch, idx) { state.days[idx].comfort = clampScore(ch); });
+      }
+      if (params.get("b") && params.get("b").length === 7) {
+        params.get("b").split("").forEach(function (ch, idx) { state.days[idx].balance = clampScore(ch); });
+      }
+      if (params.get("e") && params.get("e").length === 7) {
+        params.get("e").split("").forEach(function (ch, idx) { state.days[idx].breath = clampScore(ch); });
+      }
+      if (params.get("m")) {
+        const mArr = params.get("m").split(",");
+        if (mArr.length === 7) {
+          mArr.forEach(function (mv, idx) {
+            const mins = Math.max(0, Math.min(60, parseInt(mv, 10) || 0));
+            state.days[idx].minutes = mins;
+            state.days[idx].practiced = mins > 0;
+          });
+        }
+      }
+
+      syncFormControls();
+      renderAll();
+    })();
+  </script>
+</body>
+</html>
