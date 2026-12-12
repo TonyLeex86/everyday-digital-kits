@@ -1,0 +1,323 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bookkeeper Month-End Close Checklist &amp; Missing Document Tracker</title>
+<meta name="description" content="Track the monthly bookkeeping close by client, flag missing documents, and draft a client follow-up. Runs entirely in your browser.">
+<style>
+  [hidden] { display: none !important; }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: #f4f6f2; color: #172c27; font: 1rem/1.5 system-ui, sans-serif; }
+  header { background: #123d34; color: white; padding: 2.75rem 0 2rem; }
+  .wrap, main { width: min(68rem, calc(100% - 2rem)); margin: auto; }
+  h1 { max-width: 26ch; margin: 0; font: 700 clamp(2rem, 5vw, 3.5rem)/1.1 Georgia, serif; }
+  h2 { margin: 0 0 .65rem; }
+  p { margin: .65rem 0; overflow-wrap: anywhere; }
+  main { padding: 1.5rem 0 3rem; }
+  section { background: white; border: 1px solid #d6dfd8; border-radius: .8rem; padding: clamp(1rem, 3vw, 1.6rem); margin-bottom: 1rem; }
+  .row { display: flex; flex-wrap: wrap; align-items: end; gap: .75rem; margin: .75rem 0; }
+  label { display: block; font-weight: 600; min-width: 0; }
+  .grow { flex: 1 1 15rem; }
+  input, select, textarea, button { font: inherit; color: inherit; }
+  input, select, textarea { width: 100%; border: 1px solid #778d81; border-radius: .35rem; padding: .45rem; background: #fbfdfb; }
+  textarea { resize: vertical; }
+  button, .cta { display: inline-block; border: 1px solid #225b4d; border-radius: .35rem; padding: .45rem .8rem; background: white; color: #194e41; cursor: pointer; }
+  .primary { background: #194e41; color: white; }
+  :focus-visible { outline: 3px solid #b45915; outline-offset: 2px; }
+  progress { width: 100%; accent-color: #194e41; }
+  .task { display: grid; grid-template-columns: minmax(0, 3fr) minmax(9rem, 1fr) minmax(0, 3fr); gap: .75rem; align-items: center; padding: .75rem; border-bottom: 1px solid #d6dfd8; }
+  .task[data-status="blocked"] { background: #fff2dc; }
+  .task small { display: block; font-size: .875rem; }
+  .task textarea { min-height: 3rem; }
+  @media (max-width: 48rem) { .task { grid-template-columns: 1fr; } }
+</style>
+</head>
+<body>
+<header><div class="wrap">
+  <h1>Bookkeeper Month-End Close Checklist &amp; Missing Document Tracker</h1>
+  <p>Track each client’s close, record missing documents, and draft a single follow-up.</p>
+</div></header>
+<main>
+  <section aria-labelledby="workspace-title">
+    <h2 id="workspace-title">Client and period</h2>
+    <form id="open-close" class="row">
+      <label class="grow">Client or business name
+        <input id="client" required maxlength="100" placeholder="e.g. Willow Design Studio">
+      </label>
+      <label>Close month <input id="period" type="month" required pattern="[0-9]{4}-(0[1-9]|1[0-2])" placeholder="YYYY-MM"></label>
+      <button type="submit" class="primary">Open checklist</button>
+    </form>
+    <div id="saved-row" class="row" hidden>
+      <label class="grow">Saved checklists <select id="saved"></select></label>
+    </div>
+    <p>Changes save in this browser. Export a copy for your records.</p>
+    <p id="storage-status" role="status"></p>
+  </section>
+  <div id="workspace" hidden>
+    <section aria-labelledby="checklist-title">
+      <h2 id="checklist-title">Close checklist</h2>
+      <p id="active-close"></p>
+      <p id="summary" role="status"></p>
+      <progress id="progress" aria-label="Close checklist progress"></progress>
+      <div id="tasks"></div>
+    </section>
+    <section aria-labelledby="follow-up-title">
+      <h2 id="follow-up-title">Client follow-up</h2>
+      <label for="email">Email draft</label>
+      <textarea id="email" rows="10" readonly></textarea>
+      <div class="row"><button id="copy" type="button">Copy email draft</button></div>
+      <p id="copy-status" role="status"></p>
+    </section>
+    <section aria-labelledby="export-title">
+      <h2 id="export-title">Export or reset</h2>
+      <div class="row">
+        <button data-export="csv" type="button">Download CSV</button>
+        <button data-export="json" type="button">Download JSON</button>
+        <button data-export="md" type="button">Download Markdown</button>
+        <button id="reset" type="button">Reset this checklist</button>
+      </div>
+    </section>
+  </div>
+  <section aria-labelledby="kits-title">
+    <h2 id="kits-title">Workflow kits</h2>
+    <div class="row">
+      <a class="cta primary" href="https://gumroad.com/l/cld-02?sku=CLD-02&amp;utm_source=CLD-02">Get the Catch-Up Bookkeeping Skill Pack</a>
+      <a class="cta" href="https://tonyleex86.gumroad.com/l/oai-01-redesign-kickoff-kit?sku=OAI-01&amp;utm_campaign=OAI-01">Get the Website Redesign Kickoff Kit</a>
+    </div>
+  </section>
+</main>
+<template id="task-template">
+  <div class="task">
+    <div><strong></strong><small></small></div>
+    <label>Status
+      <select>
+        <option value="open">To do</option>
+        <option value="done">Complete</option>
+        <option value="blocked">Missing document</option>
+        <option value="na">Not applicable</option>
+      </select>
+    </label>
+    <label>Notes or missing document
+      <textarea rows="2" maxlength="500"></textarea>
+    </label>
+  </div>
+</template>
+<script>
+"use strict";
+
+const storageKey = "arena.month-end-close.v1";
+const tasks = [
+  ["bank", "Reconcile bank accounts", "Match ledger balances to each month-end bank statement.", "Month-end bank statements for all operating and savings accounts"],
+  ["cards", "Reconcile credit cards", "Check statement balances, payments, and charges near cutoff.", "Credit card statements covering the close month"],
+  ["sales", "Reconcile sales and processor payouts", "Tie gross sales, fees, refunds, and net deposits to the ledger.", "Payment processor or point-of-sale settlement reports"],
+  ["receipts", "Review uncategorized transactions", "Resolve business purpose, personal charges, and missing support.", "Receipts and business purpose for uncategorized transactions"],
+  ["receivables", "Review accounts receivable", "Tie the aging report to the ledger and review credits and overdue invoices.", "Open customer invoices, credits, and payment details"],
+  ["payables", "Review accounts payable", "Record bills received near cutoff and tie aging to the ledger.", "Outstanding vendor bills and credits"],
+  ["payroll", "Reconcile payroll and liabilities", "Tie payroll registers, cash withdrawals, and tax liabilities to the ledger.", "Payroll registers and payroll tax reports"],
+  ["loans", "Reconcile loans and leases", "Split principal and interest and reconcile outstanding balances.", "Loan and lease statements showing principal and interest"],
+  ["inventory", "Review inventory and cost of goods sold", "Reconcile the inventory rollforward and review count adjustments.", "Month-end inventory count or valuation report"],
+  ["adjustments", "Post month-end adjustments", "Review accruals, prepayments, depreciation, and recurring entries.", "Supporting schedules for accruals, prepayments, and fixed assets"],
+  ["tax", "Reconcile sales tax liability", "Tie collections and remittances to the liability balance.", "Sales tax reports and remittance confirmations"],
+  ["reporting", "Review reports and finalize the close", "Review the balance sheet and P&L, resolve exceptions, and record sign-off.", "Management explanations for unusual variances or outstanding review items"]
+];
+const statuses = { open: "To do", done: "Complete", blocked: "Missing document", na: "Not applicable" };
+const byId = id => document.getElementById(id);
+let closes = [];
+let current;
+
+function taskRows(close) {
+  return tasks.map(([id, task, instructions, documentRequest]) => ({
+    id, task, instructions, documentRequest, status: "open", note: "", ...close.entries[id]
+  }));
+}
+
+function draftEmail(close, rows) {
+  const missing = rows.filter(row => row.status === "blocked");
+  if (!missing.length) return "";
+  return [
+    `Subject: Missing documents for ${close.client} | ${close.period} close`,
+    "", "Hi,", "",
+    `Could you share the following items so I can complete the ${close.period} close for ${close.client}?`, "",
+    ...missing.map(row => `- ${row.task}: ${row.note.trim() || row.documentRequest}`),
+    "", "Please upload the documents through our usual secure channel and let me know if anything is unavailable.", "",
+    "Thank you!"
+  ].join("\n");
+}
+
+function csvCell(value) {
+  const safe = /^[\s\uFEFF]*[=+@-]|^[\t\r\n]/.test(value) ? "'" + value : value;
+  return '"' + safe.replaceAll('"', '""') + '"';
+}
+
+function markdownText(value) {
+  return value.replace(/[\r\n]+/g, " ").replace(/[\\`*_{}\[\]()#+.!|<>~&]/g, "\\$&");
+}
+
+function exportClose(close, format) {
+  const rows = taskRows(close);
+  if (format === "json") {
+    return JSON.stringify({ client: close.client, period: close.period, tasks: rows, followUpEmail: draftEmail(close, rows) }, null, 2);
+  }
+  if (format === "csv") {
+    return [
+      ["Client", "Period", "Task", "Status", "Notes", "Document requested"],
+      ...rows.map(row => [close.client, close.period, row.task, statuses[row.status], row.note,
+        row.status === "blocked" ? row.note.trim() || row.documentRequest : ""])
+    ].map(row => row.map(csvCell).join(",")).join("\r\n") + "\r\n";
+  }
+  return [
+    "# Month-end close checklist", "",
+    `**Client** · ${markdownText(close.client)}`,
+    `**Period** · ${close.period}`, "",
+    ...rows.map(row => {
+      const detail = row.note.trim() || (row.status === "blocked" ? row.documentRequest : "");
+      const checked = row.status === "done" ? "x" : " ";
+      return `- [${checked}] ${row.task} — ${statuses[row.status]}${detail ? ` · ${markdownText(detail)}` : ""}`;
+    })
+  ].join("\n") + "\n";
+}
+
+function save() {
+  try {
+    localStorage.setItem(storageKey, JSON.stringify({ closes, active: closes.indexOf(current) }));
+    byId("storage-status").textContent = "Saved in this browser.";
+  } catch {
+    byId("storage-status").textContent = "Browser storage is unavailable. Export this checklist before closing the page.";
+  }
+}
+
+function updateSummary() {
+  const rows = taskRows(current);
+  const applicable = rows.filter(row => row.status !== "na").length;
+  const done = rows.filter(row => row.status === "done").length;
+  const blocked = rows.filter(row => row.status === "blocked").length;
+  const label = blocked === 1 ? "document blocker" : "document blockers";
+  byId("summary").textContent = applicable ? `${done} of ${applicable} applicable tasks complete · ${blocked} ${label}` : "All tasks marked not applicable.";
+  byId("progress").max = applicable || 1;
+  byId("progress").value = done;
+  const email = draftEmail(current, rows);
+  byId("email").value = email;
+  byId("email").placeholder = "Flag a task as Missing document to create a draft.";
+  byId("copy").disabled = !email;
+  byId("copy-status").textContent = "";
+}
+
+function render() {
+  const saved = byId("saved");
+  saved.replaceChildren(...closes.map((close, index) => new Option(`${close.client} · ${close.period}`, index)));
+  saved.value = closes.indexOf(current);
+  byId("saved-row").hidden = !current;
+  byId("workspace").hidden = !current;
+  if (!current) return;
+  byId("client").value = current.client;
+  byId("period").value = current.period;
+  byId("active-close").textContent = `${current.client} · ${current.period}`;
+  byId("tasks").replaceChildren(...taskRows(current).map(row => {
+    const element = byId("task-template").content.firstElementChild.cloneNode(true);
+    const status = element.querySelector("select");
+    const note = element.querySelector("textarea");
+    element.querySelector("strong").textContent = row.task;
+    element.querySelector("small").textContent = row.instructions;
+    status.setAttribute("aria-label", `Status for ${row.task}`);
+    note.setAttribute("aria-label", `Notes or missing document for ${row.task}`);
+    note.placeholder = row.documentRequest;
+    status.value = row.status;
+    note.value = row.note;
+    element.dataset.status = row.status;
+    function update() {
+      element.dataset.status = status.value;
+      current.entries[row.id] = { status: status.value, note: note.value };
+      save();
+      updateSummary();
+    }
+    status.addEventListener("change", update);
+    note.addEventListener("input", update);
+    return element;
+  }));
+  updateSummary();
+}
+
+function download(format) {
+  const mimeTypes = { csv: "text/csv", json: "application/json", md: "text/markdown" };
+  const name = current.client.replace(/[^a-z0-9]+/gi, "-").replace(/^-|-$/g, "") || "client";
+  const url = URL.createObjectURL(new Blob([exportClose(current, format)], { type: mimeTypes[format] + ";charset=utf-8" }));
+  const link = document.createElement("a");
+  link.href = url;
+  link.download = `${name}-${current.period}-close.${format}`;
+  document.body.append(link);
+  link.click();
+  link.remove();
+  setTimeout(() => URL.revokeObjectURL(url), 1000);
+}
+
+const monthPattern = /^\d{4}-(0[1-9]|1[0-2])$/;
+byId("open-close").addEventListener("submit", event => {
+  event.preventDefault();
+  const clientField = byId("client");
+  const periodField = byId("period");
+  const client = clientField.value.trim();
+  const period = periodField.value;
+  clientField.setCustomValidity(client ? "" : "Enter a client or business name.");
+  periodField.setCustomValidity(monthPattern.test(period) ? "" : "Enter a month in YYYY-MM format.");
+  if (!event.currentTarget.reportValidity()) return;
+  current = closes.find(close => close.client.toLowerCase() === client.toLowerCase() && close.period === period);
+  if (!current) {
+    current = { client, period, entries: {} };
+    closes.push(current);
+  }
+  save();
+  render();
+});
+for (const field of [byId("client"), byId("period")]) {
+  field.addEventListener("input", () => field.setCustomValidity(""));
+}
+byId("saved").addEventListener("change", event => {
+  current = closes[Number(event.target.value)];
+  save();
+  render();
+});
+byId("reset").addEventListener("click", () => {
+  if (!window.confirm(`Clear all statuses and notes for ${current.client} · ${current.period}?`)) return;
+  current.entries = {};
+  save();
+  render();
+});
+byId("copy").addEventListener("click", async () => {
+  const email = byId("email");
+  try {
+    await navigator.clipboard.writeText(email.value);
+    byId("copy-status").textContent = "Email draft copied.";
+  } catch {
+    email.focus();
+    email.select();
+    byId("copy-status").textContent = "Draft selected. Use your browser’s copy shortcut.";
+  }
+});
+document.querySelectorAll("[data-export]").forEach(button => {
+  button.addEventListener("click", () => download(button.dataset.export));
+});
+
+const today = new Date();
+byId("period").value = `${today.getFullYear()}-${String(today.getMonth() + 1).padStart(2, "0")}`;
+try {
+  const saved = JSON.parse(localStorage.getItem(storageKey));
+  if (saved) {
+    if (!Array.isArray(saved.closes) || !saved.closes.every(close =>
+      close && typeof close.client === "string" && monthPattern.test(close.period) &&
+      close.entries && typeof close.entries === "object" &&
+      Object.values(close.entries).every(entry =>
+        entry && Object.hasOwn(statuses, entry.status) && typeof entry.note === "string"))) {
+      throw new Error("Invalid saved checklists");
+    }
+    closes = saved.closes;
+    current = closes[saved.active] || closes[0];
+    if (current) byId("storage-status").textContent = "Restored saved checklists.";
+  }
+} catch {
+  byId("storage-status").textContent = "Saved checklists could not be loaded.";
+}
+render();
+</script>
+</body>
+</html>

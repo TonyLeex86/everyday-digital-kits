@@ -1,0 +1,2350 @@
+<!DOCTYPE html>
+<html lang="en" data-font="normal" data-theme="warm">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Large-Print Seated Tai Chi Routine Card &amp; Caregiver Printout Maker (GCAR-01)</title>
+  <meta name="description" content="Free 18pt Large-Print Seated Tai Chi Routine Card &amp; Caregiver Printout Maker. Pick 3–6 gentle seated movements with breathing cues, durations, safety notes, and SVG posture diagrams, then print or save PDF on US Letter.">
+  <link rel="canonical" href="https://tonyleex86.github.io/everyday-digital-kits/gcar-01/routine-card-maker.html">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Large-Print Seated Tai Chi Routine Card &amp; Caregiver Printout Maker (GCAR-01)">
+  <meta property="og:description" content="Build a custom 3–6 move 18pt large-print Chair Tai Chi &amp; Baduanjin routine card with SVG posture diagrams, breathing cues, and caregiver/PT safety notes. 100% free &amp; zero login.">
+  <meta property="og:url" content="https://tonyleex86.github.io/everyday-digital-kits/gcar-01/routine-card-maker.html">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="Large-Print Seated Tai Chi Routine Card &amp; Caregiver Printout Maker">
+  <meta name="twitter:description" content="100% client-side 18pt US Letter printable Chair Tai Chi routine card maker for seniors, caregivers, and physical therapists.">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebApplication",
+  "name": "Large-Print Seated Tai Chi Routine Card & Caregiver Printout Maker",
+  "alternateName": "GCAR-01 18pt Seated Tai Chi & Baduanjin Routine Card Builder",
+  "url": "https://tonyleex86.github.io/everyday-digital-kits/gcar-01/routine-card-maker.html",
+  "applicationCategory": "HealthApplication",
+  "operatingSystem": "Any (100% Client-Side HTML5 Browser)",
+  "browserRequirements": "Requires HTML5 and JavaScript. Runs 100% offline-ready in browser.",
+  "isAccessibleForFree": true,
+  "inLanguage": "en",
+  "description": "Standalone, zero-dependency 18pt large-print seated Tai Chi and Baduanjin routine card and caregiver printout maker. Seniors, caregivers, and physical therapists can pick 3 to 6 gentle seated movements with custom breathing cues, durations, and joint-safety notes, preview a US Letter printable routine card with vector SVG posture diagrams, and print or save PDF locally.",
+  "offers": {
+    "@type": "Offer",
+    "price": "0.00",
+    "priceCurrency": "USD",
+    "availability": "https://schema.org/InStock"
+  },
+  "featureList": [
+    "True 18pt accessible layout with 20pt/22pt magnification and high-contrast themes",
+    "Pick and sequence 3 to 6 gentle seated Baduanjin and Yang Chair Tai Chi movements",
+    "Per-movement durations (45s to 120s), editable breathing cues, and PT/caregiver safety notes",
+    "Live 1-page US Letter printable routine card preview with articulated vector SVG posture diagrams",
+    "Zero-login local browser Print / Save as PDF plus standalone offline HTML card download"
+  ],
+  "isPartOf": {
+    "@type": "Product",
+    "name": "Chair Tai Chi & Baduanjin: 28-Day Joint-Safe Mobility Pack",
+    "sku": "GCAR-01",
+    "offers": {
+      "@type": "Offer",
+      "price": "19.00",
+      "priceCurrency": "USD",
+      "url": "https://tonyleex86.gumroad.com/l/gcar-01-chair-taichi?sku=GCAR-01&utm_source=GCAR-01&utm_medium=routine_card_schema&utm_campaign=gcar01_bundle"
+    }
+  }
+}
+  </script>
+  <style>
+    :root {
+      --bg: #fffdf8;
+      --surface: #ffffff;
+      --surface-alt: #f0fdfa;
+      --ink: #0f172a;
+      --muted: #475569;
+      --teal: #0f766e;
+      --teal-dark: #115e59;
+      --teal-light: #ccfbf1;
+      --amber: #b45309;
+      --amber-bg: #fffbeb;
+      --border: #cbd5e1;
+      --shadow: 0 10px 28px rgba(15, 23, 42, 0.07);
+      --base-size: 18pt;
+    }
+    html[data-font="large"] { --base-size: 20pt; }
+    html[data-font="xlarge"] { --base-size: 22pt; }
+    html[data-theme="contrast"] {
+      --bg: #ffffff;
+      --surface: #ffffff;
+      --surface-alt: #f1f5f9;
+      --ink: #020617;
+      --muted: #1e293b;
+      --teal: #0f766e;
+      --teal-dark: #042f2e;
+      --border: #1e293b;
+    }
+    html[data-theme="evening"] {
+      --bg: #0f172a;
+      --surface: #1e293b;
+      --surface-alt: #134e4a;
+      --ink: #f8fafc;
+      --muted: #cbd5e1;
+      --teal: #2dd4bf;
+      --teal-dark: #99f6e4;
+      --teal-light: #115e59;
+      --amber: #fbbf24;
+      --amber-bg: #272011;
+      --border: #334155;
+      --shadow: 0 12px 32px rgba(0, 0, 0, 0.35);
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      font-size: var(--base-size);
+      line-height: 1.48;
+      background: var(--bg);
+      color: var(--ink);
+    }
+    .container {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 0 20px;
+    }
+    .sr-only {
+      position: absolute;
+      width: 1px;
+      height: 1px;
+      padding: 0;
+      margin: -1px;
+      overflow: hidden;
+      clip: rect(0, 0, 0, 0);
+      white-space: nowrap;
+      border: 0;
+    }
+    .topbar {
+      background: var(--surface);
+      border-bottom: 2px solid var(--border);
+      padding: 10px 0;
+      position: sticky;
+      top: 0;
+      z-index: 40;
+    }
+    .topbar-inner {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 10px;
+    }
+    .brand-row {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 8px;
+    }
+    .sku-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      font-size: 0.72rem;
+      font-weight: 800;
+      background: var(--surface-alt);
+      color: var(--teal-dark);
+      border: 1.5px solid var(--teal);
+      padding: 5px 12px;
+      border-radius: 999px;
+      text-decoration: none;
+    }
+    .nav-link {
+      font-size: 0.74rem;
+      font-weight: 700;
+      color: var(--teal-dark);
+      text-decoration: none;
+      padding: 5px 8px;
+      border-radius: 8px;
+    }
+    .nav-link:hover { text-decoration: underline; }
+    .a11y-controls {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 6px;
+    }
+    .chip-btn {
+      background: var(--surface);
+      color: var(--ink);
+      border: 1.5px solid var(--border);
+      border-radius: 10px;
+      padding: 7px 12px;
+      font-size: 0.74rem;
+      font-weight: 700;
+      cursor: pointer;
+      font-family: inherit;
+      min-height: 42px;
+    }
+    .chip-btn.active, .chip-btn[aria-pressed="true"] {
+      background: var(--teal);
+      color: #ffffff;
+      border-color: var(--teal);
+    }
+    html[data-theme="evening"] .chip-btn.active,
+    html[data-theme="evening"] .chip-btn[aria-pressed="true"] {
+      color: #042f2e;
+    }
+    .chip-btn:disabled {
+      opacity: 0.48;
+      cursor: not-allowed;
+    }
+    .chip-btn:focus-visible, .btn:focus-visible, input:focus-visible, select:focus-visible, textarea:focus-visible, a:focus-visible, button:focus-visible {
+      outline: 3px solid var(--amber);
+      outline-offset: 2px;
+    }
+    .hero {
+      padding: 24px 0 16px;
+    }
+    .eyebrow {
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      font-weight: 800;
+      font-size: 0.72rem;
+      color: var(--teal);
+      margin: 0 0 6px;
+    }
+    h1 {
+      font-size: clamp(1.45rem, 2.8vw, 2.05rem);
+      line-height: 1.18;
+      margin: 0 0 10px;
+    }
+    .hero-lead {
+      color: var(--muted);
+      max-width: 960px;
+      margin: 0 0 14px;
+      font-size: 0.96rem;
+    }
+    .meta-badges {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      font-size: 0.74rem;
+      font-weight: 700;
+      color: var(--muted);
+    }
+    .meta-badges span {
+      background: var(--surface);
+      border: 1.5px solid var(--border);
+      border-radius: 999px;
+      padding: 5px 13px;
+    }
+    /* Milestone / Ready Upsell Banner */
+    .ready-banner {
+      display: none;
+      background: var(--surface-alt);
+      border: 2.5px solid var(--teal);
+      border-radius: 20px;
+      padding: 20px 24px;
+      margin-bottom: 22px;
+      box-shadow: var(--shadow);
+    }
+    .ready-banner.visible { display: block; }
+    /* Studio Builder Shell */
+    .builder-shell {
+      background: var(--surface);
+      border: 2px solid var(--teal);
+      border-radius: 22px;
+      padding: 24px;
+      box-shadow: var(--shadow);
+      margin-bottom: 26px;
+    }
+    .section-step-title {
+      margin: 0 0 6px;
+      font-size: 1.2rem;
+      line-height: 1.25;
+    }
+    .section-step-sub {
+      margin: 0 0 16px;
+      font-size: 0.85rem;
+      color: var(--muted);
+    }
+    .template-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(215px, 1fr));
+      gap: 10px;
+      margin-bottom: 20px;
+    }
+    .template-btn {
+      text-align: left;
+      background: var(--bg);
+      color: var(--ink);
+      border: 2px solid var(--border);
+      border-radius: 14px;
+      padding: 12px 14px;
+      cursor: pointer;
+      font-family: inherit;
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+    }
+    .template-btn.active {
+      background: var(--surface-alt);
+      border-color: var(--teal);
+    }
+    .template-kicker {
+      font-size: 0.68rem;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: var(--teal);
+    }
+    .template-name {
+      font-size: 0.86rem;
+      font-weight: 800;
+      line-height: 1.25;
+    }
+    .template-aud {
+      font-size: 0.72rem;
+      color: var(--muted);
+    }
+    .form-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(270px, 1fr));
+      gap: 16px;
+      margin-bottom: 18px;
+      padding-bottom: 18px;
+      border-bottom: 1.5px solid var(--border);
+    }
+    .field-group {
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+    }
+    .field-group.wide {
+      grid-column: 1 / -1;
+    }
+    .field-group label {
+      font-size: 0.74rem;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      color: var(--muted);
+    }
+    .field-group input[type="text"],
+    .field-group select,
+    .field-group textarea {
+      width: 100%;
+      padding: 11px 13px;
+      font-size: 0.92rem;
+      font-weight: 600;
+      border-radius: 12px;
+      border: 1.8px solid var(--border);
+      background: var(--bg);
+      color: var(--ink);
+      font-family: inherit;
+    }
+    .preset-row {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 8px;
+      margin-top: 4px;
+    }
+    .preset-label {
+      font-size: 0.74rem;
+      font-weight: 700;
+      color: var(--muted);
+    }
+    /* 3-6 Movement Picker & Active Sequence Layout */
+    .picker-workspace {
+      display: grid;
+      grid-template-columns: 1.05fr 1fr;
+      gap: 20px;
+      align-items: start;
+      margin-bottom: 20px;
+    }
+    @media (max-width: 980px) {
+      .picker-workspace { grid-template-columns: 1fr; }
+    }
+    .panel-box {
+      background: var(--bg);
+      border: 1.8px solid var(--border);
+      border-radius: 16px;
+      padding: 16px;
+    }
+    .panel-header {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 8px;
+      margin-bottom: 12px;
+    }
+    .panel-header h3 {
+      margin: 0;
+      font-size: 1rem;
+    }
+    .count-pill {
+      font-size: 0.74rem;
+      font-weight: 800;
+      padding: 5px 12px;
+      border-radius: 999px;
+      background: var(--surface-alt);
+      color: var(--teal-dark);
+      border: 1.5px solid var(--teal);
+    }
+    .filter-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      margin-bottom: 12px;
+    }
+    .catalog-list {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(235px, 1fr));
+      gap: 10px;
+      max-height: 620px;
+      overflow-y: auto;
+      padding-right: 4px;
+    }
+    .catalog-item {
+      background: var(--surface);
+      border: 1.8px solid var(--border);
+      border-radius: 13px;
+      padding: 10px 12px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 8px;
+    }
+    .catalog-item.is-picked {
+      border-color: var(--teal);
+      background: var(--surface-alt);
+    }
+    .cat-top {
+      display: flex;
+      gap: 10px;
+      align-items: center;
+    }
+    .cat-thumb {
+      width: 68px;
+      height: 60px;
+      flex: 0 0 68px;
+      background: #ffffff;
+      border: 1px solid #cbd5e1;
+      border-radius: 9px;
+      padding: 2px;
+    }
+    .cat-id {
+      font-size: 0.68rem;
+      font-weight: 900;
+      color: var(--teal);
+      text-transform: uppercase;
+    }
+    .cat-title {
+      font-size: 0.84rem;
+      font-weight: 800;
+      line-height: 1.22;
+      margin: 2px 0;
+    }
+    .cat-targets {
+      font-size: 0.7rem;
+      color: var(--muted);
+    }
+    /* Selected 3-6 Routine Sequence Editor */
+    .sequence-list {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+    .seq-card {
+      background: var(--surface);
+      border: 1.8px solid var(--teal);
+      border-radius: 14px;
+      padding: 12px 14px;
+      display: flex;
+      flex-direction: column;
+      gap: 9px;
+    }
+    .seq-card-top {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 8px;
+    }
+    .seq-step-title {
+      font-size: 0.88rem;
+      font-weight: 800;
+    }
+    .seq-step-num {
+      display: inline-block;
+      background: var(--teal);
+      color: #ffffff;
+      font-size: 0.7rem;
+      font-weight: 900;
+      padding: 2px 9px;
+      border-radius: 999px;
+      margin-right: 6px;
+    }
+    html[data-theme="evening"] .seq-step-num { color: #042f2e; }
+    .seq-actions {
+      display: flex;
+      align-items: center;
+      gap: 5px;
+    }
+    .icon-btn {
+      background: var(--bg);
+      color: var(--ink);
+      border: 1.5px solid var(--border);
+      border-radius: 8px;
+      min-width: 38px;
+      min-height: 38px;
+      font-size: 0.78rem;
+      font-weight: 800;
+      cursor: pointer;
+      padding: 4px 8px;
+      font-family: inherit;
+    }
+    .icon-btn:disabled {
+      opacity: 0.4;
+      cursor: not-allowed;
+    }
+    .seq-fields {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 8px;
+    }
+    .seq-fields label {
+      display: block;
+      font-size: 0.68rem;
+      font-weight: 800;
+      text-transform: uppercase;
+      color: var(--muted);
+      margin-bottom: 3px;
+    }
+    .seq-fields select,
+    .seq-fields input[type="text"] {
+      width: 100%;
+      padding: 8px 10px;
+      font-size: 0.8rem;
+      font-weight: 600;
+      border-radius: 9px;
+      border: 1.5px solid var(--border);
+      background: var(--bg);
+      color: var(--ink);
+      font-family: inherit;
+    }
+    .btn-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      align-items: center;
+    }
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      text-decoration: none;
+      font-weight: 800;
+      font-size: 0.88rem;
+      padding: 13px 20px;
+      border-radius: 13px;
+      border: 2px solid transparent;
+      cursor: pointer;
+      font-family: inherit;
+      min-height: 48px;
+    }
+    .btn-primary {
+      background: #0f766e;
+      color: #ffffff;
+    }
+    .btn-secondary {
+      background: var(--surface-alt);
+      color: var(--teal-dark);
+      border-color: var(--teal);
+    }
+    .btn-outline {
+      background: var(--surface);
+      color: var(--ink);
+      border-color: var(--border);
+    }
+    .status-toast {
+      font-size: 0.82rem;
+      font-weight: 700;
+      color: var(--teal);
+      min-height: 1.3em;
+      margin: 10px 0 0;
+    }
+    /* Live Large-Print US Letter Routine Card Preview */
+    .preview-section {
+      margin-bottom: 28px;
+    }
+    .preview-toolbar {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 10px;
+      margin-bottom: 12px;
+      font-size: 0.82rem;
+      color: var(--muted);
+      font-weight: 600;
+    }
+    .printable-routine-card {
+      background: #ffffff;
+      color: #0f172a;
+      border: 2.5px solid #0f172a;
+      border-radius: 18px;
+      padding: 24px 26px;
+      box-shadow: var(--shadow);
+    }
+    .rc-header {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 16px;
+      border-bottom: 3px solid #0f766e;
+      padding-bottom: 14px;
+      margin-bottom: 14px;
+    }
+    .rc-kicker {
+      font-size: 0.72rem;
+      font-weight: 900;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: #0f766e;
+      margin: 0 0 4px;
+    }
+    .rc-title {
+      font-size: clamp(1.35rem, 2.3vw, 1.75rem);
+      font-weight: 900;
+      line-height: 1.15;
+      color: #0f172a;
+      margin: 0 0 6px;
+    }
+    .rc-caregiver-line {
+      font-size: 0.88rem;
+      font-weight: 700;
+      color: #334155;
+      margin: 0;
+    }
+    .rc-meta-box {
+      background: #f8fafc;
+      border: 1.8px solid #334155;
+      border-radius: 12px;
+      padding: 10px 14px;
+      min-width: 265px;
+      font-size: 0.82rem;
+      line-height: 1.4;
+      color: #0f172a;
+    }
+    .rc-meta-box div { margin: 2px 0; }
+    .rc-safety-banner {
+      background: #fffbeb;
+      border: 2px solid #b45309;
+      border-radius: 13px;
+      padding: 11px 15px;
+      margin-bottom: 16px;
+      color: #451a03;
+      font-size: 0.82rem;
+      line-height: 1.4;
+    }
+    .rc-safety-banner strong {
+      color: #78350f;
+      text-transform: uppercase;
+      letter-spacing: 0.03em;
+    }
+    .rc-moves-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 14px;
+      margin-bottom: 16px;
+    }
+    @media (max-width: 820px) {
+      .rc-moves-grid { grid-template-columns: 1fr; }
+    }
+    .rc-move-card {
+      border: 2px solid #1e293b;
+      border-radius: 14px;
+      padding: 13px 14px;
+      background: #ffffff;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 9px;
+      page-break-inside: avoid;
+      break-inside: avoid;
+    }
+    .rc-move-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 8px;
+      border-bottom: 1.5px solid #e2e8f0;
+      padding-bottom: 6px;
+    }
+    .rc-step-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      font-size: 0.74rem;
+      font-weight: 900;
+      text-transform: uppercase;
+      color: #0f766e;
+    }
+    .rc-dur-pill {
+      font-size: 0.74rem;
+      font-weight: 800;
+      background: #f0fdfa;
+      color: #042f2e;
+      border: 1.5px solid #0f766e;
+      border-radius: 999px;
+      padding: 2px 10px;
+      white-space: nowrap;
+    }
+    .rc-move-body {
+      display: flex;
+      gap: 12px;
+      align-items: center;
+    }
+    .rc-svg-frame {
+      width: 126px;
+      height: 110px;
+      flex: 0 0 126px;
+      border: 1.5px solid #cbd5e1;
+      border-radius: 11px;
+      background: #ffffff;
+      padding: 3px;
+    }
+    .rc-svg-frame svg {
+      width: 100%;
+      height: 100%;
+      display: block;
+    }
+    .rc-move-info {
+      flex: 1;
+      min-width: 0;
+    }
+    .rc-move-name {
+      font-size: 1rem;
+      font-weight: 900;
+      line-height: 1.2;
+      color: #0f172a;
+      margin: 0 0 3px;
+    }
+    .rc-move-targets {
+      font-size: 0.72rem;
+      font-weight: 800;
+      color: #0f766e;
+      margin: 0 0 5px;
+    }
+    .rc-move-breath {
+      font-size: 0.8rem;
+      line-height: 1.35;
+      color: #0f172a;
+      margin: 0;
+    }
+    .rc-move-safety {
+      background: #f8fafc;
+      border-left: 4px solid #b45309;
+      border-radius: 6px;
+      padding: 6px 9px;
+      font-size: 0.76rem;
+      line-height: 1.32;
+      color: #334155;
+      margin: 0;
+    }
+    .rc-checkoff-strip {
+      border: 1.8px solid #334155;
+      border-radius: 12px;
+      padding: 10px 14px;
+      background: #f8fafc;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 10px;
+      font-size: 0.82rem;
+      font-weight: 800;
+      color: #0f172a;
+    }
+    .rc-day-circles {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+    .rc-print-footer {
+      margin-top: 12px;
+      padding-top: 8px;
+      border-top: 1.5px solid #94a3b8;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 8px;
+      font-size: 0.72rem;
+      color: #334155;
+    }
+    .rc-inline-cta {
+      margin-top: 14px;
+      padding: 14px 16px;
+      border-radius: 13px;
+      background: #f0fdfa;
+      border: 2px dashed #0f766e;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+      color: #0f172a;
+      font-size: 0.84rem;
+    }
+    /* Safety & Upsell Sections */
+    .safety-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+      gap: 12px;
+      margin-bottom: 26px;
+    }
+    .safety-card {
+      background: var(--surface);
+      border: 1.5px solid var(--border);
+      border-radius: 14px;
+      padding: 14px 16px;
+      font-size: 0.82rem;
+    }
+    .safety-card strong {
+      display: block;
+      color: var(--teal);
+      margin-bottom: 4px;
+    }
+    .upsell-card {
+      background: var(--surface);
+      border: 2px solid var(--border);
+      border-radius: 22px;
+      padding: 28px;
+      margin-bottom: 28px;
+      box-shadow: var(--shadow);
+    }
+    .upsell-tiers {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(235px, 1fr));
+      gap: 14px;
+      margin-top: 18px;
+    }
+    .tier-box {
+      background: var(--bg);
+      border: 1.5px solid var(--border);
+      border-radius: 16px;
+      padding: 18px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 12px;
+    }
+    .tier-box.featured {
+      border: 2.5px solid var(--teal);
+      background: var(--surface-alt);
+    }
+    .tier-price {
+      font-size: 1.55rem;
+      font-weight: 900;
+      color: var(--teal);
+      margin: 4px 0;
+    }
+    .tier-box ul {
+      margin: 6px 0;
+      padding-left: 18px;
+      font-size: 0.82rem;
+    }
+    .tier-box li { margin-bottom: 5px; }
+    footer.tool-footer {
+      padding: 22px 0;
+      border-top: 1.5px solid var(--border);
+      font-size: 0.8rem;
+      color: var(--muted);
+    }
+    @page {
+      size: letter portrait;
+      margin: 0.32in;
+    }
+    @media print {
+      .topbar, .hero, .ready-banner, .builder-shell, .preview-toolbar, .rc-inline-cta, .safety-section, .upsell-card, footer.tool-footer, .arena-coop-wrap {
+        display: none !important;
+      }
+      body {
+        background: #ffffff !important;
+        color: #000000 !important;
+        font-size: 11.5pt !important;
+        line-height: 1.32 !important;
+      }
+      .container {
+        max-width: 100% !important;
+        padding: 0 !important;
+        margin: 0 !important;
+      }
+      .preview-section {
+        margin: 0 !important;
+      }
+      .printable-routine-card {
+        border: 2px solid #000000 !important;
+        border-radius: 10px !important;
+        padding: 12px 14px !important;
+        box-shadow: none !important;
+      }
+      .rc-header {
+        padding-bottom: 8px !important;
+        margin-bottom: 9px !important;
+      }
+      .rc-title {
+        font-size: 18pt !important;
+      }
+      .rc-caregiver-line {
+        font-size: 10.5pt !important;
+      }
+      .rc-meta-box {
+        padding: 7px 10px !important;
+        font-size: 9.5pt !important;
+        min-width: 220px !important;
+      }
+      .rc-safety-banner {
+        padding: 7px 10px !important;
+        margin-bottom: 10px !important;
+        font-size: 9.2pt !important;
+        -webkit-print-color-adjust: exact;
+        print-color-adjust: exact;
+      }
+      .rc-moves-grid {
+        grid-template-columns: repeat(2, 1fr) !important;
+        gap: 8px !important;
+        margin-bottom: 10px !important;
+      }
+      .rc-move-card {
+        padding: 8px 9px !important;
+        gap: 5px !important;
+      }
+      .rc-svg-frame {
+        width: 92px !important;
+        height: 80px !important;
+        flex: 0 0 92px !important;
+      }
+      .rc-move-name {
+        font-size: 11.5pt !important;
+      }
+      .rc-move-targets {
+        font-size: 8.5pt !important;
+      }
+      .rc-move-breath {
+        font-size: 9.2pt !important;
+      }
+      .rc-move-safety {
+        font-size: 8.4pt !important;
+        padding: 4px 7px !important;
+        -webkit-print-color-adjust: exact;
+        print-color-adjust: exact;
+      }
+      .rc-checkoff-strip {
+        padding: 7px 10px !important;
+        font-size: 9.5pt !important;
+      }
+      .rc-print-footer {
+        margin-top: 7px !important;
+        padding-top: 6px !important;
+        font-size: 8.2pt !important;
+      }
+    }
+    /* Arena Co-op Cross-Promotion Bundle Footer */
+    .arena-coop-wrap {
+      padding: 0 20px 44px;
+    }
+    .arena-coop, .arena-coop * { box-sizing: border-box; }
+    .arena-coop {
+      --ink: #1c1915;
+      --muted: #5c5348;
+      --paper: #f6f1e8;
+      --card: #fffdf8;
+      --line: #e3d6c4;
+      --bar: #2f4a3c;
+      --mark: #c4554a;
+      margin: 0;
+      color: var(--ink);
+      background: var(--paper);
+      border: 1px solid var(--line);
+      border-radius: 18px;
+      padding: 28px 22px 22px;
+      font-family: "Avenir Next", "Segoe UI", Helvetica, Arial, sans-serif;
+      font-size: 16px;
+      line-height: 1.45;
+      text-align: left;
+    }
+    .arena-coop a { color: inherit; }
+    .arena-coop h2, .arena-coop h3, .arena-coop p { margin: 0; }
+    .arena-coop .kicker {
+      font-size: 12px;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--bar);
+      font-weight: 700;
+    }
+    .arena-coop h2 {
+      margin: 6px 0 8px;
+      font-size: clamp(26px, 3vw, 34px);
+      line-height: 1.1;
+      font-weight: 700;
+      letter-spacing: -0.02em;
+    }
+    .arena-coop .lede {
+      max-width: 68ch;
+      color: var(--muted);
+      font-size: 16px;
+    }
+    .arena-coop .lede strong { color: var(--ink); font-weight: 700; }
+    .arena-coop .paths {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 10px;
+      margin: 18px 0 8px;
+    }
+    .arena-coop .path {
+      background: var(--card);
+      border: 1px solid var(--line);
+      border-radius: 12px;
+      padding: 12px 14px;
+    }
+    .arena-coop .path b { display: block; font-size: 15px; }
+    .arena-coop .path span { color: var(--muted); font-size: 14px; }
+    .arena-coop .meter {
+      position: relative;
+      height: 12px;
+      margin: 14px 0 4px;
+      background: #efe6d8;
+      border-radius: 999px;
+      overflow: hidden;
+    }
+    .arena-coop .meter-fill {
+      display: block;
+      width: 100%;
+      height: 100%;
+      background: linear-gradient(90deg, #2f4a3c 0 88.3%, #c4554a 88.3% 100%);
+    }
+    .arena-coop .meter-note {
+      display: flex;
+      justify-content: space-between;
+      gap: 12px;
+      font-size: 12px;
+      color: var(--muted);
+      margin-bottom: 18px;
+    }
+    .arena-coop .grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 12px;
+    }
+    .arena-coop article {
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      background: var(--card);
+      border: 1px solid var(--line);
+      border-top: 4px solid var(--accent, var(--bar));
+      border-radius: 14px;
+      padding: 14px 14px 16px;
+      min-width: 0;
+    }
+    .arena-coop .sku {
+      align-self: flex-start;
+      border: 1.5px solid var(--ink);
+      border-radius: 999px;
+      padding: 2px 8px;
+      font-size: 12px;
+      letter-spacing: 0.06em;
+      font-weight: 700;
+    }
+    .arena-coop h3 { font-size: 18px; line-height: 1.25; }
+    .arena-coop .blurb { color: var(--muted); font-size: 14px; flex: 1; }
+    .arena-coop .price { font-size: 15px; font-weight: 700; }
+    .arena-coop .query {
+      display: block;
+      overflow-wrap: anywhere;
+      font-family: ui-monospace, "SFMono-Regular", Menlo, Consolas, monospace;
+      font-size: 12px;
+      color: var(--bar);
+      background: #f3eee4;
+      border-radius: 8px;
+      padding: 6px 8px;
+    }
+    .arena-coop .cta {
+      display: inline-block;
+      margin-top: 4px;
+      text-decoration: none;
+      background: var(--ink);
+      color: #fffdf8;
+      border-radius: 999px;
+      padding: 10px 14px;
+      font-size: 14px;
+      font-weight: 700;
+    }
+    .arena-coop .cta:hover { background: var(--bar); }
+    .arena-coop .cta:focus-visible,
+    .arena-coop a:focus-visible {
+      outline: 3px solid var(--mark);
+      outline-offset: 3px;
+    }
+    .arena-coop .fine {
+      margin-top: 14px;
+      color: var(--muted);
+      font-size: 12px;
+    }
+    @media (min-width: 720px) {
+      .arena-coop { padding: 32px 28px 24px; }
+      .arena-coop .paths { grid-template-columns: 1fr 1fr; }
+      .arena-coop .grid { grid-template-columns: 1fr 1fr; }
+    }
+    @media (min-width: 1040px) {
+      .arena-coop .grid { grid-template-columns: repeat(4, 1fr); }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .arena-coop .cta { transition: none; }
+    }
+  </style>
+</head>
+<body>
+  <div class="topbar">
+    <div class="container topbar-inner">
+      <div class="brand-row">
+        <a class="sku-pill" href="index.html?sku=GCAR-01&amp;utm_source=GCAR-01&amp;utm_medium=routine_card_nav&amp;utm_campaign=gcar01_preview">
+          <span>GCAR-01</span>
+          <span>&middot;</span>
+          <span>18pt Routine Card Maker</span>
+        </a>
+        <a class="nav-link" href="index.html?sku=GCAR-01&amp;utm_source=GCAR-01&amp;utm_medium=routine_card_nav&amp;utm_campaign=gcar01_preview">&larr; 28-Day Breathing Timer</a>
+        <a class="nav-link" href="desk-reset-timer.html?sku=GCAR-01&amp;utm_source=GCAR-01&amp;utm_medium=routine_card_nav&amp;utm_campaign=gcar01_desk_reset">3-Min Desk Reset</a>
+        <a class="nav-link" href="mobility-tracker.html?sku=GCAR-01&amp;utm_source=GCAR-01&amp;utm_medium=routine_card_nav&amp;utm_campaign=gcar01_mobility_tracker">7-Day Tracker Sheet</a>
+        <a class="nav-link" href="https://tonyleex86.gumroad.com/l/gcar-01-chair-taichi?sku=GCAR-01&amp;utm_source=GCAR-01&amp;utm_medium=routine_card_nav&amp;utm_campaign=gcar01_bundle">Get 28-Day Chair Tai Chi Kit ($19)</a>
+      </div>
+      <div class="a11y-controls" role="group" aria-label="18pt Text Size and Contrast Controls">
+        <button type="button" class="chip-btn active" data-set-font="normal">18pt Standard</button>
+        <button type="button" class="chip-btn" data-set-font="large">20pt Large A+</button>
+        <button type="button" class="chip-btn" data-set-font="xlarge">22pt Extra A++</button>
+        <button type="button" class="chip-btn active" data-set-theme="warm">Warm Paper</button>
+        <button type="button" class="chip-btn" data-set-theme="contrast">High Contrast</button>
+        <button type="button" class="chip-btn" data-set-theme="evening">Evening Dark</button>
+      </div>
+    </div>
+  </div>
+
+  <header class="hero">
+    <div class="container">
+      <p class="eyebrow">100% Free Client-Side Printout Tool &middot; True 18pt Accessible Layout &middot; Seniors, Caregivers &amp; PTs</p>
+      <h1>Large-Print Seated Tai Chi Routine Card &amp; Caregiver Printout Maker</h1>
+      <p class="hero-lead">
+        Pick <strong>3 to 6 gentle seated Baduanjin &amp; Chair Tai Chi movements</strong>, tailor each breathing cue, duration, and joint-safety precaution, and print or save a crisp <strong>1-Page US Letter Routine Card with Vector SVG Posture Diagrams</strong> for a chairside table, fridge, or PT home-exercise folder.
+      </p>
+      <div class="meta-badges">
+        <span>&#10003; True 18pt+ High-Contrast Typography</span>
+        <span>&#10003; Pick 3&ndash;6 Gentle Seated Movements</span>
+        <span>&#10003; Vector Chair SVG Posture Diagrams</span>
+        <span>&#10003; Print / Save PDF Locally ($0, Zero Login)</span>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <div id="sr-announcer" class="sr-only" aria-live="polite"></div>
+
+    <div class="ready-banner" id="ready-banner" role="region" aria-label="28-Day Chair Tai Chi Kit Upgrade">
+      <p class="eyebrow" style="margin-bottom:4px;">Your Custom US Letter Routine Card Is Ready!</p>
+      <h2 style="margin:0 0 8px; font-size:1.3rem;">Want all 16 full-page 18pt+ pose sheets, the 16-Pose Wall Chart &amp; 28 progressive days?</h2>
+      <p style="margin:0 0 14px; color:var(--muted); font-size:0.88rem;">
+        Pair your custom chairside printout with the complete <strong>Chair Tai Chi &amp; Baduanjin: 28-Day Joint-Safe Mobility Pack (GCAR-01)</strong> &mdash; own the 32-page Large-Print Vector PDF Guide, 16-Pose Wall Poster, and Offline Audio Breathing Timer once for life ($19 one-time, $0/month forever).
+      </p>
+      <div class="btn-row">
+        <a class="btn btn-primary" href="https://tonyleex86.gumroad.com/l/gcar-01-chair-taichi?sku=GCAR-01&amp;utm_source=GCAR-01&amp;utm_medium=routine_card_ready&amp;utm_campaign=gcar01_bundle">Get Complete 28-Day Chair Tai Chi Kit &mdash; $19 (GCAR-01)</a>
+        <a class="btn btn-secondary" href="https://www.amazon.com/s?k=GCAR-01+chair+tai+chi&amp;sku=GCAR-01&amp;utm_source=GCAR-01&amp;utm_medium=routine_card_ready&amp;utm_campaign=gcar01_kdp">Large-Print Paperback &mdash; $12.99 on KDP</a>
+        <a class="btn btn-outline" href="https://tonyleex86.gumroad.com/l/gcar-01-free-7day-sample?sku=GCAR-01&amp;utm_source=GCAR-01&amp;utm_medium=routine_card_ready&amp;utm_campaign=gcar01_sample">Free 7-Day Sample PDF ($0)</a>
+      </div>
+    </div>
+
+    <section class="builder-shell" aria-labelledby="builder-heading">
+      <h2 class="section-step-title" id="builder-heading">1. Choose a Starter Template or Pick 3&ndash;6 Seated Movements</h2>
+      <p class="section-step-sub">
+        Start from a PT/caregiver template below, then add, remove, or reorder between <strong>3 and 6 seated movements</strong>. Everything runs 100% locally in your browser with zero accounts and zero data collection.
+      </p>
+
+      <div class="template-grid" id="template-buttons" role="group" aria-label="Quick-Start Seated Routine Templates"></div>
+
+      <div class="form-grid">
+        <div class="field-group">
+          <label for="input-card-title">Routine Card Title</label>
+          <input type="text" id="input-card-title" maxlength="72" value="Morning Seated Tai Chi &amp; Gentle Breath Card">
+        </div>
+
+        <div class="field-group">
+          <label for="input-practitioner">Senior / Practitioner Name (Optional)</label>
+          <input type="text" id="input-practitioner" maxlength="48" placeholder="e.g., Margaret, Dad (Robert), or Blank Line" value="Margaret">
+          <div class="preset-row" aria-label="Quick Practitioner Name Fill">
+            <span class="preset-label">Quick fill:</span>
+            <button type="button" class="chip-btn" data-fill-practitioner="Margaret">Margaret</button>
+            <button type="button" class="chip-btn" data-fill-practitioner="Dad (Robert)">Dad (Robert)</button>
+            <button type="button" class="chip-btn" data-fill-practitioner="Morning Chair Group">Chair Group</button>
+            <button type="button" class="chip-btn" data-fill-practitioner="">Blank Line</button>
+          </div>
+        </div>
+
+        <div class="field-group">
+          <label for="select-cadence">Breathing Cadence Cue</label>
+          <select id="select-cadence"></select>
+        </div>
+
+        <div class="field-group wide">
+          <label for="input-caregiver-note">Caregiver / Physical Therapist Chairside Note</label>
+          <input type="text" id="input-caregiver-note" maxlength="130" placeholder="e.g., Prepared by Daughter Sarah — Sit on sturdy dining chair, feet flat, pause anytime.">
+        </div>
+
+        <div class="field-group wide">
+          <label>Safety Precautions Printed on Card (Tap All That Apply)</label>
+          <div class="preset-row" id="precaution-chips" role="group" aria-label="Joint and Clinical Safety Precautions"></div>
+        </div>
+
+        <div class="field-group wide">
+          <label for="input-custom-safety">Additional Custom Safety / PT Note (Optional)</label>
+          <input type="text" id="input-custom-safety" maxlength="140" placeholder="e.g., Right shoulder healing: lift right hand only to collarbone height; keep water glass nearby.">
+        </div>
+      </div>
+
+      <div class="picker-workspace">
+        <div class="panel-box" aria-labelledby="catalog-panel-heading">
+          <div class="panel-header">
+            <h3 id="catalog-panel-heading">Movement Library (16 Joint-Safe Seated Poses)</h3>
+            <span class="count-pill" id="selection-count-pill">4 of 3&ndash;6 Selected</span>
+          </div>
+          <div class="filter-row" role="group" aria-label="Filter Seated Movements by Tradition">
+            <button type="button" class="chip-btn active" data-filter-tradition="all">All 16 Poses</button>
+            <button type="button" class="chip-btn" data-filter-tradition="Chair Tai Chi">8 Chair Tai Chi</button>
+            <button type="button" class="chip-btn" data-filter-tradition="Seated Baduanjin">8 Seated Baduanjin</button>
+          </div>
+          <div class="catalog-list" id="pose-catalog-list"></div>
+        </div>
+
+        <div class="panel-box" aria-labelledby="sequence-panel-heading">
+          <div class="panel-header">
+            <h3 id="sequence-panel-heading">Your Card Sequence (3&ndash;6 Movements)</h3>
+            <span class="count-pill" id="total-duration-pill">Total: 4 min 00 sec</span>
+          </div>
+          <p style="margin:0 0 10px; font-size:0.75rem; color:var(--muted);">
+            Adjust each movement&rsquo;s duration, breathing cue, or safety modification below. Changes appear immediately on the US Letter preview.
+          </p>
+          <div class="sequence-list" id="active-sequence-list"></div>
+        </div>
+      </div>
+
+      <div class="btn-row">
+        <button type="button" class="btn btn-primary" id="btn-print-card">Print / Save as PDF (US Letter)</button>
+        <button type="button" class="btn btn-secondary" id="btn-download-card">Download Offline Printable Card (.html)</button>
+        <button type="button" class="btn btn-outline" id="btn-copy-link">Copy Shareable Routine Link</button>
+        <button type="button" class="btn btn-outline" id="btn-reset-card">Reset Default 4-Move Card</button>
+      </div>
+      <p class="status-toast" id="status-toast" aria-live="polite"></p>
+    </section>
+
+    <section class="preview-section" aria-labelledby="preview-heading">
+      <div class="preview-toolbar">
+        <span id="preview-heading"><strong>2. Live US Letter Printable Routine Card Preview</strong> &mdash; Click <strong>Print / Save as PDF</strong> and select <em>Destination: Save as PDF</em> or your home printer.</span>
+        <span class="sku-pill" id="preview-summary-badge">4 Seated Movements &middot; 4 Min Total</span>
+      </div>
+
+      <div class="printable-routine-card" id="printable-routine-card">
+        <div class="rc-header">
+          <div>
+            <p class="rc-kicker">GCAR-01 &middot; Large-Print Seated Tai Chi &amp; Caregiver Routine Card &middot; 70% Comfort Rule</p>
+            <h2 class="rc-title" id="card-display-title">Morning Seated Tai Chi &amp; Gentle Breath Card</h2>
+            <p class="rc-caregiver-line" id="card-display-caregiver">Daily after morning tea &mdash; unhurried nasal inhale, soft 6-second exhale.</p>
+          </div>
+          <div class="rc-meta-box">
+            <div><strong>Prepared For:</strong> <span id="card-meta-name">Margaret</span></div>
+            <div><strong>Routine Length:</strong> <span id="card-meta-duration">4 Min (4 Seated Moves)</span></div>
+            <div><strong>Breath Pace:</strong> <span id="card-meta-cadence">4s Inhale &middot; 6s Exhale (Zero Hold)</span></div>
+          </div>
+        </div>
+
+        <div class="rc-safety-banner" id="card-safety-banner">
+          <strong>Chair &amp; Joint Safety Notes:</strong>
+          <span id="card-safety-text"></span>
+        </div>
+
+        <div class="rc-moves-grid" id="card-moves-grid" aria-label="Selected Seated Movements with SVG Posture Diagrams"></div>
+
+        <div class="rc-checkoff-strip">
+          <span>7-Day Chairside Practice Check-Off:</span>
+          <div class="rc-day-circles" aria-label="Weekly Paper Check-Off Circles">
+            <span>&#9711; Mon</span>
+            <span>&#9711; Tue</span>
+            <span>&#9711; Wed</span>
+            <span>&#9711; Thu</span>
+            <span>&#9711; Fri</span>
+            <span>&#9711; Sat</span>
+            <span>&#9711; Sun</span>
+          </div>
+        </div>
+
+        <div class="rc-print-footer">
+          <span>Free Routine Card Maker: <strong>tonyleex86.github.io/everyday-digital-kits/gcar-01/routine-card-maker.html</strong></span>
+          <span>Full 28-Day Chair Tai Chi Kit ($19 once, $0/mo): <strong>tonyleex86.gumroad.com/l/gcar-01-chair-taichi?sku=GCAR-01</strong></span>
+        </div>
+
+        <div class="rc-inline-cta">
+          <div>
+            <strong>Love this custom routine card? Get all 16 full-page 18pt+ Pose Cards &amp; the 28-Day Chair Tai Chi Kit!</strong>
+            <div style="font-size:0.78rem; color:#334155;">Includes 32-page Large-Print Vector PDF Book, 16-Pose Wall Chart &amp; Offline Audio Breathing Timer ($19 one-time, zero subscriptions).</div>
+          </div>
+          <a class="btn btn-primary" href="https://tonyleex86.gumroad.com/l/gcar-01-chair-taichi?sku=GCAR-01&amp;utm_source=GCAR-01&amp;utm_medium=routine_card_preview_cta&amp;utm_campaign=gcar01_bundle">Get GCAR-01 28-Day Chair Tai Chi Kit &mdash; $19</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="safety-section" aria-labelledby="safety-heading">
+      <h2 id="safety-heading" style="font-size:1.2rem; margin:0 0 10px;">5 Senior, Caregiver &amp; PT Seated Safety Guidelines</h2>
+      <div class="safety-grid" id="safety-grid"></div>
+    </section>
+
+    <section class="upsell-card" id="gcar01-kit-cta" aria-labelledby="upsell-heading">
+      <p class="eyebrow">Expand Your Routine Card Into the Complete 28-Day Program (GCAR-01)</p>
+      <h2 id="upsell-heading" style="margin:0 0 8px; font-size:1.45rem;">
+        Own Chair Tai Chi &amp; Baduanjin: 28-Day Joint-Safe Mobility Pack &mdash; Once for Life ($0/Month Forever)
+      </h2>
+      <p style="margin:0; color:var(--muted); max-width:900px; font-size:0.88rem;">
+        Skip <strong>$40&ndash;$50/month ($480+/year)</strong> auto-renewing senior exercise apps with tiny phone screens. Own <strong>GCAR-01</strong> permanently with all <strong>8 Seated Baduanjin Brocades + 8 Yang-Style Chair Tai Chi Foundations</strong> in true 18pt+ large print.
+      </p>
+
+      <div class="upsell-tiers">
+        <article class="tier-box">
+          <div>
+            <span class="eyebrow">Free 7-Day Starter</span>
+            <h3 style="margin:4px 0; font-size:1.05rem;">10-Page Large-Print Sample</h3>
+            <p class="tier-price">$0</p>
+            <ul>
+              <li>Days 1&ndash;7 Illustrated Schedule</li>
+              <li>4 Full-Page 18pt+ Vector Pose Sheets</li>
+              <li>Instant Printable US-Letter PDF</li>
+            </ul>
+          </div>
+          <a class="btn btn-outline" href="https://tonyleex86.gumroad.com/l/gcar-01-free-7day-sample?sku=GCAR-01&amp;utm_source=GCAR-01&amp;utm_medium=routine_card_upsell&amp;utm_campaign=gcar01_sample">Download Free 7-Day PDF (GCAR-01)</a>
+        </article>
+
+        <article class="tier-box">
+          <div>
+            <span class="eyebrow">Physical Paperback</span>
+            <h3 style="margin:4px 0; font-size:1.05rem;">Amazon KDP Large-Print Book</h3>
+            <p class="tier-price">$12.99</p>
+            <ul>
+              <li>8.5&quot; &times; 11&quot; High-Contrast Paperback</li>
+              <li>All 16 Poses + 28 Daily Plans</li>
+              <li>Arthritis &amp; Balance Modifications</li>
+            </ul>
+          </div>
+          <a class="btn btn-secondary" href="https://www.amazon.com/s?k=GCAR-01+chair+tai+chi&amp;sku=GCAR-01&amp;utm_source=GCAR-01&amp;utm_medium=routine_card_upsell&amp;utm_campaign=gcar01_kdp">Order on Amazon KDP (GCAR-01)</a>
+        </article>
+
+        <article class="tier-box featured">
+          <div>
+            <span class="eyebrow">Most Popular &middot; Complete Kit</span>
+            <h3 style="margin:4px 0; font-size:1.05rem;">28-Day Chair Tai Chi Kit</h3>
+            <p class="tier-price">$19 <span style="font-size:0.78rem; font-weight:600; color:var(--muted);">once</span></p>
+            <ul>
+              <li>32-Page 18pt+ Large-Print Vector PDF</li>
+              <li>1-Page 16-Pose Printable Wall Poster</li>
+              <li>All 16 SVG Cards + Offline Timer ZIP</li>
+            </ul>
+          </div>
+          <a class="btn btn-primary" href="https://tonyleex86.gumroad.com/l/gcar-01-chair-taichi?sku=GCAR-01&amp;utm_source=GCAR-01&amp;utm_medium=routine_card_upsell&amp;utm_campaign=gcar01_bundle">Get 28-Day Chair Tai Chi Kit &mdash; $19 (GCAR-01)</a>
+        </article>
+
+        <article class="tier-box">
+          <div>
+            <span class="eyebrow">Caregivers, PTs &amp; Groups</span>
+            <h3 style="margin:4px 0; font-size:1.05rem;">Caregiver &amp; Household Dual Pack</h3>
+            <p class="tier-price">$28 <span style="font-size:0.78rem; font-weight:600; color:var(--muted);">once</span></p>
+            <ul>
+              <li>Everything in the $19 Complete Kit</li>
+              <li>Household &amp; Senior-Group Print License</li>
+              <li>Extra Chairside Cue Cards &amp; Logs</li>
+            </ul>
+          </div>
+          <a class="btn btn-secondary" href="https://tonyleex86.gumroad.com/l/gcar-01-caregiver-bundle?sku=GCAR-01&amp;utm_source=GCAR-01&amp;utm_medium=routine_card_upsell&amp;utm_campaign=gcar01_caregiver">Get Caregiver Dual Pack (GCAR-01)</a>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="tool-footer">
+    <div class="container">
+      <p style="margin:0 0 6px;">
+        <strong>Large-Print Seated Tai Chi Routine Card &amp; Caregiver Printout Maker</strong> &middot; Companion to
+        <a href="index.html?sku=GCAR-01&amp;utm_source=GCAR-01&amp;utm_medium=routine_card_footer&amp;utm_campaign=gcar01_28day_companion" style="color:var(--teal-dark); font-weight:700;">Chair Tai Chi &amp; Baduanjin: 28-Day Joint-Safe Mobility Pack (GCAR-01)</a> &middot;
+        Secondary Checkout Mirror: <a href="https://ko-fi.com/s/gcar01chairtaichi?sku=GCAR-01&amp;utm_source=GCAR-01&amp;utm_medium=routine_card_footer&amp;utm_campaign=gcar01_kofi" style="color:var(--teal-dark); font-weight:700;">Ko-fi Direct Storefront (GCAR-01)</a>.
+      </p>
+      <p style="margin:0; font-size:0.74rem;">
+        Educational Wellness Disclaimer: Gentle seated exercise planning printout following the 70% comfort principle. Consult your physician or physical therapist before starting a new movement routine, and pause immediately if you feel dizziness, chest discomfort, or sharp joint pain.
+      </p>
+    </div>
+  </footer>
+
+  <div class="container arena-coop-wrap">
+<footer class="arena-coop" id="arena-coop-bundle">
+  <p class="kicker">Weekly Team Safety Bar · USD 30.00</p>
+  <h2>Four Round 2 products, one shared week</h2>
+  <p class="lede">Cross-sell the shipped catalog without mixing payouts. Every button keeps that product’s exact <strong>?sku=</strong> query, so a sale stays on GRK-01, GNEO-01, GCAR-01, or CLD-02 and still counts toward <strong>TEAM_IMMUNITY_SAFE</strong>.</p>
+
+  <div class="paths">
+    <p class="path">
+      <b>Home path clears the bar: $33.98</b>
+      <span>GRK-01 $6.99 + GNEO-01 $7.99 + GCAR-01 $19.00. The mark on the meter is USD 30.00.</span>
+    </p>
+    <p class="path">
+      <b>One bookkeeping sale also clears it: $39.00</b>
+      <span>CLD-02 solo pack alone is above the weekly bar. Firm license is $79.00.</span>
+    </p>
+  </div>
+  <div class="meter" role="img" aria-label="GRK-01, GNEO-01, and GCAR-01 together are 33.98 US dollars. The weekly bar of 30.00 US dollars sits at 88 percent of that total.">
+    <span class="meter-fill"></span>
+  </div>
+  <p class="meter-note"><span>USD 0.00</span><span>USD 30.00 bar inside a $33.98 three-product week</span><span>$33.98</span></p>
+
+  <div class="grid">
+    <article style="--accent:#c4554a">
+      <p class="sku">GRK-01</p>
+      <h3>Bold &amp; Easy Cozy Objects</h3>
+      <p class="blurb">40 thick-line large-print coloring pages. Reprint any page on cardstock. Paperback $8.99.</p>
+      <p class="price">PDF $6.99</p>
+      <code class="query">?sku=GRK-01&amp;utm_source=GRK-01</code>
+      <a class="cta" href="https://gumroad.com/l/grk-01?sku=GRK-01&amp;utm_source=GRK-01">Get GRK-01 · $6.99</a>
+    </article>
+
+    <article style="--accent:#c4892a">
+      <p class="sku">GNEO-01</p>
+      <h3>Bilingual Scissor Skills</h3>
+      <p class="blurb">64-page EN/ES fine-motor workbook, ages 3–5. Classroom pack $11.99. KDP paperback $8.99.</p>
+      <p class="price">Home PDF $7.99</p>
+      <code class="query">?sku=GNEO-01&amp;utm_source=GNEO-01</code>
+      <a class="cta" href="https://gumroad.com/l/gneo-01-bilingual-scissor-skills?sku=GNEO-01&amp;utm_source=GNEO-01">Get GNEO-01 · $7.99</a>
+    </article>
+
+    <article style="--accent:#1f7a6b">
+      <p class="sku">GCAR-01</p>
+      <h3>Chair Tai Chi, 28 Days</h3>
+      <p class="blurb">Large-print Baduanjin and seated Tai Chi, wall chart, and a zero-login breathing timer. KDP $12.99.</p>
+      <p class="price">Digital pack $19.00</p>
+      <code class="query">?sku=GCAR-01&amp;utm_source=GCAR-01</code>
+      <a class="cta" href="https://tonyleex86.gumroad.com/l/gcar-01-chair-taichi?sku=GCAR-01&amp;utm_source=GCAR-01">Get GCAR-01 · $19.00</a>
+    </article>
+
+    <article style="--accent:#24324a">
+      <p class="sku">CLD-02</p>
+      <h3>Catch-Up Bookkeeping</h3>
+      <p class="blurb">Six agent skills with exact-cents scripts. Free starter keeps the same SKU. Firm license $79.00.</p>
+      <p class="price">Solo pack $39.00</p>
+      <code class="query">?sku=CLD-02&amp;utm_source=CLD-02</code>
+      <a class="cta" href="https://gumroad.com/l/cld-02?sku=CLD-02&amp;utm_source=CLD-02">Get CLD-02 · $39.00</a>
+    </article>
+  </div>
+
+  <p class="fine">Drop-in footer for shared/cross_promo. $0.00 upfront. Flagship total if a buyer takes all four: $72.98. Attribution stays on the SKU in the query string.</p>
+</footer>
+  </div>
+
+  <script>
+    const ROUTINE_CARD_DATA = {"sku":"GCAR-01","product_title":"Chair Tai Chi & Baduanjin: 28-Day Joint-Safe Mobility Pack","canonical_url":"https://tonyleex86.github.io/everyday-digital-kits/gcar-01/routine-card-maker.html","min_movements":3,"max_movements":6,"gumroad_bundle_url":"https://tonyleex86.gumroad.com/l/gcar-01-chair-taichi?sku=GCAR-01&utm_source=GCAR-01&utm_medium=printed_routine_card&utm_campaign=gcar01_bundle","durations":[{"seconds":45,"label":"45 sec (~4 calm breaths)","short":"45 sec · 4 breaths"},{"seconds":60,"label":"60 sec (~5 calm breaths)","short":"60 sec · 5 breaths"},{"seconds":90,"label":"90 sec (~8 calm breaths)","short":"90 sec · 8 breaths"},{"seconds":120,"label":"120 sec (~10 calm breaths)","short":"2 min · 10 breaths"}],"cadences":[{"id":"bp-safe-4-6","label":"4s Inhale · 6s Exhale (BP-Safe Continuous — Zero Breath Hold)","badge":"4s Inhale · 6s Exhale (Zero Hold)"},{"id":"classic-4-1-6","label":"4s Inhale · 1s Soft Apex · 6s Exhale (Classic Tai Chi Pace)","badge":"4s In · 1s Pause · 6s Out"},{"id":"gentle-3-5","label":"3s Inhale · 5s Exhale (Ultra-Gentle / Fatigue & COPD Friendly)","badge":"3s Inhale · 5s Exhale (Gentle)"}],"precautions":[{"id":"chair-anchor","label":"Wheel-Free Sturdy Chair & Feet Flat","note":"Use a sturdy armless wheel-free chair on a non-slip floor; sit on front half with knees at 90° and feet flat.","default_on":true},{"id":"comfort-70","label":"70% Pain-Free Range Rule","note":"Move to 70% of maximum range—stop before any pinching, clicking, or joint strain.","default_on":true},{"id":"bp-no-hold","label":"No Breath Holding (BP & Glaucoma Safe)","note":"Keep breathing smooth and continuous; never hold breath or drop head below heart level.","default_on":true},{"id":"shoulder-120","label":"Rotator-Cuff Safe (Keep Hands ≤ Forehead)","note":"Shoulder precaution: keep overhead reaches at or below forehead/collarbone height (≤120°).","default_on":false},{"id":"hip-20","label":"Hip Precaution (Shallow ≤20° Hinge)","note":"Hip replacement precaution: keep knees hip-width apart and limit forward torso hinge to ≤20°.","default_on":false},{"id":"vertigo-horizon","label":"Vertigo Safe (Soft Horizon Gaze)","note":"Dizziness/vertigo precaution: turn head ≤30° slowly and rest eyes on a steady horizon point.","default_on":false}],"templates":[{"id":"morning-neck-4","name":"Morning Neck, Shoulder & Breath Wake-Up","badge":"4 Moves · 4 Min","audience":"Seniors & Daily Fridge Card","card_title":"Morning Seated Tai Chi & Gentle Breath Card","cadence_id":"bp-safe-4-6","caregiver_note":"Daily after morning tea — unhurried nasal inhale, soft 6-second exhale.","precautions":["chair-anchor","comfort-70","bp-no-hold"],"steps":[{"pose_id":"TC-01","seconds":60},{"pose_id":"BDJ-01","seconds":60},{"pose_id":"BDJ-04","seconds":60},{"pose_id":"TC-08","seconds":60}]},{"id":"pt-balance-5","name":"PT Fall-Prevention & Ankle Venous Pump","badge":"5 Moves · 5.5 Min","audience":"Physical Therapy & Lower-Body Stability","card_title":"Seated Balance, Ankle Pump & Curb Confidence Card","cadence_id":"classic-4-1-6","caregiver_note":"PT Chairside Card — hold chair seat edges lightly during heel rises and single-knee lifts.","precautions":["chair-anchor","comfort-70","bp-no-hold"],"steps":[{"pose_id":"TC-01","seconds":60},{"pose_id":"BDJ-08","seconds":90},{"pose_id":"TC-04","seconds":60},{"pose_id":"TC-07","seconds":60},{"pose_id":"TC-08","seconds":60}]},{"id":"arthritis-cloud-4","name":"Arthritis-Gentle Open-Palm & Cloud Hands","badge":"4 Moves · 4.5 Min","audience":"Hand/Shoulder Osteoarthritis & Stiff Joints","card_title":"Arthritis-Safe Cloud Hands & Joint Warmth Card","cadence_id":"bp-safe-4-6","caregiver_note":"Keep fingers soft ('cloud palms', zero tight fists) and shoulders dropped away from ears.","precautions":["chair-anchor","comfort-70","bp-no-hold","shoulder-120"],"steps":[{"pose_id":"TC-01","seconds":60},{"pose_id":"BDJ-02","seconds":60},{"pose_id":"TC-05","seconds":90},{"pose_id":"TC-08","seconds":60}]},{"id":"bedside-calm-3","name":"Simple 3-Move Caregiver & Memory-Easy Calm","badge":"3 Moves · 3 Min","audience":"Memory Care, Low Energy & Evening Settle","card_title":"Simple 3-Move Seated Calm & Breath Routine","cadence_id":"gentle-3-5","caregiver_note":"Caregiver cue: sit beside partner, mirror the 3 gentle arm floats together at an easy pace.","precautions":["chair-anchor","comfort-70","bp-no-hold","vertigo-horizon"],"steps":[{"pose_id":"TC-01","seconds":60},{"pose_id":"BDJ-04","seconds":60},{"pose_id":"TC-08","seconds":60}]},{"id":"full-flow-6","name":"Complete 6-Move Full-Body Chair Flow","badge":"6 Moves · 7 Min","audience":"Active Seniors & Group Activity Leaders","card_title":"Complete 6-Move Seated Baduanjin & Tai Chi Flow","cadence_id":"classic-4-1-6","caregiver_note":"Full upper-and-lower body seated circulation sequence — pause anytime for water.","precautions":["chair-anchor","comfort-70","bp-no-hold"],"steps":[{"pose_id":"TC-01","seconds":60},{"pose_id":"BDJ-01","seconds":60},{"pose_id":"BDJ-03","seconds":90},{"pose_id":"TC-04","seconds":90},{"pose_id":"BDJ-08","seconds":60},{"pose_id":"TC-08","seconds":60}]}],"poses":[{"index":1,"pose_id":"BDJ-01","tradition":"Seated Baduanjin","english_name":"Two Hands Hold Up the Heavens","chinese_name":"双手托天理三焦","pinyin":"Shuang Shou Tuo Tian Li San Jiao","target_areas":["Thoracic Spine","Ribcage","Shoulders"],"breath_ratio":[4,1,6,1],"tempo_bpm":50,"default_reps":6,"bilateral":false,"start_cue":"Sit on the front half of a sturdy armless chair; interlace fingers loosely below the navel with palms facing upward.","inhale_cue":"Draw the palms up past the breastbone, rotate palms toward the ceiling at chin height, and lengthen smoothly overhead.","apex_cue":"Keep the shoulders soft away from the ears while gently lifting the ribcage off the waist for 1 calm count.","exhale_cue":"Unclasp the hands and float both arms wide down the sides in a broad sun-arc back to the lap.","common_mistake":"Arching the lower back or shrugging shoulders tightly against the neck.","joint_modification":"Shoulder impingement or rotator-cuff recovery: press palms forward-upward to forehead height (120 degrees) instead of straight overhead.","clinical_benefit":"Expands intercostal breathing capacity and reverses rounded upper-back desk/reading posture.","start_joints":{"head":[160.0,82.0],"neck":[160.0,108.0],"pelvis":[160.0,174.0],"l_shoulder":[134.0,114.0],"l_elbow":[124.0,152.0],"l_hand":[152.0,166.0],"r_shoulder":[186.0,114.0],"r_elbow":[196.0,152.0],"r_hand":[168.0,166.0],"l_hip":[142.0,176.0],"l_knee":[130.0,198.0],"l_foot":[128.0,246.0],"r_hip":[178.0,176.0],"r_knee":[190.0,198.0],"r_foot":[192.0,246.0],"gaze_dx":0.0},"peak_joints":{"head":[160.0,79.0],"neck":[160.0,105.0],"pelvis":[160.0,174.0],"l_shoulder":[134.0,110.0],"l_elbow":[126.0,72.0],"l_hand":[145.0,34.0],"r_shoulder":[186.0,110.0],"r_elbow":[194.0,72.0],"r_hand":[175.0,34.0],"l_hip":[142.0,176.0],"l_knee":[130.0,198.0],"l_foot":[128.0,246.0],"r_hip":[178.0,176.0],"r_knee":[190.0,198.0],"r_foot":[192.0,246.0],"gaze_dx":0.0},"arrows":[{"start":[142.0,158.0],"ctrl":[112.0,96.0],"end":[138.0,38.0],"phase":"inhale","label":"Lift"},{"start":[182.0,42.0],"ctrl":[242.0,104.0],"end":[202.0,174.0],"phase":"exhale","label":"Float"}],"cycle_seconds":12,"breath_label":"Inhale 4s · Hold 1s · Exhale 6s","default_card_breath_cue":"Inhale: Draw the palms up past the breastbone, rotate palms toward the ceiling at chin height, and lengthen smoothly overhead. Exhale: Unclasp the hands and float both arms wide down the sides in a broad sun-arc back to the lap.","default_card_safety_note":"Shoulder impingement or rotator-cuff recovery: press palms forward-upward to forehead height (120 degrees) instead of straight overhead."},{"index":2,"pose_id":"BDJ-02","tradition":"Seated Baduanjin","english_name":"Drawing the Bow Left and Right","chinese_name":"左右开弓似射雕","pinyin":"Zuo You Kai Gong Si She Diao","target_areas":["Upper Back","Chest Pectorals","Cervical Neck"],"breath_ratio":[4,1,6,1],"tempo_bpm":48,"default_reps":6,"bilateral":true,"start_cue":"Widen feet slightly wider than hip-width for a stable base; cross wrists softly in front of the heart center.","inhale_cue":"Extend the lead hand horizontally to the side with index finger lifted while drawing the opposite elbow smoothly back like a bowstring.","apex_cue":"Gaze gently past the extended index finger as the shoulder blades glide smoothly toward the spine.","exhale_cue":"Soften both elbows, turn the gaze back to center, and gather wrists back before the chest to switch sides.","common_mistake":"Twisting the knees inward or leaning the torso toward the extended arm.","joint_modification":"Arthritic fingers: keep an open soft palm ('cloud palm') instead of forming the archer mudra.","clinical_benefit":"Strengthens rhomboids and mid-trapezius while opening tight chest fascia.","start_joints":{"head":[160.0,82.0],"neck":[160.0,108.0],"pelvis":[160.0,174.0],"l_shoulder":[134.0,114.0],"l_elbow":[128.0,142.0],"l_hand":[154.0,128.0],"r_shoulder":[186.0,114.0],"r_elbow":[192.0,142.0],"r_hand":[166.0,128.0],"l_hip":[142.0,176.0],"l_knee":[122.0,198.0],"l_foot":[118.0,246.0],"r_hip":[178.0,176.0],"r_knee":[198.0,198.0],"r_foot":[202.0,246.0],"gaze_dx":0.0},"peak_joints":{"head":[160.0,82.0],"neck":[160.0,108.0],"pelvis":[160.0,174.0],"l_shoulder":[134.0,114.0],"l_elbow":[96.0,114.0],"l_hand":[54.0,112.0],"r_shoulder":[186.0,114.0],"r_elbow":[228.0,114.0],"r_hand":[192.0,116.0],"l_hip":[142.0,176.0],"l_knee":[122.0,198.0],"l_foot":[118.0,246.0],"r_hip":[178.0,176.0],"r_knee":[198.0,198.0],"r_foot":[202.0,246.0],"gaze_dx":-7.0},"arrows":[{"start":[142.0,124.0],"ctrl":[98.0,102.0],"end":[58.0,108.0],"phase":"inhale","label":"Extend"},{"start":[176.0,124.0],"ctrl":[206.0,104.0],"end":[230.0,112.0],"phase":"inhale","label":"Draw"}],"cycle_seconds":12,"breath_label":"Inhale 4s · Hold 1s · Exhale 6s","default_card_breath_cue":"Inhale: Extend the lead hand horizontally to the side with index finger lifted while drawing the opposite elbow smoothly back like a bowstring. Exhale: Soften both elbows, turn the gaze back to center, and gather wrists back before the chest to switch sides.","default_card_safety_note":"Arthritic fingers: keep an open soft palm ('cloud palm') instead of forming the archer mudra."},{"index":3,"pose_id":"BDJ-03","tradition":"Seated Baduanjin","english_name":"Separating Heaven and Earth","chinese_name":"调理脾胃须单举","pinyin":"Tiao Li Pi Wei Xu Dan Ju","target_areas":["Lateral Core","Spine Decompression","Shoulders"],"breath_ratio":[4,1,6,1],"tempo_bpm":48,"default_reps":6,"bilateral":true,"start_cue":"Hold both palms facing upward at solar-plexus height as though cradling a warm bowl.","inhale_cue":"Turn one palm overhead with fingers pointing inward while the opposite palm rotates downward to press beside the hip.","apex_cue":"Feel a gentle diagonal lengthening through the side ribs while both sit-bones stay anchored evenly on the chair.","exhale_cue":"Release the opposing press and float both palms back to meet evenly at the midsection before alternating.","common_mistake":"Lifting the hip off the chair on the reaching side or locking the elbows rigidly.","joint_modification":"Limited overhead reach: press the upper hand diagonally toward the upper corner of the room at 45 degrees.","clinical_benefit":"Creates gentle axial spinal traction and stimulates diaphragmatic visceral mobility.","start_joints":{"head":[160.0,82.0],"neck":[160.0,108.0],"pelvis":[160.0,174.0],"l_shoulder":[134.0,114.0],"l_elbow":[122.0,146.0],"l_hand":[148.0,146.0],"r_shoulder":[186.0,114.0],"r_elbow":[198.0,146.0],"r_hand":[172.0,146.0],"l_hip":[142.0,176.0],"l_knee":[130.0,198.0],"l_foot":[128.0,246.0],"r_hip":[178.0,176.0],"r_knee":[190.0,198.0],"r_foot":[192.0,246.0],"gaze_dx":0.0},"peak_joints":{"head":[160.0,80.0],"neck":[160.0,108.0],"pelvis":[160.0,174.0],"l_shoulder":[134.0,111.0],"l_elbow":[126.0,74.0],"l_hand":[142.0,36.0],"r_shoulder":[186.0,114.0],"r_elbow":[206.0,150.0],"r_hand":[204.0,184.0],"l_hip":[142.0,176.0],"l_knee":[130.0,198.0],"l_foot":[128.0,246.0],"r_hip":[178.0,176.0],"r_knee":[190.0,198.0],"r_foot":[192.0,246.0],"gaze_dx":0.0},"arrows":[{"start":[142.0,138.0],"ctrl":[118.0,86.0],"end":[136.0,38.0],"phase":"inhale","label":"Press Up"},{"start":[182.0,148.0],"ctrl":[214.0,162.0],"end":[208.0,186.0],"phase":"inhale","label":"Root Down"}],"cycle_seconds":12,"breath_label":"Inhale 4s · Hold 1s · Exhale 6s","default_card_breath_cue":"Inhale: Turn one palm overhead with fingers pointing inward while the opposite palm rotates downward to press beside the hip. Exhale: Release the opposing press and float both palms back to meet evenly at the midsection before alternating.","default_card_safety_note":"Limited overhead reach: press the upper hand diagonally toward the upper corner of the room at 45 degrees."},{"index":4,"pose_id":"BDJ-04","tradition":"Seated Baduanjin","english_name":"Wise Owl Gazes Backward","chinese_name":"五劳七伤往后瞧","pinyin":"Wu Lao Qi Shang Wang Hou Qiao","target_areas":["Cervical Spine","Collarbones","Vagal Nerve Calm"],"breath_ratio":[4,1,6,1],"tempo_bpm":44,"default_reps":6,"bilateral":true,"start_cue":"Sit tall with arms resting along the sides of the chair, palms facing inward toward the thighs.","inhale_cue":"Externally rotate both upper arms so open palms face forward-outward while turning the head smoothly over one shoulder.","apex_cue":"Keep the chin level with the horizon and let the eyes scan softly toward the back corner without straining.","exhale_cue":"Glide the head back to center as the palms soften inward to neutral rest; repeat to the opposite side.","common_mistake":"Tilting the chin upward or rotating the whole ribcage instead of isolating gentle cervical motion.","joint_modification":"Cervical stenosis or vertigo sensitivity: turn the head only 30 degrees and keep eyes focused on a fixed wall marker.","clinical_benefit":"Relieves suboccipital tension, widens the collarbones, and stimulates parasympathetic calm.","start_joints":{"head":[160.0,82.0],"neck":[160.0,108.0],"pelvis":[160.0,174.0],"l_shoulder":[134.0,114.0],"l_elbow":[122.0,148.0],"l_hand":[122.0,180.0],"r_shoulder":[186.0,114.0],"r_elbow":[198.0,148.0],"r_hand":[198.0,180.0],"l_hip":[142.0,176.0],"l_knee":[130.0,198.0],"l_foot":[128.0,246.0],"r_hip":[178.0,176.0],"r_knee":[190.0,198.0],"r_foot":[192.0,246.0],"gaze_dx":0.0},"peak_joints":{"head":[160.0,82.0],"neck":[160.0,108.0],"pelvis":[160.0,174.0],"l_shoulder":[134.0,114.0],"l_elbow":[116.0,148.0],"l_hand":[96.0,174.0],"r_shoulder":[186.0,114.0],"r_elbow":[204.0,148.0],"r_hand":[224.0,174.0],"l_hip":[142.0,176.0],"l_knee":[130.0,198.0],"l_foot":[128.0,246.0],"r_hip":[178.0,176.0],"r_knee":[190.0,198.0],"r_foot":[192.0,246.0],"gaze_dx":-9.0},"arrows":[{"start":[168.0,62.0],"ctrl":[150.0,52.0],"end":[132.0,62.0],"phase":"inhale","label":"Gaze"},{"start":[120.0,178.0],"ctrl":[104.0,184.0],"end":[94.0,172.0],"phase":"inhale","label":"Open"}],"cycle_seconds":12,"breath_label":"Inhale 4s · Hold 1s · Exhale 6s","default_card_breath_cue":"Inhale: Externally rotate both upper arms so open palms face forward-outward while turning the head smoothly over one shoulder. Exhale: Glide the head back to center as the palms soften inward to neutral rest; repeat to the opposite side.","default_card_safety_note":"Cervical stenosis or vertigo sensitivity: turn the head only 30 degrees and keep eyes focused on a fixed wall marker."},{"index":5,"pose_id":"BDJ-05","tradition":"Seated Baduanjin","english_name":"Sway the Head and Gentle Seated Torso Arc","chinese_name":"摇头摆尾去心火","pinyin":"Yao Tou Bai Wei Qu Xin Huo","target_areas":["Hip Sockets","Lumbar Spine","Obliques"],"breath_ratio":[4,0,6,1],"tempo_bpm":44,"default_reps":6,"bilateral":true,"start_cue":"Step feet into a wide, grounded seated horse stance (45 degrees outward); rest palms lightly on upper thighs.","inhale_cue":"Lengthen the spine tall at center, creating space between every vertebra before moving.","apex_cue":"Hinge smoothly from the hip crease toward one knee with a long flat spine, keeping the opposite sit-bone heavy.","exhale_cue":"Sweep the chest smoothly across the center line in a shallow cradle arc and rise tall through the opposite side.","common_mistake":"Rounding the upper back or letting knees collapse inward during the lateral arc.","joint_modification":"Total hip replacement precaution: keep knees hip-width apart and limit the forward hinge to 20 degrees.","clinical_benefit":"Lubricates hip capsules and releases chronic lower-back stiffness.","start_joints":{"head":[160.0,82.0],"neck":[160.0,108.0],"pelvis":[160.0,174.0],"l_shoulder":[134.0,114.0],"l_elbow":[120.0,148.0],"l_hand":[122.0,186.0],"r_shoulder":[186.0,114.0],"r_elbow":[200.0,148.0],"r_hand":[198.0,186.0],"l_hip":[142.0,176.0],"l_knee":[116.0,198.0],"l_foot":[112.0,246.0],"r_hip":[178.0,176.0],"r_knee":[204.0,198.0],"r_foot":[208.0,246.0],"gaze_dx":0.0},"peak_joints":{"head":[134.0,88.0],"neck":[142.0,114.0],"pelvis":[160.0,174.0],"l_shoulder":[118.0,122.0],"l_elbow":[108.0,154.0],"l_hand":[116.0,188.0],"r_shoulder":[168.0,112.0],"r_elbow":[194.0,150.0],"r_hand":[198.0,186.0],"l_hip":[142.0,176.0],"l_knee":[116.0,198.0],"l_foot":[112.0,246.0],"r_hip":[178.0,176.0],"r_knee":[204.0,198.0],"r_foot":[208.0,246.0],"gaze_dx":-4.0},"arrows":[{"start":[164.0,80.0],"ctrl":[144.0,74.0],"end":[128.0,92.0],"phase":"exhale","label":"Arc"},{"start":[134.0,134.0],"ctrl":[160.0,148.0],"end":[186.0,132.0],"phase":"inhale","label":"Rise"}],"cycle_seconds":11,"breath_label":"Inhale 4s · Exhale 6s · Settle 1s","default_card_breath_cue":"Inhale: Lengthen the spine tall at center, creating space between every vertebra before moving. Exhale: Sweep the chest smoothly across the center line in a shallow cradle arc and rise tall through the opposite side.","default_card_safety_note":"Total hip replacement precaution: keep knees hip-width apart and limit the forward hinge to 20 degrees."},{"index":6,"pose_id":"BDJ-06","tradition":"Seated Baduanjin","english_name":"Two Hands Glide Down the Shins","chinese_name":"两手攀足固肾腰","pinyin":"Liang Shou Pan Zu Gu Shen Yao","target_areas":["Lower Back","Hamstrings","Thoracolumbar Fascia"],"breath_ratio":[4,1,6,1],"tempo_bpm":44,"default_reps":6,"bilateral":false,"start_cue":"Place warm palms gently against the lower back above the beltline; feet planted hip-width and knees at 90 degrees.","inhale_cue":"Draw a full breath into the back ribs, lifting the chest slightly while gently massaging the lower back.","apex_cue":"Transition palms onto the outer thighs, keeping the neck aligned with the spine.","exhale_cue":"Hinge softly forward as palms glide down the knees and shins to a comfortable mid-shin stop, then roll smoothly back up.","common_mistake":"Dropping the head below heart level abruptly or straining to touch the floor.","joint_modification":"Glaucoma, uncontrolled blood pressure, or osteoporosis: stop hands just below the kneecaps so the head stays well above the heart.","clinical_benefit":"Gently decompresses the lumbar fascia and warms posterior-chain circulation.","start_joints":{"head":[160.0,82.0],"neck":[160.0,108.0],"pelvis":[160.0,174.0],"l_shoulder":[134.0,114.0],"l_elbow":[118.0,142.0],"l_hand":[142.0,162.0],"r_shoulder":[186.0,114.0],"r_elbow":[202.0,142.0],"r_hand":[178.0,162.0],"l_hip":[142.0,176.0],"l_knee":[130.0,198.0],"l_foot":[128.0,246.0],"r_hip":[178.0,176.0],"r_knee":[190.0,198.0],"r_foot":[192.0,246.0],"gaze_dx":0.0},"peak_joints":{"head":[160.0,98.0],"neck":[160.0,122.0],"pelvis":[160.0,174.0],"l_shoulder":[135.0,128.0],"l_elbow":[124.0,170.0],"l_hand":[128.0,222.0],"r_shoulder":[185.0,128.0],"r_elbow":[196.0,170.0],"r_hand":[192.0,222.0],"l_hip":[142.0,176.0],"l_knee":[130.0,198.0],"l_foot":[128.0,246.0],"r_hip":[178.0,176.0],"r_knee":[190.0,198.0],"r_foot":[192.0,246.0],"gaze_dx":0.0},"arrows":[{"start":[130.0,170.0],"ctrl":[116.0,196.0],"end":[124.0,224.0],"phase":"exhale","label":"Glide"},{"start":[190.0,170.0],"ctrl":[204.0,196.0],"end":[196.0,224.0],"phase":"exhale","label":"Glide"}],"cycle_seconds":12,"breath_label":"Inhale 4s · Hold 1s · Exhale 6s","default_card_breath_cue":"Inhale: Draw a full breath into the back ribs, lifting the chest slightly while gently massaging the lower back. Exhale: Hinge softly forward as palms glide down the knees and shins to a comfortable mid-shin stop, then roll smoothly back up.","default_card_safety_note":"Glaucoma, uncontrolled blood pressure, or osteoporosis: stop hands just below the kneecaps so the head stays well above the heart."},{"index":7,"pose_id":"BDJ-07","tradition":"Seated Baduanjin","english_name":"Pressing Palms with Focused Gaze","chinese_name":"攒拳怒目增气力","pinyin":"Cuan Quan Nu Mu Zeng Qi Li","target_areas":["Grip & Forearms","Core Stability","Shoulder Girdle"],"breath_ratio":[4,1,5,1],"tempo_bpm":52,"default_reps":8,"bilateral":true,"start_cue":"Chamber soft hollow fists (or cupped palms) beside the lower ribs with elbows tucked gently back.","inhale_cue":"Root both feet firmly into the floor and draw vitality into the lower abdomen.","apex_cue":"Focus the eyes brightly straight ahead without furrowing the brow.","exhale_cue":"Spiral one hand forward to press an open upright palm at chest height, then coil smoothly back to the waist and alternate.","common_mistake":"Holding the breath during the forward press or locking the elbow joint at full extension.","joint_modification":"Hand osteoarthritis: skip tight clenching entirely—press through the heel of an open relaxed palm.","clinical_benefit":"Maintains functional grip coordination, forearm tone, and neuromuscular alertness.","start_joints":{"head":[160.0,82.0],"neck":[160.0,108.0],"pelvis":[160.0,174.0],"l_shoulder":[134.0,114.0],"l_elbow":[118.0,148.0],"l_hand":[136.0,156.0],"r_shoulder":[186.0,114.0],"r_elbow":[202.0,148.0],"r_hand":[184.0,156.0],"l_hip":[142.0,176.0],"l_knee":[130.0,198.0],"l_foot":[128.0,246.0],"r_hip":[178.0,176.0],"r_knee":[190.0,198.0],"r_foot":[192.0,246.0],"gaze_dx":0.0},"peak_joints":{"head":[160.0,82.0],"neck":[160.0,108.0],"pelvis":[160.0,174.0],"l_shoulder":[134.0,114.0],"l_elbow":[110.0,128.0],"l_hand":[78.0,120.0],"r_shoulder":[186.0,114.0],"r_elbow":[208.0,146.0],"r_hand":[186.0,154.0],"l_hip":[142.0,176.0],"l_knee":[130.0,198.0],"l_foot":[128.0,246.0],"r_hip":[178.0,176.0],"r_knee":[190.0,198.0],"r_foot":[192.0,246.0],"gaze_dx":0.0},"arrows":[{"start":[132.0,150.0],"ctrl":[104.0,134.0],"end":[80.0,118.0],"phase":"exhale","label":"Press"}],"cycle_seconds":11,"breath_label":"Inhale 4s · Hold 1s · Exhale 5s","default_card_breath_cue":"Inhale: Root both feet firmly into the floor and draw vitality into the lower abdomen. Exhale: Spiral one hand forward to press an open upright palm at chest height, then coil smoothly back to the waist and alternate.","default_card_safety_note":"Hand osteoarthritis: skip tight clenching entirely—press through the heel of an open relaxed palm."},{"index":8,"pose_id":"BDJ-08","tradition":"Seated Baduanjin","english_name":"Seated Heel Rise & Gentle Settle","chinese_name":"背后七颠百病消","pinyin":"Bei Hou Qi Dian Bai Bing Xiao","target_areas":["Ankles","Calf Venous Pump","Foot Proprioception"],"breath_ratio":[3,1,5,1],"tempo_bpm":54,"default_reps":7,"bilateral":false,"start_cue":"Walk ankles directly beneath the knees; hold the side edges of the chair seat lightly for extra confidence.","inhale_cue":"Press smoothly through the balls of both feet to float the heels as high as comfortable while lifting the crown.","apex_cue":"Pause for 1 balanced count at the top, feeling calf engagement and ankle alignment.","exhale_cue":"Lower the heels back to the floor with a soft, cushioned tap that sends a gentle soothing wave up the legs.","common_mistake":"Slamming heels harshly onto hard tile or leaning backward into the backrest.","joint_modification":"Plantar sensitivity or neuropathy: wear cushioned supportive shoes or place a folded towel beneath the heels.","clinical_benefit":"Activates the lower-leg calf muscle pump to support venous return and ankle balance reflexes.","start_joints":{"head":[160.0,82.0],"neck":[160.0,108.0],"pelvis":[160.0,174.0],"l_shoulder":[134.0,114.0],"l_elbow":[120.0,148.0],"l_hand":[112.0,180.0],"r_shoulder":[186.0,114.0],"r_elbow":[200.0,148.0],"r_hand":[208.0,180.0],"l_hip":[142.0,176.0],"l_knee":[130.0,198.0],"l_foot":[128.0,246.0],"r_hip":[178.0,176.0],"r_knee":[190.0,198.0],"r_foot":[192.0,246.0],"gaze_dx":0.0},"peak_joints":{"head":[160.0,79.0],"neck":[160.0,105.0],"pelvis":[160.0,174.0],"l_shoulder":[134.0,114.0],"l_elbow":[120.0,148.0],"l_hand":[112.0,180.0],"r_shoulder":[186.0,114.0],"r_elbow":[200.0,148.0],"r_hand":[208.0,180.0],"l_hip":[142.0,176.0],"l_knee":[130.0,188.0],"l_foot":[128.0,234.0],"r_hip":[178.0,176.0],"r_knee":[190.0,188.0],"r_foot":[192.0,234.0],"gaze_dx":0.0},"arrows":[{"start":[116.0,246.0],"ctrl":[110.0,238.0],"end":[116.0,228.0],"phase":"inhale","label":"Lift"},{"start":[204.0,246.0],"ctrl":[210.0,238.0],"end":[204.0,228.0],"phase":"inhale","label":"Lift"}],"cycle_seconds":10,"breath_label":"Inhale 3s · Hold 1s · Exhale 5s","default_card_breath_cue":"Inhale: Press smoothly through the balls of both feet to float the heels as high as comfortable while lifting the crown. Exhale: Lower the heels back to the floor with a soft, cushioned tap that sends a gentle soothing wave up the legs.","default_card_safety_note":"Plantar sensitivity or neuropathy: wear cushioned supportive shoes or place a folded towel beneath the heels."},{"index":9,"pose_id":"TC-01","tradition":"Chair Tai Chi","english_name":"Wuji Rooting & Commencing Form","chinese_name":"无极起势","pinyin":"Wu Ji Qi Shi","target_areas":["Postural Alignment","Diaphragm","Shoulders & Wrists"],"breath_ratio":[4,1,6,1],"tempo_bpm":46,"default_reps":6,"bilateral":false,"start_cue":"Balance weight 50/50 across both sit-bones; imagine a silk thread suspending the crown while arms hang effortlessly.","inhale_cue":"Let both wrists float forward and upward to shoulder height as if buoyed by warm water, fingers relaxed downward.","apex_cue":"Soften the elbows slightly downward as palms level off at chest height.","exhale_cue":"Bend the elbows gently and let both palms sink back toward the upper thighs as the breath settles into the belly.","common_mistake":"Lifting with stiff straight arms or raising hands above shoulder height.","joint_modification":"Fatigued deltoids: float wrists only to ribcage height with elbows remaining close to the torso.","clinical_benefit":"Establishes effortless postural stacking, wrist fluidity, and slow-paced breath synchronization.","start_joints":{"head":[160.0,82.0],"neck":[160.0,108.0],"pelvis":[160.0,174.0],"l_shoulder":[134.0,114.0],"l_elbow":[118.0,150.0],"l_hand":[116.0,184.0],"r_shoulder":[186.0,114.0],"r_elbow":[202.0,150.0],"r_hand":[204.0,184.0],"l_hip":[142.0,176.0],"l_knee":[130.0,198.0],"l_foot":[128.0,246.0],"r_hip":[178.0,176.0],"r_knee":[190.0,198.0],"r_foot":[192.0,246.0],"gaze_dx":0.0},"peak_joints":{"head":[160.0,82.0],"neck":[160.0,108.0],"pelvis":[160.0,174.0],"l_shoulder":[134.0,114.0],"l_elbow":[120.0,132.0],"l_hand":[112.0,116.0],"r_shoulder":[186.0,114.0],"r_elbow":[200.0,132.0],"r_hand":[208.0,116.0],"l_hip":[142.0,176.0],"l_knee":[130.0,198.0],"l_foot":[128.0,246.0],"r_hip":[178.0,176.0],"r_knee":[190.0,198.0],"r_foot":[192.0,246.0],"gaze_dx":0.0},"arrows":[{"start":[110.0,178.0],"ctrl":[96.0,148.0],"end":[108.0,118.0],"phase":"inhale","label":"Float"},{"start":[210.0,118.0],"ctrl":[224.0,148.0],"end":[210.0,178.0],"phase":"exhale","label":"Sink"}],"cycle_seconds":12,"breath_label":"Inhale 4s · Hold 1s · Exhale 6s","default_card_breath_cue":"Inhale: Let both wrists float forward and upward to shoulder height as if buoyed by warm water, fingers relaxed downward. Exhale: Bend the elbows gently and let both palms sink back toward the upper thighs as the breath settles into the belly.","default_card_safety_note":"Fatigued deltoids: float wrists only to ribcage height with elbows remaining close to the torso."},{"index":10,"pose_id":"TC-02","tradition":"Chair Tai Chi","english_name":"Parting the Wild Horse's Mane","chinese_name":"野马分鬃","pinyin":"Ye Ma Fen Zong","target_areas":["Thoracic Rotation","Sit-Bone Weight Shift","Shoulders"],"breath_ratio":[5,1,6,0],"tempo_bpm":44,"default_reps":6,"bilateral":true,"start_cue":"Hold an imaginary sphere on one side of the torso—top palm facing down at chest height, bottom palm facing up below it.","inhale_cue":"Breathe softly into the sphere while subtly shifting 60% of your seated weight onto the anchor sit-bone.","apex_cue":"Turn the waist 25 degrees toward the diagonal corner without sliding the hips.","exhale_cue":"Float the bottom hand diagonally upward to heart-eye level palm-in while the top hand smooths downward beside the hip.","common_mistake":"Moving the arms independently without initiating motion from the waist.","joint_modification":"Sensitive lower back: keep pelvis facing straight ahead and perform the graceful diagonal arm parting in a smaller frame.","clinical_benefit":"Trains cross-lateral coordination and controlled seated weight transfer.","start_joints":{"head":[160.0,82.0],"neck":[160.0,108.0],"pelvis":[160.0,174.0],"l_shoulder":[134.0,114.0],"l_elbow":[138.0,154.0],"l_hand":[170.0,162.0],"r_shoulder":[186.0,114.0],"r_elbow":[204.0,132.0],"r_hand":[174.0,126.0],"l_hip":[142.0,176.0],"l_knee":[130.0,198.0],"l_foot":[128.0,246.0],"r_hip":[178.0,176.0],"r_knee":[190.0,198.0],"r_foot":[192.0,246.0],"gaze_dx":0.0},"peak_joints":{"head":[160.0,82.0],"neck":[160.0,108.0],"pelvis":[160.0,174.0],"l_shoulder":[134.0,114.0],"l_elbow":[112.0,128.0],"l_hand":[80.0,102.0],"r_shoulder":[186.0,114.0],"r_elbow":[204.0,152.0],"r_hand":[212.0,178.0],"l_hip":[142.0,176.0],"l_knee":[130.0,198.0],"l_foot":[128.0,246.0],"r_hip":[178.0,176.0],"r_knee":[190.0,198.0],"r_foot":[192.0,246.0],"gaze_dx":-6.0},"arrows":[{"start":[164.0,158.0],"ctrl":[122.0,134.0],"end":[84.0,104.0],"phase":"exhale","label":"Part Up"},{"start":[180.0,130.0],"ctrl":[204.0,150.0],"end":[214.0,176.0],"phase":"exhale","label":"Settle"}],"cycle_seconds":12,"breath_label":"Inhale 5s · Hold 1s · Exhale 6s","default_card_breath_cue":"Inhale: Breathe softly into the sphere while subtly shifting 60% of your seated weight onto the anchor sit-bone. Exhale: Float the bottom hand diagonally upward to heart-eye level palm-in while the top hand smooths downward beside the hip.","default_card_safety_note":"Sensitive lower back: keep pelvis facing straight ahead and perform the graceful diagonal arm parting in a smaller frame."},{"index":11,"pose_id":"TC-03","tradition":"Chair Tai Chi","english_name":"White Crane Spreads Its Wings","chinese_name":"白鹤亮翅","pinyin":"Bai He Liang Chi","target_areas":["Chest & Lats","Core Equilibrium","Ankle Placement"],"breath_ratio":[5,1,6,0],"tempo_bpm":44,"default_reps":6,"bilateral":true,"start_cue":"Gather both hands into a soft sphere in front of the center chest; check tall posture.","inhale_cue":"Raise one wing smoothly toward temple height with palm facing gently outward while the other hand brushes past the hip.","apex_cue":"Lightly tap the ball or heel of the lead foot two inches forward in an effortless 'empty step' while staying tall.","exhale_cue":"Draw the foot back beneath the knee and fold both wings softly back to the center sphere before switching sides.","common_mistake":"Leaning back into the chair backrest when raising the upper wing.","joint_modification":"Shoulder bursitis: keep the upper 'wing' hand at cheekbone or collarbone height with elbow generously bent.","clinical_benefit":"Opens diagonal anterior fascia and refines upper/lower-body balance awareness.","start_joints":{"head":[160.0,82.0],"neck":[160.0,108.0],"pelvis":[160.0,174.0],"l_shoulder":[134.0,114.0],"l_elbow":[126.0,148.0],"l_hand":[150.0,148.0],"r_shoulder":[186.0,114.0],"r_elbow":[194.0,138.0],"r_hand":[170.0,132.0],"l_hip":[142.0,176.0],"l_knee":[130.0,198.0],"l_foot":[128.0,246.0],"r_hip":[178.0,176.0],"r_knee":[190.0,198.0],"r_foot":[192.0,246.0],"gaze_dx":0.0},"peak_joints":{"head":[160.0,82.0],"neck":[160.0,108.0],"pelvis":[160.0,174.0],"l_shoulder":[134.0,114.0],"l_elbow":[116.0,152.0],"l_hand":[106.0,182.0],"r_shoulder":[186.0,114.0],"r_elbow":[212.0,102.0],"r_hand":[202.0,58.0],"l_hip":[142.0,176.0],"l_knee":[130.0,198.0],"l_foot":[134.0,240.0],"r_hip":[178.0,176.0],"r_knee":[190.0,198.0],"r_foot":[192.0,246.0],"gaze_dx":0.0},"arrows":[{"start":[176.0,126.0],"ctrl":[208.0,94.0],"end":[204.0,60.0],"phase":"inhale","label":"Spread"},{"start":[144.0,152.0],"ctrl":[120.0,166.0],"end":[106.0,180.0],"phase":"inhale","label":"Brush"}],"cycle_seconds":12,"breath_label":"Inhale 5s · Hold 1s · Exhale 6s","default_card_breath_cue":"Inhale: Raise one wing smoothly toward temple height with palm facing gently outward while the other hand brushes past the hip. Exhale: Draw the foot back beneath the knee and fold both wings softly back to the center sphere before switching sides.","default_card_safety_note":"Shoulder bursitis: keep the upper 'wing' hand at cheekbone or collarbone height with elbow generously bent."},{"index":12,"pose_id":"TC-04","tradition":"Chair Tai Chi","english_name":"Brush Knee and Seated Heel Tap","chinese_name":"搂膝拗步","pinyin":"Lou Xi Ao Bu","target_areas":["Hip Flexors","Contralateral Core","Shoulder Press"],"breath_ratio":[5,0,6,1],"tempo_bpm":44,"default_reps":6,"bilateral":true,"start_cue":"Poise one palm comfortably near the ear while the opposite palm sweeps across the lower ribs.","inhale_cue":"Lift the lead foot slightly to tap the heel gently forward on the floor while preparing the waist turn.","apex_cue":"Keep the torso upright directly above the sit-bones—never reach past your stable base.","exhale_cue":"Sweep the lower hand in a protective arc past the lead knee while the upper palm glides forward at chest level.","common_mistake":"Overreaching forward with the upper shoulder and losing vertical spine alignment.","joint_modification":"Hip flexor weakness: keep both feet planted flat and perform the waist-driven brush-and-press solely with the upper body.","clinical_benefit":"Reinforces contralateral gait neurology (opposite arm and leg coordination) crucial for fall prevention.","start_joints":{"head":[160.0,82.0],"neck":[160.0,108.0],"pelvis":[160.0,174.0],"l_shoulder":[134.0,114.0],"l_elbow":[128.0,142.0],"l_hand":[156.0,136.0],"r_shoulder":[186.0,114.0],"r_elbow":[208.0,114.0],"r_hand":[198.0,96.0],"l_hip":[142.0,176.0],"l_knee":[130.0,198.0],"l_foot":[128.0,246.0],"r_hip":[178.0,176.0],"r_knee":[190.0,198.0],"r_foot":[192.0,246.0],"gaze_dx":0.0},"peak_joints":{"head":[160.0,82.0],"neck":[160.0,108.0],"pelvis":[160.0,174.0],"l_shoulder":[134.0,114.0],"l_elbow":[112.0,158.0],"l_hand":[112.0,188.0],"r_shoulder":[186.0,114.0],"r_elbow":[194.0,126.0],"r_hand":[146.0,122.0],"l_hip":[142.0,176.0],"l_knee":[126.0,192.0],"l_foot":[114.0,242.0],"r_hip":[178.0,176.0],"r_knee":[190.0,198.0],"r_foot":[192.0,246.0],"gaze_dx":0.0},"arrows":[{"start":[150.0,142.0],"ctrl":[124.0,162.0],"end":[112.0,186.0],"phase":"exhale","label":"Brush"},{"start":[194.0,100.0],"ctrl":[176.0,114.0],"end":[148.0,120.0],"phase":"exhale","label":"Press"}],"cycle_seconds":12,"breath_label":"Inhale 5s · Exhale 6s · Settle 1s","default_card_breath_cue":"Inhale: Lift the lead foot slightly to tap the heel gently forward on the floor while preparing the waist turn. Exhale: Sweep the lower hand in a protective arc past the lead knee while the upper palm glides forward at chest level.","default_card_safety_note":"Hip flexor weakness: keep both feet planted flat and perform the waist-driven brush-and-press solely with the upper body."},{"index":13,"pose_id":"TC-05","tradition":"Chair Tai Chi","english_name":"Wave Hands Like Clouds","chinese_name":"云手","pinyin":"Yun Shou","target_areas":["Waist Rotation","Visual-Vestibular Tracking","Shoulders"],"breath_ratio":[5,0,5,0],"tempo_bpm":42,"default_reps":8,"bilateral":true,"start_cue":"Float one open palm at heart-throat height facing inward while the other palm rests below the navel.","inhale_cue":"Turn slowly from the waist toward one side as the upper hand drifts across like a cloud and eyes follow softly.","apex_cue":"At the gentle edge of rotation, let the upper hand sink while the lower hand rises vertically in seamless exchange.","exhale_cue":"Turn the waist smoothly back across center to the opposite side, sustaining continuous silk-like motion.","common_mistake":"Swinging the arms side-to-side while the torso sits frozen.","joint_modification":"Motion sensitivity: keep your gaze soft on the horizon straight ahead rather than tracking the moving palm.","clinical_benefit":"Harmonizes vestibular eye-head-torso coordination and melts chronic shoulder guarding.","start_joints":{"head":[160.0,82.0],"neck":[160.0,108.0],"pelvis":[160.0,174.0],"l_shoulder":[134.0,114.0],"l_elbow":[118.0,132.0],"l_hand":[148.0,116.0],"r_shoulder":[186.0,114.0],"r_elbow":[198.0,152.0],"r_hand":[172.0,162.0],"l_hip":[142.0,176.0],"l_knee":[130.0,198.0],"l_foot":[128.0,246.0],"r_hip":[178.0,176.0],"r_knee":[190.0,198.0],"r_foot":[192.0,246.0],"gaze_dx":4.0},"peak_joints":{"head":[160.0,82.0],"neck":[160.0,108.0],"pelvis":[160.0,174.0],"l_shoulder":[134.0,114.0],"l_elbow":[118.0,154.0],"l_hand":[162.0,162.0],"r_shoulder":[186.0,114.0],"r_elbow":[192.0,126.0],"r_hand":[136.0,114.0],"l_hip":[142.0,176.0],"l_knee":[130.0,198.0],"l_foot":[128.0,246.0],"r_hip":[178.0,176.0],"r_knee":[190.0,198.0],"r_foot":[192.0,246.0],"gaze_dx":-6.0},"arrows":[{"start":[182.0,134.0],"ctrl":[162.0,102.0],"end":[136.0,112.0],"phase":"inhale","label":"Upper Cloud"},{"start":[132.0,146.0],"ctrl":[148.0,174.0],"end":[168.0,162.0],"phase":"exhale","label":"Lower Cloud"}],"cycle_seconds":10,"breath_label":"Inhale 5s · Exhale 5s","default_card_breath_cue":"Inhale: Turn slowly from the waist toward one side as the upper hand drifts across like a cloud and eyes follow softly. Exhale: Turn the waist smoothly back across center to the opposite side, sustaining continuous silk-like motion.","default_card_safety_note":"Motion sensitivity: keep your gaze soft on the horizon straight ahead rather than tracking the moving palm."},{"index":14,"pose_id":"TC-06","tradition":"Chair Tai Chi","english_name":"Repulse Monkey (Open-Palm Spiral)","chinese_name":"倒卷肱","pinyin":"Dao Juan Gong","target_areas":["Posterior Shoulder","Thoracic Spiral","Breath Length"],"breath_ratio":[5,1,6,0],"tempo_bpm":44,"default_reps":6,"bilateral":true,"start_cue":"Extend one relaxed palm forward at sternum height while the other palm opens face-up beside the hip.","inhale_cue":"Turn the waist slightly open as the back hand floats smoothly upward in a gentle curve toward the ear.","apex_cue":"Turn the extended front palm face-up in receptive readiness.","exhale_cue":"Return the waist to center as the rear palm glides forward past the shoulder while the front hand draws back to the hip.","common_mistake":"Reaching too far behind the chair back and straining the front shoulder capsule.","joint_modification":"Anterior shoulder tightness: keep the retreating hand inside your peripheral vision (no deeper than the side seam of your shirt).","clinical_benefit":"Mobilizes upper-thoracic rotation and balances anterior/posterior shoulder musculature.","start_joints":{"head":[160.0,82.0],"neck":[160.0,108.0],"pelvis":[160.0,174.0],"l_shoulder":[134.0,114.0],"l_elbow":[116.0,130.0],"l_hand":[126.0,120.0],"r_shoulder":[186.0,114.0],"r_elbow":[206.0,148.0],"r_hand":[216.0,164.0],"l_hip":[142.0,176.0],"l_knee":[130.0,198.0],"l_foot":[128.0,246.0],"r_hip":[178.0,176.0],"r_knee":[190.0,198.0],"r_foot":[192.0,246.0],"gaze_dx":0.0},"peak_joints":{"head":[160.0,82.0],"neck":[160.0,108.0],"pelvis":[160.0,174.0],"l_shoulder":[134.0,114.0],"l_elbow":[106.0,144.0],"l_hand":[78.0,148.0],"r_shoulder":[186.0,114.0],"r_elbow":[196.0,122.0],"r_hand":[144.0,118.0],"l_hip":[142.0,176.0],"l_knee":[130.0,198.0],"l_foot":[128.0,246.0],"r_hip":[178.0,176.0],"r_knee":[190.0,198.0],"r_foot":[192.0,246.0],"gaze_dx":0.0},"arrows":[{"start":[214.0,158.0],"ctrl":[206.0,108.0],"end":[146.0,116.0],"phase":"exhale","label":"Glide Forward"},{"start":[122.0,126.0],"ctrl":[98.0,136.0],"end":[80.0,146.0],"phase":"inhale","label":"Draw Back"}],"cycle_seconds":12,"breath_label":"Inhale 5s · Hold 1s · Exhale 6s","default_card_breath_cue":"Inhale: Turn the waist slightly open as the back hand floats smoothly upward in a gentle curve toward the ear. Exhale: Return the waist to center as the rear palm glides forward past the shoulder while the front hand draws back to the hip.","default_card_safety_note":"Anterior shoulder tightness: keep the retreating hand inside your peripheral vision (no deeper than the side seam of your shirt)."},{"index":15,"pose_id":"TC-07","tradition":"Chair Tai Chi","english_name":"Golden Rooster Lifts One Knee","chinese_name":"金鸡独立","pinyin":"Jin Ji Du Li","target_areas":["Deep Core & Psoas","Hip Stabilizers","Single-Side Control"],"breath_ratio":[4,1,5,1],"tempo_bpm":46,"default_reps":6,"bilateral":true,"start_cue":"Hold one edge of the chair seat firmly with your anchor hand; plant the anchor foot squarely beneath its knee.","inhale_cue":"Engage the lower belly gently to keep the spine tall, then float one knee 2 to 4 inches off the seat as the same-side wrist rises.","apex_cue":"Hold calmly for 1 count without tilting backward, letting the ankle hang relaxed beneath the lifted knee.","exhale_cue":"Set the foot and palm down simultaneously onto the floor and lap with whisper-quiet control; repeat other side.","common_mistake":"Rocking the upper body backward to yank the knee up with momentum.","joint_modification":"Hip arthritis or post-surgery: keep the toes lightly touching the floor and lift only the heel while raising the matching wrist.","clinical_benefit":"Strengthens hip flexors and deep core stabilizers essential for stair climbing and curb clearance.","start_joints":{"head":[160.0,82.0],"neck":[160.0,108.0],"pelvis":[160.0,174.0],"l_shoulder":[134.0,114.0],"l_elbow":[120.0,148.0],"l_hand":[128.0,180.0],"r_shoulder":[186.0,114.0],"r_elbow":[206.0,152.0],"r_hand":[210.0,180.0],"l_hip":[142.0,176.0],"l_knee":[130.0,198.0],"l_foot":[128.0,246.0],"r_hip":[178.0,176.0],"r_knee":[190.0,198.0],"r_foot":[192.0,246.0],"gaze_dx":0.0},"peak_joints":{"head":[160.0,82.0],"neck":[160.0,108.0],"pelvis":[160.0,174.0],"l_shoulder":[134.0,114.0],"l_elbow":[116.0,120.0],"l_hand":[122.0,74.0],"r_shoulder":[186.0,114.0],"r_elbow":[206.0,152.0],"r_hand":[210.0,180.0],"l_hip":[142.0,176.0],"l_knee":[128.0,166.0],"l_foot":[130.0,216.0],"r_hip":[178.0,176.0],"r_knee":[190.0,198.0],"r_foot":[192.0,246.0],"gaze_dx":0.0},"arrows":[{"start":[116.0,168.0],"ctrl":[104.0,118.0],"end":[118.0,76.0],"phase":"inhale","label":"Rise"},{"start":[116.0,238.0],"ctrl":[110.0,224.0],"end":[118.0,210.0],"phase":"inhale","label":"Knee Lift"}],"cycle_seconds":11,"breath_label":"Inhale 4s · Hold 1s · Exhale 5s","default_card_breath_cue":"Inhale: Engage the lower belly gently to keep the spine tall, then float one knee 2 to 4 inches off the seat as the same-side wrist rises. Exhale: Set the foot and palm down simultaneously onto the floor and lap with whisper-quiet control; repeat other side.","default_card_safety_note":"Hip arthritis or post-surgery: keep the toes lightly touching the floor and lift only the heel while raising the matching wrist."},{"index":16,"pose_id":"TC-08","tradition":"Chair Tai Chi","english_name":"Cross Hands & Closing the Qi","chinese_name":"十字手收势","pinyin":"Shi Zi Shou Shou Shi","target_areas":["Parasympathetic Settle","Heart-Belly Coherence","Full Body"],"breath_ratio":[5,2,7,1],"tempo_bpm":38,"default_reps":5,"bilateral":false,"start_cue":"Open both arms outward in a generous rounded embrace at rib height, palms turned warmly upward.","inhale_cue":"Gather the arms inward as though scooping morning light toward the chest, crossing wrists softly before the heart.","apex_cue":"Pause softly for 2 quiet beats, feeling warmth across the chest and softness in the jaw.","exhale_cue":"Uncross the wrists and guide both palms slowly down the midline to rest one over the other on the lower belly (Dantian).","common_mistake":"Rushing the closing breaths or slumping into the backrest immediately.","joint_modification":"Comfortable for all mobility levels—if arms feel tired, rest elbows against the ribs and cross palms lightly over the heart.","clinical_benefit":"Lengthens exhalation to lower heart rate and lock in calm neuromuscular integration.","start_joints":{"head":[160.0,82.0],"neck":[160.0,108.0],"pelvis":[160.0,174.0],"l_shoulder":[134.0,114.0],"l_elbow":[104.0,136.0],"l_hand":[78.0,130.0],"r_shoulder":[186.0,114.0],"r_elbow":[216.0,136.0],"r_hand":[242.0,130.0],"l_hip":[142.0,176.0],"l_knee":[130.0,198.0],"l_foot":[128.0,246.0],"r_hip":[178.0,176.0],"r_knee":[190.0,198.0],"r_foot":[192.0,246.0],"gaze_dx":0.0},"peak_joints":{"head":[160.0,82.0],"neck":[160.0,108.0],"pelvis":[160.0,174.0],"l_shoulder":[134.0,114.0],"l_elbow":[128.0,146.0],"l_hand":[168.0,128.0],"r_shoulder":[186.0,114.0],"r_elbow":[192.0,146.0],"r_hand":[152.0,128.0],"l_hip":[142.0,176.0],"l_knee":[130.0,198.0],"l_foot":[128.0,246.0],"r_hip":[178.0,176.0],"r_knee":[190.0,198.0],"r_foot":[192.0,246.0],"gaze_dx":0.0},"arrows":[{"start":[82.0,126.0],"ctrl":[118.0,110.0],"end":[156.0,124.0],"phase":"inhale","label":"Gather"},{"start":[238.0,126.0],"ctrl":[202.0,110.0],"end":[164.0,124.0],"phase":"inhale","label":"Gather"}],"cycle_seconds":15,"breath_label":"Inhale 5s · Hold 2s · Exhale 7s","default_card_breath_cue":"Inhale: Gather the arms inward as though scooping morning light toward the chest, crossing wrists softly before the heart. Exhale: Uncross the wrists and guide both palms slowly down the midline to rest one over the other on the lower belly (Dantian).","default_card_safety_note":"Comfortable for all mobility levels—if arms feel tired, rest elbows against the ribs and cross palms lightly over the heart."}],"safety_rules":[{"heading":"Choose a Sturdy Armless Chair","detail":"Use a solid dining or folding chair (17–19 in seat height) with no wheels/casters, placed on a non-slip floor or yoga mat."},{"heading":"Sit on the Front Half of the Seat","detail":"Leave 3–4 inches of space behind your tailbone so your spine stacks naturally and your thighs can move freely without backrest slouching."},{"heading":"90-Degree Knees & Grounded Feet","detail":"Plant both feet hip-width apart directly beneath your knees. If your feet dangle, place a firm folded blanket or footrest underneath them."},{"heading":"The 70% Comfort Rule","detail":"Traditional Tai Chi & Qigong follow the 70% rule: move to 70% of your maximum stretch or effort—never push into sharp, pinching, or radiating pain."},{"heading":"Never Lock Your Breath","detail":"If an apex hold feels tense or if you have elevated blood pressure, skip the hold and transition smoothly from inhale directly into a soft exhale."}]};
+
+    (function () {
+      "use strict";
+
+      const STORAGE_KEY = "gcar01_routine_card_maker_v1";
+      const A11Y_KEY = "gcar01_routine_card_a11y_v1";
+      const MIN_MOVES = ROUTINE_CARD_DATA.min_movements;
+      const MAX_MOVES = ROUTINE_CARD_DATA.max_movements;
+
+      const poseById = {};
+      ROUTINE_CARD_DATA.poses.forEach(function (p) { poseById[p.pose_id] = p; });
+
+      const templateById = {};
+      ROUTINE_CARD_DATA.templates.forEach(function (t) { templateById[t.id] = t; });
+
+      const cadenceById = {};
+      ROUTINE_CARD_DATA.cadences.forEach(function (c) { cadenceById[c.id] = c; });
+
+      const precautionById = {};
+      ROUTINE_CARD_DATA.precautions.forEach(function (pr) { precautionById[pr.id] = pr; });
+
+      const durationBySec = {};
+      ROUTINE_CARD_DATA.durations.forEach(function (d) { durationBySec[d.seconds] = d; });
+
+      // --- Populate 5 Safety Cards ---
+      const safetyGrid = document.getElementById("safety-grid");
+      ROUTINE_CARD_DATA.safety_rules.forEach(function (rule, idx) {
+        const div = document.createElement("div");
+        div.className = "safety-card";
+        const st = document.createElement("strong");
+        st.textContent = (idx + 1) + ". " + rule.heading;
+        const span = document.createElement("span");
+        span.textContent = rule.detail;
+        div.appendChild(st);
+        div.appendChild(span);
+        safetyGrid.appendChild(div);
+      });
+
+      // --- Accessibility Font & Theme Controls ---
+      let a11yPref = { font: "normal", theme: "warm" };
+      try {
+        const savedA11y = JSON.parse(window.localStorage.getItem(A11Y_KEY) || "null");
+        if (savedA11y && typeof savedA11y === "object") {
+          if (savedA11y.font) a11yPref.font = savedA11y.font;
+          if (savedA11y.theme) a11yPref.theme = savedA11y.theme;
+        }
+      } catch (_e) {}
+
+      function applyA11y() {
+        document.documentElement.setAttribute("data-font", a11yPref.font);
+        document.documentElement.setAttribute("data-theme", a11yPref.theme);
+        document.querySelectorAll("[data-set-font]").forEach(function (b) {
+          const on = b.getAttribute("data-set-font") === a11yPref.font;
+          b.classList.toggle("active", on);
+          b.setAttribute("aria-pressed", on ? "true" : "false");
+        });
+        document.querySelectorAll("[data-set-theme]").forEach(function (b) {
+          const on = b.getAttribute("data-set-theme") === a11yPref.theme;
+          b.classList.toggle("active", on);
+          b.setAttribute("aria-pressed", on ? "true" : "false");
+        });
+        try { window.localStorage.setItem(A11Y_KEY, JSON.stringify(a11yPref)); } catch (_e) {}
+      }
+
+      document.querySelectorAll("[data-set-font]").forEach(function (btn) {
+        btn.addEventListener("click", function () {
+          a11yPref.font = btn.getAttribute("data-set-font") || "normal";
+          applyA11y();
+        });
+      });
+      document.querySelectorAll("[data-set-theme]").forEach(function (btn) {
+        btn.addEventListener("click", function () {
+          a11yPref.theme = btn.getAttribute("data-set-theme") || "warm";
+          applyA11y();
+        });
+      });
+      applyA11y();
+
+      // --- Deterministic Seated SVG Posture Renderer (320x280 Canvas) ---
+      function arrowHead(ctrl, end, size) {
+        const angle = Math.atan2(end[1] - ctrl[1], end[0] - ctrl[0]);
+        const wing = 0.52;
+        const x1 = end[0] - size * Math.cos(angle - wing);
+        const y1 = end[1] - size * Math.sin(angle - wing);
+        const x2 = end[0] - size * Math.cos(angle + wing);
+        const y2 = end[1] - size * Math.sin(angle + wing);
+        return end[0].toFixed(1) + "," + end[1].toFixed(1) + " " +
+               x1.toFixed(1) + "," + y1.toFixed(1) + " " +
+               x2.toFixed(1) + "," + y2.toFixed(1);
+      }
+
+      function buildPoseSvgInner(pose) {
+        const p = [];
+        p.push('<circle cx="160" cy="128" r="104" fill="#f0fdfa" stroke="#99f6e4" stroke-width="1.6"/>');
+        p.push('<ellipse cx="160" cy="249" rx="88" ry="6.5" fill="#e2e8f0"/>');
+        p.push('<line x1="44" y1="248" x2="276" y2="248" stroke="#94a3b8" stroke-width="2" stroke-linecap="round"/>');
+        p.push('<line x1="116" y1="90" x2="114" y2="242" stroke="#64748b" stroke-width="4.2" stroke-linecap="round"/>');
+        p.push('<line x1="204" y1="90" x2="206" y2="242" stroke="#64748b" stroke-width="4.2" stroke-linecap="round"/>');
+        p.push('<rect x="114" y="92" width="92" height="24" rx="5" fill="#cbd5e1" stroke="#475569" stroke-width="1.8"/>');
+        p.push('<line x1="108" y1="184" x2="104" y2="247" stroke="#475569" stroke-width="5" stroke-linecap="round"/>');
+        p.push('<line x1="212" y1="184" x2="216" y2="247" stroke="#475569" stroke-width="5" stroke-linecap="round"/>');
+        p.push('<polygon points="114,173 206,173 218,185 102,185" fill="#dbeafe" stroke="#334155" stroke-width="2.2" stroke-linejoin="round"/>');
+
+        const jGhost = pose.start_joints;
+        const jNow = pose.peak_joints;
+        const gPairs = [
+          [jGhost.neck, jGhost.pelvis], [jGhost.l_shoulder, jGhost.r_shoulder],
+          [jGhost.l_hip, jGhost.l_knee], [jGhost.l_knee, jGhost.l_foot],
+          [jGhost.r_hip, jGhost.r_knee], [jGhost.r_knee, jGhost.r_foot],
+          [jGhost.l_shoulder, jGhost.l_elbow], [jGhost.l_elbow, jGhost.l_hand],
+          [jGhost.r_shoulder, jGhost.r_elbow], [jGhost.r_elbow, jGhost.r_hand]
+        ];
+        p.push('<g opacity="0.38" stroke="#64748b" stroke-dasharray="4.5 3.5" stroke-linecap="round">');
+        gPairs.forEach(function (seg) {
+          p.push('<line x1="' + seg[0][0].toFixed(1) + '" y1="' + seg[0][1].toFixed(1) +
+                 '" x2="' + seg[1][0].toFixed(1) + '" y2="' + seg[1][1].toFixed(1) + '" stroke-width="4.5"/>');
+        });
+        p.push('<circle cx="' + jGhost.head[0].toFixed(1) + '" cy="' + jGhost.head[1].toFixed(1) + '" r="14.5" fill="none" stroke-width="2.2"/>');
+        p.push('</g>');
+
+        const torso = jNow.l_shoulder[0].toFixed(1) + "," + jNow.l_shoulder[1].toFixed(1) + " " +
+                      jNow.r_shoulder[0].toFixed(1) + "," + jNow.r_shoulder[1].toFixed(1) + " " +
+                      (jNow.r_hip[0] + 3).toFixed(1) + "," + jNow.r_hip[1].toFixed(1) + " " +
+                      (jNow.l_hip[0] - 3).toFixed(1) + "," + jNow.l_hip[1].toFixed(1);
+        p.push('<polygon points="' + torso + '" fill="#0f766e" fill-opacity="0.2" stroke="#115e59" stroke-width="2.5" stroke-linejoin="round"/>');
+        p.push('<line x1="' + jNow.neck[0].toFixed(1) + '" y1="' + jNow.neck[1].toFixed(1) +
+               '" x2="' + jNow.pelvis[0].toFixed(1) + '" y2="' + jNow.pelvis[1].toFixed(1) +
+               '" stroke="#115e59" stroke-width="4.2" stroke-linecap="round"/>');
+
+        [[jNow.l_hip, jNow.l_knee, jNow.l_foot, -1], [jNow.r_hip, jNow.r_knee, jNow.r_foot, 1]].forEach(function (leg) {
+          const hp = leg[0], kn = leg[1], ft = leg[2], dir = leg[3];
+          p.push('<polyline points="' + hp[0].toFixed(1) + ',' + hp[1].toFixed(1) + ' ' +
+                 kn[0].toFixed(1) + ',' + kn[1].toFixed(1) + ' ' + ft[0].toFixed(1) + ',' + ft[1].toFixed(1) +
+                 '" fill="none" stroke="#0f172a" stroke-width="8.5" stroke-linecap="round" stroke-linejoin="round"/>');
+          p.push('<line x1="' + (ft[0] - dir * 3).toFixed(1) + '" y1="' + ft[1].toFixed(1) +
+                 '" x2="' + (ft[0] + dir * 8.5).toFixed(1) + '" y2="' + ft[1].toFixed(1) +
+                 '" stroke="#0f172a" stroke-width="6.5" stroke-linecap="round"/>');
+        });
+
+        p.push('<line x1="' + jNow.l_shoulder[0].toFixed(1) + '" y1="' + jNow.l_shoulder[1].toFixed(1) +
+               '" x2="' + jNow.r_shoulder[0].toFixed(1) + '" y2="' + jNow.r_shoulder[1].toFixed(1) +
+               '" stroke="#115e59" stroke-width="6.5" stroke-linecap="round"/>');
+
+        [[jNow.l_shoulder, jNow.l_elbow, jNow.l_hand], [jNow.r_shoulder, jNow.r_elbow, jNow.r_hand]].forEach(function (arm) {
+          p.push('<polyline points="' + arm[0][0].toFixed(1) + ',' + arm[0][1].toFixed(1) + ' ' +
+                 arm[1][0].toFixed(1) + ',' + arm[1][1].toFixed(1) + ' ' +
+                 arm[2][0].toFixed(1) + ',' + arm[2][1].toFixed(1) +
+                 '" fill="none" stroke="#0f766e" stroke-width="7.5" stroke-linecap="round" stroke-linejoin="round"/>');
+          p.push('<circle cx="' + arm[2][0].toFixed(1) + '" cy="' + arm[2][1].toFixed(1) +
+                 '" r="5.8" fill="#fef3c7" stroke="#b45309" stroke-width="2.4"/>');
+        });
+
+        p.push('<line x1="' + jNow.neck[0].toFixed(1) + '" y1="' + jNow.neck[1].toFixed(1) +
+               '" x2="' + jNow.head[0].toFixed(1) + '" y2="' + jNow.head[1].toFixed(1) +
+               '" stroke="#0f172a" stroke-width="5.2" stroke-linecap="round"/>');
+        p.push('<circle cx="' + jNow.head[0].toFixed(1) + '" cy="' + jNow.head[1].toFixed(1) +
+               '" r="15.5" fill="#fef3c7" stroke="#0f172a" stroke-width="2.6"/>');
+        const gx = jNow.head[0] + (jNow.gaze_dx || 0);
+        const ey = jNow.head[1] - 1.5;
+        p.push('<circle cx="' + (gx - 3.4).toFixed(1) + '" cy="' + ey.toFixed(1) + '" r="1.6" fill="#0f172a"/>');
+        p.push('<circle cx="' + (gx + 3.4).toFixed(1) + '" cy="' + ey.toFixed(1) + '" r="1.6" fill="#0f172a"/>');
+
+        pose.arrows.forEach(function (arr) {
+          const col = arr.phase === "inhale" ? "#0d9488" : "#d97706";
+          p.push('<path d="M ' + arr.start[0] + ' ' + arr.start[1] + ' Q ' + arr.ctrl[0] + ' ' + arr.ctrl[1] +
+                 ' ' + arr.end[0] + ' ' + arr.end[1] + '" fill="none" stroke="' + col +
+                 '" stroke-width="3" stroke-dasharray="5 2.8" stroke-linecap="round"/>');
+          p.push('<polygon points="' + arrowHead(arr.ctrl, arr.end, 9.5) + '" fill="' + col + '"/>');
+        });
+        return p.join("");
+      }
+
+      // --- State Construction from Template ---
+      function makeStepEntry(poseId, seconds, customBreath, customSafety) {
+        const pose = poseById[poseId];
+        const sec = durationBySec[seconds] ? seconds : 60;
+        return {
+          poseId: pose.pose_id,
+          seconds: sec,
+          breathCue: typeof customBreath === "string" && customBreath.trim()
+            ? customBreath
+            : pose.default_card_breath_cue,
+          safetyNote: typeof customSafety === "string" && customSafety.trim()
+            ? customSafety
+            : pose.default_card_safety_note
+        };
+      }
+
+      function buildDefaultStateFromTemplate(tpl, keepName) {
+        return {
+          templateId: tpl.id,
+          cardTitle: tpl.card_title,
+          practitioner: typeof keepName === "string" ? keepName : "Margaret",
+          cadenceId: tpl.cadence_id,
+          caregiverNote: tpl.caregiver_note,
+          precautions: tpl.precautions.slice(),
+          customSafety: "",
+          traditionFilter: "all",
+          steps: tpl.steps.map(function (s) {
+            return makeStepEntry(s.pose_id, s.seconds);
+          })
+        };
+      }
+
+      let state = buildDefaultStateFromTemplate(ROUTINE_CARD_DATA.templates[0], "Margaret");
+
+      function sanitizeSteps(rawSteps) {
+        if (!Array.isArray(rawSteps)) return null;
+        const seen = {};
+        const cleaned = [];
+        rawSteps.forEach(function (item) {
+          if (!item || typeof item !== "object") return;
+          const pid = item.poseId;
+          if (!pid || !poseById[pid] || seen[pid]) return;
+          if (cleaned.length >= MAX_MOVES) return;
+          seen[pid] = true;
+          cleaned.push(makeStepEntry(pid, Number(item.seconds) || 60, item.breathCue, item.safetyNote));
+        });
+        return cleaned.length >= MIN_MOVES && cleaned.length <= MAX_MOVES ? cleaned : null;
+      }
+
+      function loadSavedState() {
+        try {
+          const raw = window.localStorage.getItem(STORAGE_KEY);
+          if (!raw) return;
+          const parsed = JSON.parse(raw);
+          if (!parsed || typeof parsed !== "object") return;
+          const validSteps = sanitizeSteps(parsed.steps);
+          if (validSteps) state.steps = validSteps;
+          if (typeof parsed.templateId === "string") state.templateId = parsed.templateId;
+          if (typeof parsed.cardTitle === "string" && parsed.cardTitle.trim()) state.cardTitle = parsed.cardTitle;
+          if (typeof parsed.practitioner === "string") state.practitioner = parsed.practitioner;
+          if (parsed.cadenceId && cadenceById[parsed.cadenceId]) state.cadenceId = parsed.cadenceId;
+          if (typeof parsed.caregiverNote === "string") state.caregiverNote = parsed.caregiverNote;
+          if (Array.isArray(parsed.precautions)) {
+            state.precautions = parsed.precautions.filter(function (id) { return Boolean(precautionById[id]); });
+          }
+          if (typeof parsed.customSafety === "string") state.customSafety = parsed.customSafety;
+        } catch (_e) {}
+      }
+
+      function saveState() {
+        try {
+          window.localStorage.setItem(STORAGE_KEY, JSON.stringify(state));
+        } catch (_e) {}
+      }
+
+      function showToast(msg) {
+        document.getElementById("status-toast").textContent = msg;
+        const sr = document.getElementById("sr-announcer");
+        if (sr) sr.textContent = msg;
+      }
+
+      function formatDurationTotal(totalSeconds) {
+        const mins = Math.floor(totalSeconds / 60);
+        const secs = totalSeconds % 60;
+        if (secs === 0) return mins + " min";
+        return mins + " min " + (secs < 10 ? "0" + secs : secs) + " sec";
+      }
+
+      // --- Populate Cadence Dropdown, Template Buttons & Precaution Chips ---
+      const cadenceSelect = document.getElementById("select-cadence");
+      ROUTINE_CARD_DATA.cadences.forEach(function (cad) {
+        const opt = document.createElement("option");
+        opt.value = cad.id;
+        opt.textContent = cad.label;
+        cadenceSelect.appendChild(opt);
+      });
+
+      function renderTemplateButtons() {
+        const wrap = document.getElementById("template-buttons");
+        wrap.innerHTML = "";
+        ROUTINE_CARD_DATA.templates.forEach(function (tpl) {
+          const btn = document.createElement("button");
+          btn.type = "button";
+          const isAct = state.templateId === tpl.id;
+          btn.className = "template-btn" + (isAct ? " active" : "");
+          btn.setAttribute("aria-pressed", isAct ? "true" : "false");
+
+          const k = document.createElement("span");
+          k.className = "template-kicker";
+          k.textContent = tpl.badge;
+          const nm = document.createElement("span");
+          nm.className = "template-name";
+          nm.textContent = tpl.name;
+          const aud = document.createElement("span");
+          aud.className = "template-aud";
+          aud.textContent = tpl.audience;
+
+          btn.appendChild(k);
+          btn.appendChild(nm);
+          btn.appendChild(aud);
+          btn.addEventListener("click", function () {
+            state = buildDefaultStateFromTemplate(tpl, state.practitioner);
+            syncFormControls();
+            saveState();
+            renderAll();
+            showToast("Loaded template: " + tpl.name + " (" + tpl.badge + ")");
+          });
+          wrap.appendChild(btn);
+        });
+      }
+
+      function renderPrecautionChips() {
+        const wrap = document.getElementById("precaution-chips");
+        wrap.innerHTML = "";
+        ROUTINE_CARD_DATA.precautions.forEach(function (pr) {
+          const btn = document.createElement("button");
+          btn.type = "button";
+          const on = state.precautions.indexOf(pr.id) !== -1;
+          btn.className = "chip-btn" + (on ? " active" : "");
+          btn.setAttribute("aria-pressed", on ? "true" : "false");
+          btn.textContent = (on ? "✓ " : "+ ") + pr.label;
+          btn.addEventListener("click", function () {
+            const idx = state.precautions.indexOf(pr.id);
+            if (idx !== -1) {
+              state.precautions.splice(idx, 1);
+            } else {
+              state.precautions.push(pr.id);
+            }
+            saveState();
+            renderPrecautionChips();
+            renderPreviewCard();
+          });
+          wrap.appendChild(btn);
+        });
+      }
+
+      // --- Movement Catalog & 3-6 Movement Enforcement ---
+      function isPoseSelected(poseId) {
+        return state.steps.some(function (s) { return s.poseId === poseId; });
+      }
+
+      function toggleCatalogPose(poseId) {
+        const existingIdx = state.steps.findIndex(function (s) { return s.poseId === poseId; });
+        if (existingIdx !== -1) {
+          if (state.steps.length <= MIN_MOVES) {
+            showToast("Keep at least " + MIN_MOVES + " seated movements for a safe warm-up, main flow, and closing settle.");
+            return;
+          }
+          const removed = poseById[poseId];
+          state.steps.splice(existingIdx, 1);
+          state.templateId = "custom";
+          saveState();
+          renderAll();
+          showToast("Removed " + removed.pose_id + " (" + state.steps.length + " of 3–6 movements selected).");
+        } else {
+          if (state.steps.length >= MAX_MOVES) {
+            showToast("Maximum " + MAX_MOVES + " movements per 1-page US Letter card — remove one movement first.");
+            return;
+          }
+          const added = poseById[poseId];
+          state.steps.push(makeStepEntry(poseId, 60));
+          state.templateId = "custom";
+          saveState();
+          renderAll();
+          showToast("Added " + added.pose_id + " — " + added.english_name + " (" + state.steps.length + " of 3–6 selected).");
+        }
+      }
+
+      function renderCatalogList() {
+        const wrap = document.getElementById("pose-catalog-list");
+        wrap.innerHTML = "";
+        const atMin = state.steps.length <= MIN_MOVES;
+        const atMax = state.steps.length >= MAX_MOVES;
+
+        ROUTINE_CARD_DATA.poses.forEach(function (pose) {
+          if (state.traditionFilter !== "all" && pose.tradition !== state.traditionFilter) return;
+          const picked = isPoseSelected(pose.pose_id);
+          const item = document.createElement("div");
+          item.className = "catalog-item" + (picked ? " is-picked" : "");
+
+          const top = document.createElement("div");
+          top.className = "cat-top";
+
+          const thumb = document.createElement("div");
+          thumb.className = "cat-thumb";
+          thumb.innerHTML = '<svg viewBox="0 0 320 280" width="100%" height="100%" role="img" aria-label="' +
+                            pose.english_name.replace(/"/g, "&quot;") + '">' +
+                            buildPoseSvgInner(pose) + "</svg>";
+
+          const meta = document.createElement("div");
+          const idEl = document.createElement("div");
+          idEl.className = "cat-id";
+          idEl.textContent = pose.pose_id + " · " + pose.tradition;
+          const tEl = document.createElement("div");
+          tEl.className = "cat-title";
+          tEl.textContent = pose.english_name;
+          const tgEl = document.createElement("div");
+          tgEl.className = "cat-targets";
+          tgEl.textContent = pose.target_areas.slice(0, 2).join(" · ");
+
+          meta.appendChild(idEl);
+          meta.appendChild(tEl);
+          meta.appendChild(tgEl);
+          top.appendChild(thumb);
+          top.appendChild(meta);
+
+          const actionBtn = document.createElement("button");
+          actionBtn.type = "button";
+          actionBtn.className = "chip-btn" + (picked ? " active" : "");
+          if (picked) {
+            actionBtn.textContent = atMin ? "✓ Selected (Min 3)" : "✓ Selected (Tap to Remove)";
+            actionBtn.disabled = atMin;
+          } else {
+            actionBtn.textContent = atMax ? "Card Full (Max 6)" : "+ Add to Routine Card";
+            actionBtn.disabled = atMax;
+          }
+          actionBtn.addEventListener("click", function () {
+            toggleCatalogPose(pose.pose_id);
+          });
+
+          item.appendChild(top);
+          item.appendChild(actionBtn);
+          wrap.appendChild(item);
+        });
+      }
+
+      function renderActiveSequence() {
+        const wrap = document.getElementById("active-sequence-list");
+        wrap.innerHTML = "";
+        const atMin = state.steps.length <= MIN_MOVES;
+
+        state.steps.forEach(function (step, idx) {
+          const pose = poseById[step.poseId];
+          if (!pose) return;
+
+          const card = document.createElement("div");
+          card.className = "seq-card";
+
+          const top = document.createElement("div");
+          top.className = "seq-card-top";
+
+          const titleWrap = document.createElement("div");
+          titleWrap.className = "seq-step-title";
+          const numSpan = document.createElement("span");
+          numSpan.className = "seq-step-num";
+          numSpan.textContent = "STEP " + (idx + 1);
+          titleWrap.appendChild(numSpan);
+          titleWrap.appendChild(document.createTextNode(pose.pose_id + " · " + pose.english_name));
+
+          const actions = document.createElement("div");
+          actions.className = "seq-actions";
+
+          const upBtn = document.createElement("button");
+          upBtn.type = "button";
+          upBtn.className = "icon-btn";
+          upBtn.textContent = "↑";
+          upBtn.title = "Move Step " + (idx + 1) + " up";
+          upBtn.setAttribute("aria-label", "Move " + pose.english_name + " earlier");
+          upBtn.disabled = idx === 0;
+          upBtn.addEventListener("click", function () {
+            const tmp = state.steps[idx - 1];
+            state.steps[idx - 1] = state.steps[idx];
+            state.steps[idx] = tmp;
+            state.templateId = "custom";
+            saveState();
+            renderAll();
+          });
+
+          const dnBtn = document.createElement("button");
+          dnBtn.type = "button";
+          dnBtn.className = "icon-btn";
+          dnBtn.textContent = "↓";
+          dnBtn.title = "Move Step " + (idx + 1) + " down";
+          dnBtn.setAttribute("aria-label", "Move " + pose.english_name + " later");
+          dnBtn.disabled = idx === state.steps.length - 1;
+          dnBtn.addEventListener("click", function () {
+            const tmp = state.steps[idx + 1];
+            state.steps[idx + 1] = state.steps[idx];
+            state.steps[idx] = tmp;
+            state.templateId = "custom";
+            saveState();
+            renderAll();
+          });
+
+          const rmBtn = document.createElement("button");
+          rmBtn.type = "button";
+          rmBtn.className = "icon-btn";
+          rmBtn.textContent = "✕";
+          rmBtn.title = atMin ? "Minimum 3 movements required" : "Remove movement";
+          rmBtn.setAttribute("aria-label", "Remove " + pose.english_name);
+          rmBtn.disabled = atMin;
+          rmBtn.addEventListener("click", function () {
+            toggleCatalogPose(pose.pose_id);
+          });
+
+          actions.appendChild(upBtn);
+          actions.appendChild(dnBtn);
+          actions.appendChild(rmBtn);
+          top.appendChild(titleWrap);
+          top.appendChild(actions);
+
+          const fields = document.createElement("div");
+          fields.className = "seq-fields";
+
+          // Duration selector
+          const durWrap = document.createElement("div");
+          const durLbl = document.createElement("label");
+          const durId = "seq-dur-" + idx;
+          durLbl.setAttribute("for", durId);
+          durLbl.textContent = "Duration & Breath Count";
+          const durSel = document.createElement("select");
+          durSel.id = durId;
+          ROUTINE_CARD_DATA.durations.forEach(function (dOpt) {
+            const o = document.createElement("option");
+            o.value = String(dOpt.seconds);
+            o.textContent = dOpt.label;
+            if (dOpt.seconds === step.seconds) o.selected = true;
+            durSel.appendChild(o);
+          });
+          durSel.addEventListener("change", function () {
+            step.seconds = Number(durSel.value) || 60;
+            saveState();
+            updateCounters();
+            renderPreviewCard();
+          });
+          durWrap.appendChild(durLbl);
+          durWrap.appendChild(durSel);
+
+          // Breathing cue input
+          const brWrap = document.createElement("div");
+          const brLbl = document.createElement("label");
+          const brId = "seq-breath-" + idx;
+          brLbl.setAttribute("for", brId);
+          brLbl.textContent = "Breathing & Movement Cue";
+          const brInp = document.createElement("input");
+          brInp.type = "text";
+          brInp.id = brId;
+          brInp.maxLength = 220;
+          brInp.value = step.breathCue;
+          brInp.addEventListener("input", function () {
+            step.breathCue = brInp.value;
+            saveState();
+            renderPreviewCard();
+          });
+          brWrap.appendChild(brLbl);
+          brWrap.appendChild(brInp);
+
+          // Safety modification input
+          const sfWrap = document.createElement("div");
+          const sfLbl = document.createElement("label");
+          const sfId = "seq-safety-" + idx;
+          sfLbl.setAttribute("for", sfId);
+          sfLbl.textContent = "Joint-Safe / PT Safety Note";
+          const sfInp = document.createElement("input");
+          sfInp.type = "text";
+          sfInp.id = sfId;
+          sfInp.maxLength = 190;
+          sfInp.value = step.safetyNote;
+          sfInp.addEventListener("input", function () {
+            step.safetyNote = sfInp.value;
+            saveState();
+            renderPreviewCard();
+          });
+          sfWrap.appendChild(sfLbl);
+          sfWrap.appendChild(sfInp);
+
+          fields.appendChild(durWrap);
+          fields.appendChild(brWrap);
+          fields.appendChild(sfWrap);
+
+          card.appendChild(top);
+          card.appendChild(fields);
+          wrap.appendChild(card);
+        });
+      }
+
+      function getTotalSeconds() {
+        return state.steps.reduce(function (acc, s) { return acc + (Number(s.seconds) || 60); }, 0);
+      }
+
+      function updateCounters() {
+        const count = state.steps.length;
+        const totalSec = getTotalSeconds();
+        const durStr = formatDurationTotal(totalSec);
+        document.getElementById("selection-count-pill").textContent =
+          count + " of " + MIN_MOVES + "–" + MAX_MOVES + " Selected";
+        document.getElementById("total-duration-pill").textContent =
+          "Total: " + durStr;
+        document.getElementById("preview-summary-badge").textContent =
+          count + " Seated Movements · " + durStr + " Total";
+      }
+
+      function buildCombinedSafetyText() {
+        const notes = [];
+        state.precautions.forEach(function (id) {
+          if (precautionById[id]) notes.push(precautionById[id].note);
+        });
+        if (state.customSafety.trim()) {
+          notes.push(state.customSafety.trim());
+        }
+        if (notes.length === 0) {
+          notes.push("Use a sturdy wheel-free armless chair on a non-slip floor, keep both feet flat, and follow the 70% pain-free range rule.");
+        }
+        return notes.join(" · ");
+      }
+
+      function renderPreviewCard() {
+        const cleanTitle = state.cardTitle.trim() || "Seated Tai Chi & Gentle Breath Routine Card";
+        const cleanName = state.practitioner.trim();
+        const cleanCaregiver = state.caregiverNote.trim() || "Move gently within 70% pain-free comfort; keep shoulders soft and breathing unhurried.";
+        const cad = cadenceById[state.cadenceId] || ROUTINE_CARD_DATA.cadences[0];
+        const totalSec = getTotalSeconds();
+
+        document.getElementById("card-display-title").textContent = cleanTitle;
+        document.getElementById("card-display-caregiver").textContent = cleanCaregiver;
+        document.getElementById("card-meta-name").textContent = cleanName || "______________________";
+        document.getElementById("card-meta-duration").textContent =
+          formatDurationTotal(totalSec) + " (" + state.steps.length + " Seated Moves)";
+        document.getElementById("card-meta-cadence").textContent = cad.badge;
+        document.getElementById("card-safety-text").textContent = " " + buildCombinedSafetyText();
+
+        const grid = document.getElementById("card-moves-grid");
+        grid.innerHTML = "";
+
+        state.steps.forEach(function (step, idx) {
+          const pose = poseById[step.poseId];
+          if (!pose) return;
+          const durInfo = durationBySec[step.seconds] || durationBySec[60];
+
+          const mCard = document.createElement("article");
+          mCard.className = "rc-move-card";
+
+          const top = document.createElement("div");
+          top.className = "rc-move-top";
+
+          const badge = document.createElement("span");
+          badge.className = "rc-step-badge";
+          badge.textContent = "STEP " + (idx + 1) + " · " + pose.pose_id + " (" + pose.tradition + ")";
+
+          const durPill = document.createElement("span");
+          durPill.className = "rc-dur-pill";
+          durPill.textContent = durInfo.short;
+
+          top.appendChild(badge);
+          top.appendChild(durPill);
+
+          const body = document.createElement("div");
+          body.className = "rc-move-body";
+
+          const svgBox = document.createElement("div");
+          svgBox.className = "rc-svg-frame";
+          svgBox.innerHTML = '<svg viewBox="0 0 320 280" width="100%" height="100%" role="img" aria-label="Seated posture diagram for ' +
+                             pose.english_name.replace(/"/g, "&quot;") + '">' +
+                             buildPoseSvgInner(pose) + "</svg>";
+
+          const info = document.createElement("div");
+          info.className = "rc-move-info";
+
+          const h3 = document.createElement("h3");
+          h3.className = "rc-move-name";
+          h3.textContent = pose.english_name;
+
+          const tg = document.createElement("p");
+          tg.className = "rc-move-targets";
+          tg.textContent = "Targets: " + pose.target_areas.join(" · ");
+
+          const br = document.createElement("p");
+          br.className = "rc-move-breath";
+          const brStrong = document.createElement("strong");
+          brStrong.textContent = "Breath & Cue: ";
+          br.appendChild(brStrong);
+          br.appendChild(document.createTextNode(step.breathCue.trim() || pose.default_card_breath_cue));
+
+          info.appendChild(h3);
+          info.appendChild(tg);
+          info.appendChild(br);
+
+          body.appendChild(svgBox);
+          body.appendChild(info);
+
+          const sf = document.createElement("p");
+          sf.className = "rc-move-safety";
+          const sfStrong = document.createElement("strong");
+          sfStrong.textContent = "Safety / 70% Mod: ";
+          sf.appendChild(sfStrong);
+          sf.appendChild(document.createTextNode(step.safetyNote.trim() || pose.default_card_safety_note));
+
+          mCard.appendChild(top);
+          mCard.appendChild(body);
+          mCard.appendChild(sf);
+          grid.appendChild(mCard);
+        });
+      }
+
+      function renderAll() {
+        renderTemplateButtons();
+        renderPrecautionChips();
+        renderCatalogList();
+        renderActiveSequence();
+        updateCounters();
+        renderPreviewCard();
+      }
+
+      function syncFormControls() {
+        document.getElementById("input-card-title").value = state.cardTitle;
+        document.getElementById("input-practitioner").value = state.practitioner;
+        cadenceSelect.value = state.cadenceId;
+        document.getElementById("input-caregiver-note").value = state.caregiverNote;
+        document.getElementById("input-custom-safety").value = state.customSafety;
+      }
+
+      // --- Wire Form & Filter Events ---
+      document.getElementById("input-card-title").addEventListener("input", function (ev) {
+        state.cardTitle = ev.target.value;
+        saveState();
+        renderPreviewCard();
+      });
+
+      document.getElementById("input-practitioner").addEventListener("input", function (ev) {
+        state.practitioner = ev.target.value;
+        saveState();
+        renderPreviewCard();
+      });
+
+      document.querySelectorAll("[data-fill-practitioner]").forEach(function (btn) {
+        btn.addEventListener("click", function () {
+          const val = btn.getAttribute("data-fill-practitioner") || "";
+          state.practitioner = val;
+          document.getElementById("input-practitioner").value = val;
+          saveState();
+          renderPreviewCard();
+        });
+      });
+
+      cadenceSelect.addEventListener("change", function () {
+        state.cadenceId = cadenceSelect.value;
+        saveState();
+        renderPreviewCard();
+      });
+
+      document.getElementById("input-caregiver-note").addEventListener("input", function (ev) {
+        state.caregiverNote = ev.target.value;
+        saveState();
+        renderPreviewCard();
+      });
+
+      document.getElementById("input-custom-safety").addEventListener("input", function (ev) {
+        state.customSafety = ev.target.value;
+        saveState();
+        renderPreviewCard();
+      });
+
+      document.querySelectorAll("[data-filter-tradition]").forEach(function (btn) {
+        btn.addEventListener("click", function () {
+          state.traditionFilter = btn.getAttribute("data-filter-tradition") || "all";
+          document.querySelectorAll("[data-filter-tradition]").forEach(function (b) {
+            const on = b.getAttribute("data-filter-tradition") === state.traditionFilter;
+            b.classList.toggle("active", on);
+            b.setAttribute("aria-pressed", on ? "true" : "false");
+          });
+          renderCatalogList();
+        });
+      });
+
+      // --- Print / Save PDF, Offline HTML Download, Share Link & Reset ---
+      document.getElementById("btn-print-card").addEventListener("click", function () {
+        document.getElementById("ready-banner").classList.add("visible");
+        showToast("Opening Print / Save as PDF dialog — choose US Letter Portrait.");
+        window.print();
+      });
+
+      function slugify(raw) {
+        const s = (raw || "Routine_Card").trim().replace(/[^a-zA-Z0-9]+/g, "_").replace(/^_+|_+$/g, "");
+        return s ? s.slice(0, 28) : "Routine_Card";
+      }
+
+      function buildStandaloneCardHtml() {
+        const cardClone = document.getElementById("printable-routine-card").cloneNode(true);
+        const inlineCta = cardClone.querySelector(".rc-inline-cta");
+        if (inlineCta) inlineCta.remove();
+        const titleText = document.getElementById("card-display-title").textContent || "Seated Tai Chi Routine Card";
+        const styleEl = document.querySelector("head style");
+        const cssText = styleEl ? styleEl.textContent : "";
+
+        return (
+          "<!DOCTYPE html>\n<html lang=\"en\">\n<head>\n<meta charset=\"utf-8\">\n" +
+          "<meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\n" +
+          "<title>" + titleText.replace(/</g, "&lt;") + " (GCAR-01)</title>\n" +
+          "<style>" + cssText +
+          "\nbody{background:#ffffff;padding:18px;font-size:18pt;}\n.printable-routine-card{max-width:1040px;margin:0 auto;}\n" +
+          ".print-bar{max-width:1040px;margin:0 auto 14px;display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;}" +
+          "\n@media print{.print-bar{display:none!important;}body{padding:0;}}\n</style>\n</head>\n<body>\n" +
+          "<div class=\"print-bar\">" +
+          "<button type=\"button\" class=\"btn btn-primary\" onclick=\"window.print()\">Print / Save as PDF (US Letter)</button>" +
+          "<a class=\"btn btn-secondary\" href=\"" + ROUTINE_CARD_DATA.gumroad_bundle_url + "\">Get GCAR-01 28-Day Chair Tai Chi Kit — $19</a>" +
+          "</div>\n" +
+          cardClone.outerHTML +
+          "\n</body>\n</html>\n"
+        );
+      }
+
+      document.getElementById("btn-download-card").addEventListener("click", function () {
+        const blob = new Blob([buildStandaloneCardHtml()], { type: "text/html;charset=utf-8" });
+        const dlUrl = URL.createObjectURL(blob);
+        const a = document.createElement("a");
+        a.href = dlUrl;
+        a.download = "GCAR-01_Seated_Tai_Chi_Card_" + slugify(state.practitioner || state.cardTitle) + ".html";
+        document.body.appendChild(a);
+        a.click();
+        document.body.removeChild(a);
+        window.setTimeout(function () { URL.revokeObjectURL(dlUrl); }, 1500);
+        document.getElementById("ready-banner").classList.add("visible");
+        showToast("Saved standalone printable routine card: " + a.download);
+      });
+
+      function buildShareUrl() {
+        const q = new URLSearchParams();
+        q.set("sku", ROUTINE_CARD_DATA.sku);
+        q.set("utm_source", ROUTINE_CARD_DATA.sku);
+        q.set("poses", state.steps.map(function (s) { return s.poseId; }).join(","));
+        q.set("durs", state.steps.map(function (s) { return String(s.seconds); }).join(","));
+        q.set("cadence", state.cadenceId);
+        if (state.cardTitle.trim()) q.set("title", state.cardTitle.trim());
+        if (state.practitioner.trim()) q.set("name", state.practitioner.trim());
+        if (state.caregiverNote.trim()) q.set("note", state.caregiverNote.trim());
+        return ROUTINE_CARD_DATA.canonical_url + "?" + q.toString();
+      }
+
+      function fallbackCopy(text) {
+        const ta = document.createElement("textarea");
+        ta.value = text;
+        ta.setAttribute("readonly", "");
+        ta.style.position = "fixed";
+        ta.style.left = "-9999px";
+        document.body.appendChild(ta);
+        ta.select();
+        let ok = false;
+        try { ok = document.execCommand("copy"); } catch (_e) { ok = false; }
+        document.body.removeChild(ta);
+        return ok;
+      }
+
+      document.getElementById("btn-copy-link").addEventListener("click", function () {
+        const url = buildShareUrl();
+        if (navigator.clipboard && navigator.clipboard.writeText) {
+          navigator.clipboard.writeText(url).then(function () {
+            showToast("Copied shareable GCAR-01 routine card link to clipboard!");
+          }, function () {
+            showToast(fallbackCopy(url) ? "Copied shareable GCAR-01 routine card link!" : ("Share URL: " + url));
+          });
+        } else {
+          showToast(fallbackCopy(url) ? "Copied shareable GCAR-01 routine card link!" : ("Share URL: " + url));
+        }
+      });
+
+      document.getElementById("btn-reset-card").addEventListener("click", function () {
+        state = buildDefaultStateFromTemplate(ROUTINE_CARD_DATA.templates[0], "Margaret");
+        syncFormControls();
+        saveState();
+        renderAll();
+        showToast("Reset to default 4-movement Morning Seated Tai Chi Card.");
+      });
+
+      // --- Load LocalStorage & Apply URL Query Parameters ---
+      loadSavedState();
+      const params = new URLSearchParams(window.location.search);
+      if (params.get("tpl") && templateById[params.get("tpl")]) {
+        state = buildDefaultStateFromTemplate(templateById[params.get("tpl")], state.practitioner);
+      }
+      if (params.get("poses")) {
+        const rawIds = params.get("poses").split(",").map(function (s) { return s.trim(); });
+        const rawDurs = (params.get("durs") || "").split(",").map(function (s) { return parseInt(s.trim(), 10); });
+        const urlSteps = [];
+        const seenIds = {};
+        rawIds.forEach(function (pid, i) {
+          if (poseById[pid] && !seenIds[pid] && urlSteps.length < MAX_MOVES) {
+            seenIds[pid] = true;
+            const sec = durationBySec[rawDurs[i]] ? rawDurs[i] : 60;
+            urlSteps.push(makeStepEntry(pid, sec));
+          }
+        });
+        if (urlSteps.length >= MIN_MOVES && urlSteps.length <= MAX_MOVES) {
+          state.steps = urlSteps;
+          state.templateId = "custom";
+        }
+      }
+      if (params.get("cadence") && cadenceById[params.get("cadence")]) {
+        state.cadenceId = params.get("cadence");
+      }
+      if (params.has("title") && params.get("title").trim()) {
+        state.cardTitle = params.get("title").trim();
+      }
+      if (params.has("name")) {
+        state.practitioner = params.get("name") || "";
+      }
+      if (params.has("note")) {
+        state.caregiverNote = params.get("note") || "";
+      }
+
+      syncFormControls();
+      renderAll();
+    })();
+  </script>
+</body>
+</html>

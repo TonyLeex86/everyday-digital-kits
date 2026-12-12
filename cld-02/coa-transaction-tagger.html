@@ -1,0 +1,522 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bookkeeping Uncategorized-Transaction Auto-Tagger &amp; Chart-of-Accounts CSV Mapper</title>
+<meta name="description" content="Tag bank CSV transactions with editable merchant rules, review ambiguous entries, and export a chart-of-accounts mapping and QuickBooks or Xero bank upload. Runs locally.">
+<link rel="canonical" href="https://tonyleex86.github.io/everyday-digital-kits/cld-02/coa-transaction-tagger.html">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Bookkeeping Transaction Auto-Tagger &amp; Chart-of-Accounts Mapper">
+<meta property="og:description" content="Map bank transactions to accounts and prepare an owner review memo locally in your browser.">
+<meta property="og:url" content="https://tonyleex86.github.io/everyday-digital-kits/cld-02/coa-transaction-tagger.html">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Bookkeeping Transaction Auto-Tagger &amp; Chart-of-Accounts Mapper">
+<meta name="twitter:description" content="Tag bank CSVs, review ambiguous charges, and export bank uploads and account mappings locally.">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebApplication",
+  "name": "Bookkeeping Uncategorized-Transaction Auto-Tagger & Chart-of-Accounts CSV Mapper",
+  "url": "https://tonyleex86.github.io/everyday-digital-kits/cld-02/coa-transaction-tagger.html",
+  "description": "Apply editable merchant rules to bank CSVs and export account suggestions and an owner review memo.",
+  "applicationCategory": "FinanceApplication",
+  "operatingSystem": "Any",
+  "isAccessibleForFree": true,
+  "offers": {"@type": "Offer", "price": 0, "priceCurrency": "USD"}
+}
+</script>
+<style>
+  :root { color-scheme: light; font: 16px/1.5 system-ui, sans-serif; color: #152c29; background: #edf2ee }
+  * { box-sizing: border-box }
+  body { margin: 0 }
+  main { max-width: 1100px; margin: auto; padding: clamp(1rem, 4vw, 3rem) }
+  header { border-top: 5px solid #1b6457; padding-top: 1.25rem }
+  h1 { max-width: 24ch; font: 700 clamp(2rem, 5vw, 3.65rem)/1.05 Georgia, serif; margin: 0 }
+  h2 { margin: 0 0 .6rem }
+  p { margin: .6rem 0 }
+  section { background: #fff; border: 1px solid #bdcbc3; padding: clamp(.85rem, 3vw, 1.5rem); margin: 1.2rem 0; border-radius: .7rem }
+  .fields, .actions { display: flex; flex-wrap: wrap; gap: .75rem; align-items: end; margin: .75rem 0 }
+  .fields label { flex: 1 1 12rem }
+  label { display: block; font-weight: 650 }
+  textarea, select, input[type=number] { width: 100%; border: 1px solid #738982; border-radius: .3rem; padding: .45rem; background: #fbfdfb; color: inherit }
+  textarea { min-height: 8rem; font: .9rem/1.5 ui-monospace, monospace }
+  button { border: 1px solid #1b6457; border-radius: .35rem; padding: .55rem .85rem; background: white; color: #144d43; cursor: pointer }
+  button[type=submit] { background: #145a4d; color: white }
+  button, select, input { font: inherit }
+  a { color: #145a4d }
+  :focus-visible { outline: 3px solid #af621d; outline-offset: 2px }
+  .table-wrap { overflow: auto; max-height: 32rem }
+  table { width: 100%; border-collapse: collapse; text-align: left }
+  th, td { padding: .5rem; border-bottom: 1px solid #d3ddd7; vertical-align: top; overflow-wrap: anywhere }
+  th { position: sticky; top: 0; background: #e8f0ea }
+  td input { min-width: 10rem; max-width: 16rem }
+  td:nth-child(4) { text-align: right; font-variant-numeric: tabular-nums }
+  .priority { background: #fff0d7 }
+  #message { color: #8b321c; font-weight: 650 }
+  footer { display: flex; gap: 1rem; flex-wrap: wrap }
+</style>
+</head>
+<body>
+<main>
+<header>
+  <h1>Bookkeeping Uncategorized-Transaction Auto-Tagger &amp; Chart-of-Accounts CSV Mapper</h1>
+  <p>Turn messy bank exports into account suggestions and an owner review list. All processing happens in this browser.</p>
+</header>
+<form id="tag-form">
+  <section aria-labelledby="input-title">
+    <h2 id="input-title">Bank transactions</h2>
+    <label for="source">Paste CSV, TSV, or semicolon-delimited text with headers</label>
+    <textarea id="source" spellcheck="false" placeholder="Date,Description,Amount"></textarea>
+    <div class="actions">
+      <label for="file">Load a bank export <input type="file" id="file" accept=".csv,.tsv,.txt,text/csv,text/tab-separated-values"></label>
+      <button type="button" id="sample">Try sample data</button>
+      <button type="button" id="columns">Detect columns</button>
+    </div>
+    <div class="fields" id="mapping" hidden>
+      <label>Date <select id="date"></select></label>
+      <label>Merchant or description <select id="merchant"></select></label>
+      <label>Signed amount <select id="amount"></select></label>
+      <label>Debit <select id="debit"></select></label>
+      <label>Credit <select id="credit"></select></label>
+    </div>
+    <div class="fields">
+      <label>Numeric input dates
+        <select id="date-order"><option value="mdy">Month first</option><option value="dmy">Day first</option></select>
+      </label>
+      <label>Signed amount convention
+        <select id="sign"><option value="1">Inflow positive</option><option value="-1">Outflow positive</option></select>
+      </label>
+      <label>Priority review at absolute amount
+        <input id="threshold" type="number" min="0" step=".01" value="500" required>
+      </label>
+    </div>
+    <p>Use a signed amount or debit and credit columns. Amounts use a decimal point. Year-first dates are detected automatically.</p>
+  </section>
+  <section aria-labelledby="rules-title">
+    <h2 id="rules-title">Merchant rules and account mapping</h2>
+    <p id="rules-help">Use one rule per line in the form <code>keyword | vendor text | account name</code> or <code>regex | pattern | account name</code>. Both match case-insensitively. Matches to different accounts go to review. Replace account names with the names or codes in your ledger.</p>
+    <label for="rules">Editable rules</label>
+    <textarea id="rules" spellcheck="false" aria-describedby="rules-help"></textarea>
+    <div class="actions">
+      <button type="submit">Tag transactions</button>
+      <button type="button" id="reset-rules">Restore starter rules</button>
+    </div>
+    <p id="message" role="alert"></p>
+  </section>
+</form>
+<section id="results" hidden aria-labelledby="results-title">
+  <h2 id="results-title">Review and export</h2>
+  <p id="summary" role="status"></p>
+  <p>Edit an account to resolve a row, or clear it to return the row to review. Confirm business purpose and account treatment before posting.</p>
+  <div class="actions">
+    <button type="button" id="categorized">Categorized CSV</button>
+    <button type="button" id="quickbooks">QuickBooks bank CSV</button>
+    <button type="button" id="xero">Xero bank CSV</button>
+    <button type="button" id="memo">Markdown review memo</button>
+  </div>
+  <p>Use the categorized CSV as your reconciliation worksheet. Bank uploads include valid rows awaiting review and carry date, description, and amount. Apply the suggested accounts during reconciliation.</p>
+  <details id="problems" hidden><summary>Skipped rows</summary><ul id="skipped"></ul></details>
+  <div class="table-wrap" tabindex="0" role="region" aria-label="Tagged transactions">
+    <table>
+      <thead><tr><th scope="col">CSV line</th><th scope="col">Date</th><th scope="col">Merchant</th><th scope="col">Amount</th><th scope="col">Account</th><th scope="col">Review</th></tr></thead>
+      <tbody id="rows"></tbody>
+    </table>
+  </div>
+</section>
+<footer>
+  <a href="https://gumroad.com/l/cld-02?sku=CLD-02&amp;utm_source=CLD-02">Catch-Up Bookkeeping Skill Pack</a>
+  <a href="https://tonyleex86.gumroad.com/l/oai-01-redesign-kickoff-kit?sku=OAI-01&amp;utm_campaign=OAI-01">Website Redesign Kickoff Kit</a>
+</footer>
+</main>
+<script>
+'use strict';
+const el = id => document.getElementById(id);
+const starterRules = String.raw`regex | \b(google ads|meta ads|facebook ads)\b | Advertising
+regex | \b(ups store|fedex|usps)\b | Office Expense
+regex | \b(staples|office depot|office max)\b | Office Expense
+regex | \b(adobe|quickbooks|xero|microsoft 365)\b | Software & Subscriptions
+regex | \b(shell oil|chevron|exxon|sunoco)\b | Car & Truck Expenses
+regex | \b(delta air lines|united airlines|marriott|hilton)\b | Travel
+regex | \b(starbucks|chipotle|panera bread)\b | Meals
+regex | \b(comcast|verizon wireless|at&t)\b | Utilities
+regex | \b(monthly service fee|overdraft fee|wire fee)\b | Bank Charges
+regex | \b(hiscox|next insurance)\b | Insurance
+keyword | stripe payout | Sales Clearing
+keyword | paypal transfer | Transfer Clearing`;
+const columns = {
+  date: ['date', 'postingdate', 'posteddate', 'transactiondate', 'transdate', 'valuedate'],
+  merchant: ['description', 'merchant', 'merchantname', 'payee', 'name', 'details', 'transactiondescription', 'memo', 'narrative'],
+  amount: ['amount', 'transactionamount', 'signedamount', 'netamount'],
+  debit: ['debit', 'debitamount', 'withdrawal', 'withdrawals', 'moneyout'],
+  credit: ['credit', 'creditamount', 'deposit', 'deposits', 'moneyin']
+};
+let inputText;
+let records;
+let rows = [];
+let skipped = [];
+
+function readDelimited(text, separator) {
+  const result = [];
+  let fields = [];
+  let field = '';
+  let quoted = false;
+  let line = 1;
+  let start = 1;
+  for (let i = 0; i < text.length; i++) {
+    const char = text[i];
+    if (char === '"' && quoted && text[i + 1] === '"') {
+      field += '"';
+      i++;
+    } else if (char === '"' && (quoted || field.trim() === '')) {
+      quoted = !quoted;
+    } else if (!quoted && char === separator) {
+      fields.push(field.trim());
+      field = '';
+    } else if (char === '\n') {
+      if (quoted) {
+        field += char;
+      } else {
+        fields.push(field.trim());
+        if (fields.some(Boolean)) result.push({ fields, line: start });
+        fields = [];
+        field = '';
+        start = line + 1;
+      }
+      line++;
+    } else {
+      field += char;
+    }
+  }
+  if (quoted) throw new Error('A quoted field is still open near CSV line ' + start + '.');
+  fields.push(field.trim());
+  if (fields.some(Boolean)) result.push({ fields, line: start });
+  return result;
+}
+
+function detectColumns() {
+  const text = el('source').value.replace(/^\uFEFF/, '').replace(/\r\n?/g, '\n');
+  const candidates = [',', '\t', ';'].map(separator => {
+    try { return readDelimited(text, separator); }
+    catch (error) { return error; }
+  });
+  const firstError = candidates.find(candidate => candidate instanceof Error);
+  const score = row => Object.values(columns).filter(aliases =>
+    row.fields.some(field => aliases.includes(field.toLowerCase().replace(/[^a-z]/g, '')))
+  ).length;
+  const choices = candidates.filter(candidate => Array.isArray(candidate) && candidate.length);
+  const headers = choices.flatMap(candidate => candidate.slice(0, 20)
+    .filter(row => row.fields.length >= 3).map(row => ({ row, candidate, score: score(row) })));
+  headers.sort((a, b) => b.score - a.score || a.row.line - b.row.line || b.row.fields.length - a.row.fields.length);
+  const choice = headers[0];
+  if (!choice) throw firstError || new Error('Load an export with at least three named columns.');
+  records = choice.candidate.slice(choice.candidate.indexOf(choice.row) + 1);
+  for (const [id, aliases] of Object.entries(columns)) {
+    const select = el(id);
+    select.replaceChildren(new Option('Choose column', '-1'));
+    choice.row.fields.forEach((header, index) => select.add(new Option((index + 1) + '. ' + (header || 'Unnamed'), index)));
+    select.value = aliases.map(alias => choice.row.fields.findIndex(field =>
+      field.toLowerCase().replace(/[^a-z]/g, '') === alias
+    )).find(index => index >= 0) ?? -1;
+  }
+  el('mapping').hidden = false;
+  inputText = el('source').value;
+}
+
+function normalizeDate(text, dayFirst) {
+  const yearFirst = /^(\d{4})[-/.](\d{1,2})[-/.](\d{1,2})(?:[ T]\d{2}:\d{2}.*)?$/.exec(text);
+  const short = /^(\d{1,2})[-/.](\d{1,2})[-/.](\d{2}|\d{4})$/.exec(text);
+  if (!yearFirst && !short) throw new Error('Invalid date');
+  const [year, month, day] = yearFirst ? yearFirst.slice(1).map(Number)
+    : [Number(short[3]) + (short[3].length === 2 ? 2000 : 0), Number(short[dayFirst ? 2 : 1]), Number(short[dayFirst ? 1 : 2])];
+  const date = new Date(Date.UTC(year, month - 1, day));
+  if (date.getUTCFullYear() !== year || date.getUTCMonth() + 1 !== month || date.getUTCDate() !== day) {
+    throw new Error('Invalid calendar date');
+  }
+  return date.toISOString().slice(0, 10);
+}
+
+function cents(text) {
+  let value = text.replace(/[$€£\s]/g, '');
+  if (/^\(.*\)$/.test(value)) value = '-' + value.slice(1, -1);
+  if (/^[\d,.]+-$/.test(value)) value = '-' + value.slice(0, -1);
+  if (!/^[+-]?(?:\d+|\d{1,3}(?:,\d{3})+)(?:\.\d{1,2})?$/.test(value)) {
+    throw new Error('Invalid amount');
+  }
+  const negative = value.startsWith('-');
+  const [whole, fraction = ''] = value.replace(/[+,-]/g, '').split('.');
+  const number = Number(whole + fraction.padEnd(2, '0')) * (negative ? -1 : 1);
+  if (!Number.isSafeInteger(number)) throw new Error('Amount out of range');
+  return number;
+}
+
+function compileRules(text) {
+  return text.split('\n').flatMap((value, index) => {
+    const line = value.trim();
+    if (!line || line.startsWith('#')) return [];
+    const first = line.indexOf('|');
+    const last = line.lastIndexOf('|');
+    const type = line.slice(0, first).trim().toLowerCase();
+    const pattern = line.slice(first + 1, last).trim();
+    const account = line.slice(last + 1).trim();
+    if (first < 0 || first === last || !pattern || !account || !['keyword', 'regex'].includes(type)) {
+      throw new Error('Rule line ' + (index + 1) + ' needs a keyword or regex, pattern, and account.');
+    }
+    try {
+      if (type === 'regex') new RegExp(pattern, 'i');
+    } catch {
+      throw new Error('Invalid regex on rule line ' + (index + 1) + '.');
+    }
+    return [{ type, pattern, account }];
+  });
+}
+
+function matchRows(transactions, rules) {
+  // Run editable regular expressions off the UI thread so a costly pattern can be interrupted.
+  function processRules() {
+    self.onmessage = ({ data: [merchants, entries] }) => {
+      const matchers = entries.map(({ type, pattern, account }) => {
+        if (type === 'regex') {
+          const regex = new RegExp(pattern, 'i');
+          return { account, test: text => regex.test(text) };
+        }
+        const keyword = pattern.toLowerCase();
+        return { account, test: text => text.toLowerCase().includes(keyword) };
+      });
+      self.postMessage(merchants.map(merchant =>
+        [...new Set(matchers.filter(rule => rule.test(merchant)).map(rule => rule.account))]
+      ));
+    };
+  }
+  const script = '(' + processRules.toString() + ')();';
+  const url = URL.createObjectURL(new Blob([script], { type: 'text/javascript' }));
+  return new Promise((resolve, reject) => {
+    let worker;
+    try { worker = new Worker(url); }
+    catch (error) { return reject(error); }
+    finally { URL.revokeObjectURL(url); }
+    const timer = setTimeout(() => finish(new Error('Tagging timed out. Simplify your regex rules or try a smaller export.')), 4000);
+    function finish(error, matches) {
+      clearTimeout(timer);
+      worker.terminate();
+      if (error) reject(error);
+      else resolve(matches);
+    }
+    worker.onmessage = event => finish(null, event.data);
+    worker.onerror = () => finish(new Error('The rule matcher could not run.'));
+    worker.postMessage([transactions.map(row => row.merchant), rules]);
+  });
+}
+
+function parseTransactions(selected) {
+  const transactions = [];
+  const errors = [];
+  const split = selected.amount < 0;
+  for (const {fields, line} of records) {
+    const get = key => fields[selected[key]] || '';
+    try {
+      if (selected.date >= fields.length || selected.merchant >= fields.length || selected.amount >= fields.length ||
+          (split && (selected.debit >= fields.length || selected.credit >= fields.length))) {
+        throw new Error('Missing mapped columns');
+      }
+      const merchant = get('merchant');
+      if (!merchant) throw new Error('Missing merchant description');
+      const date = normalizeDate(get('date'), el('date-order').value === 'dmy');
+      const debit = get('debit');
+      const credit = get('credit');
+      if (split && !debit && !credit) throw new Error('Missing debit and credit amounts');
+      if (split && debit && credit && cents(debit) && cents(credit)) throw new Error('Both debit and credit have nonzero amounts');
+      const amount = split ? Math.abs(cents(credit || '0')) - Math.abs(cents(debit || '0'))
+        : cents(get('amount')) * Number(el('sign').value);
+      transactions.push({ date, merchant, amount, line });
+    } catch (error) {
+      errors.push({ line, reason: error.message });
+    }
+  }
+  return { transactions, errors };
+}
+
+function status(row) {
+  if (row.account) return row.manual ? 'Owner assigned' : 'Rule suggestion';
+  return (row.priority ? 'Priority — ' : '') + row.reason;
+}
+
+function updateSummary() {
+  const unresolved = rows.filter(row => !row.account);
+  el('summary').textContent = rows.length + ' valid · ' + (rows.length - unresolved.length) +
+    ' tagged · ' + unresolved.length + ' to review · ' +
+    unresolved.filter(row => row.priority).length + ' priority · ' + skipped.length + ' skipped';
+}
+
+function render() {
+  const body = document.createDocumentFragment();
+  for (const row of rows) {
+    const tr = document.createElement('tr');
+    for (const value of [row.line, row.date, row.merchant, money(row.amount)]) {
+      tr.insertCell().textContent = value;
+    }
+    const account = document.createElement('input');
+    account.value = row.account;
+    account.setAttribute('aria-label', 'Account for CSV line ' + row.line);
+    tr.insertCell().append(account);
+    const review = tr.insertCell();
+    function refresh() {
+      review.textContent = status(row);
+      tr.classList.toggle('priority', !row.account && row.priority);
+    }
+    refresh();
+    account.addEventListener('input', () => {
+      row.account = account.value.trim();
+      row.manual = true;
+      refresh();
+      updateSummary();
+    });
+    body.append(tr);
+  }
+  el('rows').replaceChildren(body);
+  el('skipped').replaceChildren(...skipped.map(row => {
+    const item = document.createElement('li');
+    item.textContent = 'Line ' + row.line + ' — ' + row.reason;
+    return item;
+  }));
+  el('problems').hidden = !skipped.length;
+  for (const id of ['categorized', 'quickbooks', 'xero']) el(id).disabled = !rows.length;
+  updateSummary();
+  el('results').hidden = false;
+}
+
+const money = amount => (amount / 100).toFixed(2);
+const csvText = value => {
+  const raw = String(value);
+  // Protect spreadsheet consumers while leaving normalized numeric amounts untouched.
+  const safe = typeof value === 'string' && /^[\s]*[=+@-]/.test(raw) ? "'" + raw : raw;
+  return '"' + safe.replaceAll('"', '""') + '"';
+};
+const downloadCsv = (name, header, values) =>
+  download(name + '.csv', 'text/csv', [header, ...values].map(row => row.map(csvText).join(',')).join('\r\n') + '\r\n');
+
+function download(name, type, contents) {
+  const url = URL.createObjectURL(new Blob([contents], { type: type + ';charset=utf-8' }));
+  const anchor = document.createElement('a');
+  anchor.href = url;
+  anchor.download = name;
+  anchor.click();
+  setTimeout(() => URL.revokeObjectURL(url), 1000);
+}
+
+function importDate(date) {
+  const [year, month, day] = date.split('-');
+  return [month, day, year].join('/');
+}
+
+function downloadMemo() {
+  const clean = text => text.replace(/\s+/g, ' ').replace(/[&<>"'\\|[\]`*_~!]/g, char =>
+    '&#' + char.charCodeAt(0) + ';');
+  const lines = ['# Owner transaction review', '', el('summary').textContent, '',
+    'For each item, confirm business purpose, which account to use, and whether there is a receipt or other supporting record.'];
+  for (const [title, batch] of [
+    ['Priority review', rows.filter(row => !row.account && row.priority)],
+    ['Other unresolved transactions', rows.filter(row => !row.account && !row.priority)]
+  ]) {
+    lines.push('', '## ' + title, '');
+    if (!batch.length) lines.push('None.');
+    for (const row of batch) {
+      lines.push('- CSV line ' + row.line + ' · ' + row.date + ' · ' + money(row.amount) + ' · ' +
+        clean(row.merchant) + ' — ' + clean(row.reason));
+    }
+  }
+  if (skipped.length) {
+    lines.push('', '## Skipped import rows', '');
+    for (const row of skipped) lines.push('- CSV line ' + row.line + ' — ' + row.reason);
+  }
+  download('owner-review.md', 'text/markdown', lines.join('\n') + '\n');
+}
+
+el('rules').value = starterRules;
+function clearResult() {
+  el('results').hidden = true;
+  el('message').textContent = '';
+}
+function detect() {
+  try { detectColumns(); }
+  catch (error) {
+    el('mapping').hidden = true;
+    inputText = undefined;
+    el('message').textContent = error.message;
+  }
+}
+el('source').addEventListener('input', () => { el('mapping').hidden = true; clearResult(); });
+el('columns').addEventListener('click', () => { clearResult(); detect(); });
+el('file').addEventListener('change', async event => {
+  const file = event.target.files[0];
+  if (!file) return;
+  clearResult();
+  try {
+    el('source').value = await file.text();
+    el('mapping').hidden = true;
+    detect();
+  } catch {
+    el('message').textContent = 'The selected file could not be read.';
+  } finally {
+    event.target.value = '';
+  }
+});
+el('sample').addEventListener('click', () => {
+  clearResult();
+  el('source').value = 'Date,Description,Amount\n12/01/2026,"Staples, store 015",-83.19\n12/02/2026,Stripe payout,1580.00\n12/03/2026,ACH withdrawal REF 0041,"(1,245.00)"\n12/04/2026,Verizon Wireless,-89.25\n12/05/2026,Adobe via Google Ads,-550.00\n12/06/2026,Generic market,-27.50';
+  el('date-order').value = 'mdy';
+  el('sign').value = '1';
+  detect();
+});
+el('reset-rules').addEventListener('click', () => { el('rules').value = starterRules; });
+let tagging = false;
+el('tag-form').addEventListener('submit', async event => {
+  event.preventDefault();
+  if (tagging) return;
+  clearResult();
+  tagging = true;
+  const submit = event.currentTarget.querySelector('[type=submit]');
+  submit.disabled = true;
+  try {
+    if (inputText !== el('source').value) detectColumns();
+    const selected = Object.fromEntries(Object.keys(columns).map(id => [id, Number(el(id).value)]));
+    if (selected.date < 0 || selected.merchant < 0 || Math.max(selected.amount, selected.debit, selected.credit) < 0) {
+      throw new Error('Map a date, description, and signed amount or at least one debit or credit column.');
+    }
+    const indices = [selected.date, selected.merchant, ...(selected.amount < 0 ? [selected.debit, selected.credit] : [selected.amount])].filter(index => index >= 0);
+    if (new Set(indices).size !== indices.length) throw new Error('Map each transaction field to a different source column.');
+    const rules = compileRules(el('rules').value);
+    const threshold = cents(el('threshold').value);
+    const source = inputText;
+    const { transactions, errors } = parseTransactions(selected);
+    if (!transactions.length && !errors.length) throw new Error('There are no transaction rows below the header.');
+    const matches = await matchRows(transactions, rules);
+    if (source !== el('source').value) return;
+    skipped = errors;
+    rows = transactions.map((row, index) => {
+      const accounts = matches[index];
+      return { ...row, account: accounts.length === 1 ? accounts[0] : '',
+        priority: Math.abs(row.amount) >= threshold,
+        reason: accounts.length > 1 ? 'Conflicting accounts: ' + accounts.join(', ') : 'Account needed' };
+    });
+    render();
+  } catch (error) {
+    el('message').textContent = error.message;
+  } finally {
+    tagging = false;
+    submit.disabled = false;
+  }
+});
+el('categorized').addEventListener('click', () =>
+  downloadCsv('categorized-transactions', ['Date', 'Description', 'Amount', 'Account', 'Review', 'CSV Line'],
+    rows.map(row => [row.date, row.merchant, row.amount / 100, row.account, status(row), row.line])));
+el('quickbooks').addEventListener('click', () =>
+  downloadCsv('quickbooks-bank-import', ['Date', 'Description', 'Amount'],
+    rows.map(row => [importDate(row.date), row.merchant, row.amount / 100])));
+el('xero').addEventListener('click', () =>
+  downloadCsv('xero-bank-import', ['Date', 'Amount', 'Description'],
+    rows.map(row => [importDate(row.date), row.amount / 100, row.merchant])));
+el('memo').addEventListener('click', downloadMemo);
+</script>
+</body>
+</html>
