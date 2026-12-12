@@ -1,0 +1,404 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Website Redesign Launch QA &amp; 301 Redirect CSV Checker</title>
+<meta name="description" content="Check a 301 redirect CSV for loops, chains, duplicate sources and invalid URLs. Run website launch QA and export a Markdown client sign-off report.">
+<meta property="og:title" content="Website Redesign Launch QA &amp; 301 Redirect CSV Checker">
+<meta property="og:description" content="Audit redirects, track launch checks and export a client sign-off report.">
+<meta property="og:type" content="website">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebApplication",
+  "name": "Website Redesign Launch QA & 301 Redirect CSV Checker",
+  "description": "A browser-based redirect CSV auditor and pre-launch QA checklist with Markdown export.",
+  "applicationCategory": "DeveloperApplication",
+  "operatingSystem": "Any",
+  "isAccessibleForFree": true,
+  "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}
+}
+</script>
+<style>
+  :root { color-scheme: light; font: 100%/1.55 system-ui, sans-serif; color: #202621; background: #f5f4ed; accent-color: #285a43; }
+  * { box-sizing: border-box; }
+  body { margin: 0; }
+  main { max-width: 72rem; margin: auto; padding: clamp(1rem, 4vw, 3rem); }
+  header { border-bottom: 2px solid #285a43; margin-bottom: 1.5rem; padding-bottom: 1.25rem; }
+  h1, h2 { font-family: Georgia, serif; line-height: 1.1; }
+  h1 { font-size: clamp(2.15rem, 5.5vw, 4.2rem); max-width: 20ch; margin: 0; }
+  h2 { margin: 0 0 .75rem; font-size: 1.65rem; }
+  p { margin: .6rem 0; }
+  .grid { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; align-items: start; }
+  section { min-width: 0; background: #fffefa; border: 1px solid #d6d8cb; border-radius: .75rem; padding: clamp(1rem, 2.5vw, 1.6rem); }
+  .report { margin-top: 1rem; }
+  textarea, input[type="text"] { width: 100%; font: inherit; padding: .6rem; border: 1px solid #777e72; border-radius: .35rem; background: white; }
+  textarea { font: .94rem/1.5 ui-monospace, monospace; resize: vertical; }
+  .actions { display: flex; flex-wrap: wrap; gap: .55rem; margin-top: .65rem; }
+  button { cursor: pointer; font: inherit; font-weight: 650; padding: .55rem .8rem; color: white; background: #285a43; border: 1px solid #285a43; border-radius: .35rem; }
+  button.secondary { color: #224936; background: transparent; }
+  :focus-visible { outline: 3px solid #946014; outline-offset: 3px; }
+  fieldset { border: 0; padding: 0; margin: 1rem 0 0; min-width: 0; }
+  legend { color: #285a43; font-weight: 750; padding: 0; }
+  .check { display: flex; gap: .55rem; align-items: baseline; padding: .2rem 0; }
+  .check input { margin: 0; }
+  progress { width: 100%; height: .85rem; }
+  #findings { padding-left: 1.35rem; overflow-wrap: anywhere; }
+  #findings li + li { margin-top: .4rem; }
+  #findings:empty { display: none; }
+  footer { margin-top: 1.25rem; border-top: 1px solid #a8ab9f; padding-top: .8rem; }
+  a { color: #224936; text-underline-offset: .16em; }
+  footer a { display: inline-block; margin: .25rem 1rem .25rem 0; }
+  @media (max-width: 48rem) { .grid { grid-template-columns: 1fr; } }
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <h1>Website Redesign Launch QA &amp; 301 Redirect CSV Checker</h1>
+    <p>Audit your redirect map, track pre-launch checks and prepare a client sign-off report. Your CSV stays in this browser.</p>
+  </header>
+  <div class="grid">
+    <section aria-labelledby="redirect-heading">
+      <h2 id="redirect-heading">301 redirect CSV</h2>
+      <label for="csv">Paste CSV with an <code>old_url,new_url</code> header</label>
+      <p id="csv-help">Use root-relative paths or full HTTP(S) URLs. Use the same format throughout when linking paths. Query strings count as part of the URL.</p>
+      <textarea id="csv" rows="10" spellcheck="false" aria-describedby="csv-help" placeholder="old_url,new_url&#10;/old-page,/new-page"></textarea>
+      <div class="actions">
+        <button type="button" id="audit">Check redirects</button>
+        <button type="button" class="secondary" id="sample">Load sample</button>
+      </div>
+      <p id="audit-status" role="status">No CSV checked yet.</p>
+      <ul id="findings"></ul>
+    </section>
+    <section aria-labelledby="qa-heading">
+      <h2 id="qa-heading">Pre-launch QA</h2>
+      <p id="qa-status" role="status"></p>
+      <progress id="qa-progress" aria-label="QA pass percentage" max="100" value="0"></progress>
+      <div id="checklist"></div>
+    </section>
+  </div>
+  <section class="report" aria-labelledby="report-heading">
+    <h2 id="report-heading">Client sign-off report</h2>
+    <label for="project">Project or client name (optional)</label>
+    <input type="text" id="project">
+    <div class="actions">
+      <button type="button" id="copy">Copy Markdown</button>
+      <button type="button" class="secondary" id="download">Download Markdown</button>
+    </div>
+    <p id="report-status" role="status"></p>
+    <textarea id="copy-fallback" rows="5" aria-label="Markdown report for manual copying" readonly hidden></textarea>
+  </section>
+  <footer>
+    <p>Planning another redesign? Get the Website Redesign Kickoff Kit.</p>
+    <a href="https://tonyleex86.gumroad.com/l/oai-01-redesign-kickoff-kit?sku=OAI-01&amp;utm_campaign=OAI-01">Get the kit on Gumroad</a>
+    <a href="https://tonyleex86.github.io/everyday-digital-kits/oai-01/?sku=OAI-01&amp;utm_campaign=OAI-01">View the kit details</a>
+  </footer>
+</main>
+<script>
+'use strict';
+
+const byId = id => document.getElementById(id);
+const sample = `old_url,new_url
+/old-services,/services-2024
+/services-2024,/services
+/contact-old,/contact-archive
+/contact-archive,/contact-old
+/team,/team
+news,/blog
+/legacy,/resources
+/legacy,/guides
+/pricing,https://`;
+
+const checks = {
+  SEO: [
+    'Verify indexability, robots.txt and production noindex settings.',
+    'Check canonical URLs, page titles and the XML sitemap.',
+    'Test priority old URLs on the launch host for a single 301 to a working page.'
+  ],
+  Accessibility: [
+    'Complete key journeys by keyboard and verify visible focus.',
+    'Check text contrast, image alternatives and form labels.',
+    'Check headings, landmarks and error messages with a screen reader.'
+  ],
+  Performance: [
+    'Run mobile performance checks on key templates.',
+    'Verify responsive images, fonts and loading behavior on a slow connection.',
+    'Check for layout shifts and oversized assets.'
+  ],
+  Analytics: [
+    'Verify production analytics and consent behavior.',
+    'Confirm key conversions fire once in the analytics debugger.',
+    'Exclude internal test traffic where applicable.'
+  ],
+  Forms: [
+    'Submit each production form and verify delivery to its destination.',
+    'Check required fields, errors and success messages.',
+    'Verify spam controls and privacy notices.'
+  ]
+};
+
+function parseCsv(input) {
+  const source = input.replace(/^\uFEFF/, '').replace(/\r\n?/g, '\n');
+  const rows = [];
+  let fields = [];
+  let field = '';
+  let line = 1;
+  let rowLine = 1;
+  let quoted = false;
+  let closed = false;
+  function finishField() {
+    fields.push(field);
+    field = '';
+    closed = false;
+  }
+  for (let i = 0; i < source.length; i++) {
+    const char = source[i];
+    if (quoted) {
+      if (char === '"' && source[i + 1] === '"') {
+        field += '"';
+        i++;
+      } else if (char === '"') {
+        quoted = false;
+        closed = true;
+      } else {
+        field += char;
+        if (char === '\n') line++;
+      }
+    } else if (char === ',' || char === '\n') {
+      finishField();
+      if (char === '\n') {
+        rows.push({ fields, line: rowLine });
+        fields = [];
+        rowLine = ++line;
+      }
+    } else if (char === '"' && !field && !closed) {
+      quoted = true;
+    } else if (char === '"' || closed) {
+      throw new Error(`Malformed CSV at line ${line}. Check quotation marks.`);
+    } else {
+      field += char;
+    }
+  }
+  if (quoted) throw new Error(`Unclosed quoted field starting on line ${rowLine}.`);
+  finishField();
+  rows.push({ fields, line: rowLine });
+  return rows.filter(row => row.fields.length > 1 || row.fields[0].trim());
+}
+
+function redirectKey(value) {
+  if (!value || /[\s\u0000-\u001f\u007f\\<>"`{}|^]|%(?![\da-f]{2})/i.test(value)) {
+    throw new Error('invalid URL');
+  }
+  const relative = value.startsWith('/') && !value.startsWith('//');
+  if (!relative && !/^https?:\/\/[^/?#]/i.test(value)) {
+    if (/^https?:\/\//i.test(value)) throw new Error('invalid URL');
+    if (value.startsWith('//') || /^[a-z][a-z\d+.-]*:/i.test(value)) {
+      throw new Error('use an absolute HTTP(S) URL or a root-relative path');
+    }
+    throw new Error('missing leading slash');
+  }
+  const url = new URL(value, 'https://redirect-check.invalid');
+  if (url.username || url.password || value.includes('#')) {
+    throw new Error('credentials and fragments are invalid in the redirect map');
+  }
+  return relative ? url.pathname + url.search : url.href;
+}
+
+function auditCsv(input) {
+  const rows = parseCsv(input);
+  const header = rows.shift();
+  const [oldColumn, newColumn] = header?.fields ?? [];
+  if (header?.fields.length !== 2 || oldColumn.trim() !== 'old_url' || newColumn.trim() !== 'new_url') {
+    throw new Error('The CSV must start with the old_url,new_url header.');
+  }
+  if (!rows.length) throw new Error('Add at least one redirect row below the header.');
+
+  const findings = [];
+  const sources = new Map();
+  const edges = new Map();
+  for (const { fields, line } of rows) {
+    if (fields.length !== 2) {
+      findings.push(`Line ${line} — expected two columns, found ${fields.length}.`);
+      continue;
+    }
+    const [from, to] = fields.map((field, index) => {
+      try {
+        return redirectKey(field.trim());
+      } catch (error) {
+        const reason = error instanceof TypeError ? 'invalid URL' : error.message;
+        findings.push(`Line ${line} — ${index === 0 ? 'old_url' : 'new_url'}: ${reason}.`);
+        return null;
+      }
+    });
+    if (from) {
+      if (!sources.has(from)) sources.set(from, []);
+      sources.get(from).push(line);
+    }
+    if (from && to) {
+      if (from === to) findings.push(`Line ${line} — self-redirect: ${from}.`);
+      else edges.set(from, { to, line });
+    }
+  }
+
+  for (const [from, lines] of sources) {
+    if (lines.length < 2) continue;
+    findings.push(`Lines ${lines.join(', ')} — duplicate source: ${from}.`);
+    edges.delete(from);
+  }
+
+  // Each source has at most one outgoing edge. Cache where each walk ends.
+  const reachesLoop = new Map();
+  for (const start of edges.keys()) {
+    const path = new Map();
+    let current = start;
+    while (edges.has(current) && !reachesLoop.has(current) && !path.has(current)) {
+      path.set(current, path.size);
+      current = edges.get(current).to;
+    }
+    const foundLoop = path.has(current);
+    if (foundLoop) {
+      const loop = [...path.keys()].slice(path.get(current));
+      const lines = loop.map(url => edges.get(url).line);
+      findings.push(`Lines ${lines.join(', ')} — redirect loop: ${[...loop, current].join(' → ')}.`);
+    }
+    for (const url of path.keys()) reachesLoop.set(url, foundLoop || reachesLoop.get(current) === true);
+  }
+  for (const [from, { to, line }] of edges) {
+    const next = edges.get(to);
+    if (next && !reachesLoop.get(from)) {
+      findings.push(`Lines ${line}, ${next.line} — redirect chain: ${from} → ${to} → ${next.to}.`);
+    }
+  }
+  return { count: rows.length, findings };
+}
+
+const checklist = byId('checklist');
+const groups = Object.entries(checks).map(([category, items]) => {
+  const fieldset = document.createElement('fieldset');
+  const legend = document.createElement('legend');
+  legend.textContent = category;
+  fieldset.append(legend);
+  checklist.append(fieldset);
+  const entries = items.map(text => {
+    const label = document.createElement('label');
+    label.className = 'check';
+    const checkbox = document.createElement('input');
+    checkbox.type = 'checkbox';
+    label.append(checkbox, text);
+    fieldset.append(label);
+    return { checkbox, text };
+  });
+  return { category, entries };
+});
+const allChecks = groups.flatMap(group => group.entries);
+function qaSummary() {
+  const passed = allChecks.filter(({ checkbox }) => checkbox.checked).length;
+  const percent = Math.round(passed * 100 / allChecks.length);
+  return { percent, text: `${passed} of ${allChecks.length} passed (${percent}%)` };
+}
+function updateProgress() {
+  const { percent, text } = qaSummary();
+  byId('qa-status').textContent = text;
+  byId('qa-progress').value = percent;
+}
+checklist.addEventListener('change', updateProgress);
+updateProgress();
+
+const csv = byId('csv');
+const auditStatus = byId('audit-status');
+const findingsList = byId('findings');
+let findings = [];
+function runAudit() {
+  findings = [];
+  try {
+    const result = auditCsv(csv.value);
+    findings = result.findings;
+    auditStatus.textContent = `${result.count} redirect row(s) checked. ${findings.length} finding(s).`;
+  } catch (error) {
+    auditStatus.textContent = error.message;
+  }
+  const items = document.createDocumentFragment();
+  for (const text of findings) {
+    const item = document.createElement('li');
+    item.textContent = text;
+    items.append(item);
+  }
+  findingsList.replaceChildren(items);
+}
+csv.addEventListener('input', () => {
+  findings = [];
+  findingsList.replaceChildren();
+  auditStatus.textContent = 'CSV changed. Run the redirect check to refresh the findings.';
+});
+byId('audit').addEventListener('click', runAudit);
+byId('sample').addEventListener('click', () => {
+  csv.value = sample;
+  runAudit();
+});
+
+function escapeMarkdown(text) {
+  return text.replace(/[\\`*_{}\[\]()<>#!|~]/g, '\\$&');
+}
+function makeReport() {
+  if (csv.value.trim()) runAudit();
+  const project = byId('project').value.trim();
+  const report = [
+    '# Website Redesign Launch QA — Client Sign-off',
+    '',
+    `Project: ${project ? escapeMarkdown(project) : '________________'}`,
+    `Date: ${new Date().toLocaleDateString()}`,
+    '',
+    '## Pre-launch QA',
+    '',
+    qaSummary().text,
+    ''
+  ];
+  for (const { category, entries } of groups) {
+    report.push(`### ${category}`, '');
+    for (const { checkbox, text } of entries) {
+      report.push(`- [${checkbox.checked ? 'x' : ' '}] ${text}`);
+    }
+    report.push('');
+  }
+  report.push('## Redirect CSV', '', csv.value.trim() ? auditStatus.textContent : 'No redirect CSV provided.', '');
+  for (const finding of findings) report.push(`- ${escapeMarkdown(finding)}`);
+  report.push('', '## Client approval', '', '- [ ] I approve the launch.', '', 'Approved by: __________________', '', 'Approval date: __________________', '');
+  return report.join('\n');
+}
+
+const reportStatus = byId('report-status');
+const copyFallback = byId('copy-fallback');
+byId('copy').addEventListener('click', async () => {
+  const markdown = makeReport();
+  copyFallback.hidden = true;
+  try {
+    await navigator.clipboard.writeText(markdown);
+    reportStatus.textContent = 'Markdown copied.';
+  } catch {
+    copyFallback.value = markdown;
+    copyFallback.hidden = false;
+    copyFallback.select();
+    if (document.execCommand('copy')) {
+      copyFallback.hidden = true;
+      byId('copy').focus();
+      reportStatus.textContent = 'Markdown copied.';
+    } else {
+      reportStatus.textContent = 'Copy the selected Markdown using your browser’s copy command.';
+      copyFallback.focus();
+    }
+  }
+});
+byId('download').addEventListener('click', () => {
+  const link = document.createElement('a');
+  const url = URL.createObjectURL(new Blob([makeReport()], { type: 'text/markdown;charset=utf-8' }));
+  link.href = url;
+  link.download = 'website-launch-qa-signoff.md';
+  link.click();
+  setTimeout(() => URL.revokeObjectURL(url), 1000);
+  reportStatus.textContent = 'Markdown download requested.';
+});
+</script>
+</body>
+</html>
