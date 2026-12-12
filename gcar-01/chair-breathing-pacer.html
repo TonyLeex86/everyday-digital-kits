@@ -1,0 +1,2705 @@
+<!DOCTYPE html>
+<html lang="en" data-font="normal" data-theme="warm">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>18pt Large-Print Seated Breathing &amp; Gentle Posture Pacer (GCAR-01)</title>
+  <meta name="description" content="Free 18pt Large-Print Seated Breathing &amp; Gentle Posture Pacer. Smooth animated SVG breath ring, optional Web Audio singing-bowl chime, 5 senior-safe breath cadences + seated posture reminders, and a 1-page US Letter printable bedside card with SVG posture diagrams.">
+  <link rel="canonical" href="https://tonyleex86.github.io/everyday-digital-kits/gcar-01/chair-breathing-pacer.html">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="18pt Large-Print Seated Breathing &amp; Gentle Posture Pacer (GCAR-01)">
+  <meta property="og:description" content="5 senior-safe seated breath cadences, smooth animated SVG breath ring with optional singing-bowl chime, seated posture reminders, and printable US Letter bedside card. 100% free &amp; zero login.">
+  <meta property="og:url" content="https://tonyleex86.github.io/everyday-digital-kits/gcar-01/chair-breathing-pacer.html">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="18pt Large-Print Seated Breathing &amp; Gentle Posture Pacer">
+  <meta name="twitter:description" content="100% client-side 18pt/20pt/22pt seated breathing ring, posture reminders &amp; printable US Letter bedside breathing card for seniors and caregivers.">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebApplication",
+  "name": "18pt Large-Print Seated Breathing & Gentle Posture Pacer",
+  "alternateName": "GCAR-01 Senior-Safe Seated Breath Ring, Posture Cue Pacer & US Letter Bedside Card",
+  "url": "https://tonyleex86.github.io/everyday-digital-kits/gcar-01/chair-breathing-pacer.html",
+  "applicationCategory": "HealthApplication",
+  "operatingSystem": "Any (100% Client-Side HTML5 Browser)",
+  "browserRequirements": "Requires HTML5 and JavaScript. Runs 100% offline-ready in browser.",
+  "isAccessibleForFree": true,
+  "inLanguage": "en",
+  "description": "Standalone, zero-dependency 18pt/20pt/22pt large-print seated breathing and gentle posture pacer for seniors and caregivers. Includes Warm Paper, High Contrast, and Evening Dark themes, a smooth animated SVG breath ring with optional Web Audio singing-bowl chime toggle, 5 senior-safe calming breath cadences with seated posture reminders, and a 1-page US Letter printable bedside breathing card with articulated SVG posture diagrams.",
+  "offers": {
+    "@type": "Offer",
+    "price": "0.00",
+    "priceCurrency": "USD",
+    "availability": "https://schema.org/InStock"
+  },
+  "featureList": [
+    "True 18pt, 20pt, and 22pt large-print UI with Warm Paper, High Contrast, and Evening Dark themes",
+    "Smooth 60fps animated SVG breath ring synchronized to articulated seated Tai Chi & Baduanjin posture diagrams",
+    "Optional zero-dependency Web Audio singing-bowl chime toggle plus silent and spoken-cue modes",
+    "5 senior-safe calming breath cadences (blood-pressure-safe continuous, COPD pursed-lip, classic Tai Chi, arthritis 5s-5s, evening vagal settle) + seated posture reminders",
+    "Clean 1-page US Letter printable bedside breathing card with 3 SVG posture diagrams and 7-day AM/PM check-off strip"
+  ],
+  "isPartOf": {
+    "@type": "Product",
+    "name": "Chair Tai Chi & Baduanjin: 28-Day Joint-Safe Mobility Pack",
+    "sku": "GCAR-01",
+    "offers": {
+      "@type": "Offer",
+      "price": "19.00",
+      "priceCurrency": "USD",
+      "url": "https://tonyleex86.gumroad.com/l/gcar-01-chair-taichi?sku=GCAR-01&utm_source=GCAR-01&utm_medium=breathing_pacer_schema&utm_campaign=gcar01_bundle"
+    }
+  }
+}
+  </script>
+  <style>
+    :root {
+      --bg: #fffdf8;
+      --surface: #ffffff;
+      --surface-alt: #f0fdfa;
+      --ink: #0f172a;
+      --muted: #475569;
+      --teal: #0f766e;
+      --teal-dark: #115e59;
+      --teal-light: #ccfbf1;
+      --amber: #b45309;
+      --amber-bg: #fffbeb;
+      --blue: #1d4ed8;
+      --border: #cbd5e1;
+      --shadow: 0 10px 28px rgba(15, 23, 42, 0.07);
+      --base-size: 18pt;
+    }
+    html[data-font="large"] { --base-size: 20pt; }
+    html[data-font="xlarge"] { --base-size: 22pt; }
+    html[data-theme="contrast"] {
+      --bg: #ffffff;
+      --surface: #ffffff;
+      --surface-alt: #f1f5f9;
+      --ink: #020617;
+      --muted: #1e293b;
+      --teal: #0f766e;
+      --teal-dark: #042f2e;
+      --border: #1e293b;
+    }
+    html[data-theme="evening"] {
+      --bg: #0f172a;
+      --surface: #1e293b;
+      --surface-alt: #134e4a;
+      --ink: #f8fafc;
+      --muted: #cbd5e1;
+      --teal: #2dd4bf;
+      --teal-dark: #99f6e4;
+      --teal-light: #115e59;
+      --amber: #fbbf24;
+      --amber-bg: #272011;
+      --blue: #93c5fd;
+      --border: #334155;
+      --shadow: 0 12px 32px rgba(0, 0, 0, 0.35);
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      font-size: var(--base-size);
+      line-height: 1.48;
+      background: var(--bg);
+      color: var(--ink);
+    }
+    .container {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 0 20px;
+    }
+    .sr-only {
+      position: absolute;
+      width: 1px;
+      height: 1px;
+      padding: 0;
+      margin: -1px;
+      overflow: hidden;
+      clip: rect(0, 0, 0, 0);
+      white-space: nowrap;
+      border: 0;
+    }
+    .topbar {
+      background: var(--surface);
+      border-bottom: 2px solid var(--border);
+      padding: 10px 0;
+      position: sticky;
+      top: 0;
+      z-index: 40;
+    }
+    .topbar-inner {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 10px;
+    }
+    .brand-row {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 8px;
+    }
+    .sku-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      font-size: 0.72rem;
+      font-weight: 800;
+      background: var(--surface-alt);
+      color: var(--teal-dark);
+      border: 1.5px solid var(--teal);
+      padding: 5px 12px;
+      border-radius: 999px;
+      text-decoration: none;
+    }
+    .nav-link {
+      font-size: 0.74rem;
+      font-weight: 700;
+      color: var(--teal-dark);
+      text-decoration: none;
+      padding: 5px 8px;
+      border-radius: 8px;
+    }
+    .nav-link:hover { text-decoration: underline; }
+    .a11y-controls {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 6px;
+    }
+    .chip-btn {
+      background: var(--surface);
+      color: var(--ink);
+      border: 1.5px solid var(--border);
+      border-radius: 10px;
+      padding: 7px 12px;
+      font-size: 0.74rem;
+      font-weight: 700;
+      cursor: pointer;
+      font-family: inherit;
+      min-height: 42px;
+    }
+    .chip-btn.active, .chip-btn[aria-pressed="true"] {
+      background: var(--teal);
+      color: #ffffff;
+      border-color: var(--teal);
+    }
+    html[data-theme="evening"] .chip-btn.active,
+    html[data-theme="evening"] .chip-btn[aria-pressed="true"] {
+      color: #042f2e;
+    }
+    .chip-btn:focus-visible, .btn:focus-visible, .cadence-tab:focus-visible, .calm-pill:focus-visible, input:focus-visible, select:focus-visible, textarea:focus-visible, a:focus-visible, button:focus-visible {
+      outline: 3px solid var(--amber);
+      outline-offset: 2px;
+    }
+    .hero {
+      padding: 24px 0 16px;
+    }
+    .eyebrow {
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      font-weight: 800;
+      font-size: 0.72rem;
+      color: var(--teal);
+      margin: 0 0 6px;
+    }
+    h1 {
+      font-size: clamp(1.45rem, 2.8vw, 2.05rem);
+      line-height: 1.18;
+      margin: 0 0 10px;
+    }
+    .hero-lead {
+      color: var(--muted);
+      max-width: 980px;
+      margin: 0 0 14px;
+      font-size: 0.95rem;
+    }
+    .meta-badges {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      font-size: 0.74rem;
+      font-weight: 700;
+      color: var(--muted);
+    }
+    .meta-badges span {
+      background: var(--surface);
+      border: 1.5px solid var(--border);
+      border-radius: 999px;
+      padding: 5px 13px;
+    }
+    /* Completion / Ready Upsell Banner */
+    .ready-banner {
+      display: none;
+      background: var(--surface-alt);
+      border: 2.5px solid var(--teal);
+      border-radius: 20px;
+      padding: 20px 24px;
+      margin-bottom: 22px;
+      box-shadow: var(--shadow);
+    }
+    .ready-banner.visible { display: block; }
+    /* Pacer & Customizer Studio Shells */
+    .studio-shell {
+      background: var(--surface);
+      border: 2px solid var(--teal);
+      border-radius: 22px;
+      padding: 24px;
+      box-shadow: var(--shadow);
+      margin-bottom: 26px;
+    }
+    .section-step-title {
+      margin: 0 0 6px;
+      font-size: 1.18rem;
+      line-height: 1.25;
+    }
+    .section-step-sub {
+      margin: 0 0 16px;
+      font-size: 0.84rem;
+      color: var(--muted);
+    }
+    /* 5 Senior-Safe Cadence Selector Grid */
+    .cadence-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(215px, 1fr));
+      gap: 10px;
+      margin-bottom: 18px;
+    }
+    .cadence-tab {
+      text-align: left;
+      background: var(--bg);
+      color: var(--ink);
+      border: 2px solid var(--border);
+      border-radius: 14px;
+      padding: 12px 14px;
+      cursor: pointer;
+      font-family: inherit;
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+    }
+    .cadence-tab.active {
+      background: var(--surface-alt);
+      border-color: var(--teal);
+    }
+    .cadence-kicker {
+      font-size: 0.66rem;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: var(--teal);
+    }
+    .cadence-name {
+      font-size: 0.85rem;
+      font-weight: 800;
+      line-height: 1.24;
+    }
+    .cadence-meta {
+      font-size: 0.72rem;
+      color: var(--muted);
+      font-weight: 700;
+    }
+    /* Controls Toolbar */
+    .controls-toolbar {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+      gap: 14px;
+      padding: 14px 0 18px;
+      margin-bottom: 20px;
+      border-top: 1.5px solid var(--border);
+      border-bottom: 1.5px solid var(--border);
+      align-items: end;
+    }
+    .control-field {
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+    }
+    .control-field label {
+      font-size: 0.72rem;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      color: var(--muted);
+    }
+    .control-field select,
+    .control-field input[type="text"],
+    .control-field textarea {
+      width: 100%;
+      padding: 10px 12px;
+      font-size: 0.88rem;
+      font-weight: 700;
+      border-radius: 12px;
+      border: 1.8px solid var(--border);
+      background: var(--bg);
+      color: var(--ink);
+      font-family: inherit;
+      min-height: 46px;
+    }
+    .chime-toggle-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      align-items: center;
+    }
+    /* 2-Column Pacer Stage */
+    .pacer-stage {
+      display: grid;
+      grid-template-columns: 1fr 1.12fr;
+      gap: 22px;
+      align-items: stretch;
+    }
+    @media (max-width: 940px) {
+      .pacer-stage { grid-template-columns: 1fr; }
+    }
+    .ring-panel {
+      background: var(--bg);
+      border: 1.8px solid var(--border);
+      border-radius: 18px;
+      padding: 18px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: space-between;
+      gap: 14px;
+    }
+    .ring-svg-wrap {
+      width: 100%;
+      max-width: 320px;
+      aspect-ratio: 1 / 1;
+      background: #ffffff;
+      border-radius: 50%;
+      padding: 6px;
+      border: 2px solid var(--border);
+      box-shadow: 0 6px 20px rgba(15, 118, 110, 0.09);
+    }
+    .ring-svg-wrap svg {
+      width: 100%;
+      height: 100%;
+      display: block;
+    }
+    .clock-strip {
+      width: 100%;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 10px;
+      background: var(--surface);
+      border: 1.5px solid var(--border);
+      border-radius: 14px;
+      padding: 11px 15px;
+    }
+    .total-clock {
+      font-size: 1.65rem;
+      font-weight: 900;
+      font-variant-numeric: tabular-nums;
+      line-height: 1.05;
+      color: var(--teal);
+    }
+    .clock-meta {
+      font-size: 0.78rem;
+      font-weight: 700;
+      color: var(--muted);
+    }
+    .progress-track {
+      width: 100%;
+      height: 12px;
+      background: var(--surface);
+      border: 1.5px solid var(--border);
+      border-radius: 999px;
+      overflow: hidden;
+    }
+    .progress-fill {
+      height: 100%;
+      width: 0%;
+      background: var(--teal);
+      transition: width 0.12s linear;
+    }
+    .posture-panel {
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 14px;
+    }
+    .live-pose-row {
+      display: grid;
+      grid-template-columns: 205px 1fr;
+      gap: 16px;
+      align-items: center;
+      background: var(--bg);
+      border: 1.8px solid var(--border);
+      border-radius: 16px;
+      padding: 14px;
+    }
+    @media (max-width: 620px) {
+      .live-pose-row { grid-template-columns: 1fr; }
+    }
+    .live-pose-svg-box {
+      background: #ffffff;
+      border: 1.5px solid #cbd5e1;
+      border-radius: 14px;
+      padding: 6px;
+      width: 100%;
+      max-width: 220px;
+      margin: 0 auto;
+    }
+    .live-pose-svg-box svg {
+      width: 100%;
+      height: auto;
+      display: block;
+    }
+    .pose-badge-kicker {
+      font-size: 0.7rem;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: var(--teal);
+    }
+    .live-pose-heading {
+      font-size: 1.08rem;
+      font-weight: 900;
+      margin: 3px 0 6px;
+      line-height: 1.22;
+    }
+    .clinical-rationale {
+      font-size: 0.8rem;
+      color: var(--muted);
+      margin: 0;
+    }
+    .cue-card {
+      background: var(--surface-alt);
+      border: 2px solid var(--teal);
+      border-radius: 15px;
+      padding: 13px 16px;
+      font-size: 0.88rem;
+    }
+    .cue-card strong {
+      color: var(--teal-dark);
+    }
+    .posture-reminder-box {
+      background: var(--bg);
+      border: 1.8px solid var(--border);
+      border-left: 6px solid var(--teal);
+      border-radius: 14px;
+      padding: 12px 15px;
+      font-size: 0.84rem;
+    }
+    .mod-box {
+      background: var(--amber-bg);
+      border: 1.8px solid var(--amber);
+      border-radius: 14px;
+      padding: 11px 15px;
+      font-size: 0.82rem;
+    }
+    /* Buttons */
+    .btn-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      align-items: center;
+    }
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      text-decoration: none;
+      font-weight: 800;
+      font-size: 0.86rem;
+      padding: 12px 18px;
+      border-radius: 12px;
+      cursor: pointer;
+      font-family: inherit;
+      border: 2px solid transparent;
+      min-height: 48px;
+    }
+    .btn-primary {
+      background: var(--teal);
+      color: #ffffff;
+      border-color: var(--teal);
+    }
+    html[data-theme="evening"] .btn-primary {
+      color: #042f2e;
+    }
+    .btn-secondary {
+      background: var(--surface-alt);
+      color: var(--teal-dark);
+      border-color: var(--teal);
+    }
+    .btn-outline {
+      background: var(--surface);
+      color: var(--ink);
+      border-color: var(--border);
+    }
+    /* Before / After Calm Check-In & Stats Bar */
+    .checkin-strip {
+      margin-top: 18px;
+      padding-top: 16px;
+      border-top: 1.5px solid var(--border);
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 14px;
+    }
+    .calm-rating-group {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 8px;
+      font-size: 0.78rem;
+      font-weight: 700;
+    }
+    .calm-pill {
+      min-width: 42px;
+      min-height: 42px;
+      border-radius: 10px;
+      border: 1.8px solid var(--border);
+      background: var(--bg);
+      color: var(--ink);
+      font-size: 0.8rem;
+      font-weight: 800;
+      cursor: pointer;
+      font-family: inherit;
+    }
+    .calm-pill.selected {
+      background: var(--teal);
+      color: #ffffff;
+      border-color: var(--teal);
+    }
+    html[data-theme="evening"] .calm-pill.selected {
+      color: #042f2e;
+    }
+    .stats-badges {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 8px;
+      font-size: 0.74rem;
+      font-weight: 800;
+    }
+    .stat-pill {
+      background: var(--surface-alt);
+      color: var(--teal-dark);
+      border: 1.5px solid var(--teal);
+      padding: 5px 12px;
+      border-radius: 999px;
+    }
+    /* Bedside Card Customizer Form */
+    .form-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(265px, 1fr));
+      gap: 16px;
+      margin-bottom: 16px;
+    }
+    .field-group {
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+    }
+    .field-group.wide {
+      grid-column: 1 / -1;
+    }
+    .field-group label {
+      font-size: 0.74rem;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      color: var(--muted);
+    }
+    .field-group input[type="text"],
+    .field-group textarea {
+      width: 100%;
+      padding: 11px 13px;
+      font-size: 0.88rem;
+      font-weight: 600;
+      border-radius: 12px;
+      border: 1.8px solid var(--border);
+      background: var(--bg);
+      color: var(--ink);
+      font-family: inherit;
+    }
+    .field-group textarea {
+      min-height: 82px;
+      resize: vertical;
+      line-height: 1.4;
+    }
+    .preset-row {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 8px;
+      margin-top: 4px;
+    }
+    .reminder-chips-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 8px;
+      margin-top: 4px;
+    }
+    /* Printable 1-Page US Letter Bedside Breathing Card */
+    .preview-section {
+      margin-bottom: 28px;
+    }
+    .preview-toolbar {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+      margin-bottom: 14px;
+    }
+    .printable-bedside-card {
+      background: #ffffff;
+      color: #0f172a;
+      border: 2.5px solid #0f766e;
+      border-radius: 18px;
+      padding: 20px 22px;
+      box-shadow: var(--shadow);
+    }
+    .bc-header {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 14px;
+      padding-bottom: 12px;
+      margin-bottom: 12px;
+      border-bottom: 2px solid #0f766e;
+    }
+    .bc-kicker {
+      font-size: 0.68rem;
+      font-weight: 900;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: #0f766e;
+    }
+    .bc-title {
+      font-size: 1.28rem;
+      font-weight: 900;
+      line-height: 1.18;
+      margin: 3px 0 5px;
+      color: #0f172a;
+    }
+    .bc-cadence-line {
+      font-size: 0.84rem;
+      font-weight: 800;
+      color: #115e59;
+    }
+    .bc-meta-box {
+      background: #f8fafc;
+      border: 1.5px solid #94a3b8;
+      border-radius: 12px;
+      padding: 8px 12px;
+      font-size: 0.76rem;
+      min-width: 245px;
+      color: #0f172a;
+    }
+    .bc-meta-box div {
+      margin-bottom: 3px;
+    }
+    .bc-rhythm-wrap {
+      margin-bottom: 12px;
+    }
+    .bc-rhythm-wrap svg {
+      width: 100%;
+      height: auto;
+      display: block;
+    }
+    .bc-posture-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 12px;
+      margin-bottom: 12px;
+    }
+    @media (max-width: 860px) {
+      .bc-posture-grid { grid-template-columns: 1fr; }
+    }
+    .bc-pose-card {
+      background: #ffffff;
+      border: 1.6px solid #94a3b8;
+      border-radius: 12px;
+      padding: 10px 11px;
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+    }
+    .bc-pose-step {
+      font-size: 0.66rem;
+      font-weight: 900;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      color: #0f766e;
+    }
+    .bc-pose-title {
+      font-size: 0.86rem;
+      font-weight: 900;
+      color: #0f172a;
+      line-height: 1.2;
+    }
+    .bc-pose-svg-wrap {
+      width: 100%;
+      max-width: 185px;
+      height: 148px;
+      margin: 2px auto;
+    }
+    .bc-pose-cue {
+      font-size: 0.72rem;
+      line-height: 1.32;
+      color: #1e293b;
+    }
+    .bc-pose-mod {
+      font-size: 0.69rem;
+      line-height: 1.3;
+      color: #78350f;
+      background: #fffbeb;
+      border: 1px solid #fcd34d;
+      border-radius: 8px;
+      padding: 4px 7px;
+      margin-top: auto;
+    }
+    .bc-bottom-grid {
+      display: grid;
+      grid-template-columns: 1.35fr 1fr;
+      gap: 12px;
+      margin-bottom: 10px;
+    }
+    @media (max-width: 820px) {
+      .bc-bottom-grid { grid-template-columns: 1fr; }
+    }
+    .bc-reminders-box, .bc-note-box {
+      background: #f8fafc;
+      border: 1.5px solid #94a3b8;
+      border-radius: 11px;
+      padding: 9px 12px;
+      font-size: 0.73rem;
+      color: #0f172a;
+    }
+    .bc-box-heading {
+      font-size: 0.7rem;
+      font-weight: 900;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: #0f766e;
+      margin-bottom: 5px;
+    }
+    .bc-reminders-list {
+      margin: 0;
+      padding-left: 17px;
+      line-height: 1.34;
+    }
+    .bc-reminders-list li {
+      margin-bottom: 3px;
+    }
+    .bc-week-strip {
+      display: grid;
+      grid-template-columns: repeat(7, 1fr);
+      gap: 6px;
+      margin-bottom: 10px;
+    }
+    @media (max-width: 720px) {
+      .bc-week-strip { grid-template-columns: repeat(4, 1fr); }
+    }
+    .bc-day-box {
+      border: 1.4px solid #94a3b8;
+      border-radius: 8px;
+      padding: 5px 6px;
+      text-align: center;
+      font-size: 0.68rem;
+      background: #ffffff;
+      color: #0f172a;
+    }
+    .bc-day-box strong {
+      display: block;
+      font-size: 0.72rem;
+      color: #0f766e;
+    }
+    .bc-print-footer {
+      padding-top: 7px;
+      border-top: 1.5px solid #94a3b8;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 8px;
+      font-size: 0.68rem;
+      color: #334155;
+    }
+    .bc-inline-cta {
+      margin-top: 14px;
+      padding: 14px 16px;
+      border-radius: 13px;
+      background: #f0fdfa;
+      border: 2px dashed #0f766e;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+      color: #0f172a;
+      font-size: 0.82rem;
+    }
+    /* Safety & Upsell Sections */
+    .safety-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(235px, 1fr));
+      gap: 12px;
+      margin-bottom: 26px;
+    }
+    .safety-card {
+      background: var(--surface);
+      border: 1.5px solid var(--border);
+      border-radius: 14px;
+      padding: 14px 16px;
+      font-size: 0.82rem;
+    }
+    .safety-card strong {
+      display: block;
+      color: var(--teal);
+      margin-bottom: 4px;
+    }
+    .upsell-card {
+      background: var(--surface);
+      border: 2px solid var(--border);
+      border-radius: 22px;
+      padding: 28px;
+      margin-bottom: 28px;
+      box-shadow: var(--shadow);
+    }
+    .upsell-tiers {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(235px, 1fr));
+      gap: 14px;
+      margin-top: 18px;
+    }
+    .tier-box {
+      background: var(--bg);
+      border: 1.5px solid var(--border);
+      border-radius: 16px;
+      padding: 18px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 12px;
+    }
+    .tier-box.featured {
+      border: 2.5px solid var(--teal);
+      background: var(--surface-alt);
+    }
+    .tier-price {
+      font-size: 1.55rem;
+      font-weight: 900;
+      color: var(--teal);
+      margin: 4px 0;
+    }
+    .tier-box ul {
+      margin: 6px 0;
+      padding-left: 18px;
+      font-size: 0.82rem;
+    }
+    .tier-box li { margin-bottom: 5px; }
+    .toast-msg {
+      position: fixed;
+      bottom: 20px;
+      right: 20px;
+      background: #0f766e;
+      color: #ffffff;
+      padding: 12px 18px;
+      border-radius: 12px;
+      font-size: 0.8rem;
+      font-weight: 800;
+      box-shadow: 0 10px 25px rgba(0, 0, 0, 0.22);
+      z-index: 90;
+      display: none;
+    }
+    .toast-msg.visible { display: block; }
+    footer.tool-footer {
+      padding: 22px 0;
+      border-top: 1.5px solid var(--border);
+      font-size: 0.8rem;
+      color: var(--muted);
+    }
+    @page {
+      size: letter portrait;
+      margin: 0.28in;
+    }
+    @media print {
+      .topbar, .hero, .ready-banner, .studio-shell, .preview-toolbar, .bc-inline-cta, .safety-section, .upsell-card, .toast-msg, footer.tool-footer, .arena-coop-wrap {
+        display: none !important;
+      }
+      body {
+        background: #ffffff !important;
+        color: #000000 !important;
+        font-size: 10.5pt !important;
+        line-height: 1.26 !important;
+      }
+      .container {
+        max-width: 100% !important;
+        padding: 0 !important;
+        margin: 0 !important;
+      }
+      .preview-section {
+        margin: 0 !important;
+      }
+      .printable-bedside-card {
+        border: 2px solid #000000 !important;
+        border-radius: 10px !important;
+        padding: 11px 13px !important;
+        box-shadow: none !important;
+      }
+      .bc-header {
+        padding-bottom: 7px !important;
+        margin-bottom: 8px !important;
+      }
+      .bc-title {
+        font-size: 16pt !important;
+      }
+      .bc-cadence-line {
+        font-size: 9.2pt !important;
+      }
+      .bc-meta-box {
+        padding: 6px 9px !important;
+        font-size: 8.4pt !important;
+        min-width: 215px !important;
+      }
+      .bc-rhythm-wrap {
+        margin-bottom: 8px !important;
+      }
+      .bc-posture-grid {
+        grid-template-columns: repeat(3, 1fr) !important;
+        gap: 8px !important;
+        margin-bottom: 8px !important;
+      }
+      .bc-pose-card {
+        padding: 7px 8px !important;
+        -webkit-print-color-adjust: exact;
+        print-color-adjust: exact;
+      }
+      .bc-pose-title {
+        font-size: 9.8pt !important;
+      }
+      .bc-pose-svg-wrap {
+        height: 118px !important;
+        max-width: 150px !important;
+      }
+      .bc-pose-cue {
+        font-size: 8pt !important;
+      }
+      .bc-pose-mod {
+        font-size: 7.6pt !important;
+        padding: 3px 6px !important;
+        -webkit-print-color-adjust: exact;
+        print-color-adjust: exact;
+      }
+      .bc-bottom-grid {
+        grid-template-columns: 1.35fr 1fr !important;
+        gap: 8px !important;
+        margin-bottom: 7px !important;
+      }
+      .bc-reminders-box, .bc-note-box {
+        padding: 6px 9px !important;
+        font-size: 8.2pt !important;
+        -webkit-print-color-adjust: exact;
+        print-color-adjust: exact;
+      }
+      .bc-week-strip {
+        grid-template-columns: repeat(7, 1fr) !important;
+        gap: 5px !important;
+        margin-bottom: 7px !important;
+      }
+      .bc-day-box {
+        padding: 4px !important;
+        font-size: 7.8pt !important;
+      }
+      .bc-print-footer {
+        padding-top: 5px !important;
+        font-size: 7.5pt !important;
+      }
+    }
+    /* Arena Co-op Cross-Promotion Bundle Footer */
+    .arena-coop-wrap {
+      padding: 0 20px 44px;
+    }
+    .arena-coop, .arena-coop * { box-sizing: border-box; }
+    .arena-coop {
+      --ink: #1c1915;
+      --muted: #5c5348;
+      --paper: #f6f1e8;
+      --card: #fffdf8;
+      --line: #e3d6c4;
+      --bar: #2f4a3c;
+      --mark: #c4554a;
+      margin: 0;
+      color: var(--ink);
+      background: var(--paper);
+      border: 1px solid var(--line);
+      border-radius: 18px;
+      padding: 28px 22px 22px;
+      font-family: "Avenir Next", "Segoe UI", Helvetica, Arial, sans-serif;
+      font-size: 16px;
+      line-height: 1.45;
+      text-align: left;
+    }
+    .arena-coop a { color: inherit; }
+    .arena-coop h2, .arena-coop h3, .arena-coop p { margin: 0; }
+    .arena-coop .kicker {
+      font-size: 12px;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--bar);
+      font-weight: 700;
+    }
+    .arena-coop h2 {
+      margin: 6px 0 8px;
+      font-size: clamp(26px, 3vw, 34px);
+      line-height: 1.1;
+      font-weight: 700;
+      letter-spacing: -0.02em;
+    }
+    .arena-coop .lede {
+      max-width: 68ch;
+      color: var(--muted);
+      font-size: 16px;
+    }
+    .arena-coop .lede strong { color: var(--ink); font-weight: 700; }
+    .arena-coop .paths {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 10px;
+      margin: 18px 0 8px;
+    }
+    .arena-coop .path {
+      background: var(--card);
+      border: 1px solid var(--line);
+      border-radius: 12px;
+      padding: 12px 14px;
+    }
+    .arena-coop .path b { display: block; font-size: 15px; }
+    .arena-coop .path span { color: var(--muted); font-size: 14px; }
+    .arena-coop .meter {
+      position: relative;
+      height: 12px;
+      margin: 14px 0 4px;
+      background: #efe6d8;
+      border-radius: 999px;
+      overflow: hidden;
+    }
+    .arena-coop .meter-fill {
+      display: block;
+      width: 100%;
+      height: 100%;
+      background: linear-gradient(90deg, #2f4a3c 0 88.3%, #c4554a 88.3% 100%);
+    }
+    .arena-coop .meter-note {
+      display: flex;
+      justify-content: space-between;
+      gap: 12px;
+      font-size: 12px;
+      color: var(--muted);
+      margin-bottom: 18px;
+    }
+    .arena-coop .grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 12px;
+    }
+    .arena-coop article {
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      background: var(--card);
+      border: 1px solid var(--line);
+      border-top: 4px solid var(--accent, var(--bar));
+      border-radius: 14px;
+      padding: 14px 14px 16px;
+      min-width: 0;
+    }
+    .arena-coop .sku {
+      align-self: flex-start;
+      border: 1.5px solid var(--ink);
+      border-radius: 999px;
+      padding: 2px 8px;
+      font-size: 12px;
+      letter-spacing: 0.06em;
+      font-weight: 700;
+    }
+    .arena-coop h3 { font-size: 18px; line-height: 1.25; }
+    .arena-coop .blurb { color: var(--muted); font-size: 14px; flex: 1; }
+    .arena-coop .price { font-size: 15px; font-weight: 700; }
+    .arena-coop .query {
+      display: block;
+      overflow-wrap: anywhere;
+      font-family: ui-monospace, "SFMono-Regular", Menlo, Consolas, monospace;
+      font-size: 12px;
+      color: var(--bar);
+      background: #f3eee4;
+      border-radius: 8px;
+      padding: 6px 8px;
+    }
+    .arena-coop .cta {
+      display: inline-block;
+      margin-top: 4px;
+      text-decoration: none;
+      background: var(--ink);
+      color: #fffdf8;
+      border-radius: 999px;
+      padding: 10px 14px;
+      font-size: 14px;
+      font-weight: 700;
+    }
+    .arena-coop .cta:hover { background: var(--bar); }
+    .arena-coop .cta:focus-visible,
+    .arena-coop a:focus-visible {
+      outline: 3px solid var(--mark);
+      outline-offset: 3px;
+    }
+    .arena-coop .fine {
+      margin-top: 14px;
+      color: var(--muted);
+      font-size: 12px;
+    }
+    @media (min-width: 720px) {
+      .arena-coop { padding: 32px 28px 24px; }
+      .arena-coop .paths { grid-template-columns: 1fr 1fr; }
+      .arena-coop .grid { grid-template-columns: 1fr 1fr; }
+    }
+    @media (min-width: 1040px) {
+      .arena-coop .grid { grid-template-columns: repeat(4, 1fr); }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .arena-coop .cta { transition: none; }
+    }
+  </style>
+</head>
+<body>
+  <div class="topbar">
+    <div class="container topbar-inner">
+      <div class="brand-row">
+        <a class="sku-pill" href="index.html?sku=GCAR-01&amp;utm_source=GCAR-01&amp;utm_medium=breathing_pacer_nav&amp;utm_campaign=gcar01_preview">
+          <span>GCAR-01</span>
+          <span>&middot;</span>
+          <span>18pt Seated Breathing Pacer</span>
+        </a>
+        <a class="nav-link" href="index.html?sku=GCAR-01&amp;utm_source=GCAR-01&amp;utm_medium=breathing_pacer_nav&amp;utm_campaign=gcar01_preview">&larr; 28-Day Companion</a>
+        <a class="nav-link" href="desk-reset-timer.html?sku=GCAR-01&amp;utm_source=GCAR-01&amp;utm_medium=breathing_pacer_nav&amp;utm_campaign=gcar01_desk_reset">3-Min Desk Reset</a>
+        <a class="nav-link" href="mobility-tracker.html?sku=GCAR-01&amp;utm_source=GCAR-01&amp;utm_medium=breathing_pacer_nav&amp;utm_campaign=gcar01_mobility_tracker">7-Day Tracker Sheet</a>
+        <a class="nav-link" href="routine-card-maker.html?sku=GCAR-01&amp;utm_source=GCAR-01&amp;utm_medium=breathing_pacer_nav&amp;utm_campaign=gcar01_routine_card">18pt Routine Card Maker</a>
+        <a class="nav-link" href="caregiver-weekly-log.html?sku=GCAR-01&amp;utm_source=GCAR-01&amp;utm_medium=breathing_pacer_nav&amp;utm_campaign=gcar01_caregiver_log">18pt Caregiver Weekly Log</a>
+        <a class="nav-link" href="https://tonyleex86.gumroad.com/l/gcar-01-chair-taichi?sku=GCAR-01&amp;utm_source=GCAR-01&amp;utm_medium=breathing_pacer_nav&amp;utm_campaign=gcar01_bundle">Get 28-Day Chair Tai Chi Kit ($19)</a>
+      </div>
+      <div class="a11y-controls" role="group" aria-label="18pt Text Size and Contrast Controls">
+        <button type="button" class="chip-btn active" data-set-font="normal">18pt Standard</button>
+        <button type="button" class="chip-btn" data-set-font="large">20pt Large A+</button>
+        <button type="button" class="chip-btn" data-set-font="xlarge">22pt Extra A++</button>
+        <button type="button" class="chip-btn active" data-set-theme="warm">Warm Paper</button>
+        <button type="button" class="chip-btn" data-set-theme="contrast">High Contrast</button>
+        <button type="button" class="chip-btn" data-set-theme="evening">Evening Dark</button>
+      </div>
+    </div>
+  </div>
+
+  <header class="hero">
+    <div class="container">
+      <p class="eyebrow">100% Free Client-Side Senior &amp; Caregiver Micro-Tool &middot; True 18pt+ Accessible UI &middot; Zero Login</p>
+      <h1>18pt Large-Print Seated Breathing &amp; Gentle Posture Pacer</h1>
+      <p class="hero-lead">
+        Follow a <strong>smooth animated SVG breath ring</strong> with an optional <strong>soft Web Audio singing-bowl chime</strong>,
+        choose from <strong>5 senior-safe calming breath cadences</strong> paired with <strong>seated posture reminders</strong>,
+        and print a clean <strong>1-Page US Letter Bedside Breathing Card with SVG Posture Diagrams</strong>.
+      </p>
+      <div class="meta-badges">
+        <span>&#10003; Accessible 18pt / 20pt / 22pt Large Print</span>
+        <span>&#10003; 5 BP- &amp; Joint-Safe Seated Breath Cadences</span>
+        <span>&#10003; Smooth SVG Breath Ring + Singing-Bowl Chime</span>
+        <span>&#10003; 1-Page US Letter Printable Bedside Card</span>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <div id="sr-announcer" class="sr-only" aria-live="polite"></div>
+
+    <section id="ready-banner" class="ready-banner" aria-live="polite">
+      <h2 style="margin:0 0 6px; font-size:1.22rem;">Calm Seated Session Ready &mdash; Ready for Full 28-Day Chair Tai Chi?</h2>
+      <p style="margin:0 0 14px; font-size:0.88rem; color:var(--muted);">
+        Pair your daily seated breathing &amp; bedside card with all <strong>16 Large-Print Seated Baduanjin &amp; Yang Chair Tai Chi Pose Cards</strong>,
+        the <strong>32-Page 18pt+ Illustrated PDF Guide</strong>, and the <strong>16-Pose Wall Chart</strong> in the <strong>GCAR-01 28-Day Chair Tai Chi Kit</strong>.
+      </p>
+      <div class="btn-row">
+        <a class="btn btn-primary" href="https://tonyleex86.gumroad.com/l/gcar-01-chair-taichi?sku=GCAR-01&amp;utm_source=GCAR-01&amp;utm_medium=breathing_pacer_complete&amp;utm_campaign=gcar01_bundle">Get GCAR-01 28-Day Chair Tai Chi Kit &mdash; $19 One-Time</a>
+        <a class="btn btn-secondary" href="https://tonyleex86.gumroad.com/l/gcar-01-free-7day-sample?sku=GCAR-01&amp;utm_source=GCAR-01&amp;utm_medium=breathing_pacer_complete&amp;utm_campaign=gcar01_sample">Download Free 7-Day Sample PDF ($0)</a>
+        <a class="btn btn-outline" href="https://www.amazon.com/s?k=GCAR-01+chair+tai+chi&amp;sku=GCAR-01&amp;utm_source=GCAR-01&amp;utm_medium=breathing_pacer_complete&amp;utm_campaign=gcar01_kdp">Amazon KDP Large-Print Paperback ($12.99)</a>
+      </div>
+    </section>
+
+    <section class="studio-shell" aria-labelledby="pacer-studio-heading">
+      <h2 id="pacer-studio-heading" class="section-step-title">Step 1: Choose a Senior-Safe Seated Breath Cadence &amp; Start the Breath Ring</h2>
+      <p class="section-step-sub">
+        All 5 cadences avoid strenuous breath-holding (Valsalva strain) and pair gentle diaphragmatic pacing with pain-free 70%-range seated alignment.
+      </p>
+
+      <div id="cadence-tabs" class="cadence-grid" role="tablist" aria-label="5 Senior-Safe Calming Breath Cadences">
+        <button type="button" role="tab" class="cadence-tab active" data-cadence-id="bp-safe-4-6" aria-selected="true"><span class="cadence-kicker">1. Zero Breath Hold · BP &amp; Glaucoma Safe</span><span class="cadence-name">4s–6s Blood-Pressure-Safe Continuous Calm</span><span class="cadence-meta">4s In · 6s Out (Zero Hold) &middot; 6.0 breaths/min</span></button>
+        <button type="button" role="tab" class="cadence-tab" data-cadence-id="gentle-copd-3-5" aria-selected="false"><span class="cadence-kicker">2. Short-Cycle · Fatigue &amp; Breathlessness Safe</span><span class="cadence-name">3s–5s Ultra-Gentle Pursed-Lip Ribcage Ease</span><span class="cadence-meta">3s In · 5s Pursed-Lip Out &middot; 7.5 breaths/min</span></button>
+        <button type="button" role="tab" class="cadence-tab" data-cadence-id="classic-taichi-4-1-6-1" aria-selected="false"><span class="cadence-kicker">3. 5 Breaths/Min · Thoracic &amp; Rib Expansion</span><span class="cadence-name">4-1-6-1 Classic Seated Tai Chi Ribcage Flow</span><span class="cadence-meta">4s In · 1s Turn · 6s Out · 1s Root &middot; 5.0 breaths/min</span></button>
+        <button type="button" role="tab" class="cadence-tab" data-cadence-id="arthritis-cloud-5-5" aria-selected="false"><span class="cadence-kicker">4. Balanced 5s–5s · Arthritis &amp; Shoulder Unwind</span><span class="cadence-name">5s–5s Coherent Cloud-Hands Joint Warmth</span><span class="cadence-meta">5s In · 5s Out (Balanced Resonance) &middot; 6.0 breaths/min</span></button>
+        <button type="button" role="tab" class="cadence-tab" data-cadence-id="bedtime-vagal-4-1-7-1" aria-selected="false"><span class="cadence-kicker">5. Extended Exhale · Bedside Nighttime Calm</span><span class="cadence-name">4-1-7-1 Evening Bedside Vagal &amp; Sleep Settle</span><span class="cadence-meta">4s In · 1s Soft · 7s Long Out · 1s Rest &middot; 4.6 breaths/min</span></button>
+      </div>
+
+      <div class="controls-toolbar">
+        <div class="control-field">
+          <label for="select-session-minutes">Session Duration</label>
+          <select id="select-session-minutes">
+            <option value="2">2 Minutes (Quick Bedside Settle)</option>
+            <option value="3" selected>3 Minutes (Daily Seated Calm)</option>
+            <option value="5">5 Minutes (Deep Ribcage &amp; Vagal Reset)</option>
+            <option value="10">10 Minutes (Extended Evening Unwind)</option>
+          </select>
+        </div>
+
+        <div class="control-field">
+          <label for="btn-chime-toggle">Optional Web Audio Chime</label>
+          <div class="chime-toggle-row">
+            <button type="button" id="btn-chime-toggle" class="chip-btn active" aria-pressed="true">
+              Chime: Soft Singing Bowl ON
+            </button>
+            <button type="button" id="btn-test-chime" class="chip-btn">
+              Preview Chime
+            </button>
+          </div>
+        </div>
+
+        <div class="control-field">
+          <label for="select-audio-mode">Voice &amp; Chime Detail</label>
+          <select id="select-audio-mode">
+            <option value="chimes" selected>Soft Singing-Bowl Chimes Only</option>
+            <option value="both">Chimes + Gentle Spoken Cues</option>
+            <option value="silent">Silent Visual Breath Ring Only</option>
+          </select>
+        </div>
+
+        <div class="control-field">
+          <label for="select-motion-mode">Visual Motion Comfort</label>
+          <select id="select-motion-mode">
+            <option value="smooth" selected>Smooth Expanding SVG Ring &amp; Posture</option>
+            <option value="reduced">Low-Motion / Vestibular-Safe Step Mode</option>
+          </select>
+        </div>
+      </div>
+
+      <div class="pacer-stage">
+        <div class="ring-panel">
+          <div class="ring-svg-wrap">
+            <svg id="breath-ring-svg" viewBox="0 0 320 320" role="img" aria-label="Animated seated breathing ring pacer">
+              <circle cx="160" cy="160" r="148" fill="#f0fdfa" stroke="#ccfbf1" stroke-width="2"/><line x1="160.0" y1="26.0" x2="160.0" y2="17.0" stroke="#94a3b8" stroke-width="2.6" stroke-linecap="round"/><line x1="228.5" y1="41.4" x2="231.5" y2="36.2" stroke="#94a3b8" stroke-width="1.6" stroke-linecap="round"/><line x1="278.6" y1="91.5" x2="283.8" y2="88.5" stroke="#94a3b8" stroke-width="1.6" stroke-linecap="round"/><line x1="294.0" y1="160.0" x2="303.0" y2="160.0" stroke="#94a3b8" stroke-width="2.6" stroke-linecap="round"/><line x1="278.6" y1="228.5" x2="283.8" y2="231.5" stroke="#94a3b8" stroke-width="1.6" stroke-linecap="round"/><line x1="228.5" y1="278.6" x2="231.5" y2="283.8" stroke="#94a3b8" stroke-width="1.6" stroke-linecap="round"/><line x1="160.0" y1="294.0" x2="160.0" y2="303.0" stroke="#94a3b8" stroke-width="2.6" stroke-linecap="round"/><line x1="91.5" y1="278.6" x2="88.5" y2="283.8" stroke="#94a3b8" stroke-width="1.6" stroke-linecap="round"/><line x1="41.4" y1="228.5" x2="36.2" y2="231.5" stroke="#94a3b8" stroke-width="1.6" stroke-linecap="round"/><line x1="26.0" y1="160.0" x2="17.0" y2="160.0" stroke="#94a3b8" stroke-width="2.6" stroke-linecap="round"/><line x1="41.4" y1="91.5" x2="36.2" y2="88.5" stroke="#94a3b8" stroke-width="1.6" stroke-linecap="round"/><line x1="91.5" y1="41.4" x2="88.5" y2="36.2" stroke="#94a3b8" stroke-width="1.6" stroke-linecap="round"/><circle cx="160" cy="160" r="120" fill="none" stroke="#cbd5e1" stroke-width="14"/><circle id="breath-ring-progress" cx="160" cy="160" r="120" fill="none" stroke="#0f766e" stroke-width="14" stroke-linecap="round" transform="rotate(-90 160 160)" stroke-dasharray="754.0" stroke-dashoffset="754.0"/><circle id="breath-ring-aura" cx="160" cy="160" r="79.9" fill="#99f6e4" fill-opacity="0.36"/><circle id="breath-ring-core" cx="160" cy="160" r="61.1" fill="#ffffff" stroke="#0f766e" stroke-width="3.2"/><text id="ring-phase-svg-text" x="160" y="146" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="22" font-weight="900" letter-spacing="0.8" fill="#0f766e">READY</text><text id="ring-sec-svg-text" x="160" y="182" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="32" font-weight="900" fill="#0f172a">4.0s</text><text id="ring-ratio-svg-text" x="160" y="206" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="700" fill="#334155">4s In · 6s Out (Zero Hold)</text>
+            </svg>
+          </div>
+
+          <div class="clock-strip">
+            <div>
+              <div id="phase-status-heading" style="font-size:0.94rem; font-weight:900;">Ready &mdash; Press Start</div>
+              <div id="breath-counter-text" class="clock-meta">Breath 1 of 18 &middot; 6.0 breaths/min</div>
+            </div>
+            <div style="text-align:right;">
+              <div id="total-clock" class="total-clock">03:00</div>
+              <div id="total-clock-caption" class="clock-meta">Remaining</div>
+            </div>
+          </div>
+
+          <div class="progress-track" aria-hidden="true">
+            <div id="session-progress-fill" class="progress-fill"></div>
+          </div>
+
+          <div class="btn-row" style="width:100%; justify-content:center;">
+            <button type="button" id="btn-start-pause" class="btn btn-primary">Start Breathing Pacer</button>
+            <button type="button" id="btn-reset-pacer" class="btn btn-outline">Reset</button>
+            <button type="button" id="btn-next-reminder" class="btn btn-secondary">Next Posture Cue &rarr;</button>
+          </div>
+          <div style="font-size:0.72rem; color:var(--muted); text-align:center;">
+            Keyboard shortcuts: <strong>Space</strong> Start/Pause &middot; <strong>R</strong> Reset &middot; <strong>M</strong> Toggle Chime &middot; <strong>1&ndash;5</strong> Switch Cadence
+          </div>
+        </div>
+
+        <div class="posture-panel">
+          <div class="live-pose-row">
+            <div class="live-pose-svg-box">
+              <svg id="live-posture-svg" viewBox="0 0 320 280" role="img" aria-label="Synchronized seated posture alignment diagram">
+                <circle cx="160" cy="128" r="104" fill="#f0fdfa" stroke="#99f6e4" stroke-width="1.6"/><ellipse cx="160" cy="249" rx="88" ry="6.5" fill="#e2e8f0"/><line x1="44" y1="248" x2="276" y2="248" stroke="#94a3b8" stroke-width="2" stroke-linecap="round"/><line x1="116" y1="90" x2="114" y2="242" stroke="#64748b" stroke-width="4.2" stroke-linecap="round"/><line x1="204" y1="90" x2="206" y2="242" stroke="#64748b" stroke-width="4.2" stroke-linecap="round"/><rect x="114" y="92" width="92" height="24" rx="5" fill="#cbd5e1" stroke="#475569" stroke-width="1.8"/><line x1="108" y1="184" x2="104" y2="247" stroke="#475569" stroke-width="5" stroke-linecap="round"/><line x1="212" y1="184" x2="216" y2="247" stroke="#475569" stroke-width="5" stroke-linecap="round"/><polygon points="114,173 206,173 218,185 102,185" fill="#dbeafe" stroke="#334155" stroke-width="2.2" stroke-linejoin="round"/><g opacity="0.38" stroke="#94a3b8" stroke-dasharray="4.5 3.5" stroke-linecap="round"><line x1="160.0" y1="108.0" x2="160.0" y2="174.0" stroke-width="4.5"/><line x1="134.0" y1="114.0" x2="186.0" y2="114.0" stroke-width="4.5"/><line x1="142.0" y1="176.0" x2="130.0" y2="198.0" stroke-width="4.5"/><line x1="130.0" y1="198.0" x2="128.0" y2="246.0" stroke-width="4.5"/><line x1="178.0" y1="176.0" x2="190.0" y2="198.0" stroke-width="4.5"/><line x1="190.0" y1="198.0" x2="192.0" y2="246.0" stroke-width="4.5"/><line x1="134.0" y1="114.0" x2="118.0" y2="150.0" stroke-width="4.5"/><line x1="118.0" y1="150.0" x2="116.0" y2="184.0" stroke-width="4.5"/><line x1="186.0" y1="114.0" x2="202.0" y2="150.0" stroke-width="4.5"/><line x1="202.0" y1="150.0" x2="204.0" y2="184.0" stroke-width="4.5"/><circle cx="160.0" cy="82.0" r="14.5" fill="none" stroke-width="2.2"/></g><polygon points="134.0,114.0 186.0,114.0 181.0,176.0 139.0,176.0" fill="#0f766e" fill-opacity="0.18" stroke="#115e59" stroke-width="2.4" stroke-linejoin="round"/><line x1="160.0" y1="108.0" x2="160.0" y2="174.0" stroke="#115e59" stroke-width="4.2" stroke-linecap="round"/><polyline points="142.0,176.0 130.0,198.0 128.0,246.0" fill="none" stroke="#1e293b" stroke-width="8.2" stroke-linecap="round" stroke-linejoin="round"/><line x1="131.0" y1="246.0" x2="119.5" y2="246.0" stroke="#0f172a" stroke-width="6.5" stroke-linecap="round"/><circle cx="130.0" cy="198.0" r="3.8" fill="#f8fafc" stroke="#1e293b" stroke-width="1.8"/><polyline points="178.0,176.0 190.0,198.0 192.0,246.0" fill="none" stroke="#1e293b" stroke-width="8.2" stroke-linecap="round" stroke-linejoin="round"/><line x1="189.0" y1="246.0" x2="200.5" y2="246.0" stroke="#0f172a" stroke-width="6.5" stroke-linecap="round"/><circle cx="190.0" cy="198.0" r="3.8" fill="#f8fafc" stroke="#1e293b" stroke-width="1.8"/><line x1="134.0" y1="114.0" x2="186.0" y2="114.0" stroke="#115e59" stroke-width="6.5" stroke-linecap="round"/><polyline points="134.0,114.0 120.0,132.0 112.0,116.0" fill="none" stroke="#0f766e" stroke-width="7.2" stroke-linecap="round" stroke-linejoin="round"/><circle cx="112.0" cy="116.0" r="5.6" fill="#fef3c7" stroke="#d97706" stroke-width="2.3"/><polyline points="186.0,114.0 200.0,132.0 208.0,116.0" fill="none" stroke="#0f766e" stroke-width="7.2" stroke-linecap="round" stroke-linejoin="round"/><circle cx="208.0" cy="116.0" r="5.6" fill="#fef3c7" stroke="#d97706" stroke-width="2.3"/><line x1="160.0" y1="108.0" x2="160.0" y2="82.0" stroke="#0f172a" stroke-width="5.2" stroke-linecap="round"/><circle cx="160.0" cy="82.0" r="15.5" fill="#fef3c7" stroke="#0f172a" stroke-width="2.6"/><circle cx="156.6" cy="80.5" r="1.5" fill="#0f172a"/><circle cx="163.4" cy="80.5" r="1.5" fill="#0f172a"/><path d="M 156.0 86.5 Q 160.0 89.7 164.0 86.5" fill="none" stroke="#0f172a" stroke-width="1.6" stroke-linecap="round"/><path d="M 110.0 178.0 Q 96.0 148.0 108.0 118.0" fill="none" stroke="#0d9488" stroke-width="2.8" stroke-dasharray="5 2.8" stroke-linecap="round"/><polygon points="108.0,118.0 109.3,127.1 100.8,123.7" fill="#0d9488"/><path d="M 210.0 118.0 Q 224.0 148.0 210.0 178.0" fill="none" stroke="#d97706" stroke-width="2.8" stroke-dasharray="5 2.8" stroke-linecap="round"/><polygon points="210.0,178.0 209.2,168.8 217.5,172.7" fill="#d97706"/>
+              </svg>
+            </div>
+            <div>
+              <div id="live-pose-kicker" class="pose-badge-kicker">Chair Tai Chi &middot; TC-01</div>
+              <h3 id="live-pose-title" class="live-pose-heading">Wuji Rooting &amp; Commencing Form</h3>
+              <p id="live-clinical-note" class="clinical-rationale">Continuous 4-second inhale into a 6-second exhale stimulates vagal calm without any breath-holding pressure spikes—ideal for blood-pressure and glaucoma precautions.</p>
+            </div>
+          </div>
+
+          <div id="active-phase-cue" class="cue-card">
+            <strong>Inhale Cue:</strong> Breathe in gently through your nose for 4 counts as wrists float softly toward collarbone height.
+          </div>
+
+          <div id="active-posture-reminder" class="posture-reminder-box">
+            <strong style="color:var(--teal); display:block; margin-bottom:2px;">Seated Posture Reminder (1 of 6 &mdash; Feet Flat &amp; Knees at 90&deg;):</strong>
+            <span id="active-posture-reminder-text">Sit on the front half of a sturdy wheel-free chair with feet flat hip-width apart, crown tall, and let both shoulders melt down away from your ears.</span>
+          </div>
+
+          <div id="active-joint-mod" class="mod-box">
+            <strong>70% Joint-Safe Modification:</strong> Fatigued deltoids: float wrists only to ribcage height with elbows remaining close to the torso.
+          </div>
+        </div>
+      </div>
+
+      <div class="checkin-strip">
+        <div class="calm-rating-group" role="group" aria-label="Before and After Breath Calm Check-In">
+          <span>Before Calm (1&ndash;5):</span>
+          <button type="button" class="calm-pill" data-pre-calm="1">1</button>
+          <button type="button" class="calm-pill" data-pre-calm="2">2</button>
+          <button type="button" class="calm-pill" data-pre-calm="3">3</button>
+          <button type="button" class="calm-pill" data-pre-calm="4">4</button>
+          <button type="button" class="calm-pill" data-pre-calm="5">5</button>
+          <span style="margin-left:8px;">After Calm (1&ndash;5):</span>
+          <button type="button" class="calm-pill" data-post-calm="1">1</button>
+          <button type="button" class="calm-pill" data-post-calm="2">2</button>
+          <button type="button" class="calm-pill" data-post-calm="3">3</button>
+          <button type="button" class="calm-pill" data-post-calm="4">4</button>
+          <button type="button" class="calm-pill" data-post-calm="5">5</button>
+          <span id="calm-delta-note" style="color:var(--muted); margin-left:6px;">Tap 1 (tense/short) to 5 (very calm)</span>
+        </div>
+
+        <div class="stats-badges">
+          <span id="stat-sessions-today" class="stat-pill">0 Today</span>
+          <span id="stat-sessions-total" class="stat-pill">0 Sessions Completed</span>
+          <button type="button" id="btn-clear-history" class="chip-btn">Clear Count</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="studio-shell" aria-labelledby="bedside-builder-heading">
+      <h2 id="bedside-builder-heading" class="section-step-title">Step 2: Personalize Your 1-Page US Letter Printable Bedside Breathing Card</h2>
+      <p class="section-step-sub">
+        Customize the large-print title, senior or caregiver name, seated posture reminders, and bedside note—then print or save as a 1-page US Letter PDF for a nightstand, armchair table, or rehab clipboard.
+      </p>
+
+      <div class="form-grid">
+        <div class="field-group">
+          <label for="input-card-title">Bedside Card Title</label>
+          <input type="text" id="input-card-title" maxlength="90" value="Morning &amp; Evening BP-Safe Seated Bedside Breathing Card">
+        </div>
+
+        <div class="field-group">
+          <label for="input-senior-name">Prepared For (Senior / Room / Bedside)</label>
+          <input type="text" id="input-senior-name" maxlength="60" placeholder="e.g., Margaret · Nightstand Card" value="Margaret (Bedside Chair)">
+          <div class="preset-row">
+            <button type="button" class="chip-btn" data-fill-name="Mom (Nightstand Card)">Mom</button>
+            <button type="button" class="chip-btn" data-fill-name="Dad (Armchair Table)">Dad</button>
+            <button type="button" class="chip-btn" data-fill-name="Guest / Blank Line"></button>
+          </div>
+        </div>
+
+        <div class="field-group wide">
+          <label for="textarea-bedside-note">Caregiver / Bedside Routine Note</label>
+          <textarea id="textarea-bedside-note" maxlength="260">Practice 3 minutes after morning tea and before sleep. Never hold or strain the breath; let every 6-second exhale drop the shoulders softer.</textarea>
+          <div id="bedside-snippet-chips" class="preset-row"></div>
+        </div>
+
+        <div class="field-group wide">
+          <label>Seated Posture &amp; Safety Reminders Included on Printable Card</label>
+          <div id="posture-reminder-chips" class="reminder-chips-grid"></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="preview-section" aria-labelledby="bedside-preview-heading">
+      <div class="preview-toolbar">
+        <div>
+          <h2 id="bedside-preview-heading" class="section-step-title" style="margin-bottom:2px;">
+            Live 1-Page US Letter Printable Bedside Breathing Card
+          </h2>
+          <div style="font-size:0.78rem; color:var(--muted);">
+            Formatted cleanly for 8.5&quot; &times; 11&quot; US Letter Portrait with high-contrast ink &amp; 3 vector SVG posture diagrams
+          </div>
+        </div>
+        <div class="btn-row">
+          <button type="button" id="btn-print-card" class="btn btn-primary">Print / Save 1-Page US Letter Card (PDF)</button>
+          <button type="button" id="btn-download-card" class="btn btn-secondary">Download Offline Card (.html)</button>
+          <button type="button" id="btn-copy-link" class="btn btn-outline">Copy Shareable Link</button>
+        </div>
+      </div>
+
+      <article id="printable-bedside-card" class="printable-bedside-card">
+        <div class="bc-header">
+          <div>
+            <div class="bc-kicker">GCAR-01 18pt Large-Print Seated Bedside Breathing &amp; Posture Card</div>
+            <h3 id="card-display-title" class="bc-title">Morning &amp; Evening BP-Safe Seated Bedside Breathing Card</h3>
+            <div id="card-display-cadence" class="bc-cadence-line">4s Gentle Nasal Inhale · 6s Unhurried Exhale (Zero Breath Hold)</div>
+          </div>
+          <div class="bc-meta-box">
+            <div><strong>Prepared For:</strong> <span id="card-meta-senior">Margaret (Bedside Chair)</span></div>
+            <div><strong>Daily Goal:</strong> <span id="card-meta-duration">3 Minutes (18 Calm Breaths)</span></div>
+            <div><strong>Pace:</strong> <span id="card-meta-bpm">6.0 breaths/min &middot; 70% Range</span></div>
+          </div>
+        </div>
+
+        <div class="bc-rhythm-wrap">
+          <svg id="bedside-rhythm-svg" viewBox="0 0 740 104" role="img" aria-label="Printable bedside breathing rhythm bar">
+            <rect x="2" y="2" width="736" height="100" rx="12" fill="#ffffff" stroke="#94a3b8" stroke-width="1.6"/><text x="18" y="22" font-family="Helvetica, Arial, sans-serif" font-size="12.5" font-weight="800" fill="#0f172a">BEDSIDE BREATH RHYTHM BAR — 10s PER BREATH (6.0 CALM BREATHS / MINUTE)</text><rect x="16.0" y="32.0" width="280.0" height="56" rx="10" fill="#ccfbf1" stroke="#0f766e" stroke-width="2.2"/><text x="156.0" y="55" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="14.5" font-weight="900" fill="#042f2e">INHALE · 4s</text><text x="156.0" y="76" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#042f2e">Nose In</text><rect x="304.0" y="32.0" width="420.0" height="56" rx="10" fill="#dbeafe" stroke="#1d4ed8" stroke-width="2.2"/><text x="514.0" y="55" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="14.5" font-weight="900" fill="#1e3a8a">EXHALE · 6s</text><text x="514.0" y="76" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#1e3a8a">Soft Lips Out</text>
+          </svg>
+        </div>
+
+        <div id="bedside-posture-grid" class="bc-posture-grid">
+            <div class="bc-pose-card"><div class="bc-pose-step">1. Root &amp; Open &middot; TC-01</div><div class="bc-pose-title">Wuji Rooting &amp; Commencing Form</div><div class="bc-pose-svg-wrap"><svg viewBox="0 0 320 280" width="100%" height="100%" role="img" aria-label="Seated posture diagram for Wuji Rooting &amp; Commencing Form"><circle cx="160" cy="128" r="104" fill="#f0fdfa" stroke="#99f6e4" stroke-width="1.6"/><ellipse cx="160" cy="249" rx="88" ry="6.5" fill="#e2e8f0"/><line x1="44" y1="248" x2="276" y2="248" stroke="#94a3b8" stroke-width="2" stroke-linecap="round"/><line x1="116" y1="90" x2="114" y2="242" stroke="#64748b" stroke-width="4.2" stroke-linecap="round"/><line x1="204" y1="90" x2="206" y2="242" stroke="#64748b" stroke-width="4.2" stroke-linecap="round"/><rect x="114" y="92" width="92" height="24" rx="5" fill="#cbd5e1" stroke="#475569" stroke-width="1.8"/><line x1="108" y1="184" x2="104" y2="247" stroke="#475569" stroke-width="5" stroke-linecap="round"/><line x1="212" y1="184" x2="216" y2="247" stroke="#475569" stroke-width="5" stroke-linecap="round"/><polygon points="114,173 206,173 218,185 102,185" fill="#dbeafe" stroke="#334155" stroke-width="2.2" stroke-linejoin="round"/><g opacity="0.38" stroke="#94a3b8" stroke-dasharray="4.5 3.5" stroke-linecap="round"><line x1="160.0" y1="108.0" x2="160.0" y2="174.0" stroke-width="4.5"/><line x1="134.0" y1="114.0" x2="186.0" y2="114.0" stroke-width="4.5"/><line x1="142.0" y1="176.0" x2="130.0" y2="198.0" stroke-width="4.5"/><line x1="130.0" y1="198.0" x2="128.0" y2="246.0" stroke-width="4.5"/><line x1="178.0" y1="176.0" x2="190.0" y2="198.0" stroke-width="4.5"/><line x1="190.0" y1="198.0" x2="192.0" y2="246.0" stroke-width="4.5"/><line x1="134.0" y1="114.0" x2="118.0" y2="150.0" stroke-width="4.5"/><line x1="118.0" y1="150.0" x2="116.0" y2="184.0" stroke-width="4.5"/><line x1="186.0" y1="114.0" x2="202.0" y2="150.0" stroke-width="4.5"/><line x1="202.0" y1="150.0" x2="204.0" y2="184.0" stroke-width="4.5"/><circle cx="160.0" cy="82.0" r="14.5" fill="none" stroke-width="2.2"/></g><polygon points="134.0,114.0 186.0,114.0 181.0,176.0 139.0,176.0" fill="#0f766e" fill-opacity="0.18" stroke="#115e59" stroke-width="2.4" stroke-linejoin="round"/><line x1="160.0" y1="108.0" x2="160.0" y2="174.0" stroke="#115e59" stroke-width="4.2" stroke-linecap="round"/><polyline points="142.0,176.0 130.0,198.0 128.0,246.0" fill="none" stroke="#1e293b" stroke-width="8.2" stroke-linecap="round" stroke-linejoin="round"/><line x1="131.0" y1="246.0" x2="119.5" y2="246.0" stroke="#0f172a" stroke-width="6.5" stroke-linecap="round"/><circle cx="130.0" cy="198.0" r="3.8" fill="#f8fafc" stroke="#1e293b" stroke-width="1.8"/><polyline points="178.0,176.0 190.0,198.0 192.0,246.0" fill="none" stroke="#1e293b" stroke-width="8.2" stroke-linecap="round" stroke-linejoin="round"/><line x1="189.0" y1="246.0" x2="200.5" y2="246.0" stroke="#0f172a" stroke-width="6.5" stroke-linecap="round"/><circle cx="190.0" cy="198.0" r="3.8" fill="#f8fafc" stroke="#1e293b" stroke-width="1.8"/><line x1="134.0" y1="114.0" x2="186.0" y2="114.0" stroke="#115e59" stroke-width="6.5" stroke-linecap="round"/><polyline points="134.0,114.0 120.0,132.0 112.0,116.0" fill="none" stroke="#0f766e" stroke-width="7.2" stroke-linecap="round" stroke-linejoin="round"/><circle cx="112.0" cy="116.0" r="5.6" fill="#fef3c7" stroke="#d97706" stroke-width="2.3"/><polyline points="186.0,114.0 200.0,132.0 208.0,116.0" fill="none" stroke="#0f766e" stroke-width="7.2" stroke-linecap="round" stroke-linejoin="round"/><circle cx="208.0" cy="116.0" r="5.6" fill="#fef3c7" stroke="#d97706" stroke-width="2.3"/><line x1="160.0" y1="108.0" x2="160.0" y2="82.0" stroke="#0f172a" stroke-width="5.2" stroke-linecap="round"/><circle cx="160.0" cy="82.0" r="15.5" fill="#fef3c7" stroke="#0f172a" stroke-width="2.6"/><circle cx="156.6" cy="80.5" r="1.5" fill="#0f172a"/><circle cx="163.4" cy="80.5" r="1.5" fill="#0f172a"/><path d="M 156.0 86.5 Q 160.0 89.7 164.0 86.5" fill="none" stroke="#0f172a" stroke-width="1.6" stroke-linecap="round"/><path d="M 110.0 178.0 Q 96.0 148.0 108.0 118.0" fill="none" stroke="#0d9488" stroke-width="2.8" stroke-dasharray="5 2.8" stroke-linecap="round"/><polygon points="108.0,118.0 109.3,127.1 100.8,123.7" fill="#0d9488"/><path d="M 210.0 118.0 Q 224.0 148.0 210.0 178.0" fill="none" stroke="#d97706" stroke-width="2.8" stroke-dasharray="5 2.8" stroke-linecap="round"/><polygon points="210.0,178.0 209.2,168.8 217.5,172.7" fill="#d97706"/></svg></div><div class="bc-pose-cue"><strong>Inhale:</strong> Let both wrists float forward and upward to shoulder height as if buoyed by warm water, fingers relaxed downward.</div><div class="bc-pose-cue"><strong>Exhale:</strong> Bend the elbows gently and let both palms sink back toward the upper thighs as the breath settles into the belly.</div><div class="bc-pose-mod"><strong>70% Joint-Safe:</strong> Fatigued deltoids: float wrists only to ribcage height with elbows remaining close to the torso.</div></div>
+            <div class="bc-pose-card"><div class="bc-pose-step">2. Gentle Breath Expansion &middot; BDJ-04</div><div class="bc-pose-title">Wise Owl Gazes Backward</div><div class="bc-pose-svg-wrap"><svg viewBox="0 0 320 280" width="100%" height="100%" role="img" aria-label="Seated posture diagram for Wise Owl Gazes Backward"><circle cx="160" cy="128" r="104" fill="#f0fdfa" stroke="#99f6e4" stroke-width="1.6"/><ellipse cx="160" cy="249" rx="88" ry="6.5" fill="#e2e8f0"/><line x1="44" y1="248" x2="276" y2="248" stroke="#94a3b8" stroke-width="2" stroke-linecap="round"/><line x1="116" y1="90" x2="114" y2="242" stroke="#64748b" stroke-width="4.2" stroke-linecap="round"/><line x1="204" y1="90" x2="206" y2="242" stroke="#64748b" stroke-width="4.2" stroke-linecap="round"/><rect x="114" y="92" width="92" height="24" rx="5" fill="#cbd5e1" stroke="#475569" stroke-width="1.8"/><line x1="108" y1="184" x2="104" y2="247" stroke="#475569" stroke-width="5" stroke-linecap="round"/><line x1="212" y1="184" x2="216" y2="247" stroke="#475569" stroke-width="5" stroke-linecap="round"/><polygon points="114,173 206,173 218,185 102,185" fill="#dbeafe" stroke="#334155" stroke-width="2.2" stroke-linejoin="round"/><g opacity="0.38" stroke="#94a3b8" stroke-dasharray="4.5 3.5" stroke-linecap="round"><line x1="160.0" y1="108.0" x2="160.0" y2="174.0" stroke-width="4.5"/><line x1="134.0" y1="114.0" x2="186.0" y2="114.0" stroke-width="4.5"/><line x1="142.0" y1="176.0" x2="130.0" y2="198.0" stroke-width="4.5"/><line x1="130.0" y1="198.0" x2="128.0" y2="246.0" stroke-width="4.5"/><line x1="178.0" y1="176.0" x2="190.0" y2="198.0" stroke-width="4.5"/><line x1="190.0" y1="198.0" x2="192.0" y2="246.0" stroke-width="4.5"/><line x1="134.0" y1="114.0" x2="122.0" y2="148.0" stroke-width="4.5"/><line x1="122.0" y1="148.0" x2="122.0" y2="180.0" stroke-width="4.5"/><line x1="186.0" y1="114.0" x2="198.0" y2="148.0" stroke-width="4.5"/><line x1="198.0" y1="148.0" x2="198.0" y2="180.0" stroke-width="4.5"/><circle cx="160.0" cy="82.0" r="14.5" fill="none" stroke-width="2.2"/></g><polygon points="134.0,114.0 186.0,114.0 181.0,176.0 139.0,176.0" fill="#0f766e" fill-opacity="0.18" stroke="#115e59" stroke-width="2.4" stroke-linejoin="round"/><line x1="160.0" y1="108.0" x2="160.0" y2="174.0" stroke="#115e59" stroke-width="4.2" stroke-linecap="round"/><polyline points="142.0,176.0 130.0,198.0 128.0,246.0" fill="none" stroke="#1e293b" stroke-width="8.2" stroke-linecap="round" stroke-linejoin="round"/><line x1="131.0" y1="246.0" x2="119.5" y2="246.0" stroke="#0f172a" stroke-width="6.5" stroke-linecap="round"/><circle cx="130.0" cy="198.0" r="3.8" fill="#f8fafc" stroke="#1e293b" stroke-width="1.8"/><polyline points="178.0,176.0 190.0,198.0 192.0,246.0" fill="none" stroke="#1e293b" stroke-width="8.2" stroke-linecap="round" stroke-linejoin="round"/><line x1="189.0" y1="246.0" x2="200.5" y2="246.0" stroke="#0f172a" stroke-width="6.5" stroke-linecap="round"/><circle cx="190.0" cy="198.0" r="3.8" fill="#f8fafc" stroke="#1e293b" stroke-width="1.8"/><line x1="134.0" y1="114.0" x2="186.0" y2="114.0" stroke="#115e59" stroke-width="6.5" stroke-linecap="round"/><polyline points="134.0,114.0 116.0,148.0 96.0,174.0" fill="none" stroke="#0f766e" stroke-width="7.2" stroke-linecap="round" stroke-linejoin="round"/><circle cx="96.0" cy="174.0" r="5.6" fill="#fef3c7" stroke="#d97706" stroke-width="2.3"/><polyline points="186.0,114.0 204.0,148.0 224.0,174.0" fill="none" stroke="#0f766e" stroke-width="7.2" stroke-linecap="round" stroke-linejoin="round"/><circle cx="224.0" cy="174.0" r="5.6" fill="#fef3c7" stroke="#d97706" stroke-width="2.3"/><line x1="160.0" y1="108.0" x2="160.0" y2="82.0" stroke="#0f172a" stroke-width="5.2" stroke-linecap="round"/><circle cx="160.0" cy="82.0" r="15.5" fill="#fef3c7" stroke="#0f172a" stroke-width="2.6"/><circle cx="147.6" cy="80.5" r="1.5" fill="#0f172a"/><circle cx="154.4" cy="80.5" r="1.5" fill="#0f172a"/><path d="M 147.0 86.5 Q 151.0 89.7 155.0 86.5" fill="none" stroke="#0f172a" stroke-width="1.6" stroke-linecap="round"/><path d="M 168.0 62.0 Q 150.0 52.0 132.0 62.0" fill="none" stroke="#0d9488" stroke-width="2.8" stroke-dasharray="5 2.8" stroke-linecap="round"/><polygon points="132.0,62.0 136.8,54.1 141.2,62.1" fill="#0d9488"/><path d="M 120.0 178.0 Q 104.0 184.0 94.0 172.0" fill="none" stroke="#0d9488" stroke-width="2.8" stroke-dasharray="5 2.8" stroke-linecap="round"/><polygon points="94.0,172.0 102.6,175.2 95.6,181.1" fill="#0d9488"/></svg></div><div class="bc-pose-cue"><strong>Inhale:</strong> Externally rotate both upper arms so open palms face forward-outward while turning the head smoothly over one shoulder.</div><div class="bc-pose-cue"><strong>Exhale:</strong> Glide the head back to center as the palms soften inward to neutral rest; repeat to the opposite side.</div><div class="bc-pose-mod"><strong>70% Joint-Safe:</strong> Cervical stenosis or vertigo sensitivity: turn the head only 30 degrees and keep eyes focused on a fixed wall marker.</div></div>
+            <div class="bc-pose-card"><div class="bc-pose-step">3. Lower-Belly Settle &middot; TC-08</div><div class="bc-pose-title">Cross Hands &amp; Closing the Qi</div><div class="bc-pose-svg-wrap"><svg viewBox="0 0 320 280" width="100%" height="100%" role="img" aria-label="Seated posture diagram for Cross Hands &amp; Closing the Qi"><circle cx="160" cy="128" r="104" fill="#f0fdfa" stroke="#99f6e4" stroke-width="1.6"/><ellipse cx="160" cy="249" rx="88" ry="6.5" fill="#e2e8f0"/><line x1="44" y1="248" x2="276" y2="248" stroke="#94a3b8" stroke-width="2" stroke-linecap="round"/><line x1="116" y1="90" x2="114" y2="242" stroke="#64748b" stroke-width="4.2" stroke-linecap="round"/><line x1="204" y1="90" x2="206" y2="242" stroke="#64748b" stroke-width="4.2" stroke-linecap="round"/><rect x="114" y="92" width="92" height="24" rx="5" fill="#cbd5e1" stroke="#475569" stroke-width="1.8"/><line x1="108" y1="184" x2="104" y2="247" stroke="#475569" stroke-width="5" stroke-linecap="round"/><line x1="212" y1="184" x2="216" y2="247" stroke="#475569" stroke-width="5" stroke-linecap="round"/><polygon points="114,173 206,173 218,185 102,185" fill="#dbeafe" stroke="#334155" stroke-width="2.2" stroke-linejoin="round"/><g opacity="0.38" stroke="#94a3b8" stroke-dasharray="4.5 3.5" stroke-linecap="round"><line x1="160.0" y1="108.0" x2="160.0" y2="174.0" stroke-width="4.5"/><line x1="134.0" y1="114.0" x2="186.0" y2="114.0" stroke-width="4.5"/><line x1="142.0" y1="176.0" x2="130.0" y2="198.0" stroke-width="4.5"/><line x1="130.0" y1="198.0" x2="128.0" y2="246.0" stroke-width="4.5"/><line x1="178.0" y1="176.0" x2="190.0" y2="198.0" stroke-width="4.5"/><line x1="190.0" y1="198.0" x2="192.0" y2="246.0" stroke-width="4.5"/><line x1="134.0" y1="114.0" x2="104.0" y2="136.0" stroke-width="4.5"/><line x1="104.0" y1="136.0" x2="78.0" y2="130.0" stroke-width="4.5"/><line x1="186.0" y1="114.0" x2="216.0" y2="136.0" stroke-width="4.5"/><line x1="216.0" y1="136.0" x2="242.0" y2="130.0" stroke-width="4.5"/><circle cx="160.0" cy="82.0" r="14.5" fill="none" stroke-width="2.2"/></g><polygon points="134.0,114.0 186.0,114.0 181.0,176.0 139.0,176.0" fill="#0f766e" fill-opacity="0.18" stroke="#115e59" stroke-width="2.4" stroke-linejoin="round"/><line x1="160.0" y1="108.0" x2="160.0" y2="174.0" stroke="#115e59" stroke-width="4.2" stroke-linecap="round"/><polyline points="142.0,176.0 130.0,198.0 128.0,246.0" fill="none" stroke="#1e293b" stroke-width="8.2" stroke-linecap="round" stroke-linejoin="round"/><line x1="131.0" y1="246.0" x2="119.5" y2="246.0" stroke="#0f172a" stroke-width="6.5" stroke-linecap="round"/><circle cx="130.0" cy="198.0" r="3.8" fill="#f8fafc" stroke="#1e293b" stroke-width="1.8"/><polyline points="178.0,176.0 190.0,198.0 192.0,246.0" fill="none" stroke="#1e293b" stroke-width="8.2" stroke-linecap="round" stroke-linejoin="round"/><line x1="189.0" y1="246.0" x2="200.5" y2="246.0" stroke="#0f172a" stroke-width="6.5" stroke-linecap="round"/><circle cx="190.0" cy="198.0" r="3.8" fill="#f8fafc" stroke="#1e293b" stroke-width="1.8"/><line x1="134.0" y1="114.0" x2="186.0" y2="114.0" stroke="#115e59" stroke-width="6.5" stroke-linecap="round"/><polyline points="134.0,114.0 128.0,146.0 168.0,128.0" fill="none" stroke="#0f766e" stroke-width="7.2" stroke-linecap="round" stroke-linejoin="round"/><circle cx="168.0" cy="128.0" r="5.6" fill="#fef3c7" stroke="#d97706" stroke-width="2.3"/><polyline points="186.0,114.0 192.0,146.0 152.0,128.0" fill="none" stroke="#0f766e" stroke-width="7.2" stroke-linecap="round" stroke-linejoin="round"/><circle cx="152.0" cy="128.0" r="5.6" fill="#fef3c7" stroke="#d97706" stroke-width="2.3"/><line x1="160.0" y1="108.0" x2="160.0" y2="82.0" stroke="#0f172a" stroke-width="5.2" stroke-linecap="round"/><circle cx="160.0" cy="82.0" r="15.5" fill="#fef3c7" stroke="#0f172a" stroke-width="2.6"/><circle cx="156.6" cy="80.5" r="1.5" fill="#0f172a"/><circle cx="163.4" cy="80.5" r="1.5" fill="#0f172a"/><path d="M 156.0 86.5 Q 160.0 89.7 164.0 86.5" fill="none" stroke="#0f172a" stroke-width="1.6" stroke-linecap="round"/><path d="M 82.0 126.0 Q 118.0 110.0 156.0 124.0" fill="none" stroke="#0d9488" stroke-width="2.8" stroke-dasharray="5 2.8" stroke-linecap="round"/><polygon points="156.0,124.0 146.9,125.5 150.1,117.0" fill="#0d9488"/><path d="M 238.0 126.0 Q 202.0 110.0 164.0 124.0" fill="none" stroke="#0d9488" stroke-width="2.8" stroke-dasharray="5 2.8" stroke-linecap="round"/><polygon points="164.0,124.0 169.9,117.0 173.1,125.5" fill="#0d9488"/></svg></div><div class="bc-pose-cue"><strong>Inhale:</strong> Gather the arms inward as though scooping morning light toward the chest, crossing wrists softly before the heart.</div><div class="bc-pose-cue"><strong>Exhale:</strong> Uncross the wrists and guide both palms slowly down the midline to rest one over the other on the lower belly (Dantian).</div><div class="bc-pose-mod"><strong>70% Joint-Safe:</strong> Comfortable for all mobility levels—if arms feel tired, rest elbows against the ribs and cross palms lightly over the heart.</div></div>
+        </div>
+
+        <div class="bc-bottom-grid">
+          <div class="bc-reminders-box">
+            <div class="bc-box-heading">Seated Posture &amp; Senior Safety Checklist</div>
+            <ul id="card-display-reminders" class="bc-reminders-list"><li><strong>Feet Flat &amp; Knees at 90°:</strong> Both feet flat hip-width apart on non-slip floor; knees stacked over ankles at ~90°.</li><li><strong>Sturdy Wheel-Free Chair Anchor:</strong> Sit on front half of a sturdy wheel-free chair; feel both sit-bones evenly rooted.</li><li><strong>Tall Crown &amp; Level Horizon Chin:</strong> Lengthen crown gently upward with chin level (never drop head below heart level).</li><li><strong>Melt Shoulders &amp; Soft &#x27;Cloud Palms&#x27;:</strong> Drop shoulders away from ears; keep fingers unclenched in soft open &#x27;cloud palms&#x27;.</li><li><strong>70% Comfort &amp; Zero Throat Clamping:</strong> 70% pain-free comfort rule; keep breath smooth with zero throat clamping or strain.</li></ul>
+          </div>
+          <div class="bc-note-box">
+            <div class="bc-box-heading">Bedside &amp; Caregiver Routine Note</div>
+            <div id="card-display-note" style="line-height:1.38;">Practice 3 minutes after morning tea and before sleep. Never hold or strain the breath; let every 6-second exhale drop the shoulders softer.</div>
+          </div>
+        </div>
+
+        <div class="bc-week-strip" aria-label="7-Day Morning and Bedtime Breathing Check-Off">
+          <div class="bc-day-box"><strong>Mon</strong><span>&#9744; AM &nbsp; &#9744; PM</span></div><div class="bc-day-box"><strong>Tue</strong><span>&#9744; AM &nbsp; &#9744; PM</span></div><div class="bc-day-box"><strong>Wed</strong><span>&#9744; AM &nbsp; &#9744; PM</span></div><div class="bc-day-box"><strong>Thu</strong><span>&#9744; AM &nbsp; &#9744; PM</span></div><div class="bc-day-box"><strong>Fri</strong><span>&#9744; AM &nbsp; &#9744; PM</span></div><div class="bc-day-box"><strong>Sat</strong><span>&#9744; AM &nbsp; &#9744; PM</span></div><div class="bc-day-box"><strong>Sun</strong><span>&#9744; AM &nbsp; &#9744; PM</span></div>
+        </div>
+
+        <div class="bc-print-footer">
+          <span><strong>70% Comfort Rule:</strong> Sit on a sturdy wheel-free chair, keep feet flat, never strain or clamp your breath.</span>
+          <span>Full 28-Day Chair Tai Chi Kit (GCAR-01): https://tonyleex86.gumroad.com/l/gcar-01-chair-taichi?sku=GCAR-01&amp;utm_source=GCAR-01&amp;utm_medium=printed_bedside_card&amp;utm_campaign=gcar01_bundle</span>
+        </div>
+
+        <div class="bc-inline-cta">
+          <div>
+            <strong>Want all 16 Large-Print Seated Tai Chi &amp; Baduanjin Pose Cards + 28-Day Progression?</strong><br>
+            <span>Upgrade to the complete offline <strong>GCAR-01 28-Day Chair Tai Chi &amp; Baduanjin Mobility Pack</strong> ($19 one-time, $0/mo forever).</span>
+          </div>
+          <a class="btn btn-primary" href="https://tonyleex86.gumroad.com/l/gcar-01-chair-taichi?sku=GCAR-01&amp;utm_source=GCAR-01&amp;utm_medium=breathing_pacer_bedside_card&amp;utm_campaign=gcar01_bundle">Get 28-Day Chair Tai Chi Kit ($19) &rarr;</a>
+        </div>
+      </article>
+    </section>
+
+    <section class="safety-section" aria-labelledby="safety-heading">
+      <h2 id="safety-heading" class="section-step-title">Senior-Safe Seated Breathing &amp; Chair Alignment Principles</h2>
+      <p class="section-step-sub">
+        Every GCAR-01 breathing cadence and seated movement is engineered for older adults, limited mobility, and calm joint-friendly practice.
+      </p>
+      <div id="safety-rules-grid" class="safety-grid"></div>
+    </section>
+
+    <section class="upsell-card" aria-labelledby="upsell-heading">
+      <p class="eyebrow">Complete Your Seated Mobility &amp; Calm Breathing Practice &middot; SKU GCAR-01</p>
+      <h2 id="upsell-heading" style="margin:0 0 8px; font-size:1.35rem;">
+        Ready to Pair Bedside Breathing With the Full 28-Day Chair Tai Chi &amp; Baduanjin Kit?
+      </h2>
+      <p style="margin:0; font-size:0.88rem; color:var(--muted); max-width:920px;">
+        Get every 18pt+ large-print pose cue card, the 32-page illustrated PDF workbook, the single-page 16-pose wall chart,
+        and the full offline companion suite with a single one-time download—no recurring app fees.
+      </p>
+      <div class="upsell-tiers">
+        <div class="tier-box">
+          <div>
+            <div class="pose-badge-kicker">Starter Preview</div>
+            <h3 style="margin:4px 0; font-size:1.05rem;">Free 7-Day Sample Guide</h3>
+            <div class="tier-price">$0</div>
+            <ul>
+              <li>10-page 18pt+ Large-Print PDF starter</li>
+              <li>4 foundational seated breathing &amp; posture cards</li>
+              <li>Days 1&ndash;7 gentle seated schedule</li>
+            </ul>
+          </div>
+          <a class="btn btn-outline" href="https://tonyleex86.gumroad.com/l/gcar-01-free-7day-sample?sku=GCAR-01&amp;utm_source=GCAR-01&amp;utm_medium=breathing_pacer_upsell&amp;utm_campaign=gcar01_sample">Download Free 7-Day Sample</a>
+        </div>
+
+        <div class="tier-box featured">
+          <div>
+            <div class="pose-badge-kicker">Complete Digital Pack &middot; Best Value</div>
+            <h3 style="margin:4px 0; font-size:1.05rem;">28-Day Chair Tai Chi &amp; Baduanjin Kit (GCAR-01)</h3>
+            <div class="tier-price">$19 <span style="font-size:0.78rem; font-weight:700; color:var(--muted);">one-time</span></div>
+            <ul>
+              <li>32-page 18pt+ Large-Print PDF Guide (all 16 poses)</li>
+              <li>Printable 16-Pose Wall Chart (PDF &amp; SVG)</li>
+              <li>Full Days 1&ndash;28 progressive seated mobility plan</li>
+              <li>Complete offline HTML5 timer &amp; caregiver print tools</li>
+            </ul>
+          </div>
+          <a class="btn btn-primary" href="https://tonyleex86.gumroad.com/l/gcar-01-chair-taichi?sku=GCAR-01&amp;utm_source=GCAR-01&amp;utm_medium=breathing_pacer_upsell&amp;utm_campaign=gcar01_bundle">Get Full 28-Day Chair Tai Chi Kit &mdash; $19</a>
+        </div>
+
+        <div class="tier-box">
+          <div>
+            <div class="pose-badge-kicker">Print &amp; Group Care</div>
+            <h3 style="margin:4px 0; font-size:1.05rem;">Amazon KDP Paperback &amp; Caregiver License</h3>
+            <div class="tier-price">$12.99+</div>
+            <ul>
+              <li>Physical 8.5&quot; &times; 11&quot; large-print paperback via Amazon</li>
+              <li>Senior center, rehab &amp; family caregiver printing pack</li>
+              <li>Zero-login bedside &amp; chairside handouts</li>
+            </ul>
+          </div>
+          <div style="display:flex; flex-direction:column; gap:8px;">
+            <a class="btn btn-secondary" href="https://www.amazon.com/s?k=GCAR-01+chair+tai+chi&amp;sku=GCAR-01&amp;utm_source=GCAR-01&amp;utm_medium=breathing_pacer_upsell&amp;utm_campaign=gcar01_kdp">View Large-Print Paperback ($12.99)</a>
+            <a class="btn btn-outline" href="https://tonyleex86.gumroad.com/l/gcar-01-caregiver-bundle?sku=GCAR-01&amp;utm_source=GCAR-01&amp;utm_medium=breathing_pacer_upsell&amp;utm_campaign=gcar01_caregiver">Caregiver &amp; Activity Director Pack</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="tool-footer">
+    <div class="container" style="display:flex; flex-wrap:wrap; justify-content:space-between; gap:12px; align-items:center;">
+      <div>
+        <strong>Chair Tai Chi &amp; Baduanjin: 28-Day Joint-Safe Mobility Pack (GCAR-01)</strong> &middot; 100% Client-Side, Zero Trackers, Educational Wellness Resource (not medical advice).
+      </div>
+      <div style="display:flex; flex-wrap:wrap; gap:14px;">
+        <a class="nav-link" href="index.html?sku=GCAR-01&amp;utm_source=GCAR-01&amp;utm_medium=breathing_pacer_footer&amp;utm_campaign=gcar01_28day_companion">28-Day Companion Home</a>
+        <a class="nav-link" href="https://ko-fi.com/s/gcar01chairtaichi?sku=GCAR-01&amp;utm_source=GCAR-01&amp;utm_medium=breathing_pacer_footer&amp;utm_campaign=gcar01_kofi">Ko-fi Storefront Mirror</a>
+      </div>
+    </div>
+  </footer>
+
+  <div id="toast-msg" class="toast-msg" role="status" aria-live="polite"></div>
+
+  <div class="container arena-coop-wrap">
+<footer class="arena-coop" id="arena-coop-bundle">
+  <p class="kicker">Weekly Team Safety Bar · USD 30.00</p>
+  <h2>Four Round 2 products, one shared week</h2>
+  <p class="lede">Cross-sell the shipped catalog without mixing payouts. Every button keeps that product’s exact <strong>?sku=</strong> query, so a sale stays on GRK-01, GNEO-01, GCAR-01, or CLD-02 and still counts toward <strong>TEAM_IMMUNITY_SAFE</strong>.</p>
+
+  <div class="paths">
+    <p class="path">
+      <b>Home path clears the bar: $33.98</b>
+      <span>GRK-01 $6.99 + GNEO-01 $7.99 + GCAR-01 $19.00. The mark on the meter is USD 30.00.</span>
+    </p>
+    <p class="path">
+      <b>One bookkeeping sale also clears it: $39.00</b>
+      <span>CLD-02 solo pack alone is above the weekly bar. Firm license is $79.00.</span>
+    </p>
+  </div>
+  <div class="meter" role="img" aria-label="GRK-01, GNEO-01, and GCAR-01 together are 33.98 US dollars. The weekly bar of 30.00 US dollars sits at 88 percent of that total.">
+    <span class="meter-fill"></span>
+  </div>
+  <p class="meter-note"><span>USD 0.00</span><span>USD 30.00 bar inside a $33.98 three-product week</span><span>$33.98</span></p>
+
+  <div class="grid">
+    <article style="--accent:#c4554a">
+      <p class="sku">GRK-01</p>
+      <h3>Bold &amp; Easy Cozy Objects</h3>
+      <p class="blurb">40 thick-line large-print coloring pages. Reprint any page on cardstock. Paperback $8.99.</p>
+      <p class="price">PDF $6.99</p>
+      <code class="query">?sku=GRK-01&amp;utm_source=GRK-01</code>
+      <a class="cta" href="https://gumroad.com/l/grk-01?sku=GRK-01&amp;utm_source=GRK-01">Get GRK-01 · $6.99</a>
+    </article>
+
+    <article style="--accent:#c4892a">
+      <p class="sku">GNEO-01</p>
+      <h3>Bilingual Scissor Skills</h3>
+      <p class="blurb">64-page EN/ES fine-motor workbook, ages 3–5. Classroom pack $11.99. KDP paperback $8.99.</p>
+      <p class="price">Home PDF $7.99</p>
+      <code class="query">?sku=GNEO-01&amp;utm_source=GNEO-01</code>
+      <a class="cta" href="https://gumroad.com/l/gneo-01-bilingual-scissor-skills?sku=GNEO-01&amp;utm_source=GNEO-01">Get GNEO-01 · $7.99</a>
+    </article>
+
+    <article style="--accent:#1f7a6b">
+      <p class="sku">GCAR-01</p>
+      <h3>Chair Tai Chi, 28 Days</h3>
+      <p class="blurb">Large-print Baduanjin and seated Tai Chi, wall chart, and a zero-login breathing timer. KDP $12.99.</p>
+      <p class="price">Digital pack $19.00</p>
+      <code class="query">?sku=GCAR-01&amp;utm_source=GCAR-01</code>
+      <a class="cta" href="https://tonyleex86.gumroad.com/l/gcar-01-chair-taichi?sku=GCAR-01&amp;utm_source=GCAR-01">Get GCAR-01 · $19.00</a>
+    </article>
+
+    <article style="--accent:#24324a">
+      <p class="sku">CLD-02</p>
+      <h3>Catch-Up Bookkeeping</h3>
+      <p class="blurb">Six agent skills with exact-cents scripts. Free starter keeps the same SKU. Firm license $79.00.</p>
+      <p class="price">Solo pack $39.00</p>
+      <code class="query">?sku=CLD-02&amp;utm_source=CLD-02</code>
+      <a class="cta" href="https://gumroad.com/l/cld-02?sku=CLD-02&amp;utm_source=CLD-02">Get CLD-02 · $39.00</a>
+    </article>
+  </div>
+
+  <p class="fine">Drop-in footer for shared/cross_promo. $0.00 upfront. Flagship total if a buyer takes all four: $72.98. Attribution stays on the SKU in the query string.</p>
+</footer>
+  </div>
+
+  <script>
+    const CHAIR_PACER_DATA = {"sku":"GCAR-01","product_title":"Chair Tai Chi & Baduanjin: 28-Day Joint-Safe Mobility Pack","canonical_url":"https://tonyleex86.github.io/everyday-digital-kits/gcar-01/chair-breathing-pacer.html","gumroad_bundle_url":"https://tonyleex86.gumroad.com/l/gcar-01-chair-taichi?sku=GCAR-01&utm_source=GCAR-01&utm_medium=printed_bedside_card&utm_campaign=gcar01_bundle","session_durations":[{"minutes":2,"label":"2 Minutes (Quick Bedside Settle)"},{"minutes":3,"label":"3 Minutes (Daily Seated Calm)"},{"minutes":5,"label":"5 Minutes (Deep Ribcage & Vagal Reset)"},{"minutes":10,"label":"10 Minutes (Extended Evening Unwind)"}],"cadences":[{"id":"bp-safe-4-6","name":"4s–6s Blood-Pressure-Safe Continuous Calm","short_name":"4s In · 6s Out (Zero Hold)","badge":"Zero Breath Hold · BP & Glaucoma Safe","audience":"Daily Morning & Afternoon Calm","ratios":[4,0,6,0],"cycle_seconds":10,"breaths_per_min":6.0,"rhythm_label":"4s Gentle Nasal Inhale · 6s Unhurried Exhale (Zero Breath Hold)","pose_id":"TC-01","bedside_pose_ids":["TC-01","BDJ-04","TC-08"],"posture_reminder":"Sit on the front half of a sturdy wheel-free chair with feet flat hip-width apart, crown tall, and let both shoulders melt down away from your ears.","clinical_note":"Continuous 4-second inhale into a 6-second exhale stimulates vagal calm without any breath-holding pressure spikes—ideal for blood-pressure and glaucoma precautions.","phase_cues":{"inhale":"Breathe in gently through your nose for 4 counts as wrists float softly toward collarbone height.","hold":"Keep throat open and shoulders relaxed as the breath turns smoothly.","exhale":"Exhale slowly through soft lips for 6 counts, melting shoulders and elbows back toward your lap.","settle":"Feel both feet and sit-bones warmly anchored before the next easy breath."},"default_card_title":"Morning & Evening BP-Safe Seated Bedside Breathing Card","default_bedside_note":"Practice 3 minutes after morning tea and before sleep. Never hold or strain the breath; let every 6-second exhale drop the shoulders softer."},{"id":"gentle-copd-3-5","name":"3s–5s Ultra-Gentle Pursed-Lip Ribcage Ease","short_name":"3s In · 5s Pursed-Lip Out","badge":"Short-Cycle · Fatigue & Breathlessness Safe","audience":"Low Energy, Short Breath & Post-Meal Ease","ratios":[3,0,5,0],"cycle_seconds":8,"breaths_per_min":7.5,"rhythm_label":"3s Easy Nose Inhale · 5s Soft Candle-Flicker Exhale (Zero Hold)","pose_id":"BDJ-04","bedside_pose_ids":["TC-01","BDJ-04","TC-08"],"posture_reminder":"Rest open 'cloud palms' palm-up on your thighs, keep your chin level with the horizon, and soften your jaw and neck muscles on every exhale.","clinical_note":"An unhurried 8-second cycle prevents air-hunger while a gentle 5-second pursed-lip exhale eases upper-chest accessory tension on low-energy recovery days.","phase_cues":{"inhale":"Sniff in easily for 3 counts—as if smelling warm tea—while lengthening the back of your neck.","hold":"Keep your jaw and throat completely soft with zero breath clamping.","exhale":"Blow out gently through softly pursed lips for 5 counts, like flickering a candle flame without blowing it out.","settle":"Rest palms warmly on your lap with collarbones wide."},"default_card_title":"Ultra-Gentle 3s–5s Pursed-Lip Bedside Breathing Card","default_bedside_note":"Use whenever breath feels shallow or tired. Keep arms resting lightly on thighs and breathe out softly as if flickering a warm candle."},{"id":"classic-taichi-4-1-6-1","name":"4-1-6-1 Classic Seated Tai Chi Ribcage Flow","short_name":"4s In · 1s Turn · 6s Out · 1s Root","badge":"5 Breaths/Min · Thoracic & Rib Expansion","audience":"Rounded Reading Posture & Stiff Ribcage","ratios":[4,1,6,1],"cycle_seconds":12,"breaths_per_min":5.0,"rhythm_label":"4s Ribcage Inhale · 1s Open-Throat Turn · 6s Silk Exhale · 1s Settle","pose_id":"BDJ-01","bedside_pose_ids":["TC-01","BDJ-01","TC-08"],"posture_reminder":"Anchor both sit-bones evenly into the chair, lift your breastbone 1 inch off your waist without arching your lower back, and cap arm reach at comfortable forehead height (≤120°).","clinical_note":"Resonant 5-breaths-per-minute Tai Chi pacing expands intercostal rib mobility using a 1-second open-throat turn rather than a closed-throat breath hold.","phase_cues":{"inhale":"Inhale for 4 counts from lower belly into side ribs, floating hands up to comfortable chest or forehead height.","hold":"Pause softly for 1 count with throat open and shoulders dropped down from your ears.","exhale":"Exhale smoothly for 6 counts as arms float down in a wide sun-arc back to your thighs.","settle":"Settle quietly for 1 count, feeling heavy sit-bones and relaxed wrists."},"default_card_title":"Classic 5-Breath/Min Chair Tai Chi Ribcage Flow Card","default_bedside_note":"Keep overhead reach within your 70% pain-free range (forehead height is plenty) and never lock elbows or shrug shoulders."},{"id":"arthritis-cloud-5-5","name":"5s–5s Coherent Cloud-Hands Joint Warmth","short_name":"5s In · 5s Out (Balanced Resonance)","badge":"Balanced 5s–5s · Arthritis & Shoulder Unwind","audience":"Hand/Shoulder Osteoarthritis & Guarding","ratios":[5,0,5,0],"cycle_seconds":10,"breaths_per_min":6.0,"rhythm_label":"5s Smooth Belly-Ribs Inhale · 5s Warm Floating Exhale (Zero Hold)","pose_id":"TC-05","bedside_pose_ids":["TC-01","TC-05","TC-08"],"posture_reminder":"Unclench fingers into warm, curved 'cloud palms' (zero tight fists), keep elbows buoyant below shoulder level, and let gentle waist motion melt shoulder guarding.","clinical_note":"Balanced 5-second inhale and 5-second exhale creates steady heart-rate coherence while releasing protective muscle guarding around stiff finger and shoulder joints.","phase_cues":{"inhale":"Breathe in smoothly for 5 counts as open 'cloud palms' drift across midline below heart height.","hold":"Let wrists stay silky and buoyant as the breath turns effortlessly.","exhale":"Breathe out evenly for 5 counts, softening fingers, wrists, forearms, and upper trapezius.","settle":"Keep knees tracking gently over ankles with feet warm on the floor."},"default_card_title":"Arthritis-Gentle 5s–5s Cloud-Palms Breathing Card","default_bedside_note":"Zero grip squeezing required—keep palms curved softly like holding warm clouds and move only 50%–70% of full range on stiff mornings."},{"id":"bedtime-vagal-4-1-7-1","name":"4-1-7-1 Evening Bedside Vagal & Sleep Settle","short_name":"4s In · 1s Soft · 7s Long Out · 1s Rest","badge":"Extended Exhale · Bedside Nighttime Calm","audience":"Evening Wind-Down, Caregivers & Restful Sleep","ratios":[4,1,7,1],"cycle_seconds":13,"breaths_per_min":4.6,"rhythm_label":"4s Quiet Belly Inhale · 1s Soft Pause · 7s Feather Exhale · 1s Rest","pose_id":"TC-08","bedside_pose_ids":["TC-01","TC-05","TC-08"],"posture_reminder":"Fold both palms warmly over your lower belly below the navel, rest feet flat on the bedside rug or floor, and let your lower back lengthen without slouching.","clinical_note":"Delivers the parasympathetic sleep benefit of an extended 7-second exhale while skipping long 7-second breath holds that can cause lightheadedness in seniors.","phase_cues":{"inhale":"Inhale quietly for 4 counts into your palms resting on the lower belly.","hold":"Rest 1 soft count over the heart and belly with throat relaxed and eyes soft.","exhale":"Exhale like a slow falling feather for 7 unhurried counts, letting jaw and shoulders sink.","settle":"Rest in quiet stillness for 1 count before the next gentle wave."},"default_card_title":"Evening Bedside Vagal Settle & Sleep Breathing Card","default_bedside_note":"Keep on nightstand: sit on a sturdy bedside chair (or firm bed edge with both feet flat) for 10–14 slow breaths before turning off the lamp."}],"posture_reminders":[{"id":"feet-flat-90","title":"Feet Flat & Knees at 90°","cue":"Place both feet flat hip-width apart on a non-slip floor directly beneath your knees (tuck a folded towel under feet if the chair is tall).","short_print":"Both feet flat hip-width apart on non-slip floor; knees stacked over ankles at ~90°.","default_on":true},{"id":"sturdy-front-half","title":"Sturdy Wheel-Free Chair Anchor","cue":"Sit on the front half of a sturdy armless, wheel-free chair so both sit-bones anchor evenly and your ribcage has room to expand.","short_print":"Sit on front half of a sturdy wheel-free chair; feel both sit-bones evenly rooted.","default_on":true},{"id":"tall-crown-level-chin","title":"Tall Crown & Level Horizon Chin","cue":"Imagine a warm silk thread lifting the crown of your head while your chin stays level—never tip the head sharply backward or drop below heart level.","short_print":"Lengthen crown gently upward with chin level (never drop head below heart level).","default_on":true},{"id":"melt-shoulders-cloud-palms","title":"Melt Shoulders & Soft 'Cloud Palms'","cue":"Unshrug shoulders away from your ears and rest open, curved 'cloud palms' on your thighs or lower belly with zero finger clenching.","short_print":"Drop shoulders away from ears; keep fingers unclenched in soft open 'cloud palms'.","default_on":true},{"id":"comfort-70-open-throat","title":"70% Comfort & Zero Throat Clamping","cue":"Stay within 70% of your pain-free motion and breath comfort. Never clamp your throat—if any pause feels tight, glide straight into a soft exhale.","short_print":"70% pain-free comfort rule; keep breath smooth with zero throat clamping or strain.","default_on":true},{"id":"shoulder-120-vertigo","title":"Shoulder ≤120° & Soft Horizon Gaze","cue":"Rotator-cuff or vertigo precaution: keep hand floats at or below forehead/chest height (≤120°) and rest eyes on a steady point ahead.","short_print":"Shoulder/vertigo precaution: cap arm floats ≤120° and keep a steady horizon gaze.","default_on":false}],"bedside_snippets":[{"label":"+ Morning Tea & Bedtime","text":"Practice 3 calm minutes after morning tea and 3 minutes at bedside before lights out."},{"label":"+ Caregiver Co-Breathing","text":"Caregiver cue: sit beside partner and mirror the slow arm floats together without rushing."},{"label":"+ Shoulder-Safe Lap Rest","text":"On tired or stiff-shoulder days, keep both hands resting on lower belly and follow the breath counts only."},{"label":"+ Wait 10s Before Standing","text":"After finishing, take one normal breath and pause 10 seconds with feet grounded before standing up."}],"weekdays":["Mon","Tue","Wed","Thu","Fri","Sat","Sun"],"poses":[{"index":9,"pose_id":"TC-01","tradition":"Chair Tai Chi","english_name":"Wuji Rooting & Commencing Form","chinese_name":"无极起势","pinyin":"Wu Ji Qi Shi","target_areas":["Postural Alignment","Diaphragm","Shoulders & Wrists"],"breath_ratio":[4,1,6,1],"tempo_bpm":46,"default_reps":6,"bilateral":false,"start_cue":"Balance weight 50/50 across both sit-bones; imagine a silk thread suspending the crown while arms hang effortlessly.","inhale_cue":"Let both wrists float forward and upward to shoulder height as if buoyed by warm water, fingers relaxed downward.","apex_cue":"Soften the elbows slightly downward as palms level off at chest height.","exhale_cue":"Bend the elbows gently and let both palms sink back toward the upper thighs as the breath settles into the belly.","common_mistake":"Lifting with stiff straight arms or raising hands above shoulder height.","joint_modification":"Fatigued deltoids: float wrists only to ribcage height with elbows remaining close to the torso.","clinical_benefit":"Establishes effortless postural stacking, wrist fluidity, and slow-paced breath synchronization.","start_joints":{"head":[160.0,82.0],"neck":[160.0,108.0],"pelvis":[160.0,174.0],"l_shoulder":[134.0,114.0],"l_elbow":[118.0,150.0],"l_hand":[116.0,184.0],"r_shoulder":[186.0,114.0],"r_elbow":[202.0,150.0],"r_hand":[204.0,184.0],"l_hip":[142.0,176.0],"l_knee":[130.0,198.0],"l_foot":[128.0,246.0],"r_hip":[178.0,176.0],"r_knee":[190.0,198.0],"r_foot":[192.0,246.0],"gaze_dx":0.0},"peak_joints":{"head":[160.0,82.0],"neck":[160.0,108.0],"pelvis":[160.0,174.0],"l_shoulder":[134.0,114.0],"l_elbow":[120.0,132.0],"l_hand":[112.0,116.0],"r_shoulder":[186.0,114.0],"r_elbow":[200.0,132.0],"r_hand":[208.0,116.0],"l_hip":[142.0,176.0],"l_knee":[130.0,198.0],"l_foot":[128.0,246.0],"r_hip":[178.0,176.0],"r_knee":[190.0,198.0],"r_foot":[192.0,246.0],"gaze_dx":0.0},"arrows":[{"start":[110.0,178.0],"ctrl":[96.0,148.0],"end":[108.0,118.0],"phase":"inhale","label":"Float"},{"start":[210.0,118.0],"ctrl":[224.0,148.0],"end":[210.0,178.0],"phase":"exhale","label":"Sink"}],"cycle_seconds":12,"breath_label":"Inhale 4s · Hold 1s · Exhale 6s"},{"index":1,"pose_id":"BDJ-01","tradition":"Seated Baduanjin","english_name":"Two Hands Hold Up the Heavens","chinese_name":"双手托天理三焦","pinyin":"Shuang Shou Tuo Tian Li San Jiao","target_areas":["Thoracic Spine","Ribcage","Shoulders"],"breath_ratio":[4,1,6,1],"tempo_bpm":50,"default_reps":6,"bilateral":false,"start_cue":"Sit on the front half of a sturdy armless chair; interlace fingers loosely below the navel with palms facing upward.","inhale_cue":"Draw the palms up past the breastbone, rotate palms toward the ceiling at chin height, and lengthen smoothly overhead.","apex_cue":"Keep the shoulders soft away from the ears while gently lifting the ribcage off the waist for 1 calm count.","exhale_cue":"Unclasp the hands and float both arms wide down the sides in a broad sun-arc back to the lap.","common_mistake":"Arching the lower back or shrugging shoulders tightly against the neck.","joint_modification":"Shoulder impingement or rotator-cuff recovery: press palms forward-upward to forehead height (120 degrees) instead of straight overhead.","clinical_benefit":"Expands intercostal breathing capacity and reverses rounded upper-back desk/reading posture.","start_joints":{"head":[160.0,82.0],"neck":[160.0,108.0],"pelvis":[160.0,174.0],"l_shoulder":[134.0,114.0],"l_elbow":[124.0,152.0],"l_hand":[152.0,166.0],"r_shoulder":[186.0,114.0],"r_elbow":[196.0,152.0],"r_hand":[168.0,166.0],"l_hip":[142.0,176.0],"l_knee":[130.0,198.0],"l_foot":[128.0,246.0],"r_hip":[178.0,176.0],"r_knee":[190.0,198.0],"r_foot":[192.0,246.0],"gaze_dx":0.0},"peak_joints":{"head":[160.0,79.0],"neck":[160.0,105.0],"pelvis":[160.0,174.0],"l_shoulder":[134.0,110.0],"l_elbow":[126.0,72.0],"l_hand":[145.0,34.0],"r_shoulder":[186.0,110.0],"r_elbow":[194.0,72.0],"r_hand":[175.0,34.0],"l_hip":[142.0,176.0],"l_knee":[130.0,198.0],"l_foot":[128.0,246.0],"r_hip":[178.0,176.0],"r_knee":[190.0,198.0],"r_foot":[192.0,246.0],"gaze_dx":0.0},"arrows":[{"start":[142.0,158.0],"ctrl":[112.0,96.0],"end":[138.0,38.0],"phase":"inhale","label":"Lift"},{"start":[182.0,42.0],"ctrl":[242.0,104.0],"end":[202.0,174.0],"phase":"exhale","label":"Float"}],"cycle_seconds":12,"breath_label":"Inhale 4s · Hold 1s · Exhale 6s"},{"index":4,"pose_id":"BDJ-04","tradition":"Seated Baduanjin","english_name":"Wise Owl Gazes Backward","chinese_name":"五劳七伤往后瞧","pinyin":"Wu Lao Qi Shang Wang Hou Qiao","target_areas":["Cervical Spine","Collarbones","Vagal Nerve Calm"],"breath_ratio":[4,1,6,1],"tempo_bpm":44,"default_reps":6,"bilateral":true,"start_cue":"Sit tall with arms resting along the sides of the chair, palms facing inward toward the thighs.","inhale_cue":"Externally rotate both upper arms so open palms face forward-outward while turning the head smoothly over one shoulder.","apex_cue":"Keep the chin level with the horizon and let the eyes scan softly toward the back corner without straining.","exhale_cue":"Glide the head back to center as the palms soften inward to neutral rest; repeat to the opposite side.","common_mistake":"Tilting the chin upward or rotating the whole ribcage instead of isolating gentle cervical motion.","joint_modification":"Cervical stenosis or vertigo sensitivity: turn the head only 30 degrees and keep eyes focused on a fixed wall marker.","clinical_benefit":"Relieves suboccipital tension, widens the collarbones, and stimulates parasympathetic calm.","start_joints":{"head":[160.0,82.0],"neck":[160.0,108.0],"pelvis":[160.0,174.0],"l_shoulder":[134.0,114.0],"l_elbow":[122.0,148.0],"l_hand":[122.0,180.0],"r_shoulder":[186.0,114.0],"r_elbow":[198.0,148.0],"r_hand":[198.0,180.0],"l_hip":[142.0,176.0],"l_knee":[130.0,198.0],"l_foot":[128.0,246.0],"r_hip":[178.0,176.0],"r_knee":[190.0,198.0],"r_foot":[192.0,246.0],"gaze_dx":0.0},"peak_joints":{"head":[160.0,82.0],"neck":[160.0,108.0],"pelvis":[160.0,174.0],"l_shoulder":[134.0,114.0],"l_elbow":[116.0,148.0],"l_hand":[96.0,174.0],"r_shoulder":[186.0,114.0],"r_elbow":[204.0,148.0],"r_hand":[224.0,174.0],"l_hip":[142.0,176.0],"l_knee":[130.0,198.0],"l_foot":[128.0,246.0],"r_hip":[178.0,176.0],"r_knee":[190.0,198.0],"r_foot":[192.0,246.0],"gaze_dx":-9.0},"arrows":[{"start":[168.0,62.0],"ctrl":[150.0,52.0],"end":[132.0,62.0],"phase":"inhale","label":"Gaze"},{"start":[120.0,178.0],"ctrl":[104.0,184.0],"end":[94.0,172.0],"phase":"inhale","label":"Open"}],"cycle_seconds":12,"breath_label":"Inhale 4s · Hold 1s · Exhale 6s"},{"index":13,"pose_id":"TC-05","tradition":"Chair Tai Chi","english_name":"Wave Hands Like Clouds","chinese_name":"云手","pinyin":"Yun Shou","target_areas":["Waist Rotation","Visual-Vestibular Tracking","Shoulders"],"breath_ratio":[5,0,5,0],"tempo_bpm":42,"default_reps":8,"bilateral":true,"start_cue":"Float one open palm at heart-throat height facing inward while the other palm rests below the navel.","inhale_cue":"Turn slowly from the waist toward one side as the upper hand drifts across like a cloud and eyes follow softly.","apex_cue":"At the gentle edge of rotation, let the upper hand sink while the lower hand rises vertically in seamless exchange.","exhale_cue":"Turn the waist smoothly back across center to the opposite side, sustaining continuous silk-like motion.","common_mistake":"Swinging the arms side-to-side while the torso sits frozen.","joint_modification":"Motion sensitivity: keep your gaze soft on the horizon straight ahead rather than tracking the moving palm.","clinical_benefit":"Harmonizes vestibular eye-head-torso coordination and melts chronic shoulder guarding.","start_joints":{"head":[160.0,82.0],"neck":[160.0,108.0],"pelvis":[160.0,174.0],"l_shoulder":[134.0,114.0],"l_elbow":[118.0,132.0],"l_hand":[148.0,116.0],"r_shoulder":[186.0,114.0],"r_elbow":[198.0,152.0],"r_hand":[172.0,162.0],"l_hip":[142.0,176.0],"l_knee":[130.0,198.0],"l_foot":[128.0,246.0],"r_hip":[178.0,176.0],"r_knee":[190.0,198.0],"r_foot":[192.0,246.0],"gaze_dx":4.0},"peak_joints":{"head":[160.0,82.0],"neck":[160.0,108.0],"pelvis":[160.0,174.0],"l_shoulder":[134.0,114.0],"l_elbow":[118.0,154.0],"l_hand":[162.0,162.0],"r_shoulder":[186.0,114.0],"r_elbow":[192.0,126.0],"r_hand":[136.0,114.0],"l_hip":[142.0,176.0],"l_knee":[130.0,198.0],"l_foot":[128.0,246.0],"r_hip":[178.0,176.0],"r_knee":[190.0,198.0],"r_foot":[192.0,246.0],"gaze_dx":-6.0},"arrows":[{"start":[182.0,134.0],"ctrl":[162.0,102.0],"end":[136.0,112.0],"phase":"inhale","label":"Upper Cloud"},{"start":[132.0,146.0],"ctrl":[148.0,174.0],"end":[168.0,162.0],"phase":"exhale","label":"Lower Cloud"}],"cycle_seconds":10,"breath_label":"Inhale 5s · Exhale 5s"},{"index":16,"pose_id":"TC-08","tradition":"Chair Tai Chi","english_name":"Cross Hands & Closing the Qi","chinese_name":"十字手收势","pinyin":"Shi Zi Shou Shou Shi","target_areas":["Parasympathetic Settle","Heart-Belly Coherence","Full Body"],"breath_ratio":[5,2,7,1],"tempo_bpm":38,"default_reps":5,"bilateral":false,"start_cue":"Open both arms outward in a generous rounded embrace at rib height, palms turned warmly upward.","inhale_cue":"Gather the arms inward as though scooping morning light toward the chest, crossing wrists softly before the heart.","apex_cue":"Pause softly for 2 quiet beats, feeling warmth across the chest and softness in the jaw.","exhale_cue":"Uncross the wrists and guide both palms slowly down the midline to rest one over the other on the lower belly (Dantian).","common_mistake":"Rushing the closing breaths or slumping into the backrest immediately.","joint_modification":"Comfortable for all mobility levels—if arms feel tired, rest elbows against the ribs and cross palms lightly over the heart.","clinical_benefit":"Lengthens exhalation to lower heart rate and lock in calm neuromuscular integration.","start_joints":{"head":[160.0,82.0],"neck":[160.0,108.0],"pelvis":[160.0,174.0],"l_shoulder":[134.0,114.0],"l_elbow":[104.0,136.0],"l_hand":[78.0,130.0],"r_shoulder":[186.0,114.0],"r_elbow":[216.0,136.0],"r_hand":[242.0,130.0],"l_hip":[142.0,176.0],"l_knee":[130.0,198.0],"l_foot":[128.0,246.0],"r_hip":[178.0,176.0],"r_knee":[190.0,198.0],"r_foot":[192.0,246.0],"gaze_dx":0.0},"peak_joints":{"head":[160.0,82.0],"neck":[160.0,108.0],"pelvis":[160.0,174.0],"l_shoulder":[134.0,114.0],"l_elbow":[128.0,146.0],"l_hand":[168.0,128.0],"r_shoulder":[186.0,114.0],"r_elbow":[192.0,146.0],"r_hand":[152.0,128.0],"l_hip":[142.0,176.0],"l_knee":[130.0,198.0],"l_foot":[128.0,246.0],"r_hip":[178.0,176.0],"r_knee":[190.0,198.0],"r_foot":[192.0,246.0],"gaze_dx":0.0},"arrows":[{"start":[82.0,126.0],"ctrl":[118.0,110.0],"end":[156.0,124.0],"phase":"inhale","label":"Gather"},{"start":[238.0,126.0],"ctrl":[202.0,110.0],"end":[164.0,124.0],"phase":"inhale","label":"Gather"}],"cycle_seconds":15,"breath_label":"Inhale 5s · Hold 2s · Exhale 7s"}],"safety_rules":[{"heading":"Choose a Sturdy Armless Chair","detail":"Use a solid dining or folding chair (17–19 in seat height) with no wheels/casters, placed on a non-slip floor or yoga mat."},{"heading":"Sit on the Front Half of the Seat","detail":"Leave 3–4 inches of space behind your tailbone so your spine stacks naturally and your thighs can move freely without backrest slouching."},{"heading":"90-Degree Knees & Grounded Feet","detail":"Plant both feet hip-width apart directly beneath your knees. If your feet dangle, place a firm folded blanket or footrest underneath them."},{"heading":"The 70% Comfort Rule","detail":"Traditional Tai Chi & Qigong follow the 70% rule: move to 70% of your maximum stretch or effort—never push into sharp, pinching, or radiating pain."},{"heading":"Never Lock Your Breath","detail":"If an apex hold feels tense or if you have elevated blood pressure, skip the hold and transition smoothly from inhale directly into a soft exhale."}]};
+
+    (function () {
+      "use strict";
+
+      const PREF_KEY = "gcar01_chair_breathing_pacer_v1";
+      const LOG_KEY = "gcar01_chair_breathing_sessions_v1";
+      const BASE_TITLE = document.title;
+      const RING_CIRCUM = 2 * Math.PI * 120;
+
+      const cadenceById = Object.create(null);
+      CHAIR_PACER_DATA.cadences.forEach(function (c) { cadenceById[c.id] = c; });
+      const poseById = Object.create(null);
+      CHAIR_PACER_DATA.poses.forEach(function (p) { poseById[p.pose_id] = p; });
+      const reminderById = Object.create(null);
+      CHAIR_PACER_DATA.posture_reminders.forEach(function (r) { reminderById[r.id] = r; });
+
+      const PHASES = [
+        { key: "inhale", word: "INHALE", heading: "Inhale Slowly", stroke: "#0f766e", aura: "#99f6e4", chime: [523.25, 659.25] },
+        { key: "hold",   word: "SOFT PAUSE", heading: "Soft Open-Throat Pause", stroke: "#b45309", aura: "#fde68a", chime: [783.99] },
+        { key: "exhale", word: "EXHALE", heading: "Exhale & Soften Shoulders", stroke: "#1d4ed8", aura: "#bfdbfe", chime: [587.33, 392.00] },
+        { key: "settle", word: "SETTLE", heading: "Root Sit-Bones & Settle", stroke: "#475569", aura: "#cbd5e1", chime: [440.00] }
+      ];
+
+      const state = {
+        cadence: CHAIR_PACER_DATA.cadences[0],
+        sessionMinutes: 3,
+        chimeEnabled: true,
+        audioMode: "chimes",
+        motionMode: "smooth",
+        running: false,
+        completed: false,
+        breathIdx: 1,
+        phaseIdx: 0,
+        phaseElapsed: 0,
+        lastTs: 0,
+        reminderCursor: 0,
+        preCalm: null,
+        postCalm: null,
+        cardTitle: CHAIR_PACER_DATA.cadences[0].default_card_title,
+        seniorName: "Margaret (Bedside Chair)",
+        bedsideNote: CHAIR_PACER_DATA.cadences[0].default_bedside_note,
+        selectedReminders: CHAIR_PACER_DATA.posture_reminders
+          .filter(function (r) { return r.default_on; })
+          .map(function (r) { return r.id; })
+      };
+
+      if (window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
+        state.motionMode = "reduced";
+        document.getElementById("select-motion-mode").value = "reduced";
+      }
+
+      function showToast(msg) {
+        const el = document.getElementById("toast-msg");
+        el.textContent = msg;
+        el.classList.add("visible");
+        window.clearTimeout(showToast._tid);
+        showToast._tid = window.setTimeout(function () {
+          el.classList.remove("visible");
+        }, 3200);
+      }
+
+      function announceSr(text) {
+        const el = document.getElementById("sr-announcer");
+        if (el) el.textContent = text;
+      }
+
+      // --- 18pt/20pt/22pt & Theme Controls ---
+      document.querySelectorAll("[data-set-font]").forEach(function (btn) {
+        btn.addEventListener("click", function () {
+          const mode = btn.getAttribute("data-set-font") || "normal";
+          document.documentElement.setAttribute("data-font", mode);
+          document.querySelectorAll("[data-set-font]").forEach(function (b) {
+            b.classList.toggle("active", b === btn);
+          });
+          savePrefs();
+        });
+      });
+
+      document.querySelectorAll("[data-set-theme]").forEach(function (btn) {
+        btn.addEventListener("click", function () {
+          const mode = btn.getAttribute("data-set-theme") || "warm";
+          document.documentElement.setAttribute("data-theme", mode);
+          document.querySelectorAll("[data-set-theme]").forEach(function (b) {
+            b.classList.toggle("active", b === btn);
+          });
+          savePrefs();
+        });
+      });
+
+      // --- Populate Safety Cards ---
+      const safetyGrid = document.getElementById("safety-rules-grid");
+      CHAIR_PACER_DATA.safety_rules.forEach(function (rule) {
+        const card = document.createElement("div");
+        card.className = "safety-card";
+        const st = document.createElement("strong");
+        st.textContent = rule.heading;
+        const sp = document.createElement("span");
+        sp.textContent = rule.detail;
+        card.appendChild(st);
+        card.appendChild(sp);
+        safetyGrid.appendChild(card);
+      });
+
+      // --- Web Audio Singing-Bowl Chime Synthesizer ---
+      let audioCtx = null;
+      function playSingingBowl(freqs, durSec, forcePreview) {
+        if (!forcePreview && (!state.chimeEnabled || state.audioMode === "silent")) return;
+        try {
+          const Ctx = window.AudioContext || window.webkitAudioContext;
+          if (!Ctx) return;
+          if (!audioCtx) audioCtx = new Ctx();
+          if (audioCtx.state === "suspended") audioCtx.resume();
+          const now = audioCtx.currentTime;
+          freqs.forEach(function (freq, idx) {
+            const osc = audioCtx.createOscillator();
+            const gain = audioCtx.createGain();
+            osc.type = idx === 0 ? "sine" : "triangle";
+            osc.frequency.setValueAtTime(freq, now + idx * 0.06);
+            gain.gain.setValueAtTime(0.001, now + idx * 0.06);
+            gain.gain.exponentialRampToValueAtTime(0.095 / (idx + 1), now + idx * 0.06 + 0.05);
+            gain.gain.exponentialRampToValueAtTime(0.0008, now + idx * 0.06 + durSec);
+            osc.connect(gain);
+            gain.connect(audioCtx.destination);
+            osc.start(now + idx * 0.06);
+            osc.stop(now + idx * 0.06 + durSec + 0.05);
+          });
+        } catch (_e) {}
+      }
+
+      function speakGentleCue(text) {
+        if (!state.chimeEnabled || state.audioMode !== "both" || !("speechSynthesis" in window)) return;
+        try {
+          window.speechSynthesis.cancel();
+          const u = new SpeechSynthesisUtterance(text);
+          u.rate = 0.91;
+          u.pitch = 0.97;
+          window.speechSynthesis.speak(u);
+        } catch (_e) {}
+      }
+
+      function syncChimeControls() {
+        const btn = document.getElementById("btn-chime-toggle");
+        const sel = document.getElementById("select-audio-mode");
+        const active = state.chimeEnabled && state.audioMode !== "silent";
+        btn.classList.toggle("active", active);
+        btn.setAttribute("aria-pressed", active ? "true" : "false");
+        btn.textContent = active ? "Chime: Soft Singing Bowl ON" : "Chime: Silent OFF";
+        sel.value = active ? state.audioMode : "silent";
+      }
+
+      // --- Articulated Seated SVG Renderer ---
+      function lerp(a, b, t) { return a + (b - a) * t; }
+      function lerpPt(p1, p2, t) { return [lerp(p1[0], p2[0], t), lerp(p1[1], p2[1], t)]; }
+
+      function interpolateJoints(j1, j2, t) {
+        const ease = 0.5 - 0.5 * Math.cos(Math.PI * Math.max(0, Math.min(1, t)));
+        const keys = [
+          "head", "neck", "pelvis",
+          "l_shoulder", "l_elbow", "l_hand",
+          "r_shoulder", "r_elbow", "r_hand",
+          "l_hip", "l_knee", "l_foot",
+          "r_hip", "r_knee", "r_foot"
+        ];
+        const out = { gaze_dx: lerp(j1.gaze_dx || 0, j2.gaze_dx || 0, ease) };
+        keys.forEach(function (k) { out[k] = lerpPt(j1[k], j2[k], ease); });
+        return out;
+      }
+
+      function arrowHead(ctrl, end, sz) {
+        const ang = Math.atan2(end[1] - ctrl[1], end[0] - ctrl[0]);
+        const w = 0.52;
+        const x1 = (end[0] - sz * Math.cos(ang - w)).toFixed(1);
+        const y1 = (end[1] - sz * Math.sin(ang - w)).toFixed(1);
+        const x2 = (end[0] - sz * Math.cos(ang + w)).toFixed(1);
+        const y2 = (end[1] - sz * Math.sin(ang + w)).toFixed(1);
+        return end[0].toFixed(1) + "," + end[1].toFixed(1) + " " + x1 + "," + y1 + " " + x2 + "," + y2;
+      }
+
+      function buildPoseSvgInner(pose, tFactor, activePhase) {
+        const jGhost = pose.start_joints;
+        const jNow = interpolateJoints(pose.start_joints, pose.peak_joints, tFactor);
+        const p = [];
+
+        p.push('<circle cx="160" cy="128" r="104" fill="#f0fdfa" stroke="#99f6e4" stroke-width="1.6"/>');
+        p.push('<ellipse cx="160" cy="249" rx="88" ry="6.5" fill="#e2e8f0"/>');
+        p.push('<line x1="44" y1="248" x2="276" y2="248" stroke="#94a3b8" stroke-width="2" stroke-linecap="round"/>');
+        p.push('<line x1="116" y1="90" x2="114" y2="242" stroke="#64748b" stroke-width="4.2" stroke-linecap="round"/>');
+        p.push('<line x1="204" y1="90" x2="206" y2="242" stroke="#64748b" stroke-width="4.2" stroke-linecap="round"/>');
+        p.push('<rect x="114" y="92" width="92" height="24" rx="5" fill="#cbd5e1" stroke="#475569" stroke-width="1.8"/>');
+        p.push('<line x1="108" y1="184" x2="104" y2="247" stroke="#475569" stroke-width="5" stroke-linecap="round"/>');
+        p.push('<line x1="212" y1="184" x2="216" y2="247" stroke="#475569" stroke-width="5" stroke-linecap="round"/>');
+        p.push('<polygon points="114,173 206,173 218,185 102,185" fill="#dbeafe" stroke="#334155" stroke-width="2.2" stroke-linejoin="round"/>');
+
+        const gPairs = [
+          [jGhost.neck, jGhost.pelvis], [jGhost.l_shoulder, jGhost.r_shoulder],
+          [jGhost.l_hip, jGhost.l_knee], [jGhost.l_knee, jGhost.l_foot],
+          [jGhost.r_hip, jGhost.r_knee], [jGhost.r_knee, jGhost.r_foot],
+          [jGhost.l_shoulder, jGhost.l_elbow], [jGhost.l_elbow, jGhost.l_hand],
+          [jGhost.r_shoulder, jGhost.r_elbow], [jGhost.r_elbow, jGhost.r_hand]
+        ];
+        p.push('<g opacity="0.38" stroke="#94a3b8" stroke-dasharray="4.5 3.5" stroke-linecap="round">');
+        gPairs.forEach(function (seg) {
+          p.push('<line x1="' + seg[0][0].toFixed(1) + '" y1="' + seg[0][1].toFixed(1) +
+                 '" x2="' + seg[1][0].toFixed(1) + '" y2="' + seg[1][1].toFixed(1) + '" stroke-width="4.5"/>');
+        });
+        p.push('<circle cx="' + jGhost.head[0].toFixed(1) + '" cy="' + jGhost.head[1].toFixed(1) + '" r="14.5" fill="none" stroke-width="2.2"/>');
+        p.push('</g>');
+
+        const torso = jNow.l_shoulder[0].toFixed(1) + "," + jNow.l_shoulder[1].toFixed(1) + " " +
+                      jNow.r_shoulder[0].toFixed(1) + "," + jNow.r_shoulder[1].toFixed(1) + " " +
+                      (jNow.r_hip[0] + 3).toFixed(1) + "," + jNow.r_hip[1].toFixed(1) + " " +
+                      (jNow.l_hip[0] - 3).toFixed(1) + "," + jNow.l_hip[1].toFixed(1);
+        p.push('<polygon points="' + torso + '" fill="#0f766e" fill-opacity="0.18" stroke="#115e59" stroke-width="2.4" stroke-linejoin="round"/>');
+        p.push('<line x1="' + jNow.neck[0].toFixed(1) + '" y1="' + jNow.neck[1].toFixed(1) +
+               '" x2="' + jNow.pelvis[0].toFixed(1) + '" y2="' + jNow.pelvis[1].toFixed(1) +
+               '" stroke="#115e59" stroke-width="4.2" stroke-linecap="round"/>');
+
+        [[jNow.l_hip, jNow.l_knee, jNow.l_foot, -1], [jNow.r_hip, jNow.r_knee, jNow.r_foot, 1]].forEach(function (leg) {
+          const hp = leg[0], kn = leg[1], ft = leg[2], dir = leg[3];
+          p.push('<polyline points="' + hp[0].toFixed(1) + ',' + hp[1].toFixed(1) + ' ' +
+                 kn[0].toFixed(1) + ',' + kn[1].toFixed(1) + ' ' + ft[0].toFixed(1) + ',' + ft[1].toFixed(1) +
+                 '" fill="none" stroke="#1e293b" stroke-width="8.2" stroke-linecap="round" stroke-linejoin="round"/>');
+          p.push('<line x1="' + (ft[0] - dir * 3).toFixed(1) + '" y1="' + ft[1].toFixed(1) +
+                 '" x2="' + (ft[0] + dir * 8.5).toFixed(1) + '" y2="' + ft[1].toFixed(1) +
+                 '" stroke="#0f172a" stroke-width="6.5" stroke-linecap="round"/>');
+          p.push('<circle cx="' + kn[0].toFixed(1) + '" cy="' + kn[1].toFixed(1) + '" r="3.8" fill="#f8fafc" stroke="#1e293b" stroke-width="1.8"/>');
+        });
+
+        p.push('<line x1="' + jNow.l_shoulder[0].toFixed(1) + '" y1="' + jNow.l_shoulder[1].toFixed(1) +
+               '" x2="' + jNow.r_shoulder[0].toFixed(1) + '" y2="' + jNow.r_shoulder[1].toFixed(1) +
+               '" stroke="#115e59" stroke-width="6.5" stroke-linecap="round"/>');
+
+        [[jNow.l_shoulder, jNow.l_elbow, jNow.l_hand], [jNow.r_shoulder, jNow.r_elbow, jNow.r_hand]].forEach(function (arm) {
+          p.push('<polyline points="' + arm[0][0].toFixed(1) + ',' + arm[0][1].toFixed(1) + ' ' +
+                 arm[1][0].toFixed(1) + ',' + arm[1][1].toFixed(1) + ' ' +
+                 arm[2][0].toFixed(1) + ',' + arm[2][1].toFixed(1) +
+                 '" fill="none" stroke="#0f766e" stroke-width="7.2" stroke-linecap="round" stroke-linejoin="round"/>');
+          p.push('<circle cx="' + arm[2][0].toFixed(1) + '" cy="' + arm[2][1].toFixed(1) +
+                 '" r="5.6" fill="#fef3c7" stroke="#d97706" stroke-width="2.3"/>');
+        });
+
+        p.push('<line x1="' + jNow.neck[0].toFixed(1) + '" y1="' + jNow.neck[1].toFixed(1) +
+               '" x2="' + jNow.head[0].toFixed(1) + '" y2="' + jNow.head[1].toFixed(1) +
+               '" stroke="#0f172a" stroke-width="5.2" stroke-linecap="round"/>');
+        p.push('<circle cx="' + jNow.head[0].toFixed(1) + '" cy="' + jNow.head[1].toFixed(1) +
+               '" r="15.5" fill="#fef3c7" stroke="#0f172a" stroke-width="2.6"/>');
+        const gx = jNow.head[0] + jNow.gaze_dx;
+        const ey = jNow.head[1] - 1.5;
+        const sy = jNow.head[1] + 4.5;
+        p.push('<circle cx="' + (gx - 3.4).toFixed(1) + '" cy="' + ey.toFixed(1) + '" r="1.5" fill="#0f172a"/>');
+        p.push('<circle cx="' + (gx + 3.4).toFixed(1) + '" cy="' + ey.toFixed(1) + '" r="1.5" fill="#0f172a"/>');
+        p.push('<path d="M ' + (gx - 4).toFixed(1) + ' ' + sy.toFixed(1) + ' Q ' + gx.toFixed(1) + ' ' +
+               (sy + 3.2).toFixed(1) + ' ' + (gx + 4).toFixed(1) + ' ' + sy.toFixed(1) +
+               '" fill="none" stroke="#0f172a" stroke-width="1.6" stroke-linecap="round"/>');
+
+        pose.arrows.forEach(function (arr) {
+          const col = arr.phase === "inhale" ? "#0d9488" : "#d97706";
+          const op = (!activePhase || activePhase === arr.phase) ? "1.0" : "0.35";
+          p.push('<g opacity="' + op + '">');
+          p.push('<path d="M ' + arr.start[0] + ' ' + arr.start[1] + ' Q ' + arr.ctrl[0] + ' ' + arr.ctrl[1] +
+                 ' ' + arr.end[0] + ' ' + arr.end[1] + '" fill="none" stroke="' + col +
+                 '" stroke-width="2.8" stroke-dasharray="5 2.8" stroke-linecap="round"/>');
+          p.push('<polygon points="' + arrowHead(arr.ctrl, arr.end, 9.2) + '" fill="' + col + '"/>');
+          p.push('</g>');
+        });
+
+        return p.join("");
+      }
+
+      function buildBedsideRhythmSvgInner(cad) {
+        const ratios = cad.ratios;
+        const totalS = Math.max(1, cad.cycle_seconds);
+        const specs = [
+          ["INHALE", ratios[0], "#ccfbf1", "#0f766e", "#042f2e", "Nose In"],
+          ["PAUSE",  ratios[1], "#fef3c7", "#b45309", "#78350f", "Open Throat"],
+          ["EXHALE", ratios[2], "#dbeafe", "#1d4ed8", "#1e3a8a", "Soft Lips Out"],
+          ["SETTLE", ratios[3], "#f1f5f9", "#475569", "#0f172a", "Root Sit-Bones"]
+        ].filter(function (sp) { return sp[1] > 0; });
+
+        const barX = 16;
+        const barY = 32;
+        const totalW = 708;
+        const gap = 8;
+        const usableW = totalW - gap * (specs.length - 1);
+        const out = [
+          '<rect x="2" y="2" width="736" height="100" rx="12" fill="#ffffff" stroke="#94a3b8" stroke-width="1.6"/>',
+          '<text x="18" y="22" font-family="Helvetica, Arial, sans-serif" font-size="12.5" font-weight="800" fill="#0f172a">' +
+            'BEDSIDE BREATH RHYTHM BAR — ' + totalS + 's PER BREATH (' + cad.breaths_per_min + ' CALM BREATHS / MINUTE)</text>'
+        ];
+        let curX = barX;
+        specs.forEach(function (sp, idx) {
+          let segW = Math.max(86, usableW * (sp[1] / totalS));
+          if (idx === specs.length - 1) segW = Math.max(78, (barX + totalW) - curX);
+          const midX = curX + segW / 2;
+          out.push('<rect x="' + curX.toFixed(1) + '" y="' + barY + '" width="' + segW.toFixed(1) +
+                   '" height="56" rx="10" fill="' + sp[2] + '" stroke="' + sp[3] + '" stroke-width="2.2"/>');
+          out.push('<text x="' + midX.toFixed(1) + '" y="55" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" ' +
+                   'font-size="14.5" font-weight="900" fill="' + sp[4] + '">' + sp[0] + ' · ' + sp[1] + 's</text>');
+          out.push('<text x="' + midX.toFixed(1) + '" y="76" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" ' +
+                   'font-size="11.5" font-weight="700" fill="' + sp[4] + '">' + sp[5] + '</text>');
+          curX += segW + gap;
+        });
+        return out.join("");
+      }
+
+      // --- Session Math & Live Refresh ---
+      function targetBreathsCount() {
+        return Math.max(4, Math.round((state.sessionMinutes * 60) / state.cadence.cycle_seconds));
+      }
+
+      function elapsedInCurrentBreath() {
+        const r = state.cadence.ratios;
+        let sum = 0;
+        for (let i = 0; i < state.phaseIdx; i += 1) sum += r[i];
+        return sum + Math.min(r[state.phaseIdx] || 0, state.phaseElapsed);
+      }
+
+      function formatClock(sec) {
+        const s = Math.max(0, Math.ceil(sec - 0.02));
+        const mm = Math.floor(s / 60);
+        const ss = s % 60;
+        return String(mm).padStart(2, "0") + ":" + String(ss).padStart(2, "0");
+      }
+
+      function activeReminderList() {
+        const list = CHAIR_PACER_DATA.posture_reminders.filter(function (r) {
+          return state.selectedReminders.indexOf(r.id) !== -1;
+        });
+        return list.length > 0 ? list : [CHAIR_PACER_DATA.posture_reminders[0]];
+      }
+
+      function refreshPacerUI(breathScale, activePhaseKey) {
+        const cad = state.cadence;
+        const pose = poseById[cad.pose_id];
+        const totalBreaths = targetBreathsCount();
+        const totalSec = totalBreaths * cad.cycle_seconds;
+        const elapsedTotal = state.completed
+          ? totalSec
+          : ((state.breathIdx - 1) * cad.cycle_seconds +
+             (state.running || state.phaseElapsed > 0 || state.phaseIdx > 0 ? elapsedInCurrentBreath() : 0));
+        const remainSec = Math.max(0, totalSec - elapsedTotal);
+
+        const phaseObj = PHASES[state.phaseIdx];
+        const phaseDur = Math.max(0.01, cad.ratios[state.phaseIdx] || 1);
+        const phaseRemain = Math.max(0, (cad.ratios[state.phaseIdx] || 0) - state.phaseElapsed);
+
+        const reduced = state.motionMode === "reduced";
+        const effectiveScale = reduced
+          ? (state.running ? (state.phaseIdx <= 1 ? 0.95 : 0.15) : 0.35)
+          : breathScale;
+        const easeScale = 0.5 - 0.5 * Math.cos(Math.PI * Math.max(0, Math.min(1, effectiveScale)));
+
+        const cycleFrac = state.completed
+          ? 1
+          : (state.running || state.phaseElapsed > 0 || state.phaseIdx > 0
+             ? Math.min(1, elapsedInCurrentBreath() / cad.cycle_seconds)
+             : 0);
+        const strokeCol = state.running ? phaseObj.stroke : "#0f766e";
+        const auraCol = state.running ? phaseObj.aura : "#99f6e4";
+
+        const ringProg = document.getElementById("breath-ring-progress");
+        const ringAura = document.getElementById("breath-ring-aura");
+        const ringCore = document.getElementById("breath-ring-core");
+        const ringWord = document.getElementById("ring-phase-svg-text");
+        const ringSec = document.getElementById("ring-sec-svg-text");
+        const ringRatio = document.getElementById("ring-ratio-svg-text");
+
+        ringProg.setAttribute("stroke", strokeCol);
+        ringProg.setAttribute("stroke-dashoffset", (RING_CIRCUM * (1 - cycleFrac)).toFixed(1));
+        ringAura.setAttribute("fill", auraCol);
+        ringAura.setAttribute("r", (68 + 34 * easeScale).toFixed(1));
+        ringCore.setAttribute("stroke", strokeCol);
+        ringCore.setAttribute("r", (52 + 26 * easeScale).toFixed(1));
+
+        ringWord.setAttribute("fill", strokeCol);
+        ringWord.textContent = state.completed ? "COMPLETE" : (state.running ? phaseObj.word : "READY");
+        ringSec.textContent = state.completed
+          ? "Done"
+          : ((state.running ? phaseRemain : cad.ratios[0]).toFixed(1) + "s");
+        ringRatio.textContent = cad.short_name;
+
+        document.getElementById("phase-status-heading").textContent = state.completed
+          ? "Calm Session Complete"
+          : (state.running ? phaseObj.heading : "Ready — Press Start");
+        document.getElementById("breath-counter-text").textContent =
+          "Breath " + Math.min(totalBreaths, state.breathIdx) + " of " + totalBreaths +
+          " · " + cad.breaths_per_min + " breaths/min";
+
+        const clockStr = formatClock(remainSec);
+        document.getElementById("total-clock").textContent = clockStr;
+        document.getElementById("total-clock-caption").textContent = state.completed
+          ? "Session Complete"
+          : ("of " + formatClock(totalSec));
+
+        if (state.running) {
+          document.title = "[" + clockStr + " · " + phaseObj.word + "] Seated Breathing Pacer";
+        } else {
+          document.title = BASE_TITLE;
+        }
+
+        const pct = totalSec > 0 ? Math.min(100, (elapsedTotal / totalSec) * 100) : 0;
+        document.getElementById("session-progress-fill").style.width = pct.toFixed(1) + "%";
+
+        document.getElementById("live-pose-kicker").textContent = pose.tradition + " · " + pose.pose_id;
+        document.getElementById("live-pose-title").textContent = pose.english_name;
+        document.getElementById("live-clinical-note").textContent = cad.clinical_note;
+
+        const cueKey = state.running ? phaseObj.key : "inhale";
+        const cueHeading = state.running ? (phaseObj.heading + " (" + cad.ratios[state.phaseIdx] + "s)") : "Inhale Cue";
+        const cueBox = document.getElementById("active-phase-cue");
+        cueBox.innerHTML = "";
+        const cueStrong = document.createElement("strong");
+        cueStrong.textContent = cueHeading + ": ";
+        cueBox.appendChild(cueStrong);
+        cueBox.appendChild(document.createTextNode(cad.phase_cues[cueKey] || cad.phase_cues.inhale));
+
+        const reminders = activeReminderList();
+        const remIdx = state.reminderCursor % reminders.length;
+        const activeRem = reminders[remIdx];
+        const remWrap = document.getElementById("active-posture-reminder");
+        remWrap.innerHTML = "";
+        const remStrong = document.createElement("strong");
+        remStrong.style.color = "var(--teal)";
+        remStrong.style.display = "block";
+        remStrong.style.marginBottom = "2px";
+        remStrong.textContent =
+          "Seated Posture Reminder (" + (remIdx + 1) + " of " + reminders.length + " — " + activeRem.title + "):";
+        const remSpan = document.createElement("span");
+        remSpan.id = "active-posture-reminder-text";
+        remSpan.textContent = state.reminderCursor === 0 ? cad.posture_reminder : activeRem.cue;
+        remWrap.appendChild(remStrong);
+        remWrap.appendChild(remSpan);
+
+        const modBox = document.getElementById("active-joint-mod");
+        modBox.innerHTML = "";
+        const modStrong = document.createElement("strong");
+        modStrong.textContent = "70% Joint-Safe Modification: ";
+        modBox.appendChild(modStrong);
+        modBox.appendChild(document.createTextNode(pose.joint_modification));
+
+        document.getElementById("live-posture-svg").innerHTML =
+          buildPoseSvgInner(pose, state.running ? effectiveScale : 1.0, activePhaseKey);
+      }
+
+      // --- Printable 1-Page US Letter Bedside Card Renderer ---
+      function renderBedsideCard() {
+        const cad = state.cadence;
+        const totalBreaths = targetBreathsCount();
+        const cleanTitle = state.cardTitle.trim() || cad.default_card_title;
+        const cleanSenior = state.seniorName.trim() || "______________________";
+
+        document.getElementById("card-display-title").textContent = cleanTitle;
+        document.getElementById("card-display-cadence").textContent = cad.rhythm_label;
+        document.getElementById("card-meta-senior").textContent = cleanSenior;
+        document.getElementById("card-meta-duration").textContent =
+          state.sessionMinutes + " Minutes (" + totalBreaths + " Calm Breaths)";
+        document.getElementById("card-meta-bpm").textContent =
+          cad.breaths_per_min + " breaths/min · 70% Range";
+
+        document.getElementById("bedside-rhythm-svg").innerHTML = buildBedsideRhythmSvgInner(cad);
+
+        const grid = document.getElementById("bedside-posture-grid");
+        grid.innerHTML = "";
+        const stepLabels = ["1. Root & Open", "2. Gentle Breath Expansion", "3. Lower-Belly Settle"];
+        cad.bedside_pose_ids.forEach(function (pid, idx) {
+          const pose = poseById[pid];
+          const card = document.createElement("div");
+          card.className = "bc-pose-card";
+
+          const stepDiv = document.createElement("div");
+          stepDiv.className = "bc-pose-step";
+          stepDiv.textContent = stepLabels[idx] + " · " + pose.pose_id;
+
+          const titleDiv = document.createElement("div");
+          titleDiv.className = "bc-pose-title";
+          titleDiv.textContent = pose.english_name;
+
+          const svgWrap = document.createElement("div");
+          svgWrap.className = "bc-pose-svg-wrap";
+          svgWrap.innerHTML =
+            '<svg viewBox="0 0 320 280" width="100%" height="100%" role="img" aria-label="Seated posture diagram for ' +
+            pose.english_name.replace(/"/g, "&quot;") + '">' + buildPoseSvgInner(pose, 1.0, null) + "</svg>";
+
+          const inhDiv = document.createElement("div");
+          inhDiv.className = "bc-pose-cue";
+          const inhB = document.createElement("strong");
+          inhB.textContent = "Inhale: ";
+          inhDiv.appendChild(inhB);
+          inhDiv.appendChild(document.createTextNode(pose.inhale_cue));
+
+          const exhDiv = document.createElement("div");
+          exhDiv.className = "bc-pose-cue";
+          const exhB = document.createElement("strong");
+          exhB.textContent = "Exhale: ";
+          exhDiv.appendChild(exhB);
+          exhDiv.appendChild(document.createTextNode(pose.exhale_cue));
+
+          const modDiv = document.createElement("div");
+          modDiv.className = "bc-pose-mod";
+          const modB = document.createElement("strong");
+          modB.textContent = "70% Joint-Safe: ";
+          modDiv.appendChild(modB);
+          modDiv.appendChild(document.createTextNode(pose.joint_modification));
+
+          card.appendChild(stepDiv);
+          card.appendChild(titleDiv);
+          card.appendChild(svgWrap);
+          card.appendChild(inhDiv);
+          card.appendChild(exhDiv);
+          card.appendChild(modDiv);
+          grid.appendChild(card);
+        });
+
+        const remUl = document.getElementById("card-display-reminders");
+        remUl.innerHTML = "";
+        activeReminderList().forEach(function (r) {
+          const li = document.createElement("li");
+          const b = document.createElement("strong");
+          b.textContent = r.title + ": ";
+          li.appendChild(b);
+          li.appendChild(document.createTextNode(r.short_print));
+          remUl.appendChild(li);
+        });
+
+        const noteEl = document.getElementById("card-display-note");
+        if (state.bedsideNote.trim()) {
+          noteEl.textContent = state.bedsideNote.trim();
+        } else {
+          noteEl.innerHTML =
+            "1. ____________________________________________________<br>" +
+            "2. ____________________________________________________";
+        }
+      }
+
+      function renderReminderChips() {
+        const wrap = document.getElementById("posture-reminder-chips");
+        wrap.innerHTML = "";
+        CHAIR_PACER_DATA.posture_reminders.forEach(function (rem) {
+          const active = state.selectedReminders.indexOf(rem.id) !== -1;
+          const btn = document.createElement("button");
+          btn.type = "button";
+          btn.className = "chip-btn" + (active ? " active" : "");
+          btn.setAttribute("aria-pressed", active ? "true" : "false");
+          btn.style.textAlign = "left";
+          btn.textContent = (active ? "✓ " : "+ ") + rem.title;
+          btn.addEventListener("click", function () {
+            const pos = state.selectedReminders.indexOf(rem.id);
+            if (pos !== -1) {
+              if (state.selectedReminders.length <= 2) {
+                showToast("Keep at least 2 seated posture safety reminders on the bedside card.");
+                return;
+              }
+              state.selectedReminders.splice(pos, 1);
+            } else {
+              state.selectedReminders.push(rem.id);
+            }
+            savePrefs();
+            renderReminderChips();
+            refreshPacerUI(0.35, null);
+            renderBedsideCard();
+          });
+          wrap.appendChild(btn);
+        });
+      }
+
+      // --- Populate Bedside Quick-Insert Snippets ---
+      const snippetsWrap = document.getElementById("bedside-snippet-chips");
+      CHAIR_PACER_DATA.bedside_snippets.forEach(function (sn) {
+        const btn = document.createElement("button");
+        btn.type = "button";
+        btn.className = "chip-btn";
+        btn.textContent = sn.label;
+        btn.addEventListener("click", function () {
+          const cur = state.bedsideNote.trim();
+          state.bedsideNote = cur ? (cur + " " + sn.text).slice(0, 260) : sn.text;
+          document.getElementById("textarea-bedside-note").value = state.bedsideNote;
+          savePrefs();
+          renderBedsideCard();
+        });
+        snippetsWrap.appendChild(btn);
+      });
+
+      // --- LocalStorage Preferences & Private Session Counter ---
+      function todayIso() {
+        const d = new Date();
+        return d.getFullYear() + "-" + String(d.getMonth() + 1).padStart(2, "0") + "-" + String(d.getDate()).padStart(2, "0");
+      }
+
+      function savePrefs() {
+        try {
+          const payload = {
+            cadenceId: state.cadence.id,
+            sessionMinutes: state.sessionMinutes,
+            chimeEnabled: state.chimeEnabled,
+            audioMode: state.audioMode,
+            motionMode: state.motionMode,
+            cardTitle: state.cardTitle,
+            seniorName: state.seniorName,
+            bedsideNote: state.bedsideNote,
+            selectedReminders: state.selectedReminders,
+            font: document.documentElement.getAttribute("data-font") || "normal",
+            theme: document.documentElement.getAttribute("data-theme") || "warm"
+          };
+          window.localStorage.setItem(PREF_KEY, JSON.stringify(payload));
+        } catch (_e) {}
+      }
+
+      function loadPrefs() {
+        try {
+          const raw = window.localStorage.getItem(PREF_KEY);
+          if (!raw) return;
+          const p = JSON.parse(raw);
+          if (!p || typeof p !== "object") return;
+          if (p.cadenceId && cadenceById[p.cadenceId]) state.cadence = cadenceById[p.cadenceId];
+          if ([2, 3, 5, 10].indexOf(Number(p.sessionMinutes)) !== -1) state.sessionMinutes = Number(p.sessionMinutes);
+          if (typeof p.chimeEnabled === "boolean") state.chimeEnabled = p.chimeEnabled;
+          if (["chimes", "both", "silent"].indexOf(p.audioMode) !== -1) state.audioMode = p.audioMode;
+          if (["smooth", "reduced"].indexOf(p.motionMode) !== -1) state.motionMode = p.motionMode;
+          if (typeof p.cardTitle === "string") state.cardTitle = p.cardTitle;
+          if (typeof p.seniorName === "string") state.seniorName = p.seniorName;
+          if (typeof p.bedsideNote === "string") state.bedsideNote = p.bedsideNote;
+          if (Array.isArray(p.selectedReminders) && p.selectedReminders.length >= 2) {
+            const valid = p.selectedReminders.filter(function (id) { return Boolean(reminderById[id]); });
+            if (valid.length >= 2) state.selectedReminders = valid;
+          }
+          if (["normal", "large", "xlarge"].indexOf(p.font) !== -1) {
+            document.documentElement.setAttribute("data-font", p.font);
+            document.querySelectorAll("[data-set-font]").forEach(function (b) {
+              b.classList.toggle("active", b.getAttribute("data-set-font") === p.font);
+            });
+          }
+          if (["warm", "contrast", "evening"].indexOf(p.theme) !== -1) {
+            document.documentElement.setAttribute("data-theme", p.theme);
+            document.querySelectorAll("[data-set-theme]").forEach(function (b) {
+              b.classList.toggle("active", b.getAttribute("data-set-theme") === p.theme);
+            });
+          }
+        } catch (_e) {}
+      }
+
+      function readSessionLog() {
+        try {
+          const raw = window.localStorage.getItem(LOG_KEY);
+          const parsed = raw ? JSON.parse(raw) : null;
+          if (parsed && typeof parsed === "object") return parsed;
+        } catch (_e) {}
+        return { total: 0, byDate: {} };
+      }
+
+      function writeSessionLog(data) {
+        try { window.localStorage.setItem(LOG_KEY, JSON.stringify(data)); } catch (_e) {}
+      }
+
+      function refreshSessionBadges() {
+        const data = readSessionLog();
+        const todayCount = (data.byDate && data.byDate[todayIso()]) || 0;
+        document.getElementById("stat-sessions-today").textContent = todayCount + " Today";
+        document.getElementById("stat-sessions-total").textContent =
+          (data.total || 0) + ((data.total || 0) === 1 ? " Session Completed" : " Sessions Completed");
+      }
+
+      function recordCompletedSession() {
+        const data = readSessionLog();
+        data.total = (data.total || 0) + 1;
+        if (!data.byDate) data.byDate = {};
+        const k = todayIso();
+        data.byDate[k] = (data.byDate[k] || 0) + 1;
+        writeSessionLog(data);
+        refreshSessionBadges();
+      }
+
+      // --- Animation Loop & Transport Engine ---
+      function finishSession() {
+        state.running = false;
+        state.completed = true;
+        document.title = BASE_TITLE;
+        document.getElementById("btn-start-pause").textContent = "Restart Breathing Pacer";
+        document.getElementById("ready-banner").classList.add("visible");
+        playSingingBowl([523.25, 659.25, 783.99, 1046.5], 1.8, false);
+        speakGentleCue("Calm seated breathing session complete. Pause gently before standing.");
+        announceSr("Calm seated breathing session complete.");
+        recordCompletedSession();
+        refreshPacerUI(0.35, null);
+      }
+
+      function advancePhase() {
+        const r = state.cadence.ratios;
+        const totalBreaths = targetBreathsCount();
+        let nextP = state.phaseIdx + 1;
+        while (nextP < 4 && (r[nextP] || 0) <= 0) nextP += 1;
+
+        if (nextP < 4) {
+          state.phaseIdx = nextP;
+          state.phaseElapsed = 0;
+          playSingingBowl(PHASES[nextP].chime, 0.85, false);
+          speakGentleCue(PHASES[nextP].heading);
+          announceSr(PHASES[nextP].heading);
+          return;
+        }
+        if (state.breathIdx < totalBreaths) {
+          state.breathIdx += 1;
+          state.phaseIdx = 0;
+          state.phaseElapsed = 0;
+          if (state.breathIdx % 3 === 1) {
+            state.reminderCursor += 1;
+          }
+          playSingingBowl(PHASES[0].chime, 0.95, false);
+          speakGentleCue("Inhale slowly, breath " + state.breathIdx);
+          announceSr("Inhale, breath " + state.breathIdx + " of " + totalBreaths);
+          return;
+        }
+        finishSession();
+      }
+
+      function tick(ts) {
+        if (!state.running) return;
+        if (!state.lastTs) state.lastTs = ts;
+        const dt = Math.min(0.1, (ts - state.lastTs) / 1000);
+        state.lastTs = ts;
+
+        const dur = Math.max(0.1, state.cadence.ratios[state.phaseIdx] || 1);
+        state.phaseElapsed += dt;
+        const frac = Math.min(1, state.phaseElapsed / dur);
+
+        let scale = 0.35;
+        if (state.phaseIdx === 0) scale = frac;
+        else if (state.phaseIdx === 1) scale = 1.0;
+        else if (state.phaseIdx === 2) scale = 1.0 - frac;
+        else scale = 0.0;
+
+        refreshPacerUI(scale, PHASES[state.phaseIdx].key);
+
+        if (state.phaseElapsed >= dur) {
+          advancePhase();
+        }
+        if (state.running) {
+          window.requestAnimationFrame(tick);
+        }
+      }
+
+      function toggleStartPause() {
+        const btn = document.getElementById("btn-start-pause");
+        if (state.running) {
+          state.running = false;
+          document.title = BASE_TITLE;
+          btn.textContent = "Resume Breathing Pacer";
+          announceSr("Breathing pacer paused.");
+        } else {
+          if (state.completed) {
+            state.breathIdx = 1;
+            state.phaseIdx = 0;
+            state.phaseElapsed = 0;
+            state.completed = false;
+          }
+          state.running = true;
+          state.lastTs = 0;
+          btn.textContent = "Pause Pacer";
+          playSingingBowl(PHASES[state.phaseIdx].chime, 1.0, false);
+          speakGentleCue(state.cadence.name + ". " + PHASES[state.phaseIdx].heading);
+          announceSr(PHASES[state.phaseIdx].heading);
+          window.requestAnimationFrame(tick);
+        }
+      }
+
+      function resetPacer() {
+        state.running = false;
+        state.completed = false;
+        state.breathIdx = 1;
+        state.phaseIdx = 0;
+        state.phaseElapsed = 0;
+        document.title = BASE_TITLE;
+        document.getElementById("btn-start-pause").textContent = "Start Breathing Pacer";
+        refreshPacerUI(0.35, null);
+      }
+
+      function selectCadence(cadenceId, updateCardDefaults) {
+        const found = cadenceById[cadenceId] || CHAIR_PACER_DATA.cadences[0];
+        const prevCad = state.cadence;
+        state.cadence = found;
+        state.reminderCursor = 0;
+
+        document.querySelectorAll("[data-cadence-id]").forEach(function (btn) {
+          const active = btn.getAttribute("data-cadence-id") === found.id;
+          btn.classList.toggle("active", active);
+          btn.setAttribute("aria-selected", active ? "true" : "false");
+        });
+
+        if (updateCardDefaults) {
+          if (!state.cardTitle.trim() || state.cardTitle === prevCad.default_card_title) {
+            state.cardTitle = found.default_card_title;
+            document.getElementById("input-card-title").value = state.cardTitle;
+          }
+          if (!state.bedsideNote.trim() || state.bedsideNote === prevCad.default_bedside_note) {
+            state.bedsideNote = found.default_bedside_note;
+            document.getElementById("textarea-bedside-note").value = state.bedsideNote;
+          }
+        }
+
+        savePrefs();
+        resetPacer();
+        renderBedsideCard();
+      }
+
+      // --- Wire Cadence Tabs & Controls ---
+      document.querySelectorAll("[data-cadence-id]").forEach(function (btn) {
+        btn.addEventListener("click", function () {
+          selectCadence(btn.getAttribute("data-cadence-id"), true);
+        });
+      });
+
+      document.getElementById("select-session-minutes").addEventListener("change", function (ev) {
+        state.sessionMinutes = Number(ev.target.value) || 3;
+        savePrefs();
+        resetPacer();
+        renderBedsideCard();
+      });
+
+      document.getElementById("btn-chime-toggle").addEventListener("click", function () {
+        if (state.chimeEnabled && state.audioMode !== "silent") {
+          state.chimeEnabled = false;
+        } else {
+          state.chimeEnabled = true;
+          if (state.audioMode === "silent") state.audioMode = "chimes";
+          playSingingBowl([523.25, 659.25], 0.9, true);
+        }
+        syncChimeControls();
+        savePrefs();
+      });
+
+      document.getElementById("btn-test-chime").addEventListener("click", function () {
+        playSingingBowl([523.25, 659.25, 783.99], 1.15, true);
+        showToast("Played soft Web Audio singing-bowl chime preview.");
+      });
+
+      document.getElementById("select-audio-mode").addEventListener("change", function (ev) {
+        const mode = ev.target.value;
+        if (mode === "silent") {
+          state.chimeEnabled = false;
+          state.audioMode = "silent";
+        } else {
+          state.chimeEnabled = true;
+          state.audioMode = mode;
+        }
+        syncChimeControls();
+        savePrefs();
+      });
+
+      document.getElementById("select-motion-mode").addEventListener("change", function (ev) {
+        state.motionMode = ev.target.value === "reduced" ? "reduced" : "smooth";
+        savePrefs();
+        refreshPacerUI(0.35, state.running ? PHASES[state.phaseIdx].key : null);
+      });
+
+      document.getElementById("btn-start-pause").addEventListener("click", toggleStartPause);
+      document.getElementById("btn-reset-pacer").addEventListener("click", resetPacer);
+      document.getElementById("btn-next-reminder").addEventListener("click", function () {
+        state.reminderCursor += 1;
+        refreshPacerUI(0.35, state.running ? PHASES[state.phaseIdx].key : null);
+      });
+
+      document.getElementById("btn-clear-history").addEventListener("click", function () {
+        writeSessionLog({ total: 0, byDate: {} });
+        refreshSessionBadges();
+        showToast("Cleared local completed session counter.");
+      });
+
+      // --- Before & After Calm Check-In ---
+      function refreshCalmDelta() {
+        const out = document.getElementById("calm-delta-note");
+        if (state.preCalm !== null && state.postCalm !== null) {
+          const diff = state.postCalm - state.preCalm;
+          if (diff > 0) {
+            out.textContent = "Calm improved by +" + diff + " (" + state.preCalm + "/5 → " + state.postCalm + "/5)!";
+          } else if (diff === 0) {
+            out.textContent = "Steady calm maintained (" + state.preCalm + "/5 → " + state.postCalm + "/5).";
+          } else {
+            out.textContent = "Logged (" + state.preCalm + "/5 → " + state.postCalm + "/5). Try the Ultra-Gentle 3s–5s cadence.";
+          }
+        } else if (state.preCalm !== null) {
+          out.textContent = "Before calm: " + state.preCalm + "/5 — start pacer, then tap After score.";
+        }
+      }
+
+      document.querySelectorAll("[data-pre-calm]").forEach(function (btn) {
+        btn.addEventListener("click", function () {
+          state.preCalm = Number(btn.getAttribute("data-pre-calm"));
+          document.querySelectorAll("[data-pre-calm]").forEach(function (b) {
+            b.classList.toggle("selected", b === btn);
+          });
+          refreshCalmDelta();
+        });
+      });
+      document.querySelectorAll("[data-post-calm]").forEach(function (btn) {
+        btn.addEventListener("click", function () {
+          state.postCalm = Number(btn.getAttribute("data-post-calm"));
+          document.querySelectorAll("[data-post-calm]").forEach(function (b) {
+            b.classList.toggle("selected", b === btn);
+          });
+          refreshCalmDelta();
+        });
+      });
+
+      // --- Wire Bedside Card Customizer Inputs, Print, Download & Share ---
+      document.getElementById("input-card-title").addEventListener("input", function (ev) {
+        state.cardTitle = ev.target.value;
+        savePrefs();
+        renderBedsideCard();
+      });
+
+      document.getElementById("input-senior-name").addEventListener("input", function (ev) {
+        state.seniorName = ev.target.value;
+        savePrefs();
+        renderBedsideCard();
+      });
+
+      document.querySelectorAll("[data-fill-name]").forEach(function (btn) {
+        if (!btn.textContent.trim()) btn.textContent = "Blank Pen Line";
+        btn.addEventListener("click", function () {
+          const raw = btn.getAttribute("data-fill-name") || "";
+          const val = raw === "Guest / Blank Line" ? "" : raw;
+          state.seniorName = val;
+          document.getElementById("input-senior-name").value = val;
+          savePrefs();
+          renderBedsideCard();
+        });
+      });
+
+      document.getElementById("textarea-bedside-note").addEventListener("input", function (ev) {
+        state.bedsideNote = ev.target.value;
+        savePrefs();
+        renderBedsideCard();
+      });
+
+      document.getElementById("btn-print-card").addEventListener("click", function () {
+        renderBedsideCard();
+        document.getElementById("ready-banner").classList.add("visible");
+        showToast("Opening Print / Save as PDF dialog — select US Letter Portrait.");
+        window.print();
+      });
+
+      function slugify(raw) {
+        const s = (raw || "Bedside_Card").trim().replace(/[^a-zA-Z0-9]+/g, "_").replace(/^_+|_+$/g, "");
+        return s ? s.slice(0, 28) : "Bedside_Card";
+      }
+
+      function buildStandaloneBedsideCardHtml() {
+        const clone = document.getElementById("printable-bedside-card").cloneNode(true);
+        const inlineCta = clone.querySelector(".bc-inline-cta");
+        if (inlineCta) inlineCta.remove();
+        const titleText = document.getElementById("card-display-title").textContent || "Seated Bedside Breathing Card";
+        const styleEl = document.querySelector("head style");
+        const cssText = styleEl ? styleEl.textContent : "";
+
+        return (
+          "<!DOCTYPE html>\n<html lang=\"en\">\n<head>\n<meta charset=\"utf-8\">\n" +
+          "<meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\n" +
+          "<title>" + titleText.replace(/</g, "&lt;") + " (GCAR-01)</title>\n" +
+          "<style>" + cssText +
+          "\nbody{background:#ffffff;padding:18px;font-size:16pt;}\n.printable-bedside-card{max-width:1040px;margin:0 auto;}\n" +
+          ".print-bar{max-width:1040px;margin:0 auto 14px;display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;}" +
+          "\n@media print{.print-bar{display:none!important;}body{padding:0;}}\n</style>\n</head>\n<body>\n" +
+          "<div class=\"print-bar\">" +
+          "<button type=\"button\" class=\"btn btn-primary\" onclick=\"window.print()\">Print / Save 1-Page US Letter PDF</button>" +
+          "<a class=\"btn btn-secondary\" href=\"" + CHAIR_PACER_DATA.gumroad_bundle_url + "\">Get GCAR-01 28-Day Chair Tai Chi Kit — $19</a>" +
+          "</div>\n" +
+          clone.outerHTML +
+          "\n</body>\n</html>\n"
+        );
+      }
+
+      document.getElementById("btn-download-card").addEventListener("click", function () {
+        renderBedsideCard();
+        const blob = new Blob([buildStandaloneBedsideCardHtml()], { type: "text/html;charset=utf-8" });
+        const dlUrl = URL.createObjectURL(blob);
+        const a = document.createElement("a");
+        a.href = dlUrl;
+        a.download = "GCAR-01_Bedside_Breathing_Card_" + slugify(state.seniorName || state.cadence.id) + ".html";
+        document.body.appendChild(a);
+        a.click();
+        document.body.removeChild(a);
+        window.setTimeout(function () { URL.revokeObjectURL(dlUrl); }, 1500);
+        document.getElementById("ready-banner").classList.add("visible");
+        showToast("Downloaded offline bedside breathing card: " + a.download);
+      });
+
+      function buildShareUrl() {
+        const q = new URLSearchParams();
+        q.set("sku", CHAIR_PACER_DATA.sku);
+        q.set("utm_source", CHAIR_PACER_DATA.sku);
+        q.set("cadence", state.cadence.id);
+        q.set("mins", String(state.sessionMinutes));
+        if (state.seniorName.trim()) q.set("for", state.seniorName.trim());
+        return CHAIR_PACER_DATA.canonical_url + "?" + q.toString();
+      }
+
+      function fallbackCopy(text) {
+        const ta = document.createElement("textarea");
+        ta.value = text;
+        ta.setAttribute("readonly", "");
+        ta.style.position = "fixed";
+        ta.style.left = "-9999px";
+        document.body.appendChild(ta);
+        ta.select();
+        let ok = false;
+        try { ok = document.execCommand("copy"); } catch (_e) { ok = false; }
+        document.body.removeChild(ta);
+        return ok;
+      }
+
+      document.getElementById("btn-copy-link").addEventListener("click", function () {
+        const url = buildShareUrl();
+        if (navigator.clipboard && navigator.clipboard.writeText) {
+          navigator.clipboard.writeText(url).then(function () {
+            showToast("Copied shareable GCAR-01 breathing pacer & bedside card link!");
+          }, function () {
+            showToast(fallbackCopy(url) ? "Copied shareable GCAR-01 link!" : ("Share URL: " + url));
+          });
+        } else {
+          showToast(fallbackCopy(url) ? "Copied shareable GCAR-01 link!" : ("Share URL: " + url));
+        }
+      });
+
+      // Keyboard shortcuts (Space, R, M, 1..5)
+      document.addEventListener("keydown", function (ev) {
+        const tag = (ev.target && ev.target.tagName) ? ev.target.tagName.toLowerCase() : "";
+        if (tag === "input" || tag === "textarea" || tag === "select") return;
+        if ((tag === "button" || tag === "a") && ev.code === "Space") return;
+
+        if (ev.code === "Space") {
+          ev.preventDefault();
+          toggleStartPause();
+        } else if (ev.code === "KeyR" && !ev.metaKey && !ev.ctrlKey) {
+          resetPacer();
+        } else if (ev.code === "KeyM" && !ev.metaKey && !ev.ctrlKey) {
+          document.getElementById("btn-chime-toggle").click();
+        } else if (/^Digit[1-5]$/.test(ev.code) && !ev.metaKey && !ev.ctrlKey && !ev.altKey) {
+          const idx = Number(ev.code.slice(-1)) - 1;
+          if (CHAIR_PACER_DATA.cadences[idx]) {
+            selectCadence(CHAIR_PACER_DATA.cadences[idx].id, true);
+          }
+        }
+      });
+
+      // --- Initialize State from LocalStorage + URL Params ---
+      loadPrefs();
+      const params = new URLSearchParams(window.location.search);
+      if (params.get("cadence") && cadenceById[params.get("cadence")]) {
+        state.cadence = cadenceById[params.get("cadence")];
+        state.cardTitle = state.cadence.default_card_title;
+        state.bedsideNote = state.cadence.default_bedside_note;
+      }
+      if (params.get("mins") && [2, 3, 5, 10].indexOf(Number(params.get("mins"))) !== -1) {
+        state.sessionMinutes = Number(params.get("mins"));
+      }
+      if (params.has("for")) {
+        state.seniorName = params.get("for") || "";
+      }
+
+      document.getElementById("select-session-minutes").value = String(state.sessionMinutes);
+      document.getElementById("select-motion-mode").value = state.motionMode;
+      document.getElementById("input-card-title").value = state.cardTitle;
+      document.getElementById("input-senior-name").value = state.seniorName;
+      document.getElementById("textarea-bedside-note").value = state.bedsideNote;
+
+      syncChimeControls();
+      refreshSessionBadges();
+      renderReminderChips();
+      selectCadence(state.cadence.id, false);
+    })();
+  </script>
+</body>
+</html>

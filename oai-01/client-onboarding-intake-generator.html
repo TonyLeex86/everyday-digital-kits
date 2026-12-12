@@ -1,0 +1,354 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Client Website &amp; Bookkeeping Onboarding Intake &amp; Access Checklist Generator</title>
+<meta name="description" content="Prepare a website redesign or bookkeeping kickoff, track access requests, and export a client checklist in your browser.">
+<style>
+  * { box-sizing: border-box; }
+  body { margin: 0; background: #f4f6f2; color: #172c27; font: 1rem/1.5 system-ui, sans-serif; }
+  header { background: #123d34; color: white; padding: 2.75rem 0 2rem; }
+  .wrap, main { width: min(68rem, calc(100% - 2rem)); margin: auto; }
+  h1 { max-width: 30ch; margin: 0; font: 700 clamp(2rem, 5vw, 3.5rem)/1.1 Georgia, serif; }
+  h2 { margin: 0 0 .65rem; }
+  p { margin: .65rem 0; }
+  main { padding: 1.5rem 0 3rem; }
+  section { background: white; border: 1px solid #d6dfd8; border-radius: .8rem; padding: clamp(1rem, 3vw, 1.6rem); margin-bottom: 1rem; }
+  .row { display: flex; flex-wrap: wrap; gap: .75rem; margin: .75rem 0; }
+  .fields > label { flex: 1 1 15rem; }
+  label { display: block; font-weight: 650; min-width: 0; }
+  input, select, textarea, button { font: inherit; color: inherit; }
+  input, select, textarea { width: 100%; border: 1px solid #778d81; border-radius: .35rem; padding: .5rem; background: #fbfdfb; }
+  textarea { resize: vertical; }
+  button, .cta { display: inline-block; border: 1px solid #225b4d; border-radius: .35rem; padding: .5rem .8rem; background: white; color: #194e41; cursor: pointer; text-decoration: none; }
+  .primary { background: #194e41; color: white; }
+  :focus-visible { outline: 3px solid #b45915; outline-offset: 2px; }
+  .task { display: grid; grid-template-columns: minmax(0, 3fr) minmax(11rem, 1fr); gap: .75rem; align-items: center; padding: .75rem; border-bottom: 1px solid #d6dfd8; }
+  .task[data-status="blocked"] { background: #fff2dc; }
+  .task small { display: block; }
+  #summary { font-weight: 700; }
+  .print-only { display: none; }
+  @media (max-width: 40rem) { .task { grid-template-columns: 1fr; } }
+  @media print {
+    body { background: white; color: black; }
+    header, main > :not(.print-only) { display: none; }
+    main { width: auto; padding: 0; }
+    .print-only { display: block; border: 0; padding: 0; }
+    .print-only p { white-space: pre-wrap; overflow-wrap: anywhere; }
+    .print-only li { break-inside: avoid; }
+  }
+</style>
+</head>
+<body>
+<header><div class="wrap">
+  <h1>Client Website &amp; Bookkeeping Onboarding Intake &amp; Access Checklist Generator</h1>
+  <p>Set up a new client, see what access is outstanding, and draft the kickoff email.</p>
+</div></header>
+<main>
+  <section aria-labelledby="intake-heading">
+    <h2 id="intake-heading">Client intake</h2>
+    <label>Workflow
+      <select id="preset">
+        <option value="website">Website Redesign Agency</option>
+        <option value="bookkeeping">Catch-Up Bookkeeping Client</option>
+      </select>
+    </label>
+    <div class="row fields">
+      <label>Client or business name <input id="client" maxlength="120"></label>
+      <label>Client contact name <input id="contact" maxlength="120"></label>
+      <label>Your name or team <input id="sender" maxlength="120"></label>
+      <label>Target kickoff date <input id="kickoff" type="date"></label>
+    </div>
+    <label>Scope or priorities
+      <textarea id="scope" rows="2" maxlength="600"></textarea>
+    </label>
+    <p>Record request statuses only. Use provider invitations or your agreed secure portal for access. Keep passwords, codes, keys, and account numbers out of this draft.</p>
+    <p id="storage" role="status"></p>
+  </section>
+  <section aria-labelledby="access-heading">
+    <h2 id="access-heading">Access checklist</h2>
+    <p id="summary" role="status"></p>
+    <p>Mark access as verified once your team can use it. Use Missing / blocked when an item needs escalation.</p>
+    <div id="tasks"></div>
+  </section>
+  <section aria-labelledby="email-heading">
+    <h2 id="email-heading">Kickoff welcome and access request</h2>
+    <label for="email">Email draft</label>
+    <textarea id="email" rows="13" readonly></textarea>
+    <div class="row"><button id="copy" type="button">Copy email draft</button></div>
+    <p id="copy-status" role="status"></p>
+  </section>
+  <section aria-labelledby="export-heading">
+    <h2 id="export-heading">Export or reset</h2>
+    <div class="row">
+      <button class="primary" id="print" type="button">Print / Save as PDF</button>
+      <button data-export="md" type="button">Download Markdown</button>
+      <button data-export="json" type="button">Download JSON</button>
+      <button data-export="csv" type="button">Download CSV</button>
+      <button id="reset" type="button">Reset saved intake</button>
+    </div>
+  </section>
+  <section aria-labelledby="kits-heading">
+    <h2 id="kits-heading">Workflow kits</h2>
+    <div class="row">
+      <a class="cta primary" href="https://tonyleex86.gumroad.com/l/oai-01-redesign-kickoff-kit?sku=OAI-01&amp;utm_campaign=OAI-01">OAI-01 Website Redesign Kickoff Kit</a>
+      <a class="cta" href="https://gumroad.com/l/cld-02?sku=CLD-02&amp;utm_source=CLD-02">CLD-02 Catch-Up Bookkeeping Skill Pack</a>
+    </div>
+  </section>
+  <section class="print-only">
+    <h2>Client onboarding intake</h2>
+    <p id="print-intake"></p>
+    <h3>Access checklist</h3>
+    <p id="print-summary"></p>
+    <ul id="print-tasks"></ul>
+    <h3>Kickoff email</h3>
+    <p id="print-email"></p>
+  </section>
+</main>
+<template id="task-template">
+  <div class="task">
+    <div><strong></strong><small></small></div>
+    <label>Status <select>
+      <option value="todo">To request</option>
+      <option value="requested">Requested</option>
+      <option value="verified">Access verified</option>
+      <option value="blocked">Missing / blocked</option>
+      <option value="na">Not applicable</option>
+    </select></label>
+  </div>
+</template>
+<script>
+"use strict";
+
+const $ = id => document.getElementById(id);
+const storageKey = "arena.client-onboarding.v1";
+const fields = ["client", "contact", "sender", "kickoff", "scope"];
+const statuses = {
+  todo: "To request", requested: "Requested", verified: "Access verified",
+  blocked: "Missing / blocked", na: "Not applicable"
+};
+const presets = {
+  website: {
+    label: "Website Redesign Agency",
+    project: "website redesign",
+    scopeHint: "e.g. Redesign the services pages and migrate the blog",
+    tasks: [
+      ["dns", "DNS / domain registrar", "Identify the DNS owner and invite the launch lead to manage DNS, or confirm who will apply record changes."],
+      ["cms", "CMS", "Invite the project team to staging with the role needed to review and edit content."],
+      ["analytics", "Analytics", "Grant viewer access to the relevant analytics and search performance properties."],
+      ["hosting", "Hosting / staging", "Invite the technical lead to the staging project or identify the host administrator."]
+    ]
+  },
+  bookkeeping: {
+    label: "Catch-Up Bookkeeping Client",
+    project: "catch-up bookkeeping",
+    scopeHint: "e.g. Reconcile January–June and confirm opening balances",
+    tasks: [
+      ["bank", "Bank and credit cards", "Arrange read-only access where supported, or upload statements for the catch-up period to the agreed secure portal."],
+      ["accounting", "Accounting software", "Invite the bookkeeping team through the platform’s accountant or adviser role."],
+      ["payments", "Payment processors", "Grant reporting access or upload settlement reports for the catch-up period."],
+      ["payroll", "Payroll system", "Grant reporting access or upload payroll summaries through the agreed secure portal."]
+    ]
+  }
+};
+const state = { preset: "website", intake: {}, statuses: {} };
+
+function restore() {
+  try {
+    const saved = JSON.parse(localStorage.getItem(storageKey));
+    if (!saved) {
+      $("storage").textContent = "Changes save in this browser when storage is available.";
+      return;
+    }
+    if (Object.hasOwn(presets, saved.preset)) state.preset = saved.preset;
+    for (const field of fields) {
+      if (typeof saved.intake?.[field] === "string") {
+        state.intake[field] = saved.intake[field].slice(0, $(field).maxLength > 0 ? $(field).maxLength : 16);
+      }
+    }
+    for (const preset of Object.values(presets)) {
+      for (const [id] of preset.tasks) {
+        if (Object.hasOwn(statuses, saved.statuses?.[id])) state.statuses[id] = saved.statuses[id];
+      }
+    }
+    $("storage").textContent = "Saved intake restored from this browser.";
+  } catch {
+    $("storage").textContent = "The saved intake could not be loaded.";
+  }
+}
+
+function save() {
+  try {
+    localStorage.setItem(storageKey, JSON.stringify(state));
+    $("storage").textContent = "Saved in this browser.";
+  } catch {
+    $("storage").textContent = "Browser storage is unavailable. Export a copy to keep this intake.";
+  }
+}
+
+function report() {
+  const preset = presets[state.preset];
+  const intake = Object.fromEntries(fields.map(field => [field, (state.intake[field] || "").trim()]));
+  const tasks = preset.tasks.map(([id, name, request]) => {
+    const status = state.statuses[id] || "todo";
+    return { id, name, request, status, statusLabel: statuses[status] };
+  });
+  const outstanding = tasks.filter(task => task.status !== "verified" && task.status !== "na");
+  const blocked = outstanding.filter(task => task.status === "blocked");
+  const applicable = tasks.filter(task => task.status !== "na").length;
+  let summary = "Access ready";
+  if (!applicable) summary = "No access required";
+  if (outstanding.length) summary = blocked.length ? "Kickoff blocked" : "Waiting on access";
+  summary += ` · ${applicable - outstanding.length}/${applicable} applicable verified · ${blocked.length} blocked`;
+  const email = [
+    `Subject: ${intake.client || "Your project"} | ${preset.project} kickoff`,
+    "", `Hi ${intake.contact || "there"},`, "",
+    `Welcome! We're looking forward to starting your ${preset.project}.`,
+    intake.kickoff ? `Our target kickoff date is ${intake.kickoff}.` : "We'll confirm the kickoff date together.",
+    ...(intake.scope ? [`Project priorities: ${intake.scope}`] : []),
+    "",
+    ...(outstanding.length ? [
+      "Please help us with these outstanding access items:",
+      ...[...blocked, ...outstanding.filter(task => task.status !== "blocked")].map(task =>
+        `- ${task.name} (${task.statusLabel}): ${task.request}`),
+      "", "Please use provider invitations or our agreed secure portal. Do not email passwords, codes, or keys. If any item is unavailable, let us know who can help and when."
+    ] : [applicable ? "We've verified the access needed for kickoff." : "There are no access requests for kickoff."]),
+    "", "Thanks,", intake.sender || "Your project team"
+  ].join("\n");
+  return { workflow: preset.label, intake, summary, tasks, email };
+}
+
+function intakeDetails(data) {
+  return [
+    ["Workflow", data.workflow], ["Client", data.intake.client], ["Contact", data.intake.contact],
+    ["Team", data.intake.sender], ["Target kickoff", data.intake.kickoff], ["Scope", data.intake.scope]
+  ];
+}
+
+function taskDetail(task) {
+  return `${task.name} · ${task.statusLabel} · ${task.request}`;
+}
+
+function updateReport() {
+  const data = report();
+  $("summary").textContent = data.summary;
+  $("email").value = data.email;
+  $("copy-status").textContent = "";
+  $("print-intake").textContent = intakeDetails(data).map(([label, value]) => `${label}: ${value || "—"}`).join("\n");
+  $("print-summary").textContent = data.summary;
+  $("print-email").textContent = data.email;
+  $("print-tasks").replaceChildren(...data.tasks.map(task => {
+    const item = document.createElement("li");
+    item.textContent = taskDetail(task);
+    return item;
+  }));
+}
+
+function render() {
+  $("preset").value = state.preset;
+  for (const field of fields) $(field).value = state.intake[field] || "";
+  $("scope").placeholder = presets[state.preset].scopeHint;
+  $("tasks").replaceChildren(...report().tasks.map(task => {
+    const row = $("task-template").content.firstElementChild.cloneNode(true);
+    const select = row.querySelector("select");
+    row.querySelector("strong").textContent = task.name;
+    row.querySelector("small").textContent = task.request;
+    select.setAttribute("aria-label", `Status for ${task.name}`);
+    select.value = row.dataset.status = task.status;
+    select.addEventListener("change", () => {
+      state.statuses[task.id] = row.dataset.status = select.value;
+      save();
+      updateReport();
+    });
+    return row;
+  }));
+  updateReport();
+}
+
+function csvCell(value) {
+  const safe = /^[\s\uFEFF]*[=+@-]|^[\t\r\n]/.test(value) ? "'" + value : value;
+  return '"' + safe.replaceAll('"', '""') + '"';
+}
+
+function markdownText(value) {
+  return value.replace(/[\\`*_{}\[\]()#+.!|<>~&]/g, "\\$&");
+}
+
+function exportText(data, format) {
+  if (format === "json") return JSON.stringify(data, null, 2) + "\n";
+  const details = intakeDetails(data);
+  if (format === "csv") {
+    return [
+      [...details.map(([label]) => label), "Readiness", "Access item", "Status", "Request"],
+      ...data.tasks.map(task => [...details.map(([, value]) => value), data.summary, task.name, task.statusLabel, task.request])
+    ].map(row => row.map(csvCell).join(",")).join("\r\n") + "\r\n";
+  }
+  return [
+    "# Client onboarding intake", "",
+    ...details.map(([label, value]) => `- **${label}** · ${markdownText(value.replace(/[\r\n]+/g, " ")) || "—"}`),
+    "", "## Access checklist", "", data.summary, "",
+    ...data.tasks.map(task => `- ${markdownText(taskDetail(task))}`),
+    "", "## Kickoff email", "", ...data.email.split("\n").map(line => "> " + markdownText(line)), ""
+  ].join("\n");
+}
+
+function download(format) {
+  const types = { md: "text/markdown", json: "application/json", csv: "text/csv" };
+  const data = report();
+  const name = data.intake.client.replace(/[^a-z0-9]+/gi, "-").replace(/^-|-$/g, "") || "client";
+  const url = URL.createObjectURL(new Blob([exportText(data, format)], { type: types[format] + ";charset=utf-8" }));
+  const link = document.createElement("a");
+  link.href = url;
+  link.download = `${name}-${state.preset}-onboarding.${format}`;
+  document.body.append(link);
+  link.click();
+  link.remove();
+  setTimeout(() => URL.revokeObjectURL(url), 1000);
+}
+
+for (const field of fields) {
+  $(field).addEventListener("input", () => {
+    state.intake[field] = $(field).value;
+    save();
+    updateReport();
+  });
+}
+$("preset").addEventListener("change", () => {
+  state.preset = $("preset").value;
+  save();
+  render();
+});
+$("copy").addEventListener("click", async () => {
+  try {
+    await navigator.clipboard.writeText($("email").value);
+    $("copy-status").textContent = "Email draft copied.";
+  } catch {
+    $("email").focus();
+    $("email").select();
+    $("copy-status").textContent = "Draft selected. Use your browser’s copy shortcut.";
+  }
+});
+$("print").addEventListener("click", () => window.print());
+document.querySelectorAll("[data-export]").forEach(button => {
+  button.addEventListener("click", () => download(button.dataset.export));
+});
+$("reset").addEventListener("click", () => {
+  if (!window.confirm("Clear this intake and access statuses for both workflows?")) return;
+  state.preset = "website";
+  state.intake = {};
+  state.statuses = {};
+  try {
+    localStorage.removeItem(storageKey);
+    $("storage").textContent = "Saved intake cleared.";
+  } catch {
+    $("storage").textContent = "Intake reset on screen. Browser storage could not be cleared.";
+  }
+  render();
+});
+
+restore();
+render();
+</script>
+</body>
+</html>
