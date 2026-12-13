@@ -1,0 +1,481 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Website Redesign 301 Redirect Map &amp; Slug Migration Generator</title>
+<meta name="description" content="Match old URLs to new slugs, review migration gaps, and export 301 redirect rules.">
+<link rel="canonical" href="https://tonyleex86.github.io/everyday-digital-kits/oai-01/website-redirect-301-map-builder.html">
+<meta property="og:url" content="https://tonyleex86.github.io/everyday-digital-kits/oai-01/website-redirect-301-map-builder.html">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebApplication",
+  "name": "Website Redesign 301 Redirect Map & Slug Migration Generator",
+  "url": "https://tonyleex86.github.io/everyday-digital-kits/oai-01/website-redirect-301-map-builder.html",
+  "description": "Match old URLs to new slugs, review migration gaps, and export 301 redirect rules.",
+  "applicationCategory": "DeveloperApplication",
+  "operatingSystem": "Any",
+  "isAccessibleForFree": true,
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "USD"
+  }
+}
+</script>
+<style>
+  * { box-sizing: border-box; }
+  body { margin: 0; background: #f4f6f2; color: #172c27; font: 1rem/1.55 system-ui, sans-serif; }
+  header { background: #123d34; color: white; padding: 2.5rem 0; }
+  main, .wrap { width: min(72rem, calc(100% - 2rem)); margin: auto; }
+  main { padding: 1.25rem 0 2rem; }
+  h1, h2 { font-family: Georgia, serif; line-height: 1.1; margin: 0; }
+  h1 { font-size: clamp(2rem, 5vw, 3.5rem); max-width: 27ch; }
+  h2 { font-size: 1.65rem; margin-bottom: .65rem; }
+  p { margin: .6rem 0; }
+  .grid { display: grid; grid-template-columns: 3fr 2fr; gap: 1rem; }
+  section { min-width: 0; background: #fff; border: 1px solid #d6dfd8; border-radius: .8rem; padding: clamp(1rem, 3vw, 1.6rem); margin-bottom: 1rem; }
+  .row { display: flex; flex-wrap: wrap; align-items: end; gap: .55rem; margin: .75rem 0; }
+  label { font-weight: 650; }
+  input, select, textarea, button { font: inherit; color: inherit; }
+  input, select, textarea { display: block; width: 100%; border: 1px solid #778d81; border-radius: .35rem; padding: .5rem; background: #fbfdfb; }
+  textarea { resize: vertical; font-family: ui-monospace, monospace; }
+  button, .cta { display: inline-block; border: 1px solid #225b4d; border-radius: .35rem; padding: .5rem .8rem; background: white; color: #194e41; cursor: pointer; text-decoration: none; }
+  .primary { background: #194e41; color: white; }
+  :focus-visible { outline: 3px solid #a44c16; outline-offset: 3px; }
+  .muted { color: #435950; }
+  .summary { background: #e9f3ed; border-radius: .45rem; padding: .65rem .85rem; }
+  footer a { color: #194e41; }
+.grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.grid > div { min-width: 0; }
+input[type=file] { margin: .4rem 0 .8rem; }
+.table-wrap { overflow-x: auto; }
+table { width: 100%; min-width: 34rem; border-collapse: collapse; table-layout: fixed; text-align: left; }
+th, td { padding: .45rem; border-bottom: 1px solid #d6dfd8; overflow-wrap: anywhere; vertical-align: top; }
+button:disabled { opacity: .55; cursor: default; }
+#notices { overflow-wrap: anywhere; }
+@media (max-width: 50rem) { .grid { grid-template-columns: 1fr; } }
+</style>
+</head>
+<body>
+<header><div class="wrap">
+  <h1>Website Redesign 301 Redirect Map &amp; Slug Migration Generator</h1>
+  <p>Match legacy pages to new slugs, review migration risks, and export redirect rules. Your inputs stay in this browser.</p>
+</div></header>
+<main>
+  <form id="mapper">
+    <section>
+      <h2>URL inventories and overrides</h2>
+      <p class="muted">Paste one URL per line or upload text or single-column CSV. Full URLs are reduced to paths for a same-site migration. Use plain ASCII slugs without query strings or fragments. Case and trailing slashes are preserved.</p>
+      <div class="grid">
+        <div>
+          <label for="old">Old URLs</label>
+          <textarea id="old" rows="6" spellcheck="false" placeholder="/old/about.html"></textarea>
+          <label for="old-file">Upload old URLs</label>
+          <input id="old-file" type="file" data-fill="old" accept=".txt,.csv">
+        </div>
+        <div>
+          <label for="new">New URLs</label>
+          <textarea id="new" rows="6" spellcheck="false" placeholder="/about"></textarea>
+          <label for="new-file">Upload new URLs</label>
+          <input id="new-file" type="file" data-fill="new" accept=".txt,.csv">
+        </div>
+      </div>
+      <label for="pairs">Redirect CSV (optional)</label>
+      <textarea id="pairs" rows="4" spellcheck="false" placeholder="source,target&#10;/old/about.html,/about"></textarea>
+      <label for="pairs-file">Upload redirect CSV</label>
+      <input id="pairs-file" type="file" data-fill="pairs" accept=".csv">
+      <p class="muted">Use <code>source,target</code> columns with or without a header. CSV pairs override suggestions. Include the new URL inventory to check redirect destinations.</p>
+      <div class="row">
+        <button class="primary" type="submit">Build and audit map</button>
+        <button type="button" id="sample">Load example</button>
+        <button type="button" id="save">Save draft on this device</button>
+        <button type="button" id="reset-draft">Clear saved draft and reset</button>
+      </div>
+      <p id="storage-status" role="status"></p>
+    </section>
+  </form>
+  <section>
+    <h2>Redirect review</h2>
+    <p id="summary" class="summary" role="status">Build a map to review matches and potential 404 gaps.</p>
+    <ul id="notices" hidden></ul>
+    <div class="table-wrap" tabindex="0" role="region" aria-label="Redirect map" hidden>
+      <table>
+        <thead><tr><th scope="col">Old path</th><th scope="col">New path</th><th scope="col">Match</th><th scope="col">Audit</th></tr></thead>
+        <tbody id="results"></tbody>
+      </table>
+    </div>
+    <div class="row">
+      <button type="button" data-export="nginx" disabled>Nginx rewrite</button>
+      <button type="button" data-export="apache" disabled>Apache .htaccess</button>
+      <button type="button" data-export="redirects" disabled>Netlify / Cloudflare _redirects</button>
+      <button type="button" data-export="csv" disabled>CSV</button>
+      <button type="button" data-export="md" disabled>Markdown handoff</button>
+    </div>
+    <p class="muted">Review suggested destinations and resolve flagged rows before publishing. Server exports include eligible rules only. Confirm actual responses, query handling, and rule precedence on staging.</p>
+    <p id="export-status" role="status"></p>
+  </section>
+  <footer class="row">
+    <a class="cta primary" href="https://tonyleex86.gumroad.com/l/oai-01-redesign-kickoff-kit?sku=OAI-01&amp;utm_campaign=OAI-01">Get the OAI-01 Website Redesign Kickoff Kit</a>
+    <a class="cta" href="https://gumroad.com/l/cld-02?sku=CLD-02&amp;utm_source=CLD-02">Get the CLD-02 Catch-Up Bookkeeping Skill Pack</a>
+  </footer>
+</main>
+<script>
+'use strict';
+
+function parseCSV(text) {
+  const records = [];
+  let row = [];
+  let field = '';
+  let quoted = false;
+  let closed = false;
+  text = text.replace(/^\uFEFF/, '').replace(/\r\n?/g, '\n');
+  for (let index = 0; index <= text.length; index++) {
+    const char = text[index];
+    if (quoted) {
+      if (char === undefined) throw new Error('Unclosed CSV quote.');
+      if (char === '"' && text[index + 1] === '"') {
+        field += '"';
+        index++;
+      } else if (char === '"') {
+        quoted = false;
+        closed = true;
+      } else {
+        field += char;
+      }
+    } else if (char === ',' || char === '\n' || char === undefined) {
+      row.push(field.trim());
+      field = '';
+      closed = false;
+      if (char !== ',') {
+        if (row.some(Boolean)) records.push(row);
+        row = [];
+      }
+    } else if (char === '"' && !field && !closed) {
+      quoted = true;
+    } else {
+      if (closed || char === '"') throw new Error('Unexpected text next to a CSV quote.');
+      field += char;
+    }
+  }
+  return records;
+}
+
+function readRows(text, label, notices) {
+  try {
+    return parseCSV(text);
+  } catch (error) {
+    notices.push(label + ': ' + error.message);
+    return [];
+  }
+}
+
+function pathFrom(value) {
+  const absolute = value.match(/^https?:\/\/[^/]+(\/.*)?$/i);
+  if (absolute) {
+    try {
+      const url = new URL(value);
+      if (url.username || url.password || /[?#\\\s]/.test(value)) return null;
+      value = absolute[1] || '/';
+    } catch {
+      return null;
+    }
+  }
+  if (!/^\/[A-Za-z0-9._~/-]*$/.test(value) || value.includes('//') ||
+      value.split('/').some(segment => segment === '.' || segment === '..')) return null;
+  return value;
+}
+
+function readInventory(text, label, notices) {
+  const records = readRows(text, label, notices);
+  const header = /^(?:(?:old|new)[ _-])?(?:url|path)$|^(?:source|target|destination)$/i;
+  if (records[0]?.length === 1 && header.test(records[0][0])) records.shift();
+  return records.flatMap(([value, ...extra], index) => {
+    const path = extra.length ? null : pathFrom(value);
+    if (path) return [path];
+    notices.push(label + ' entry ' + (index + 1) + ': invalid path or extra column (' + value + ').');
+    return [];
+  });
+}
+
+function features(path) {
+  const parts = path.toLowerCase().replace(/\.(?:html?|php|aspx?)$/i, '').split('/').filter(Boolean);
+  const slug = parts.pop() || '';
+  const tokenize = value => new Set(value.split(/[^a-z0-9]+/).filter(Boolean));
+  return { slug, words: tokenize(slug), sections: tokenize(parts.join('/')) };
+}
+
+function overlap(left, right) {
+  const shared = [...left].filter(word => right.has(word)).length;
+  return shared ? shared / (left.size + right.size - shared) : 0;
+}
+
+function suggest(source, candidates) {
+  const legacy = features(source);
+  let best;
+  let top = 0;
+  let runnerUp = 0;
+  for (const candidate of candidates) {
+    const match = legacy.slug && legacy.slug === candidate.slug ? 1 : overlap(legacy.words, candidate.words);
+    const score = match * .9 + overlap(legacy.sections, candidate.sections) * .1;
+    if (score > top) {
+      runnerUp = top;
+      top = score;
+      best = candidate;
+    } else if (score > runnerUp) {
+      runnerUp = score;
+    }
+  }
+  if (top < .45) return { target: '', method: 'Unmatched' };
+  if (top - runnerUp < .05) return { target: '', method: 'Ambiguous' };
+  return { target: best.path, method: 'Suggested (' + Math.round(top * 100) + '%)' };
+}
+
+function buildMap(inputs) {
+  const notices = [];
+  const oldPaths = readInventory(inputs.old, 'Old URLs', notices);
+  const inventory = new Set(readInventory(inputs.new, 'New URLs', notices));
+  const candidates = [...inventory].map(path => ({ path, ...features(path) }));
+  const pairs = readRows(inputs.pairs, 'Redirect CSV', notices);
+  if (/^(source|old(?:[ _-]url)?|from)$/i.test(pairs[0]?.[0]) &&
+      /^(target|new(?:[ _-]url)?|to|destination)$/i.test(pairs[0]?.[1])) pairs.shift();
+
+  const oldCounts = new Map();
+  for (const source of oldPaths) oldCounts.set(source, (oldCounts.get(source) || 0) + 1);
+  const overrides = new Map();
+  for (const [index, [rawSource, rawTarget]] of pairs.entries()) {
+    const source = pathFrom(rawSource);
+    if (!source) {
+      notices.push('Redirect CSV entry ' + (index + 1) + ': invalid source (' + rawSource + ').');
+      continue;
+    }
+    const pair = { target: pathFrom(rawTarget || ''), method: 'CSV mapping' };
+    if (overrides.has(source)) overrides.get(source).push(pair);
+    else overrides.set(source, [pair]);
+  }
+
+  const rows = [...new Set([...oldCounts.keys(), ...overrides.keys()])].flatMap(source => {
+    const manual = overrides.get(source);
+    const matches = manual || [inventory.has(source) ? { target: source, method: 'Unchanged' } : suggest(source, candidates)];
+    return matches.map(match => {
+      const issues = [];
+      if (oldCounts.get(source) > 1 || manual?.length > 1) issues.push('Duplicate source');
+      if (match.target === null) issues.push('404 gap: missing or invalid CSV destination');
+      else if (!match.target) issues.push('404 gap: no matching destination');
+      return { source, ...match, issues };
+    });
+  });
+
+  const sources = new Map();
+  for (const row of rows) {
+    if (!sources.has(row.source)) sources.set(row.source, []);
+    sources.get(row.source).push(row);
+  }
+  for (const row of rows) {
+    if (!row.target || row.method === 'Unchanged') continue;
+    const visited = new Set([row.source]);
+    let end = row.target;
+    let chain = false;
+    while (true) {
+      if (visited.has(end)) {
+        row.issues.push('Redirect loop or leads to a loop');
+        break;
+      }
+      visited.add(end);
+      const next = sources.get(end);
+      if (next?.length > 1 || next?.[0].issues.includes('Duplicate source')) {
+        row.issues.push('Redirect chain into duplicate source');
+        break;
+      }
+      const hop = next?.[0];
+      if (!hop?.target || hop.method === 'Unchanged') {
+        if ((inputs.new.trim() && !inventory.has(end)) || (hop?.method === 'CSV mapping' && !hop.target)) {
+          row.issues.push('404 gap: unresolved final destination');
+        }
+        break;
+      }
+      chain = true;
+      end = hop.target;
+    }
+    if (chain) row.issues.push('Redirect chain');
+  }
+  const deployable = notices.length ? [] : rows.filter(row => row.target && row.method !== 'Unchanged' && !row.issues.length);
+  if (notices.length) notices.push('Fix input errors to enable server rule exports.');
+  if (rows.length && !inputs.new.trim()) notices.push('No new URL inventory supplied. Confirm CSV destinations exist on staging.');
+  return { rows, notices, deployable };
+}
+
+const files = {
+  nginx: 'redirects.nginx.conf', apache: '.htaccess', redirects: '_redirects',
+  csv: 'redirect-map.csv', md: 'redirect-handoff.md'
+};
+
+function exportText(format, { rows, notices, deployable }) {
+  const regexPath = path => path.replace(/\./g, '\\.');
+  if (format === 'nginx') {
+    return ['# Add inside the site server block before broader rewrites.',
+      ...deployable.map(({ source, target }) => 'rewrite ^' + regexPath(source) + '$ ' + target + '? permanent;')].join('\n') + '\n';
+  }
+  if (format === 'apache') {
+    return ['# Add to the document root .htaccess before broader rewrites.', 'RewriteEngine On',
+      ...deployable.map(({ source, target }) => 'RewriteRule ^' + regexPath(source.slice(1)) + '$ ' + target + ' [R=301,L,QSD]')].join('\n') + '\n';
+  }
+  if (format === 'redirects') {
+    return deployable.map(({ source, target }) => source + ' ' + target + ' 301').join('\n') + '\n';
+  }
+  if (format === 'csv') {
+    const quote = value => '"' + String(value ?? '').replace(/"/g, '""') + '"';
+    return ['source,target,match,audit', ...rows.map(row =>
+      [row.source, row.target, row.method, row.issues.join('; ')].map(quote).join(','))].join('\r\n') + '\r\n';
+  }
+  const markdown = value => value.replace(/[\\&<>*_[\]|#!\x60]/g, char => '\\' + char).replace(/\s+/g, ' ');
+  return [
+    '# 301 redirect migration handoff', '',
+    '- Paths reviewed: ' + new Set(rows.map(row => row.source)).size,
+    '- Redirect rules eligible for export: ' + deployable.length,
+    '- Rows requiring fixes: ' + rows.filter(row => row.issues.length).length, '',
+    ...notices.map(notice => '- ' + markdown(notice)), '',
+    '| Source | Destination | Match | Audit |', '| --- | --- | --- | --- |',
+    ...rows.map(row => '| ' + [row.source, row.target || '—', row.method, row.issues.join('; ') || 'Clear'].map(markdown).join(' | ') + ' |'),
+    '', '## Staging checks', '',
+    '- Confirm suggested destinations match the intent of each legacy page.',
+    '- Resolve duplicate sources, loops, chains, and inventory gaps before launch.',
+    '- Verify a single 301 from each old path to a live destination.',
+    '- Confirm platform precedence, query behavior, and existing redirect rules.', ''
+  ].join('\n');
+}
+
+const byId = id => document.getElementById(id);
+const inputIds = ['old', 'new', 'pairs'];
+const storageKey = 'website-redirect-301-map-builder-v1';
+const exportButtons = [...document.querySelectorAll('[data-export]')];
+const uploads = [...document.querySelectorAll('[data-fill]')];
+const summary = byId('summary');
+const results = byId('results');
+const noticesList = byId('notices');
+const inputs = () => Object.fromEntries(inputIds.map(id => [id, byId(id).value]));
+let currentMap;
+const pendingUploads = new Map();
+
+function render(map, message) {
+  currentMap = map;
+  const rows = map?.rows || [];
+  const notices = map?.notices || [];
+  const fixes = rows.filter(row => row.issues.length).length;
+  summary.textContent = message || (rows.length
+    ? new Set(rows.map(row => row.source)).size + ' old paths · ' + map.deployable.length + ' eligible redirects · ' + fixes + ' rows requiring fixes'
+    : 'No valid old paths or CSV sources found.');
+  results.replaceChildren();
+  for (const row of rows) {
+    const tr = results.insertRow();
+    for (const value of [row.source, row.target || '—', row.method, row.issues.join('; ') || 'Clear']) {
+      tr.insertCell().textContent = value;
+    }
+  }
+  results.closest('.table-wrap').hidden = !rows.length;
+  noticesList.replaceChildren();
+  for (const notice of notices) {
+    const li = document.createElement('li');
+    li.textContent = notice;
+    noticesList.append(li);
+  }
+  noticesList.hidden = !notices.length;
+  const ready = map?.deployable || [];
+  const sharedLimit = ready.length > 2000 || ready.some(({ source, target }) => source.length + target.length + 5 > 1000);
+  byId('export-status').textContent = sharedLimit
+    ? 'The shared _redirects export exceeds Cloudflare Pages limits (2,000 rules or 1,000 characters per rule).' : '';
+  for (const button of exportButtons) {
+    const format = button.dataset.export;
+    button.disabled = !(format === 'md' ? rows.length || notices.length :
+      format === 'csv' ? rows.length : ready.length && (format !== 'redirects' || !sharedLimit));
+  }
+}
+
+const stale = () => render(null, 'Build the map to review your current inputs.');
+const run = () => render(buildMap(inputs()));
+byId('mapper').addEventListener('submit', event => {
+  event.preventDefault();
+  run();
+});
+for (const id of inputIds) byId(id).addEventListener('input', () => {
+  pendingUploads.delete(id);
+  stale();
+});
+for (const upload of uploads) {
+  upload.addEventListener('change', async () => {
+    const file = upload.files[0];
+    if (!file) return;
+    const id = upload.dataset.fill;
+    const request = Symbol();
+    pendingUploads.set(id, request);
+    upload.value = '';
+    try {
+      const contents = await file.text();
+      if (pendingUploads.get(id) !== request) return;
+      byId(id).value = contents;
+      stale();
+      byId('storage-status').textContent = 'Loaded ' + file.name + '.';
+    } catch {
+      if (pendingUploads.get(id) === request) byId('storage-status').textContent = 'Could not read ' + file.name + '.';
+    } finally {
+      if (pendingUploads.get(id) === request) pendingUploads.delete(id);
+    }
+  });
+}
+
+byId('sample').addEventListener('click', () => {
+  pendingUploads.clear();
+  byId('old').value = '/old/about.html\n/services/web-design\n/retired-offer\n/legacy-blog\n/blog-archive';
+  byId('new').value = '/about\n/studio/web-design\n/insights';
+  byId('pairs').value = 'source,target\n/legacy-blog,/blog-archive\n/blog-archive,/insights';
+  run();
+});
+byId('save').addEventListener('click', () => {
+  try {
+    localStorage.setItem(storageKey, JSON.stringify(inputs()));
+    byId('storage-status').textContent = 'Draft saved on this device.';
+  } catch {
+    byId('storage-status').textContent = 'Browser storage is unavailable or full.';
+  }
+});
+byId('reset-draft').addEventListener('click', () => {
+  pendingUploads.clear();
+  byId('mapper').reset();
+  stale();
+  try {
+    localStorage.removeItem(storageKey);
+    byId('storage-status').textContent = 'Inputs and saved draft cleared.';
+  } catch {
+    byId('storage-status').textContent = 'Inputs cleared. Browser storage could not be accessed.';
+  }
+});
+try {
+  const saved = JSON.parse(localStorage.getItem(storageKey));
+  if (saved) {
+    for (const id of inputIds) if (typeof saved[id] === 'string') byId(id).value = saved[id];
+    run();
+    byId('storage-status').textContent = 'Saved draft restored.';
+  }
+} catch {
+  byId('storage-status').textContent = 'Saved draft could not be read.';
+}
+
+for (const button of exportButtons) {
+  button.addEventListener('click', () => {
+    const format = button.dataset.export;
+    const type = format === 'csv' ? 'text/csv' : 'text/plain';
+    const url = URL.createObjectURL(new Blob([exportText(format, currentMap)], { type: type + ';charset=utf-8' }));
+    const link = document.createElement('a');
+    link.href = url;
+    link.download = files[format];
+    document.body.append(link);
+    link.click();
+    link.remove();
+    setTimeout(() => URL.revokeObjectURL(url), 1000);
+    byId('export-status').textContent = 'Downloaded ' + files[format] + '.';
+  });
+}
+</script>
+</body>
+</html>

@@ -1,0 +1,402 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Monthly Website Maintenance &amp; Bookkeeping Retainer Proposal Calculator</title>
+<meta name="description" content="Price a monthly website care or bookkeeping retainer and export an itemized client proposal.">
+<link rel="canonical" href="https://tonyleex86.github.io/everyday-digital-kits/oai-01/agency-retainer-proposal-builder.html">
+<meta property="og:url" content="https://tonyleex86.github.io/everyday-digital-kits/oai-01/agency-retainer-proposal-builder.html">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebApplication",
+  "name": "Monthly Website Maintenance & Bookkeeping Retainer Proposal Calculator",
+  "url": "https://tonyleex86.github.io/everyday-digital-kits/oai-01/agency-retainer-proposal-builder.html",
+  "description": "Price a monthly website care or bookkeeping retainer and export an itemized client proposal.",
+  "applicationCategory": "BusinessApplication",
+  "operatingSystem": "Any",
+  "isAccessibleForFree": true,
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "USD"
+  }
+}
+</script>
+<style>
+  * { box-sizing: border-box; }
+  body { margin: 0; background: #f4f6f2; color: #172c27; font: 1rem/1.5 system-ui, sans-serif; }
+  header { background: #123d34; color: white; padding: 2.5rem 0; }
+  main, .wrap { width: min(72rem, calc(100% - 2rem)); margin: auto; }
+  main { padding: 1.25rem 0 2rem; display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; align-items: start; }
+  h1, h2 { font-family: Georgia, serif; line-height: 1.12; margin: 0 0 .65rem; }
+  h1 { max-width: 29ch; font-size: clamp(2rem, 5vw, 3.4rem); }
+  h3, p { margin: .65rem 0; }
+  section, form { min-width: 0; background: white; border: 1px solid #d6dfd8; border-radius: .8rem; padding: clamp(1rem, 3vw, 1.5rem); }
+  footer { grid-column: 1 / -1; }
+  .fields, .actions, .totals { display: flex; flex-wrap: wrap; gap: .65rem; margin: .75rem 0; }
+  label { display: block; font-weight: 650; min-width: 0; }
+  .fields label { flex: 1 1 11rem; }
+  input, select, textarea, button { font: inherit; color: inherit; }
+  input, select, textarea { display: block; width: 100%; border: 1px solid #778d81; border-radius: .35rem; padding: .45rem; background: #fbfdfb; }
+  textarea { resize: vertical; }
+  button, .cta { display: inline-block; border: 1px solid #225b4d; border-radius: .35rem; padding: .45rem .8rem; background: white; color: #194e41; cursor: pointer; text-decoration: none; }
+  .primary { background: #194e41; color: white; }
+  button:disabled { opacity: .55; cursor: default; }
+  :focus-visible { outline: 3px solid #a44c16; outline-offset: 2px; }
+  .addon { border-bottom: 1px solid #d6dfd8; padding-bottom: .6rem; }
+  .addon label:first-child { flex-basis: 14rem; }
+  .muted { color: #435950; }
+  .totals div { flex: 1 1 9rem; background: #e9f3ed; border-radius: .45rem; padding: .65rem; }
+  .totals strong { display: block; font-size: 1.3rem; }
+  table { width: 100%; border-collapse: collapse; text-align: left; table-layout: fixed; }
+  th, td { border-bottom: 1px solid #d6dfd8; padding: .4rem .2rem; }
+  th:first-child { width: 42%; }
+  th:not(:first-child), td { text-align: right; font-variant-numeric: tabular-nums; }
+  tbody th { font-weight: 500; }
+  #proposal { overflow-wrap: anywhere; }
+  .text { white-space: pre-wrap; }
+  .print-only { display: none; }
+  @media (max-width: 51rem) { main { grid-template-columns: 1fr; } }
+  @media print {
+    body { background: white; color: black; }
+    header, form, footer, .screen-only { display: none !important; }
+    main { display: block; width: auto; padding: 0; }
+    #proposal { border: 0; padding: 0; }
+    .print-only { display: block; }
+    tr, .totals { break-inside: avoid; }
+    h3 { break-after: avoid; }
+  }
+</style>
+</head>
+<body>
+<header><div class="wrap">
+  <h1>Monthly Website Maintenance &amp; Bookkeeping Retainer Proposal Calculator</h1>
+  <p>Build a recurring service quote and draft a client-ready proposal. Your inputs stay in this browser.</p>
+</div></header>
+<main>
+  <form id="builder" aria-labelledby="builder-title">
+    <h2 id="builder-title">Configure your retainer</h2>
+    <div class="fields">
+      <label>Service preset <select id="preset"><option>Web Care Agency</option><option>Monthly Bookkeeping</option></select></label>
+      <label>Tier <select id="tier"><option>Essential</option><option>Growth</option><option>Priority</option></select></label>
+    </div>
+    <p class="muted">Switching the preset or tier loads its sample pricing, scope and add-ons.</p>
+    <div class="fields">
+      <label>Provider <input id="provider" maxlength="120" placeholder="Your agency or practice"></label>
+      <label>Client <input id="client" maxlength="120" placeholder="Client or company name"></label>
+      <label>Currency <select id="currency"><option>USD</option><option>EUR</option><option>GBP</option><option>CAD</option><option>AUD</option><option>CNY</option><option>INR</option></select></label>
+      <label>Base monthly fee <input id="base" type="number" required min="0" max="1000000" step=".01"></label>
+      <label>Included hours per month <input id="hours" type="number" required min="0" max="744" step=".25"></label>
+      <label>Overage per hour <input id="overage" type="number" required min="0" max="1000000" step=".01"></label>
+      <label>Initial response window <input id="response" maxlength="80" required></label>
+      <label>Service hours <input id="availability" maxlength="120" required value="Monday–Friday, 9 am–5 pm in the provider’s local time"></label>
+    </div>
+    <label>Included scope <textarea id="scope" required rows="4" maxlength="2400"></textarea></label>
+    <h3>Monthly add-ons</h3>
+    <div id="addons"></div>
+    <button id="add" type="button">Add a monthly service</button>
+    <div class="actions">
+      <button id="save" type="button" class="primary">Save draft on this device</button>
+      <button id="reset-draft" type="button">Clear saved draft and reset</button>
+    </div>
+    <p id="storage-status" role="status"></p>
+  </form>
+
+  <section id="proposal" aria-labelledby="proposal-title">
+    <h2 id="proposal-title">Retainer proposal</h2>
+    <p id="identity"></p>
+    <p id="validation" role="status"></p>
+    <div id="results">
+      <div class="totals">
+        <div>Monthly fee <strong id="monthly"></strong></div>
+        <div>12-month estimate <strong id="annual"></strong></div>
+      </div>
+      <table aria-label="Itemized recurring fees">
+        <thead><tr><th scope="col">Service</th><th scope="col">Monthly</th><th scope="col">Annual</th></tr></thead>
+        <tbody id="items"></tbody>
+      </table>
+      <p class="muted">Annual fees reflect 12 monthly payments. Taxes and approved overages are billed separately.</p>
+      <h3>Scope summary</h3>
+      <p id="scope-summary" class="text"></p>
+      <div class="print-only">
+        <h3>Agreement terms</h3>
+        <p id="print-terms" class="text"></p>
+      </div>
+      <div class="screen-only">
+        <h3><label for="email">Proposal email</label></h3>
+        <textarea id="email" readonly rows="8"></textarea>
+        <div class="actions"><button type="button" data-copy="email">Copy email</button></div>
+        <h3><label for="terms">Draft agreement terms</label></h3>
+        <textarea id="terms" readonly rows="8"></textarea>
+        <div class="actions"><button type="button" data-copy="terms">Copy terms</button></div>
+        <div class="actions">
+          <button id="print" type="button" class="primary">Print / Save PDF</button>
+          <button type="button" data-format="md">Markdown</button>
+          <button type="button" data-format="json">JSON</button>
+          <button type="button" data-format="csv">CSV</button>
+        </div>
+        <p id="output-status" role="status"></p>
+      </div>
+    </div>
+  </section>
+
+  <footer class="actions">
+    <a class="cta primary" href="https://tonyleex86.gumroad.com/l/oai-01-redesign-kickoff-kit?sku=OAI-01&amp;utm_campaign=OAI-01">Get the OAI-01 Website Redesign Kickoff Kit</a>
+    <a class="cta" href="https://gumroad.com/l/cld-02?sku=CLD-02&amp;utm_source=CLD-02">Get the CLD-02 Catch-Up Bookkeeping Skill Pack</a>
+  </footer>
+</main>
+
+<template id="addon-template">
+  <div class="fields addon">
+    <label>Service name <input data-field="name" required maxlength="120"></label>
+    <label>Monthly fee <input data-field="fee" type="number" required min="0" max="1000000" step=".01"></label>
+    <button type="button">Remove add-on</button>
+  </div>
+</template>
+
+<script>
+"use strict";
+
+const $ = id => document.getElementById(id);
+const form = $("builder");
+const storageKey = "agency-retainer-proposal.v1";
+const fields = ["preset", "tier", "provider", "client", "currency", "base", "hours", "overage", "response", "availability", "scope"];
+const presets = {
+  "Web Care Agency": {
+    Essential: [250, 2, 125, "2 business days", "CMS and plugin updates, uptime monitoring, and backup checks."],
+    Growth: [500, 5, 120, "1 business day", "CMS and plugin updates, uptime monitoring, backup checks, and scheduled content edits."],
+    Priority: [950, 10, 110, "4 business hours", "CMS and plugin updates, uptime monitoring, backup checks, scheduled content edits, and monthly performance review."],
+    addons: [{ name: "Monthly accessibility review", fee: 125 }, { name: "Staging site maintenance", fee: 75 }]
+  },
+  "Monthly Bookkeeping": {
+    Essential: [300, 3, 100, "2 business days", "Transaction categorization, monthly reconciliation of up to two accounts, and a balance sheet and P&L."],
+    Growth: [600, 6, 95, "1 business day", "Transaction categorization, monthly reconciliation of up to four accounts, a balance sheet and P&L, and a monthly review call."],
+    Priority: [1100, 12, 90, "4 business hours", "Transaction categorization, monthly reconciliation of up to six accounts, a monthly review call, and management reporting."],
+    addons: [{ name: "Additional account reconciliation", fee: 75 }, { name: "Monthly cash flow report", fee: 150 }]
+  }
+};
+
+function addAddon({ name = "", fee = 0 } = {}, focus = false) {
+  const row = $("addon-template").content.firstElementChild.cloneNode(true);
+  const nameInput = row.querySelector('[data-field="name"]');
+  nameInput.value = name;
+  row.querySelector('[data-field="fee"]').value = fee;
+  row.querySelector("button").addEventListener("click", () => {
+    row.remove();
+    $("add").focus();
+    update();
+  });
+  $("addons").append(row);
+  if (focus) nameInput.focus();
+}
+
+function loadPreset() {
+  const preset = presets[$("preset").value];
+  const keys = ["base", "hours", "overage", "response", "scope"];
+  keys.forEach((key, index) => { $(key).value = preset[$("tier").value][index]; });
+  $("addons").replaceChildren();
+  preset.addons.forEach(addon => addAddon(addon));
+}
+
+function readDraft() {
+  const draft = Object.fromEntries(fields.map(key => [key, $(key).value.trim()]));
+  draft.addons = Array.from($("addons").children, row => ({
+    name: row.querySelector('[data-field="name"]').value.trim(),
+    fee: row.querySelector('[data-field="fee"]').value
+  }));
+  return draft;
+}
+
+function calculate(draft) {
+  const cents = value => Math.round(Number(value) * 100);
+  const lines = [
+    { name: draft.tier + " base retainer", monthlyCents: cents(draft.base) },
+    ...draft.addons.map(({ name, fee }) => ({ name, monthlyCents: cents(fee) }))
+  ].map(line => ({ ...line, annualCents: line.monthlyCents * 12 }));
+  const monthlyCents = lines.reduce((total, line) => total + line.monthlyCents, 0);
+  const annualCents = monthlyCents * 12;
+  const overageCents = cents(draft.overage);
+  const money = amount => new Intl.NumberFormat("en", { style: "currency", currency: draft.currency, currencyDisplay: "code" }).format(amount / 100);
+  const scopeSummary = [
+    draft.scope,
+    ...(draft.addons.length ? ["Monthly add-ons: " + draft.addons.map(addon => addon.name).join("; ")] : []),
+    "Included time: " + Number(draft.hours) + " hours/month.",
+    "Approved extra time: " + money(overageCents) + " per hour.",
+    "Initial response: within " + draft.response + ". Service hours: " + draft.availability + "."
+  ].join("\n\n");
+  const terms = [
+    "Service. " + (draft.provider || "Provider") + " will deliver the " + draft.tier + " " + draft.preset + " retainer for " + (draft.client || "Client") + ".",
+    scopeSummary,
+    "Fees. The recurring fee is " + money(monthlyCents) + ", invoiced monthly in advance. Applicable taxes are separate.",
+    "Scope changes. Unused hours expire at month-end. The client must approve additional work and estimated charges before the provider starts that work.",
+    "Response. The response window covers initial acknowledgement during service hours. Resolution timing depends on the issue and access to required systems.",
+    "Client responsibilities. Provide timely access, records and approvals needed for delivery.",
+    "Term. Services renew monthly. Either party may end the retainer on 30 days’ written notice."
+  ].join("\n\n");
+  const email = [
+    "Subject: " + draft.tier + " " + draft.preset + " retainer proposal",
+    "Hi " + (draft.client || "there") + ",",
+    "I propose the " + draft.tier + " retainer at " + money(monthlyCents) + " per month (" + money(annualCents) + " over 12 months, before taxes and overages).",
+    lines.map(line => line.name + " — " + money(line.monthlyCents) + "/month").join("\n"),
+    scopeSummary,
+    "Please reply if you’d like to confirm the scope and agree on a start date.",
+    "Thanks,\n" + (draft.provider || "Your service team")
+  ].join("\n\n");
+  return { ...draft, lines, monthlyCents, annualCents, overageCents, scopeSummary, terms, email };
+}
+
+function render() {
+  const draft = readDraft();
+  const requiredText = [draft.scope, draft.response, draft.availability, ...draft.addons.map(addon => addon.name)];
+  const valid = form.checkValidity() && requiredText.every(Boolean);
+  $("results").hidden = !valid;
+  $("validation").textContent = valid ? "" : "Complete all service fields and add-on names with valid amounts to generate the proposal.";
+  $("identity").textContent = [draft.preset + " · " + draft.tier, draft.client && "Prepared for " + draft.client, draft.provider && "Prepared by " + draft.provider].filter(Boolean).join(" | ");
+  if (!valid) return null;
+
+  const proposal = calculate(draft);
+  const formatter = new Intl.NumberFormat("en", { style: "currency", currency: draft.currency, currencyDisplay: "code" });
+  const format = cents => formatter.format(cents / 100);
+  $("monthly").textContent = format(proposal.monthlyCents);
+  $("annual").textContent = format(proposal.annualCents);
+  $("items").replaceChildren(...proposal.lines.map(line => {
+    const row = document.createElement("tr");
+    const heading = document.createElement("th");
+    heading.scope = "row";
+    heading.textContent = line.name;
+    row.append(heading);
+    row.insertCell().textContent = format(line.monthlyCents);
+    row.insertCell().textContent = format(line.annualCents);
+    return row;
+  }));
+  $("scope-summary").textContent = proposal.scopeSummary;
+  $("print-terms").textContent = proposal.terms;
+  $("email").value = proposal.email;
+  $("terms").value = proposal.terms;
+  return proposal;
+}
+
+function update() {
+  $("storage-status").textContent = "Unsaved changes.";
+  $("output-status").textContent = "";
+  render();
+}
+
+function csvCell(value) {
+  let content = String(value);
+  if (typeof value === "string" && /^(?:[\t\r\n]|\s*[=+@-])/.test(content)) content = "'" + content;
+  return '"' + content.replaceAll('"', '""') + '"';
+}
+
+function exportText(proposal, format) {
+  const { currency, client, provider, preset, tier, lines, monthlyCents, annualCents, scopeSummary, terms, email } = proposal;
+  const decimal = cents => (cents / 100).toFixed(2);
+  const feeRows = [...lines, { name: "Total", monthlyCents, annualCents }];
+  if (format === "json") return JSON.stringify(proposal, null, 2);
+  if (format === "csv") {
+    const rows = [
+      ["Service", "Currency", "Monthly", "Annual"],
+      ...feeRows.map(line => [line.name, currency, Number(decimal(line.monthlyCents)), Number(decimal(line.annualCents))]),
+      [], ["Preset", preset], ["Tier", tier], ["Provider", provider], ["Client", client],
+      ["Scope", scopeSummary], ["Agreement terms", terms], ["Proposal email", email]
+    ];
+    return rows.map(row => row.map(csvCell).join(",")).join("\r\n");
+  }
+  const escape = value => value.replace(/[\\`*_{}\[\]()#+.!|<>~&]/g, "\\$&");
+  return [
+    "# Retainer proposal",
+    escape(preset + " · " + tier),
+    "Provider: " + escape(provider || "Provider") + "  \nClient: " + escape(client || "Client"),
+    "| Service | Monthly (" + currency + ") | Annual (" + currency + ") |\n| --- | ---: | ---: |\n" +
+      feeRows.map(line => "| " + escape(line.name) + " | " + decimal(line.monthlyCents) + " | " + decimal(line.annualCents) + " |").join("\n"),
+    "Annual fees reflect 12 monthly payments. Taxes and approved overages are billed separately.",
+    "## Scope summary\n\n" + escape(scopeSummary),
+    "## Agreement terms\n\n" + escape(terms),
+    "## Proposal email\n\n" + escape(email)
+  ].join("\n\n") + "\n";
+}
+
+function restore() {
+  try {
+    const saved = JSON.parse(localStorage.getItem(storageKey));
+    if (!saved) return;
+    for (const key of fields) {
+      const input = $(key);
+      if (typeof saved[key] !== "string") continue;
+      if (input.tagName === "SELECT" && !Array.from(input.options).some(option => option.value === saved[key])) continue;
+      input.value = saved[key];
+    }
+    if (Array.isArray(saved.addons)) {
+      $("addons").replaceChildren();
+      saved.addons.filter(addon => addon && typeof addon.name === "string" && typeof addon.fee === "string")
+        .forEach(addon => addAddon(addon));
+    }
+    $("storage-status").textContent = "Saved draft restored.";
+  } catch {
+    $("storage-status").textContent = "Saved draft could not be restored.";
+  }
+}
+
+form.addEventListener("submit", event => event.preventDefault());
+form.addEventListener("input", event => {
+  if (["preset", "tier"].includes(event.target.id)) loadPreset();
+  update();
+});
+$("add").addEventListener("click", () => { addAddon({}, true); update(); });
+$("save").addEventListener("click", () => {
+  try {
+    localStorage.setItem(storageKey, JSON.stringify(readDraft()));
+    $("storage-status").textContent = "Draft saved on this device.";
+  } catch {
+    $("storage-status").textContent = "Browser storage is unavailable or full.";
+  }
+});
+$("reset-draft").addEventListener("click", () => {
+  form.reset();
+  loadPreset();
+  update();
+  try {
+    localStorage.removeItem(storageKey);
+    $("storage-status").textContent = "Saved draft cleared. Default preset restored.";
+  } catch {
+    $("storage-status").textContent = "Default preset restored. Browser storage could not be cleared.";
+  }
+});
+$("print").addEventListener("click", () => window.print());
+
+document.querySelectorAll("[data-copy]").forEach(button => button.addEventListener("click", async () => {
+  const field = $(button.dataset.copy);
+  try {
+    await navigator.clipboard.writeText(field.value);
+    $("output-status").textContent = "Copied to clipboard.";
+  } catch {
+    field.focus();
+    field.select();
+    $("output-status").textContent = "Text selected. Use your copy shortcut.";
+  }
+}));
+
+document.querySelectorAll("[data-format]").forEach(button => button.addEventListener("click", () => {
+  const proposal = render();
+  if (!proposal) return;
+  const format = button.dataset.format;
+  const type = { md: "text/markdown", json: "application/json", csv: "text/csv" }[format];
+  const url = URL.createObjectURL(new Blob([exportText(proposal, format)], { type: type + ";charset=utf-8" }));
+  const link = document.createElement("a");
+  link.href = url;
+  link.download = "retainer-proposal." + format;
+  document.body.append(link);
+  link.click();
+  link.remove();
+  setTimeout(() => URL.revokeObjectURL(url), 1000);
+  $("output-status").textContent = format.toUpperCase() + " download requested.";
+}));
+
+loadPreset();
+restore();
+render();
+</script>
+</body>
+</html>

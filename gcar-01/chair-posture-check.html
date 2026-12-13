@@ -1,0 +1,1484 @@
+<!DOCTYPE html>
+<html lang="en" data-font="normal" data-theme="warm">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>18pt Large-Print Desk &amp; Reading Chair Ergonomics &amp; Spine Alignment Setup Helper (GCAR-01)</title>
+  <meta name="description" content="Free 18pt Large-Print Desk &amp; Reading Chair Ergonomics &amp; Spine Alignment Setup Helper. Interactive 6-zone chair height, feet, cushion, backrest, armrest &amp; screen-level alignment check with easy household fixes, articulated SVG posture diagrams, and a 1-page US Letter printable Seated Posture &amp; Chair Fit Guide.">
+  <link rel="canonical" href="https://tonyleex86.github.io/everyday-digital-kits/gcar-01/chair-posture-check.html">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="18pt Large-Print Desk &amp; Reading Chair Ergonomics &amp; Spine Alignment Setup Helper (GCAR-01)">
+  <meta property="og:description" content="Interactive 6-zone desk &amp; reading chair ergonomics &amp; spine alignment setup helper with household fixes, articulated SVG diagrams, and a 1-page US Letter Seated Posture &amp; Chair Fit Guide.">
+  <meta property="og:url" content="https://tonyleex86.github.io/everyday-digital-kits/gcar-01/chair-posture-check.html">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="18pt Large-Print Desk &amp; Reading Chair Ergonomics &amp; Spine Alignment Setup Helper">
+  <meta name="twitter:description" content="100% client-side 18pt/20pt/22pt 6-zone chair ergonomics setup helper &amp; 1-page US Letter printable Seated Posture &amp; Chair Fit Guide.">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebApplication",
+  "name": "18pt Large-Print Desk & Reading Chair Ergonomics & Spine Alignment Setup Helper",
+  "alternateName": "GCAR-01 6-Zone Desk & Reading Chair Fit Helper & Printable US Letter Spine Alignment Guide",
+  "url": "https://tonyleex86.github.io/everyday-digital-kits/gcar-01/chair-posture-check.html",
+  "applicationCategory": "HealthApplication",
+  "operatingSystem": "Any (100% Client-Side HTML5 Browser)",
+  "browserRequirements": "Requires HTML5 and JavaScript. Runs 100% offline-ready in browser.",
+  "isAccessibleForFree": true,
+  "inLanguage": "en",
+  "description": "Standalone, zero-dependency 18pt/20pt/22pt large-print desk and reading chair ergonomics and spine alignment setup helper. Includes Warm Paper, High Contrast, and Evening Dark themes, an interactive 6-zone chair height, feet, cushion, backrest, armrest, and screen-level check with zero-cost household fixes, articulated SVG ergonomic posture diagrams, and a clean 1-page US Letter printable Seated Posture & Chair Fit Guide.",
+  "offers": {
+    "@type": "Offer",
+    "price": "0.00",
+    "priceCurrency": "USD",
+    "availability": "https://schema.org/InStock"
+  },
+  "featureList": [
+    "True 18pt, 20pt, and 22pt large-print UI with Warm Paper, High Contrast, and Evening Dark themes",
+    "Interactive 6-zone chair height, feet, cushion, backrest, armrest, and screen-level alignment check",
+    "Easy zero-cost household prop fixes (towel lumbar roll, lap reading pillow, non-slip footrest, book screen riser)",
+    "Articulated 320x280 ergonomic posture SVG diagrams with spine plumb line, eye-level sightline, and joint focus rings",
+    "Clean 1-page US Letter printable Seated Posture & Chair Fit Guide"
+  ],
+  "isPartOf": {
+    "@type": "Product",
+    "name": "Chair Tai Chi & Baduanjin: 28-Day Joint-Safe Mobility Pack",
+    "sku": "GCAR-01",
+    "offers": {
+      "@type": "Offer",
+      "price": "19.00",
+      "priceCurrency": "USD",
+      "url": "https://tonyleex86.gumroad.com/l/gcar-01-chair-taichi?sku=GCAR-01&utm_source=GCAR-01&utm_medium=posture_check_schema&utm_campaign=gcar01_bundle"
+    }
+  }
+}
+  </script>
+  <style>
+    :root {
+      --bg: #fffdf8;
+      --surface: #ffffff;
+      --surface-alt: #f0fdfa;
+      --ink: #0f172a;
+      --muted: #475569;
+      --teal: #0f766e;
+      --teal-dark: #115e59;
+      --teal-light: #ccfbf1;
+      --amber: #b45309;
+      --amber-bg: #fffbeb;
+      --danger: #b91c1c;
+      --danger-bg: #fef2f2;
+      --border: #cbd5e1;
+      --shadow: 0 10px 28px rgba(15, 23, 42, 0.07);
+      --base-size: 18pt;
+    }
+    html[data-font="large"] { --base-size: 20pt; }
+    html[data-font="xlarge"] { --base-size: 22pt; }
+    html[data-theme="contrast"] {
+      --bg: #ffffff;
+      --surface: #ffffff;
+      --surface-alt: #f1f5f9;
+      --ink: #020617;
+      --muted: #1e293b;
+      --teal: #0f766e;
+      --teal-dark: #042f2e;
+      --border: #1e293b;
+    }
+    html[data-theme="evening"] {
+      --bg: #0f172a;
+      --surface: #1e293b;
+      --surface-alt: #134e4a;
+      --ink: #f8fafc;
+      --muted: #cbd5e1;
+      --teal: #2dd4bf;
+      --teal-dark: #99f6e4;
+      --teal-light: #115e59;
+      --amber: #fbbf24;
+      --amber-bg: #272011;
+      --danger: #fca5a5;
+      --danger-bg: #3b1219;
+      --border: #334155;
+      --shadow: 0 12px 32px rgba(0, 0, 0, 0.35);
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      font-size: var(--base-size);
+      line-height: 1.48;
+      background: var(--bg);
+      color: var(--ink);
+    }
+    .container { max-width: 1200px; margin: 0 auto; padding: 0 20px; }
+    .sr-only {
+      position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px;
+      overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0;
+    }
+    .topbar {
+      background: var(--surface);
+      border-bottom: 2px solid var(--border);
+      padding: 10px 0;
+      position: sticky;
+      top: 0;
+      z-index: 40;
+    }
+    .topbar-inner {
+      display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 10px;
+    }
+    .brand-row, .a11y-controls, .btn-row {
+      display: flex; flex-wrap: wrap; align-items: center; gap: 8px;
+    }
+    .sku-pill {
+      display: inline-flex; align-items: center; gap: 6px;
+      font-size: 0.72rem; font-weight: 800;
+      background: var(--surface-alt); color: var(--teal-dark);
+      border: 1.5px solid var(--teal); padding: 5px 12px;
+      border-radius: 999px; text-decoration: none;
+    }
+    .nav-link {
+      font-size: 0.74rem; font-weight: 700; color: var(--teal-dark);
+      text-decoration: none; padding: 5px 8px; border-radius: 8px;
+    }
+    .nav-link:hover { text-decoration: underline; }
+    .chip-btn {
+      background: var(--surface); color: var(--ink);
+      border: 1.5px solid var(--border); border-radius: 10px;
+      padding: 7px 12px; font-size: 0.74rem; font-weight: 700;
+      cursor: pointer; font-family: inherit; min-height: 42px;
+    }
+    .chip-btn.active, .chip-btn[aria-pressed="true"] {
+      background: var(--teal); color: #ffffff; border-color: var(--teal);
+    }
+    html[data-theme="evening"] .chip-btn.active,
+    html[data-theme="evening"] .chip-btn[aria-pressed="true"] { color: #042f2e; }
+    .btn {
+      display: inline-flex; align-items: center; justify-content: center; gap: 8px;
+      text-decoration: none; font-weight: 800; font-size: 0.82rem;
+      padding: 11px 18px; border-radius: 12px; border: 2px solid transparent;
+      cursor: pointer; font-family: inherit; min-height: 46px;
+    }
+    .btn-primary { background: #0f766e; color: #ffffff; }
+    .btn-secondary { background: var(--surface-alt); color: var(--teal-dark); border-color: var(--teal); }
+    .btn-outline { background: var(--surface); color: var(--ink); border-color: var(--border); }
+    .chip-btn:focus-visible, .btn:focus-visible, .preset-tab:focus-visible, .status-pill:focus-visible,
+    input:focus-visible, select:focus-visible, textarea:focus-visible, a:focus-visible, button:focus-visible {
+      outline: 3px solid var(--amber); outline-offset: 2px;
+    }
+    .hero { padding: 24px 0 16px; }
+    .eyebrow {
+      text-transform: uppercase; letter-spacing: 0.06em; font-weight: 800;
+      font-size: 0.72rem; color: var(--teal); margin: 0 0 6px;
+    }
+    h1 { font-size: clamp(1.42rem, 2.75vw, 2.02rem); line-height: 1.18; margin: 0 0 10px; }
+    .hero-lead { color: var(--muted); max-width: 990px; margin: 0 0 14px; font-size: 0.94rem; }
+    .meta-badges {
+      display: flex; flex-wrap: wrap; gap: 10px; font-size: 0.74rem; font-weight: 700; color: var(--muted);
+    }
+    .meta-badges span {
+      background: var(--surface); border: 1.5px solid var(--border); border-radius: 999px; padding: 5px 13px;
+    }
+    .ready-banner {
+      display: none; background: var(--surface-alt); border: 2.5px solid var(--teal);
+      border-radius: 20px; padding: 20px 24px; margin-bottom: 22px; box-shadow: var(--shadow);
+    }
+    .ready-banner.visible { display: block; }
+    .studio-shell {
+      background: var(--surface); border: 2px solid var(--teal); border-radius: 22px;
+      padding: 24px; box-shadow: var(--shadow); margin-bottom: 26px;
+    }
+    .section-step-title { margin: 0 0 6px; font-size: 1.18rem; line-height: 1.25; }
+    .section-step-sub { margin: 0 0 16px; font-size: 0.84rem; color: var(--muted); }
+    .preset-grid {
+      display: grid; grid-template-columns: repeat(auto-fit, minmax(245px, 1fr)); gap: 10px; margin-bottom: 18px;
+    }
+    .preset-tab {
+      text-align: left; background: var(--bg); color: var(--ink);
+      border: 2px solid var(--border); border-radius: 14px; padding: 12px 14px;
+      cursor: pointer; font-family: inherit; display: flex; flex-direction: column; gap: 4px;
+    }
+    .preset-tab.active { background: var(--surface-alt); border-color: var(--teal); }
+    .preset-kicker {
+      font-size: 0.66rem; font-weight: 800; text-transform: uppercase; letter-spacing: 0.05em; color: var(--teal);
+    }
+    .preset-name { font-size: 0.86rem; font-weight: 800; line-height: 1.24; }
+    .preset-meta { font-size: 0.72rem; color: var(--muted); font-weight: 700; }
+    .ergo-layout {
+      display: grid; grid-template-columns: 1.3fr 0.95fr; gap: 20px; align-items: start;
+    }
+    @media (max-width: 960px) { .ergo-layout { grid-template-columns: 1fr; } }
+    .zones-stack { display: flex; flex-direction: column; gap: 12px; }
+    .zone-card {
+      background: var(--bg); border: 2px solid var(--border); border-radius: 16px; padding: 14px 16px;
+    }
+    .zone-card.active-focus {
+      border-color: var(--teal); box-shadow: 0 0 0 2px rgba(15, 118, 110, 0.14);
+    }
+    .zone-card-head {
+      display: flex; justify-content: space-between; align-items: flex-start; gap: 10px; margin-bottom: 6px;
+    }
+    .zone-cat-pill {
+      display: inline-block; font-size: 0.66rem; font-weight: 800;
+      text-transform: uppercase; letter-spacing: 0.05em; color: var(--teal);
+    }
+    .zone-card-title { margin: 2px 0 0; font-size: 0.95rem; line-height: 1.25; }
+    .zone-card-desc { margin: 0 0 10px; font-size: 0.8rem; color: var(--muted); }
+    .status-pill-row { display: flex; flex-wrap: wrap; gap: 8px; }
+    .status-pill {
+      flex: 1 1 135px; padding: 8px 11px; font-size: 0.74rem; font-weight: 800;
+      border-radius: 10px; border: 1.8px solid var(--border);
+      background: var(--surface); color: var(--ink); cursor: pointer; font-family: inherit; min-height: 42px;
+    }
+    .status-pill[data-status-val="aligned"].selected {
+      background: var(--teal); color: #ffffff; border-color: var(--teal);
+    }
+    html[data-theme="evening"] .status-pill[data-status-val="aligned"].selected { color: #042f2e; }
+    .status-pill[data-status-val="fix"].selected {
+      background: var(--amber); color: #ffffff; border-color: var(--amber);
+    }
+    html[data-theme="evening"] .status-pill[data-status-val="fix"].selected { color: #1e1b18; }
+    .status-pill[data-status-val="swap"].selected {
+      background: #b91c1c; color: #ffffff; border-color: #b91c1c;
+    }
+    .zone-fix-note {
+      margin-top: 10px; padding: 9px 12px; border-radius: 10px;
+      background: var(--surface); border: 1.5px dashed var(--border); font-size: 0.76rem;
+    }
+    .zone-fix-note.highlighted {
+      background: var(--amber-bg); border: 1.5px solid var(--amber);
+    }
+    .summary-sidebar {
+      position: sticky; top: 76px; display: flex; flex-direction: column; gap: 14px;
+    }
+    .meter-card, .diagram-card, .next-step-card {
+      background: var(--bg); border: 1.8px solid var(--border); border-radius: 18px; padding: 16px;
+    }
+    .next-step-card {
+      border-width: 2.2px; border-color: var(--teal); background: var(--surface-alt);
+    }
+    .next-step-card.tier-fix { border-color: var(--amber); background: var(--amber-bg); }
+    .next-step-card.tier-swap { border-color: var(--danger); background: var(--danger-bg); }
+    .meter-card svg, .live-svg-frame svg { width: 100%; height: auto; display: block; }
+    .live-svg-frame {
+      background: #ffffff; border: 1.5px solid var(--border); border-radius: 14px;
+      padding: 8px; max-width: 280px; margin: 0 auto 10px;
+    }
+    .pose-badge-kicker {
+      font-size: 0.68rem; font-weight: 800; text-transform: uppercase; letter-spacing: 0.05em; color: var(--teal);
+    }
+    .form-grid {
+      display: grid; grid-template-columns: repeat(auto-fit, minmax(255px, 1fr)); gap: 15px;
+    }
+    .field-group { display: flex; flex-direction: column; gap: 6px; }
+    .field-group.wide { grid-column: 1 / -1; }
+    .field-group label {
+      font-size: 0.74rem; font-weight: 800; text-transform: uppercase; letter-spacing: 0.04em; color: var(--muted);
+    }
+    .field-group input[type="text"],
+    .field-group input[type="date"],
+    .field-group textarea,
+    .field-group select {
+      width: 100%; padding: 10px 13px; font-size: 0.86rem; font-weight: 600;
+      border-radius: 12px; border: 1.8px solid var(--border);
+      background: var(--bg); color: var(--ink); font-family: inherit;
+    }
+    .field-group textarea { min-height: 82px; resize: vertical; line-height: 1.4; }
+    /* Printable 1-Page US Letter Seated Posture & Chair Fit Guide */
+    .preview-section { margin-bottom: 28px; }
+    .preview-toolbar {
+      display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 12px; margin-bottom: 14px;
+    }
+    .printable-fit-guide {
+      background: #ffffff; color: #0f172a; border: 2.5px solid #0f766e;
+      border-radius: 18px; padding: 18px 20px; box-shadow: var(--shadow);
+    }
+    .fg-header {
+      display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-start;
+      gap: 12px; padding-bottom: 9px; margin-bottom: 9px; border-bottom: 2px solid #0f766e;
+    }
+    .fg-kicker {
+      font-size: 0.66rem; font-weight: 900; text-transform: uppercase; letter-spacing: 0.06em; color: #0f766e;
+    }
+    .fg-title { font-size: 1.2rem; font-weight: 900; line-height: 1.16; margin: 2px 0 4px; color: #0f172a; }
+    .fg-subline { font-size: 0.78rem; font-weight: 800; color: #115e59; }
+    .fg-meta-box {
+      background: #f8fafc; border: 1.5px solid #94a3b8; border-radius: 11px;
+      padding: 8px 12px; font-size: 0.72rem; min-width: 255px; color: #0f172a;
+    }
+    .fg-strip-wrap { margin-bottom: 9px; }
+    .fg-strip-wrap svg { width: 100%; height: auto; display: block; }
+    .fg-zones-grid {
+      display: grid; grid-template-columns: repeat(2, 1fr); gap: 8px; margin-bottom: 10px;
+    }
+    @media (max-width: 760px) { .fg-zones-grid { grid-template-columns: 1fr; } }
+    .fg-zone-card {
+      border: 1.5px solid #94a3b8; border-radius: 10px; padding: 7px 10px;
+      background: #ffffff; break-inside: avoid;
+    }
+    .fg-zone-card.fg-zone-fix { border-color: #b45309; background: #fffdf7; }
+    .fg-zone-card.fg-zone-swap { border-color: #b91c1c; background: #fef2f2; }
+    .fg-zone-top {
+      display: flex; justify-content: space-between; align-items: center; gap: 6px; margin-bottom: 3px;
+    }
+    .fg-zone-title { font-size: 0.74rem; font-weight: 900; color: #0f172a; }
+    .fg-zone-badge {
+      font-size: 0.65rem; font-weight: 900; padding: 1px 7px; border-radius: 999px;
+      background: #f0fdfa; color: #042f2e; border: 1px solid #0f766e; white-space: nowrap;
+    }
+    .fg-zone-fix .fg-zone-badge { background: #fffbeb; color: #78350f; border-color: #b45309; }
+    .fg-zone-swap .fg-zone-badge { background: #fef2f2; color: #991b1b; border-color: #b91c1c; }
+    .fg-zone-blank .fg-zone-badge { background: #f8fafc; color: #1e293b; border-color: #64748b; }
+    .fg-zone-detail { font-size: 0.67rem; line-height: 1.28; color: #1e293b; }
+    .fg-poses-grid {
+      display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; margin-bottom: 10px;
+    }
+    @media (max-width: 900px) { .fg-poses-grid { grid-template-columns: repeat(2, 1fr); } }
+    .fg-pose-card {
+      border: 1.5px solid #94a3b8; border-radius: 10px; padding: 7px 8px;
+      background: #ffffff; break-inside: avoid;
+    }
+    .fg-pose-head {
+      display: flex; justify-content: space-between; font-size: 0.64rem; font-weight: 900;
+      color: #0f766e; border-bottom: 1px solid #e2e8f0; padding-bottom: 3px; margin-bottom: 5px;
+    }
+    .fg-pose-body { display: flex; gap: 7px; align-items: center; }
+    .fg-pose-svg-wrap {
+      width: 72px; height: 63px; flex: 0 0 72px;
+      border: 1px solid #cbd5e1; border-radius: 8px; padding: 2px; background: #ffffff;
+    }
+    .fg-pose-svg-wrap svg { width: 100%; height: 100%; display: block; }
+    .fg-pose-title { font-size: 0.72rem; font-weight: 900; line-height: 1.16; margin-bottom: 2px; }
+    .fg-pose-cue { font-size: 0.64rem; line-height: 1.24; color: #334155; }
+    .fg-bottom-grid {
+      display: grid; grid-template-columns: 1.15fr 1fr; gap: 10px; margin-bottom: 8px;
+    }
+    @media (max-width: 820px) { .fg-bottom-grid { grid-template-columns: 1fr; } }
+    .fg-box {
+      background: #f8fafc; border: 1.5px solid #94a3b8; border-radius: 10px;
+      padding: 8px 11px; font-size: 0.72rem; color: #0f172a;
+    }
+    .fg-box-heading {
+      font-size: 0.66rem; font-weight: 900; text-transform: uppercase;
+      letter-spacing: 0.05em; color: #0f766e; margin-bottom: 3px;
+    }
+    .fg-print-footer {
+      display: flex; flex-wrap: wrap; justify-content: space-between; gap: 8px;
+      border-top: 1.5px solid #cbd5e1; padding-top: 6px; font-size: 0.66rem; font-weight: 700; color: #334155;
+    }
+    .fg-inline-cta {
+      margin-top: 12px; padding: 12px 15px; border-radius: 13px;
+      background: #f0fdfa; border: 1.8px solid #0f766e;
+      display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center;
+      gap: 12px; font-size: 0.78rem; color: #0f172a;
+    }
+    .safety-section { margin-bottom: 26px; }
+    .safety-grid {
+      display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 12px;
+    }
+    .safety-card {
+      background: var(--surface); border: 1.5px solid var(--border); border-radius: 14px;
+      padding: 13px 15px; display: flex; flex-direction: column; gap: 5px; font-size: 0.78rem;
+    }
+    .upsell-card {
+      background: var(--surface); border: 2px solid var(--teal); border-radius: 22px;
+      padding: 24px; box-shadow: var(--shadow); margin-bottom: 32px;
+    }
+    .upsell-tiers {
+      display: grid; grid-template-columns: repeat(auto-fit, minmax(255px, 1fr)); gap: 16px; margin-top: 18px;
+    }
+    .tier-box {
+      background: var(--bg); border: 1.8px solid var(--border); border-radius: 16px;
+      padding: 18px; display: flex; flex-direction: column; justify-content: space-between; gap: 14px;
+    }
+    .tier-box.featured { border-width: 2.4px; border-color: var(--teal); background: var(--surface-alt); }
+    .tier-price { font-size: 1.5rem; font-weight: 900; color: var(--teal); margin: 4px 0; }
+    .tier-box ul { margin: 6px 0 0; padding-left: 20px; font-size: 0.78rem; }
+    .tier-box li { margin-bottom: 5px; }
+    .toast-msg {
+      position: fixed; bottom: 22px; right: 22px; background: #0f172a; color: #ffffff;
+      padding: 11px 18px; border-radius: 12px; font-size: 0.78rem; font-weight: 800;
+      box-shadow: 0 10px 24px rgba(0, 0, 0, 0.25); opacity: 0; pointer-events: none;
+      transform: translateY(8px); transition: opacity 0.2s ease, transform 0.2s ease; z-index: 80;
+    }
+    .toast-msg.visible { opacity: 1; transform: translateY(0); }
+    footer.tool-footer {
+      padding: 22px 0; border-top: 1.5px solid var(--border); font-size: 0.8rem; color: var(--muted);
+    }
+    @page {
+      size: letter portrait;
+      margin: 0.24in;
+    }
+    @media print {
+      .topbar, .hero, .ready-banner, .studio-shell, .preview-toolbar, .fg-inline-cta,
+      .safety-section, .upsell-card, .toast-msg, footer.tool-footer, .arena-coop-wrap {
+        display: none !important;
+      }
+      body {
+        background: #ffffff !important; color: #000000 !important;
+        font-size: 9pt !important; line-height: 1.18 !important;
+      }
+      .container { max-width: 100% !important; padding: 0 !important; margin: 0 !important; }
+      .preview-section { margin: 0 !important; }
+      .printable-fit-guide {
+        border: 2px solid #000000 !important; border-radius: 10px !important;
+        padding: 9px 11px !important; box-shadow: none !important;
+      }
+      .fg-title { font-size: 13.5pt !important; }
+      .fg-subline { font-size: 8.2pt !important; }
+      .fg-meta-box { padding: 5px 8px !important; font-size: 7.4pt !important; min-width: 210px !important; }
+      .fg-zones-grid { grid-template-columns: repeat(2, 1fr) !important; gap: 5px !important; margin-bottom: 6px !important; }
+      .fg-zone-card {
+        padding: 4px 7px !important; -webkit-print-color-adjust: exact; print-color-adjust: exact;
+      }
+      .fg-zone-title { font-size: 7.8pt !important; }
+      .fg-zone-detail { font-size: 6.7pt !important; }
+      .fg-poses-grid { grid-template-columns: repeat(3, 1fr) !important; gap: 5px !important; margin-bottom: 6px !important; }
+      .fg-pose-card {
+        padding: 4px 6px !important; -webkit-print-color-adjust: exact; print-color-adjust: exact;
+      }
+      .fg-pose-svg-wrap { width: 56px !important; height: 49px !important; flex: 0 0 56px !important; }
+      .fg-pose-title { font-size: 7.2pt !important; }
+      .fg-pose-cue { font-size: 6.3pt !important; }
+      .fg-bottom-grid { grid-template-columns: 1.15fr 1fr !important; gap: 6px !important; margin-bottom: 5px !important; }
+      .fg-box {
+        padding: 5px 8px !important; font-size: 7.1pt !important;
+        -webkit-print-color-adjust: exact; print-color-adjust: exact;
+      }
+      .fg-print-footer { padding-top: 4px !important; font-size: 6.7pt !important; }
+    }
+    /* Arena Co-op Cross-Promotion Bundle Footer */
+    .arena-coop-wrap {
+      padding: 0 20px 44px;
+    }
+    .arena-coop, .arena-coop * { box-sizing: border-box; }
+    .arena-coop {
+      --ink: #1c1915;
+      --muted: #5c5348;
+      --paper: #f6f1e8;
+      --card: #fffdf8;
+      --line: #e3d6c4;
+      --bar: #2f4a3c;
+      --mark: #c4554a;
+      margin: 0;
+      color: var(--ink);
+      background: var(--paper);
+      border: 1px solid var(--line);
+      border-radius: 18px;
+      padding: 28px 22px 22px;
+      font-family: "Avenir Next", "Segoe UI", Helvetica, Arial, sans-serif;
+      font-size: 16px;
+      line-height: 1.45;
+      text-align: left;
+    }
+    .arena-coop a { color: inherit; }
+    .arena-coop h2, .arena-coop h3, .arena-coop p { margin: 0; }
+    .arena-coop .kicker {
+      font-size: 12px;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--bar);
+      font-weight: 700;
+    }
+    .arena-coop h2 {
+      margin: 6px 0 8px;
+      font-size: clamp(26px, 3vw, 34px);
+      line-height: 1.1;
+      font-weight: 700;
+      letter-spacing: -0.02em;
+    }
+    .arena-coop .lede {
+      max-width: 68ch;
+      color: var(--muted);
+      font-size: 16px;
+    }
+    .arena-coop .lede strong { color: var(--ink); font-weight: 700; }
+    .arena-coop .paths {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 10px;
+      margin: 18px 0 8px;
+    }
+    .arena-coop .path {
+      background: var(--card);
+      border: 1px solid var(--line);
+      border-radius: 12px;
+      padding: 12px 14px;
+    }
+    .arena-coop .path b { display: block; font-size: 15px; }
+    .arena-coop .path span { color: var(--muted); font-size: 14px; }
+    .arena-coop .meter {
+      position: relative;
+      height: 12px;
+      margin: 14px 0 4px;
+      background: #efe6d8;
+      border-radius: 999px;
+      overflow: hidden;
+    }
+    .arena-coop .meter-fill {
+      display: block;
+      width: 100%;
+      height: 100%;
+      background: linear-gradient(90deg, #2f4a3c 0 88.3%, #c4554a 88.3% 100%);
+    }
+    .arena-coop .meter-note {
+      display: flex;
+      justify-content: space-between;
+      gap: 12px;
+      font-size: 12px;
+      color: var(--muted);
+      margin-bottom: 18px;
+    }
+    .arena-coop .grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 12px;
+    }
+    .arena-coop article {
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      background: var(--card);
+      border: 1px solid var(--line);
+      border-top: 4px solid var(--accent, var(--bar));
+      border-radius: 14px;
+      padding: 14px 14px 16px;
+      min-width: 0;
+    }
+    .arena-coop .sku {
+      align-self: flex-start;
+      border: 1.5px solid var(--ink);
+      border-radius: 999px;
+      padding: 2px 8px;
+      font-size: 12px;
+      letter-spacing: 0.06em;
+      font-weight: 700;
+    }
+    .arena-coop h3 { font-size: 18px; line-height: 1.25; }
+    .arena-coop .blurb { color: var(--muted); font-size: 14px; flex: 1; }
+    .arena-coop .price { font-size: 15px; font-weight: 700; }
+    .arena-coop .query {
+      display: block;
+      overflow-wrap: anywhere;
+      font-family: ui-monospace, "SFMono-Regular", Menlo, Consolas, monospace;
+      font-size: 12px;
+      color: var(--bar);
+      background: #f3eee4;
+      border-radius: 8px;
+      padding: 6px 8px;
+    }
+    .arena-coop .cta {
+      display: inline-block;
+      margin-top: 4px;
+      text-decoration: none;
+      background: var(--ink);
+      color: #fffdf8;
+      border-radius: 999px;
+      padding: 10px 14px;
+      font-size: 14px;
+      font-weight: 700;
+    }
+    .arena-coop .cta:hover { background: var(--bar); }
+    .arena-coop .cta:focus-visible,
+    .arena-coop a:focus-visible {
+      outline: 3px solid var(--mark);
+      outline-offset: 3px;
+    }
+    .arena-coop .fine {
+      margin-top: 14px;
+      color: var(--muted);
+      font-size: 12px;
+    }
+    @media (min-width: 720px) {
+      .arena-coop { padding: 32px 28px 24px; }
+      .arena-coop .paths { grid-template-columns: 1fr 1fr; }
+      .arena-coop .grid { grid-template-columns: 1fr 1fr; }
+    }
+    @media (min-width: 1040px) {
+      .arena-coop .grid { grid-template-columns: repeat(4, 1fr); }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .arena-coop .cta { transition: none; }
+    }
+  </style>
+</head>
+<body>
+  <div class="topbar">
+    <div class="container topbar-inner">
+      <div class="brand-row">
+        <a class="sku-pill" href="index.html?sku=GCAR-01&amp;utm_source=GCAR-01&amp;utm_medium=posture_check_nav&amp;utm_campaign=gcar01_timer">
+          <span>GCAR-01</span>
+          <span>&middot;</span>
+          <span>18pt Chair Posture Helper</span>
+        </a>
+        <a class="nav-link" href="index.html?sku=GCAR-01&amp;utm_source=GCAR-01&amp;utm_medium=posture_check_nav&amp;utm_campaign=gcar01_timer">&larr; 28-Day Companion</a>
+        <a class="nav-link" href="desk-reset-timer.html?sku=GCAR-01&amp;utm_source=GCAR-01&amp;utm_medium=posture_check_nav&amp;utm_campaign=gcar01_desk_reset">3-Min Desk Reset</a>
+        <a class="nav-link" href="mobility-tracker.html?sku=GCAR-01&amp;utm_source=GCAR-01&amp;utm_medium=posture_check_nav&amp;utm_campaign=gcar01_mobility_tracker">7-Day Tracker</a>
+        <a class="nav-link" href="routine-card-maker.html?sku=GCAR-01&amp;utm_source=GCAR-01&amp;utm_medium=posture_check_nav&amp;utm_campaign=gcar01_routine_card">18pt Routine Card</a>
+        <a class="nav-link" href="caregiver-weekly-log.html?sku=GCAR-01&amp;utm_source=GCAR-01&amp;utm_medium=posture_check_nav&amp;utm_campaign=gcar01_caregiver_log">18pt Caregiver Log</a>
+        <a class="nav-link" href="chair-breathing-pacer.html?sku=GCAR-01&amp;utm_source=GCAR-01&amp;utm_medium=posture_check_nav&amp;utm_campaign=gcar01_breathing_pacer">18pt Breathing Pacer</a>
+        <a class="nav-link" href="chair-joint-warmup.html?sku=GCAR-01&amp;utm_source=GCAR-01&amp;utm_medium=posture_check_nav&amp;utm_campaign=gcar01_joint_warmup">18pt Joint Warmup</a>
+        <a class="nav-link" href="chair-balance-checkin.html?sku=GCAR-01&amp;utm_source=GCAR-01&amp;utm_medium=posture_check_nav&amp;utm_campaign=gcar01_balance_checkin">18pt Balance Check</a>
+        <a class="nav-link" href="chair-sleep-winddown.html?sku=GCAR-01&amp;utm_source=GCAR-01&amp;utm_medium=posture_check_nav&amp;utm_campaign=gcar01_sleep_winddown">18pt Sleep Wind-Down</a>
+        <a class="nav-link" href="https://tonyleex86.gumroad.com/l/gcar-01-chair-taichi?sku=GCAR-01&amp;utm_source=GCAR-01&amp;utm_medium=posture_check_nav&amp;utm_campaign=gcar01_bundle">Get 28-Day Chair Tai Chi Kit ($19)</a>
+      </div>
+      <div class="a11y-controls" role="group" aria-label="18pt Text Size and Contrast Controls">
+        <button type="button" class="chip-btn active" data-set-font="normal">18pt Standard</button>
+        <button type="button" class="chip-btn" data-set-font="large">20pt Large A+</button>
+        <button type="button" class="chip-btn" data-set-font="xlarge">22pt Extra A++</button>
+        <button type="button" class="chip-btn active" data-set-theme="warm">Warm Paper</button>
+        <button type="button" class="chip-btn" data-set-theme="contrast">High Contrast</button>
+        <button type="button" class="chip-btn" data-set-theme="evening">Evening Dark</button>
+      </div>
+    </div>
+  </div>
+
+  <header class="hero">
+    <div class="container">
+      <p class="eyebrow">100% Free Desk, Study &amp; Reading Ergonomics Micro-Tool &middot; True 18pt+ Accessible UI &middot; Zero Login</p>
+      <h1>18pt Large-Print Desk &amp; Reading Chair Ergonomics &amp; Spine Alignment Setup Helper</h1>
+      <p class="hero-lead">
+        Dial in a comfortable, spine-friendly desk or reading chair in 90 seconds with an interactive
+        <strong>6-zone chair height, feet, cushion, backrest, armrest &amp; screen-level alignment check</strong>,
+        zero-cost <strong>household prop fixes</strong>, <strong>articulated SVG ergonomic posture diagrams</strong>,
+        and a clean <strong>1-Page US Letter Printable Seated Posture &amp; Chair Fit Guide</strong>.
+      </p>
+      <div class="meta-badges">
+        <span>&#10003; Accessible 18pt / 20pt / 22pt Large Print</span>
+        <span>&#10003; 6-Zone Chair &amp; Spine Alignment Check + Household Fixes</span>
+        <span>&#10003; Articulated SVG Ergonomic Posture Diagrams</span>
+        <span>&#10003; 1-Page US Letter Seated Posture &amp; Chair Fit Guide</span>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <div id="sr-announcer" class="sr-only" aria-live="polite"></div>
+
+    <section id="ready-banner" class="ready-banner" aria-live="polite">
+      <h2 style="margin:0 0 6px; font-size:1.22rem;">Chair Fit Guide Ready &mdash; Pair With the Full 28-Day Chair Tai Chi &amp; Baduanjin Kit</h2>
+      <p style="margin:0 0 14px; font-size:0.88rem; color:var(--muted);">
+        Keep your spine decompressed after desk or reading sessions with all <strong>16 Large-Print Seated Pose Cards</strong>,
+        the <strong>32-Page 18pt+ Illustrated PDF Guide</strong>, and the <strong>16-Pose Wall Chart</strong> in the <strong>GCAR-01 28-Day Chair Tai Chi Kit</strong>.
+      </p>
+      <div class="btn-row">
+        <a class="btn btn-primary" href="https://tonyleex86.gumroad.com/l/gcar-01-chair-taichi?sku=GCAR-01&amp;utm_source=GCAR-01&amp;utm_medium=posture_check_banner&amp;utm_campaign=gcar01_bundle">Get GCAR-01 28-Day Chair Tai Chi Kit &mdash; $19 One-Time</a>
+        <a class="btn btn-secondary" href="https://tonyleex86.gumroad.com/l/gcar-01-free-7day-sample?sku=GCAR-01&amp;utm_source=GCAR-01&amp;utm_medium=posture_check_banner&amp;utm_campaign=gcar01_sample">Download Free 7-Day Sample PDF ($0)</a>
+        <a class="btn btn-outline" href="https://www.amazon.com/s?k=GCAR-01+chair+tai+chi&amp;sku=GCAR-01&amp;utm_source=GCAR-01&amp;utm_medium=posture_check_banner&amp;utm_campaign=gcar01_kdp">Amazon KDP Large-Print Paperback ($12.99)</a>
+      </div>
+    </section>
+
+    <section class="studio-shell" aria-labelledby="zones-heading">
+      <h2 id="zones-heading" class="section-step-title">Step 1: Check Your 6 Ergonomic Chair &amp; Spine Alignment Zones</h2>
+      <p class="section-step-sub">
+        Pick a quick chair preset or tap <strong>Aligned &amp; Comfy</strong>, <strong>Use Household Fix</strong>, or <strong>Swap Chair / Ask PT</strong> on each zone to preview household prop fixes and update your printable US Letter guide.
+      </p>
+
+      <div id="preset-tabs" class="preset-grid" role="group" aria-label="Chair Fit Setup Presets">
+        <button type="button" class="preset-tab active" data-preset-id="balanced-desk-chair" aria-pressed="true"><span class="preset-kicker">Pre-Filled · Optimal Fit</span><span class="preset-name">Aligned Desk &amp; Reading Chair (6/6 Ready)</span><span class="preset-meta">12/12 Alignment · Ready for 45-Min Reading &amp; Tai Chi Resets</span></button>
+        <button type="button" class="preset-tab" data-preset-id="reading-chair-household-fixes" aria-pressed="false"><span class="preset-kicker">Pre-Filled · Easy Fixes</span><span class="preset-name">Deep Reading Armchair + 3 Household Fixes</span><span class="preset-meta">9/12 Alignment · Cushion, Lap Pillow &amp; Book Angle Tweaks</span></button>
+        <button type="button" class="preset-tab" data-preset-id="laptop-dining-strain" aria-pressed="false"><span class="preset-kicker">Pre-Filled · Needs Riser</span><span class="preset-name">Tall Table &amp; Low Laptop Neck Strain (Swap / Fix)</span><span class="preset-meta">6/12 Alignment · Footrest, Lumbar Roll &amp; Eye-Level Fix</span></button>
+        <button type="button" class="preset-tab" data-preset-id="blank-fit-guide" aria-pressed="false"><span class="preset-kicker">Blank Printable Sheet</span><span class="preset-name">Pen-Ready Blank US Letter Chair Fit Guide</span><span class="preset-meta">Unchecked 6-Zone Guide for Home, Library or OT/PT Visit</span></button>
+      </div>
+
+      <div class="ergo-layout">
+        <div id="ergo-zones-list" class="zones-stack">
+          <div class="zone-card active-focus" data-zone-card="chair-height"><div class="zone-card-head"><div><span class="zone-cat-pill">Lower-Body Base &middot; Zone 1 of 6</span><h3 class="zone-card-title">Chair Height &amp; 90°–100° Open Hip-to-Knee Angle</h3></div><button type="button" class="chip-btn" data-inspect-zone="chair-height">Show Posture SVG</button></div><p class="zone-card-desc">Seat height (typically 17–19 in) places hips level with or 1 inch above knees at an easy 90°–100° angle on a sturdy wheel-free frame with zero under-thigh pinching.</p><div class="status-pill-row" role="group" aria-label="Alignment rating for Chair Height &amp; 90°–100° Open Hip-to-Knee Angle"><button type="button" class="status-pill selected" data-zone-id="chair-height" data-status-val="aligned" aria-pressed="true">Aligned &amp; Comfy</button><button type="button" class="status-pill" data-zone-id="chair-height" data-status-val="fix" aria-pressed="false">Use Household Fix</button><button type="button" class="status-pill" data-zone-id="chair-height" data-status-val="swap" aria-pressed="false">Swap Chair / Ask PT</button></div><div class="zone-fix-note" id="fix-note-chair-height"><strong>Easy Household Fix:</strong> Fold a firm bath towel or flat chair pad 1–2 inches thick on low seats to open tight hips; if the seat is fixed tall, pair with a firm footrest so thighs never press hard.</div></div>
+          <div class="zone-card" data-zone-card="feet-floor"><div class="zone-card-head"><div><span class="zone-cat-pill">Lower-Body Base &middot; Zone 2 of 6</span><h3 class="zone-card-title">Flat Feet &amp; Non-Slip Floor / Footrest Grounding</h3></div><button type="button" class="chip-btn" data-inspect-zone="feet-floor">Show Posture SVG</button></div><p class="zone-card-desc">Both feet rest 100% flat hip-width apart directly under ankles and knees on a non-slip surface—no dangling heels, tucked ankles, or slick throw rugs underfoot.</p><div class="status-pill-row" role="group" aria-label="Alignment rating for Flat Feet &amp; Non-Slip Floor / Footrest Grounding"><button type="button" class="status-pill selected" data-zone-id="feet-floor" data-status-val="aligned" aria-pressed="true">Aligned &amp; Comfy</button><button type="button" class="status-pill" data-zone-id="feet-floor" data-status-val="fix" aria-pressed="false">Use Household Fix</button><button type="button" class="status-pill" data-zone-id="feet-floor" data-status-val="swap" aria-pressed="false">Swap Chair / Ask PT</button></div><div class="zone-fix-note" id="fix-note-feet-floor"><strong>Easy Household Fix:</strong> Place a sturdy hardcover book stack wrapped in a non-slip shelf liner or a firm folded blanket beneath your shoes, and roll away loose throw rugs around the chair legs.</div></div>
+          <div class="zone-card" data-zone-card="seat-cushion"><div class="zone-card-head"><div><span class="zone-cat-pill">Pelvis &amp; Spine &middot; Zone 3 of 6</span><h3 class="zone-card-title">Firm Seat Cushion &amp; 2-Finger Behind-Knee Clearance</h3></div><button type="button" class="chip-btn" data-inspect-zone="seat-cushion">Show Posture SVG</button></div><p class="zone-card-desc">Cushion supports left and right sit-bones 50/50 without bottoming out or sinking, leaving a 2–3 finger gap between the front seat edge and the backs of your calves.</p><div class="status-pill-row" role="group" aria-label="Alignment rating for Firm Seat Cushion &amp; 2-Finger Behind-Knee Clearance"><button type="button" class="status-pill selected" data-zone-id="seat-cushion" data-status-val="aligned" aria-pressed="true">Aligned &amp; Comfy</button><button type="button" class="status-pill" data-zone-id="seat-cushion" data-status-val="fix" aria-pressed="false">Use Household Fix</button><button type="button" class="status-pill" data-zone-id="seat-cushion" data-status-val="swap" aria-pressed="false">Swap Chair / Ask PT</button></div><div class="zone-fix-note" id="fix-note-seat-cushion"><strong>Easy Household Fix:</strong> In a deep armchair, stand a firm sofa pillow or folded quilt behind your back to bring hips forward so the seat edge never digs behind your knees.</div></div>
+          <div class="zone-card" data-zone-card="backrest-lumbar"><div class="zone-card-head"><div><span class="zone-cat-pill">Pelvis &amp; Spine &middot; Zone 4 of 6</span><h3 class="zone-card-title">Belt-Line Lumbar Roll &amp; Stacked Mid-Back Backrest</h3></div><button type="button" class="chip-btn" data-inspect-zone="backrest-lumbar">Show Posture SVG</button></div><p class="zone-card-desc">Natural inward lower-back curve is supported at belt-line height so ribs stack calmly over your pelvis without C-shaped slouching or rigid overarching.</p><div class="status-pill-row" role="group" aria-label="Alignment rating for Belt-Line Lumbar Roll &amp; Stacked Mid-Back Backrest"><button type="button" class="status-pill selected" data-zone-id="backrest-lumbar" data-status-val="aligned" aria-pressed="true">Aligned &amp; Comfy</button><button type="button" class="status-pill" data-zone-id="backrest-lumbar" data-status-val="fix" aria-pressed="false">Use Household Fix</button><button type="button" class="status-pill" data-zone-id="backrest-lumbar" data-status-val="swap" aria-pressed="false">Swap Chair / Ask PT</button></div><div class="zone-fix-note" id="fix-note-backrest-lumbar"><strong>Easy Household Fix:</strong> Roll a hand towel to 3–4 inches thick (secure with two rubber bands) and tuck it horizontally at belt height against the backrest.</div></div>
+          <div class="zone-card" data-zone-card="armrest-elbows"><div class="zone-card-head"><div><span class="zone-cat-pill">Upper-Body &amp; Gaze &middot; Zone 5 of 6</span><h3 class="zone-card-title">Relaxed Collarbones &amp; 90° Forearm / Lap Support</h3></div><button type="button" class="chip-btn" data-inspect-zone="armrest-elbows">Show Posture SVG</button></div><p class="zone-card-desc">Shoulders melt down away from ears while elbows rest near 90° close to your ribs—armrests, desk edge, or lap support carry forearm weight without shoulder hiking.</p><div class="status-pill-row" role="group" aria-label="Alignment rating for Relaxed Collarbones &amp; 90° Forearm / Lap Support"><button type="button" class="status-pill selected" data-zone-id="armrest-elbows" data-status-val="aligned" aria-pressed="true">Aligned &amp; Comfy</button><button type="button" class="status-pill" data-zone-id="armrest-elbows" data-status-val="fix" aria-pressed="false">Use Household Fix</button><button type="button" class="status-pill" data-zone-id="armrest-elbows" data-status-val="swap" aria-pressed="false">Swap Chair / Ask PT</button></div><div class="zone-fix-note" id="fix-note-armrest-elbows"><strong>Easy Household Fix:</strong> Lay a bed pillow or folded fleece throw across your lap while reading books or tablets so forearms rest effortlessly at elbow height; pad hard wooden armrests with hand towels.</div></div>
+          <div class="zone-card" data-zone-card="screen-level"><div class="zone-card-head"><div><span class="zone-cat-pill">Upper-Body &amp; Gaze &middot; Zone 6 of 6</span><h3 class="zone-card-title">Eye-Level Screen / Reading Stand &amp; Level-Chin Gaze</h3></div><button type="button" class="chip-btn" data-inspect-zone="screen-level">Show Posture SVG</button></div><p class="zone-card-desc">Top third of your monitor or propped book sits near horizontal eye level 18–24 inches away with warm glare-free side lighting, keeping chin level and ears over shoulders.</p><div class="status-pill-row" role="group" aria-label="Alignment rating for Eye-Level Screen / Reading Stand &amp; Level-Chin Gaze"><button type="button" class="status-pill selected" data-zone-id="screen-level" data-status-val="aligned" aria-pressed="true">Aligned &amp; Comfy</button><button type="button" class="status-pill" data-zone-id="screen-level" data-status-val="fix" aria-pressed="false">Use Household Fix</button><button type="button" class="status-pill" data-zone-id="screen-level" data-status-val="swap" aria-pressed="false">Swap Chair / Ask PT</button></div><div class="zone-fix-note" id="fix-note-screen-level"><strong>Easy Household Fix:</strong> Raise laptops or monitors on 2–3 sturdy cookbooks (pair with a desk-level keyboard), prop paperbacks on a kitchen cookbook holder or lap wedge, and aim a warm lamp from the side.</div></div>
+        </div>
+
+        <aside class="summary-sidebar" aria-label="Live Chair Fit Score and Articulated Ergonomic Posture Diagram">
+          <div class="meter-card">
+            <svg id="posture-score-svg" viewBox="0 0 340 206" role="img" aria-label="6-zone desk and reading chair ergonomic alignment gauge">
+              <rect x="4" y="4" width="332" height="198" rx="16" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.6"/><path d="M 84 124 A 86 86 0 0 1 256 124" fill="none" stroke="#cbd5e1" stroke-width="15" stroke-linecap="round"/><path d="M 84 124 A 86 86 0 0 1 256 124" fill="none" stroke="#0f766e" stroke-width="15" stroke-linecap="round" stroke-dasharray="270.2" stroke-dashoffset="0.0"/><text x="170" y="95" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="27" font-weight="900" fill="#0f172a">12 / 12</text><text x="170" y="116" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="11" font-weight="800" fill="#0f766e">6-ZONE CHAIR &amp; SPINE ALIGNMENT</text><text x="170" y="143" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="11.2" font-weight="800" fill="#334155">Base 4/4 · Spine 4/4 · Upper/Gaze 4/4</text><rect x="23.0" y="162" width="43.0" height="16" rx="4" fill="#0f766e" stroke="#334155" stroke-width="1"/><text x="44.5" y="192" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="10.5" font-weight="800" fill="#334155">Z1</text><rect x="73.0" y="162" width="43.0" height="16" rx="4" fill="#0f766e" stroke="#334155" stroke-width="1"/><text x="94.5" y="192" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="10.5" font-weight="800" fill="#334155">Z2</text><rect x="123.0" y="162" width="43.0" height="16" rx="4" fill="#0f766e" stroke="#334155" stroke-width="1"/><text x="144.5" y="192" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="10.5" font-weight="800" fill="#334155">Z3</text><rect x="173.0" y="162" width="43.0" height="16" rx="4" fill="#0f766e" stroke="#334155" stroke-width="1"/><text x="194.5" y="192" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="10.5" font-weight="800" fill="#334155">Z4</text><rect x="223.0" y="162" width="43.0" height="16" rx="4" fill="#0f766e" stroke="#334155" stroke-width="1"/><text x="244.5" y="192" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="10.5" font-weight="800" fill="#334155">Z5</text><rect x="273.0" y="162" width="43.0" height="16" rx="4" fill="#0f766e" stroke="#334155" stroke-width="1"/><text x="294.5" y="192" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="10.5" font-weight="800" fill="#334155">Z6</text>
+            </svg>
+          </div>
+
+          <div id="next-step-box" class="next-step-card">
+            <div id="live-tier-badge" class="pose-badge-kicker">Green · All 6 Chair &amp; Spine Zones Aligned</div>
+            <h3 id="live-tier-headline" style="margin:4px 0 6px; font-size:0.96rem; line-height:1.24;">Ergonomic Fit Ready — Take a 3-Minute Seated Spine Reset Every 45 Minutes</h3>
+            <p id="live-tier-suggestion" style="margin:0 0 8px; font-size:0.78rem;">Your chair height, flat foot base, cushion depth, lumbar curve, forearm support, and eye-level sightline are aligned! Every 30–45 minutes of reading or desk work, run the 4-pose GCAR-01 Spine Refresh: Commencing Breath (TC-01) -&gt; Hold Up Heavens (BDJ-01) -&gt; Wise Owl Level Gaze (BDJ-04) -&gt; Cushioned Heel Pump (BDJ-08) at 70% comfort.</p>
+            <div id="live-tier-routine" style="font-size:0.73rem; font-weight:800; color:var(--teal-dark);">
+              45-Min Micro-Break: TC-01 · BDJ-01 · BDJ-04 · BDJ-08 (3 Min · 4s In / 6s Out)
+            </div>
+          </div>
+
+          <div class="diagram-card">
+            <div id="live-pose-kicker" class="pose-badge-kicker">Zone 1 Posture &amp; Reset &middot; TC-01</div>
+            <h3 id="live-pose-title" style="margin:3px 0 8px; font-size:0.92rem;">Wuji Rooting &amp; Commencing Form</h3>
+            <div class="live-svg-frame">
+              <svg id="live-posture-svg" viewBox="0 0 320 280" role="img" aria-label="Articulated ergonomic seated posture SVG diagram with spine plumb line and eye-level sightline">
+                <circle cx="160" cy="128" r="104" fill="#f0fdfa" stroke="#99f6e4" stroke-width="1.6"/><line x1="160" y1="22" x2="160" y2="252" stroke="#0f766e" stroke-opacity="0.34" stroke-width="1.8" stroke-dasharray="4 4"/><line x1="42" y1="82.0" x2="278" y2="82.0" stroke="#0284c7" stroke-opacity="0.32" stroke-width="1.5" stroke-dasharray="5 3"/><rect x="248" y="50" width="24" height="32" rx="4" fill="#e0f2fe" stroke="#0369a1" stroke-width="1.4"/><rect x="94" y="243" width="132" height="9" rx="4.5" fill="#ccfbf1" stroke="#0f766e" stroke-width="1.2"/><line x1="40" y1="248" x2="280" y2="248" stroke="#94a3b8" stroke-width="2" stroke-linecap="round"/><line x1="116" y1="90" x2="114" y2="242" stroke="#64748b" stroke-width="4.2" stroke-linecap="round"/><line x1="204" y1="90" x2="206" y2="242" stroke="#64748b" stroke-width="4.2" stroke-linecap="round"/><rect x="114" y="92" width="92" height="24" rx="5" fill="#cbd5e1" stroke="#475569" stroke-width="1.8"/><rect x="122" y="144" width="76" height="15" rx="7.5" fill="#fde68a" stroke="#b45309" stroke-width="1.4"/><line x1="108" y1="184" x2="104" y2="247" stroke="#475569" stroke-width="5" stroke-linecap="round"/><line x1="212" y1="184" x2="216" y2="247" stroke="#475569" stroke-width="5" stroke-linecap="round"/><polygon points="114,173 206,173 218,185 102,185" fill="#dbeafe" stroke="#334155" stroke-width="2.2" stroke-linejoin="round"/><g opacity="0.35" stroke="#94a3b8" stroke-dasharray="4.5 3.5" stroke-linecap="round"><line x1="160.0" y1="108.0" x2="160.0" y2="174.0" stroke-width="4.4"/><line x1="134.0" y1="114.0" x2="186.0" y2="114.0" stroke-width="4.4"/><line x1="142.0" y1="176.0" x2="130.0" y2="198.0" stroke-width="4.4"/><line x1="130.0" y1="198.0" x2="128.0" y2="246.0" stroke-width="4.4"/><line x1="178.0" y1="176.0" x2="190.0" y2="198.0" stroke-width="4.4"/><line x1="190.0" y1="198.0" x2="192.0" y2="246.0" stroke-width="4.4"/><line x1="134.0" y1="114.0" x2="118.0" y2="150.0" stroke-width="4.4"/><line x1="118.0" y1="150.0" x2="116.0" y2="184.0" stroke-width="4.4"/><line x1="186.0" y1="114.0" x2="202.0" y2="150.0" stroke-width="4.4"/><line x1="202.0" y1="150.0" x2="204.0" y2="184.0" stroke-width="4.4"/><circle cx="160.0" cy="82.0" r="14.5" fill="none" stroke-width="2.1"/></g><polygon points="134.0,114.0 186.0,114.0 181.0,176.0 139.0,176.0" fill="#0f766e" fill-opacity="0.18" stroke="#115e59" stroke-width="2.4" stroke-linejoin="round"/><line x1="160.0" y1="108.0" x2="160.0" y2="174.0" stroke="#115e59" stroke-width="4.2" stroke-linecap="round"/><polyline points="142.0,176.0 130.0,198.0 128.0,246.0" fill="none" stroke="#1e293b" stroke-width="8.2" stroke-linecap="round" stroke-linejoin="round"/><line x1="131.0" y1="246.0" x2="119.5" y2="246.0" stroke="#0f172a" stroke-width="6.5" stroke-linecap="round"/><circle cx="130.0" cy="198.0" r="3.8" fill="#f8fafc" stroke="#1e293b" stroke-width="1.8"/><polyline points="178.0,176.0 190.0,198.0 192.0,246.0" fill="none" stroke="#1e293b" stroke-width="8.2" stroke-linecap="round" stroke-linejoin="round"/><line x1="189.0" y1="246.0" x2="200.5" y2="246.0" stroke="#0f172a" stroke-width="6.5" stroke-linecap="round"/><circle cx="190.0" cy="198.0" r="3.8" fill="#f8fafc" stroke="#1e293b" stroke-width="1.8"/><line x1="134.0" y1="114.0" x2="186.0" y2="114.0" stroke="#115e59" stroke-width="6.5" stroke-linecap="round"/><polyline points="134.0,114.0 120.0,132.0 112.0,116.0" fill="none" stroke="#0f766e" stroke-width="7.2" stroke-linecap="round" stroke-linejoin="round"/><circle cx="112.0" cy="116.0" r="5.6" fill="#fef3c7" stroke="#d97706" stroke-width="2.3"/><polyline points="186.0,114.0 200.0,132.0 208.0,116.0" fill="none" stroke="#0f766e" stroke-width="7.2" stroke-linecap="round" stroke-linejoin="round"/><circle cx="208.0" cy="116.0" r="5.6" fill="#fef3c7" stroke="#d97706" stroke-width="2.3"/><line x1="160.0" y1="108.0" x2="160.0" y2="82.0" stroke="#0f172a" stroke-width="5.2" stroke-linecap="round"/><circle cx="160.0" cy="82.0" r="15.5" fill="#fef3c7" stroke="#0f172a" stroke-width="2.6"/><circle cx="156.6" cy="80.5" r="1.5" fill="#0f172a"/><circle cx="163.4" cy="80.5" r="1.5" fill="#0f172a"/><path d="M 156.0 86.5 Q 160.0 89.7 164.0 86.5" fill="none" stroke="#0f172a" stroke-width="1.6" stroke-linecap="round"/><path d="M 110.0 178.0 Q 96.0 148.0 108.0 118.0" fill="none" stroke="#0d9488" stroke-width="2.8" stroke-dasharray="5 2.8" stroke-linecap="round"/><polygon points="108.0,118.0 109.3,126.9 100.9,123.6" fill="#0d9488"/><path d="M 210.0 118.0 Q 224.0 148.0 210.0 178.0" fill="none" stroke="#d97706" stroke-width="2.8" stroke-dasharray="5 2.8" stroke-linecap="round"/><polygon points="210.0,178.0 209.3,169.0 217.4,172.8" fill="#d97706"/><circle cx="160.0" cy="174.0" r="11.5" fill="#99f6e4" fill-opacity="0.30" stroke="#0f766e" stroke-width="2.4" stroke-dasharray="3.5 2.2"/><circle cx="142.0" cy="176.0" r="11.5" fill="#99f6e4" fill-opacity="0.30" stroke="#0f766e" stroke-width="2.4" stroke-dasharray="3.5 2.2"/><circle cx="178.0" cy="176.0" r="11.5" fill="#99f6e4" fill-opacity="0.30" stroke="#0f766e" stroke-width="2.4" stroke-dasharray="3.5 2.2"/><circle cx="130.0" cy="198.0" r="11.5" fill="#99f6e4" fill-opacity="0.30" stroke="#0f766e" stroke-width="2.4" stroke-dasharray="3.5 2.2"/>
+              </svg>
+            </div>
+            <p id="live-zone-fix" style="margin:0 0 6px; font-size:0.75rem;">
+              <strong>Household Fix:</strong> Fold a firm bath towel or flat chair pad 1–2 inches thick on low seats to open tight hips; if the seat is fixed tall, pair with a firm footrest so thighs never press hard.
+            </p>
+            <p id="live-pose-mod" style="margin:0; font-size:0.73rem; color:var(--muted);">
+              <strong>70% Joint-Safe Reset:</strong> Fatigued deltoids: float wrists only to ribcage height with elbows remaining close to the torso.
+            </p>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <section class="studio-shell" aria-labelledby="personalize-heading">
+      <h2 id="personalize-heading" class="section-step-title">Step 2: Personalize Your 1-Page US Letter Seated Posture &amp; Chair Fit Guide</h2>
+      <p class="section-step-sub">
+        Add your workstation or reading nook name and household prop notes for chairside, library, or OT/PT reference.
+      </p>
+
+      <div class="form-grid">
+        <div class="field-group">
+          <label for="input-guide-title">Printable Fit Guide Title</label>
+          <input type="text" id="input-guide-title" maxlength="90" value="Seated Posture &amp; Desk / Reading Chair Fit Guide">
+        </div>
+
+        <div class="field-group">
+          <label for="input-person-name">Prepared For (Reader / Desk User)</label>
+          <input type="text" id="input-person-name" maxlength="60" placeholder="e.g., Eleanor · Study Desk" value="Eleanor (Home Study &amp; Reading Nook)">
+          <div class="btn-row">
+            <button type="button" class="chip-btn" data-fill-person="Mom (Reading Chair)">Mom</button>
+            <button type="button" class="chip-btn" data-fill-person="Dad (Home Desk)">Dad</button>
+            <button type="button" class="chip-btn" data-fill-person="">Blank Line</button>
+          </div>
+        </div>
+
+        <div class="field-group">
+          <label for="select-setup-type">Chair &amp; Workstation Type</label>
+          <select id="select-setup-type">
+            <option value="Home Desk &amp; Computer Chair" selected>Home Desk &amp; Computer Chair</option>
+            <option value="Living Room Reading Chair">Living Room Reading Chair</option>
+            <option value="Dining Table Study / Craft Chair">Dining Table Study / Craft Chair</option>
+            <option value="Library / Senior Center Workstation">Library / Senior Center Workstation</option>
+          </select>
+        </div>
+
+        <div class="field-group">
+          <label for="input-check-date">Setup Check Date</label>
+          <input type="date" id="input-check-date" value="2026-05-05">
+        </div>
+
+        <div class="field-group wide">
+          <label for="textarea-setup-notes">Household Props &amp; Spine Comfort Notes</label>
+          <textarea id="textarea-setup-notes" maxlength="320" placeholder="Note towel roll thickness, footrest height, reading lamp angle, or 45-minute break reminders...">Sturdy 18-in wheel-free wood desk chair with thin felt cushion, feet flat in non-slip house shoes, small lumbar towel at belt line, and monitor raised 3 inches to eye level.</textarea>
+          <div id="prop-snippet-chips" class="btn-row">
+            <button type="button" class="chip-btn" data-note-snippet="Tucked 3.5-in rolled hand towel at belt line to keep ribs stacked without slouching.">+ Rolled Lumbar Hand Towel</button>
+            <button type="button" class="chip-btn" data-note-snippet="Added firm bed pillow on lap to lift book/tablet and relax shoulders at 90° elbows.">+ Lap Pillow for Reading</button>
+            <button type="button" class="chip-btn" data-note-snippet="Propped monitor/laptop on 2 sturdy cookbooks so top third meets level-chin gaze.">+ Cookbook Screen Riser</button>
+            <button type="button" class="chip-btn" data-note-snippet="Placed 2-inch grippy footrest under shoes so heels rest flat with 95° knee angle.">+ Non-Slip Book Footrest</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="preview-section" aria-labelledby="guide-preview-heading">
+      <div class="preview-toolbar">
+        <div>
+          <h2 id="guide-preview-heading" class="section-step-title" style="margin-bottom:2px;">
+            Live 1-Page US Letter Printable Seated Posture &amp; Chair Fit Guide
+          </h2>
+          <div style="font-size:0.78rem; color:var(--muted);">
+            Formatted cleanly for 1 page of 8.5&quot; &times; 11&quot; US Letter Portrait with 6-zone alignment status &amp; 6 ergonomic SVG posture diagrams
+          </div>
+        </div>
+        <div class="btn-row">
+          <button type="button" id="btn-print-guide" class="btn btn-primary">Print / Save 1-Page US Letter Guide (PDF)</button>
+          <button type="button" id="btn-download-guide" class="btn btn-secondary">Download Offline Guide (.html)</button>
+          <button type="button" id="btn-blank-guide" class="btn btn-outline">Pen-Ready Blank Guide</button>
+          <button type="button" id="btn-copy-link" class="btn btn-outline">Copy Shareable Link</button>
+        </div>
+      </div>
+
+      <article id="printable-fit-guide" class="printable-fit-guide">
+        <div class="fg-header">
+          <div>
+            <div class="fg-kicker">GCAR-01 18pt Large-Print Desk &amp; Reading Chair Ergonomics &amp; Spine Alignment Guide</div>
+            <h3 id="guide-display-title" class="fg-title">Seated Posture &amp; Desk / Reading Chair Fit Guide</h3>
+            <div class="fg-subline">6-Zone Chair Height, Feet, Cushion, Backrest, Armrest &amp; Screen-Level Check &middot; Easy Household Fixes</div>
+          </div>
+          <div class="fg-meta-box">
+            <div><strong>Prepared For:</strong> <span id="guide-meta-person">Eleanor (Home Study &amp; Reading Nook)</span></div>
+            <div><strong>Chair Setup:</strong> <span id="guide-meta-setup">Home Desk &amp; Computer Chair</span></div>
+            <div><strong>Check Date:</strong> <span id="guide-meta-date">2026-05-05</span></div>
+          </div>
+        </div>
+
+        <div class="fg-strip-wrap">
+          <svg id="fit-guide-strip-svg" viewBox="0 0 740 84" role="img" aria-label="Printable 6-zone seated posture and chair fit summary strip">
+            <rect x="2" y="2" width="736" height="80" rx="11" fill="#f8fafc" stroke="#94a3b8" stroke-width="1.5"/><rect x="13.0" y="10" width="114.0" height="46" rx="7" fill="#f0fdfa" stroke="#0f766e" stroke-width="1.6"/><text x="70.0" y="27" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="9.8" font-weight="800" fill="#0f172a">1. Chair Height</text><text x="70.0" y="45" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="10.2" font-weight="900" fill="#0f766e">ALIGNED</text><rect x="133.0" y="10" width="114.0" height="46" rx="7" fill="#f0fdfa" stroke="#0f766e" stroke-width="1.6"/><text x="190.0" y="27" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="9.8" font-weight="800" fill="#0f172a">2. Flat Feet</text><text x="190.0" y="45" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="10.2" font-weight="900" fill="#0f766e">ALIGNED</text><rect x="253.0" y="10" width="114.0" height="46" rx="7" fill="#f0fdfa" stroke="#0f766e" stroke-width="1.6"/><text x="310.0" y="27" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="9.8" font-weight="800" fill="#0f172a">3. Seat Cushion</text><text x="310.0" y="45" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="10.2" font-weight="900" fill="#0f766e">ALIGNED</text><rect x="373.0" y="10" width="114.0" height="46" rx="7" fill="#f0fdfa" stroke="#0f766e" stroke-width="1.6"/><text x="430.0" y="27" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="9.8" font-weight="800" fill="#0f172a">4. Backrest</text><text x="430.0" y="45" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="10.2" font-weight="900" fill="#0f766e">ALIGNED</text><rect x="493.0" y="10" width="114.0" height="46" rx="7" fill="#f0fdfa" stroke="#0f766e" stroke-width="1.6"/><text x="550.0" y="27" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="9.8" font-weight="800" fill="#0f172a">5. Armrests</text><text x="550.0" y="45" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="10.2" font-weight="900" fill="#0f766e">ALIGNED</text><rect x="613.0" y="10" width="114.0" height="46" rx="7" fill="#f0fdfa" stroke="#0f766e" stroke-width="1.6"/><text x="670.0" y="27" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="9.8" font-weight="800" fill="#0f172a">6. Screen / Book</text><text x="670.0" y="45" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="10.2" font-weight="900" fill="#0f766e">ALIGNED</text><text x="370" y="72" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="10.2" font-weight="800" fill="#1e293b">Alignment Score: 12/12 · Green · All 6 Chair &amp; Spine Zones Aligned · 45-Min Micro-Break: TC-01 · BDJ-01 · BDJ-04 · BDJ-08 (3 Min · 4s In / 6s Out)</text>
+          </svg>
+        </div>
+
+        <div id="guide-zones-grid" class="fg-zones-grid">
+<div class="fg-zone-card fg-zone-aligned"><div class="fg-zone-top"><span class="fg-zone-title">1. Chair Height &amp; 90°–100° Open Hip-to-Knee Angle</span><span class="fg-zone-badge">✓ Aligned</span></div><div class="fg-zone-detail">Seat height (typically 17–19 in) places hips level with or 1 inch above knees at an easy 90°–100° angle on a sturdy wheel-free frame with zero under-thigh pinching.</div></div>
+<div class="fg-zone-card fg-zone-aligned"><div class="fg-zone-top"><span class="fg-zone-title">2. Flat Feet &amp; Non-Slip Floor / Footrest Grounding</span><span class="fg-zone-badge">✓ Aligned</span></div><div class="fg-zone-detail">Both feet rest 100% flat hip-width apart directly under ankles and knees on a non-slip surface—no dangling heels, tucked ankles, or slick throw rugs underfoot.</div></div>
+<div class="fg-zone-card fg-zone-aligned"><div class="fg-zone-top"><span class="fg-zone-title">3. Firm Seat Cushion &amp; 2-Finger Behind-Knee Clearance</span><span class="fg-zone-badge">✓ Aligned</span></div><div class="fg-zone-detail">Cushion supports left and right sit-bones 50/50 without bottoming out or sinking, leaving a 2–3 finger gap between the front seat edge and the backs of your calves.</div></div>
+<div class="fg-zone-card fg-zone-aligned"><div class="fg-zone-top"><span class="fg-zone-title">4. Belt-Line Lumbar Roll &amp; Stacked Mid-Back Backrest</span><span class="fg-zone-badge">✓ Aligned</span></div><div class="fg-zone-detail">Natural inward lower-back curve is supported at belt-line height so ribs stack calmly over your pelvis without C-shaped slouching or rigid overarching.</div></div>
+<div class="fg-zone-card fg-zone-aligned"><div class="fg-zone-top"><span class="fg-zone-title">5. Relaxed Collarbones &amp; 90° Forearm / Lap Support</span><span class="fg-zone-badge">✓ Aligned</span></div><div class="fg-zone-detail">Shoulders melt down away from ears while elbows rest near 90° close to your ribs—armrests, desk edge, or lap support carry forearm weight without shoulder hiking.</div></div>
+<div class="fg-zone-card fg-zone-aligned"><div class="fg-zone-top"><span class="fg-zone-title">6. Eye-Level Screen / Reading Stand &amp; Level-Chin Gaze</span><span class="fg-zone-badge">✓ Aligned</span></div><div class="fg-zone-detail">Top third of your monitor or propped book sits near horizontal eye level 18–24 inches away with warm glare-free side lighting, keeping chin level and ears over shoulders.</div></div>
+        </div>
+
+        <div id="guide-poses-grid" class="fg-poses-grid">
+<div class="fg-pose-card"><div class="fg-pose-head"><span>1. Chair Height</span><span>Reset &middot; TC-01</span></div><div class="fg-pose-body"><div class="fg-pose-svg-wrap"><svg viewBox="0 0 320 280" role="img" aria-label="Chair Height &amp; 90°–100° Open Hip-to-Knee Angle ergonomic seated posture SVG diagram"><circle cx="160" cy="128" r="104" fill="#f0fdfa" stroke="#99f6e4" stroke-width="1.6"/><line x1="160" y1="22" x2="160" y2="252" stroke="#0f766e" stroke-opacity="0.34" stroke-width="1.8" stroke-dasharray="4 4"/><line x1="42" y1="82.0" x2="278" y2="82.0" stroke="#0284c7" stroke-opacity="0.32" stroke-width="1.5" stroke-dasharray="5 3"/><rect x="248" y="50" width="24" height="32" rx="4" fill="#e0f2fe" stroke="#0369a1" stroke-width="1.4"/><rect x="94" y="243" width="132" height="9" rx="4.5" fill="#ccfbf1" stroke="#0f766e" stroke-width="1.2"/><line x1="40" y1="248" x2="280" y2="248" stroke="#94a3b8" stroke-width="2" stroke-linecap="round"/><line x1="116" y1="90" x2="114" y2="242" stroke="#64748b" stroke-width="4.2" stroke-linecap="round"/><line x1="204" y1="90" x2="206" y2="242" stroke="#64748b" stroke-width="4.2" stroke-linecap="round"/><rect x="114" y="92" width="92" height="24" rx="5" fill="#cbd5e1" stroke="#475569" stroke-width="1.8"/><rect x="122" y="144" width="76" height="15" rx="7.5" fill="#fde68a" stroke="#b45309" stroke-width="1.4"/><line x1="108" y1="184" x2="104" y2="247" stroke="#475569" stroke-width="5" stroke-linecap="round"/><line x1="212" y1="184" x2="216" y2="247" stroke="#475569" stroke-width="5" stroke-linecap="round"/><polygon points="114,173 206,173 218,185 102,185" fill="#dbeafe" stroke="#334155" stroke-width="2.2" stroke-linejoin="round"/><g opacity="0.35" stroke="#94a3b8" stroke-dasharray="4.5 3.5" stroke-linecap="round"><line x1="160.0" y1="108.0" x2="160.0" y2="174.0" stroke-width="4.4"/><line x1="134.0" y1="114.0" x2="186.0" y2="114.0" stroke-width="4.4"/><line x1="142.0" y1="176.0" x2="130.0" y2="198.0" stroke-width="4.4"/><line x1="130.0" y1="198.0" x2="128.0" y2="246.0" stroke-width="4.4"/><line x1="178.0" y1="176.0" x2="190.0" y2="198.0" stroke-width="4.4"/><line x1="190.0" y1="198.0" x2="192.0" y2="246.0" stroke-width="4.4"/><line x1="134.0" y1="114.0" x2="118.0" y2="150.0" stroke-width="4.4"/><line x1="118.0" y1="150.0" x2="116.0" y2="184.0" stroke-width="4.4"/><line x1="186.0" y1="114.0" x2="202.0" y2="150.0" stroke-width="4.4"/><line x1="202.0" y1="150.0" x2="204.0" y2="184.0" stroke-width="4.4"/><circle cx="160.0" cy="82.0" r="14.5" fill="none" stroke-width="2.1"/></g><polygon points="134.0,114.0 186.0,114.0 181.0,176.0 139.0,176.0" fill="#0f766e" fill-opacity="0.18" stroke="#115e59" stroke-width="2.4" stroke-linejoin="round"/><line x1="160.0" y1="108.0" x2="160.0" y2="174.0" stroke="#115e59" stroke-width="4.2" stroke-linecap="round"/><polyline points="142.0,176.0 130.0,198.0 128.0,246.0" fill="none" stroke="#1e293b" stroke-width="8.2" stroke-linecap="round" stroke-linejoin="round"/><line x1="131.0" y1="246.0" x2="119.5" y2="246.0" stroke="#0f172a" stroke-width="6.5" stroke-linecap="round"/><circle cx="130.0" cy="198.0" r="3.8" fill="#f8fafc" stroke="#1e293b" stroke-width="1.8"/><polyline points="178.0,176.0 190.0,198.0 192.0,246.0" fill="none" stroke="#1e293b" stroke-width="8.2" stroke-linecap="round" stroke-linejoin="round"/><line x1="189.0" y1="246.0" x2="200.5" y2="246.0" stroke="#0f172a" stroke-width="6.5" stroke-linecap="round"/><circle cx="190.0" cy="198.0" r="3.8" fill="#f8fafc" stroke="#1e293b" stroke-width="1.8"/><line x1="134.0" y1="114.0" x2="186.0" y2="114.0" stroke="#115e59" stroke-width="6.5" stroke-linecap="round"/><polyline points="134.0,114.0 120.0,132.0 112.0,116.0" fill="none" stroke="#0f766e" stroke-width="7.2" stroke-linecap="round" stroke-linejoin="round"/><circle cx="112.0" cy="116.0" r="5.6" fill="#fef3c7" stroke="#d97706" stroke-width="2.3"/><polyline points="186.0,114.0 200.0,132.0 208.0,116.0" fill="none" stroke="#0f766e" stroke-width="7.2" stroke-linecap="round" stroke-linejoin="round"/><circle cx="208.0" cy="116.0" r="5.6" fill="#fef3c7" stroke="#d97706" stroke-width="2.3"/><line x1="160.0" y1="108.0" x2="160.0" y2="82.0" stroke="#0f172a" stroke-width="5.2" stroke-linecap="round"/><circle cx="160.0" cy="82.0" r="15.5" fill="#fef3c7" stroke="#0f172a" stroke-width="2.6"/><circle cx="156.6" cy="80.5" r="1.5" fill="#0f172a"/><circle cx="163.4" cy="80.5" r="1.5" fill="#0f172a"/><path d="M 156.0 86.5 Q 160.0 89.7 164.0 86.5" fill="none" stroke="#0f172a" stroke-width="1.6" stroke-linecap="round"/><path d="M 110.0 178.0 Q 96.0 148.0 108.0 118.0" fill="none" stroke="#0d9488" stroke-width="2.8" stroke-dasharray="5 2.8" stroke-linecap="round"/><polygon points="108.0,118.0 109.3,126.9 100.9,123.6" fill="#0d9488"/><path d="M 210.0 118.0 Q 224.0 148.0 210.0 178.0" fill="none" stroke="#d97706" stroke-width="2.8" stroke-dasharray="5 2.8" stroke-linecap="round"/><polygon points="210.0,178.0 209.3,169.0 217.4,172.8" fill="#d97706"/><circle cx="160.0" cy="174.0" r="11.5" fill="#99f6e4" fill-opacity="0.30" stroke="#0f766e" stroke-width="2.4" stroke-dasharray="3.5 2.2"/><circle cx="142.0" cy="176.0" r="11.5" fill="#99f6e4" fill-opacity="0.30" stroke="#0f766e" stroke-width="2.4" stroke-dasharray="3.5 2.2"/><circle cx="178.0" cy="176.0" r="11.5" fill="#99f6e4" fill-opacity="0.30" stroke="#0f766e" stroke-width="2.4" stroke-dasharray="3.5 2.2"/><circle cx="130.0" cy="198.0" r="11.5" fill="#99f6e4" fill-opacity="0.30" stroke="#0f766e" stroke-width="2.4" stroke-dasharray="3.5 2.2"/></svg></div><div class="fg-pose-copy"><div class="fg-pose-title">Wuji Rooting &amp; Commencing Form</div><div class="fg-pose-cue">Sit tall on even sit-bones; float soft wrists to chest height on a 4s inhale.</div></div></div></div>
+<div class="fg-pose-card"><div class="fg-pose-head"><span>2. Flat Feet</span><span>Reset &middot; BDJ-08</span></div><div class="fg-pose-body"><div class="fg-pose-svg-wrap"><svg viewBox="0 0 320 280" role="img" aria-label="Flat Feet &amp; Non-Slip Floor / Footrest Grounding ergonomic seated posture SVG diagram"><circle cx="160" cy="128" r="104" fill="#f0fdfa" stroke="#99f6e4" stroke-width="1.6"/><line x1="160" y1="22" x2="160" y2="252" stroke="#0f766e" stroke-opacity="0.34" stroke-width="1.8" stroke-dasharray="4 4"/><line x1="42" y1="79.0" x2="278" y2="79.0" stroke="#0284c7" stroke-opacity="0.32" stroke-width="1.5" stroke-dasharray="5 3"/><rect x="248" y="50" width="24" height="32" rx="4" fill="#e0f2fe" stroke="#0369a1" stroke-width="1.4"/><rect x="94" y="243" width="132" height="9" rx="4.5" fill="#ccfbf1" stroke="#0f766e" stroke-width="1.2"/><line x1="40" y1="248" x2="280" y2="248" stroke="#94a3b8" stroke-width="2" stroke-linecap="round"/><line x1="116" y1="90" x2="114" y2="242" stroke="#64748b" stroke-width="4.2" stroke-linecap="round"/><line x1="204" y1="90" x2="206" y2="242" stroke="#64748b" stroke-width="4.2" stroke-linecap="round"/><rect x="114" y="92" width="92" height="24" rx="5" fill="#cbd5e1" stroke="#475569" stroke-width="1.8"/><rect x="122" y="144" width="76" height="15" rx="7.5" fill="#fde68a" stroke="#b45309" stroke-width="1.4"/><line x1="108" y1="184" x2="104" y2="247" stroke="#475569" stroke-width="5" stroke-linecap="round"/><line x1="212" y1="184" x2="216" y2="247" stroke="#475569" stroke-width="5" stroke-linecap="round"/><polygon points="114,173 206,173 218,185 102,185" fill="#dbeafe" stroke="#334155" stroke-width="2.2" stroke-linejoin="round"/><g opacity="0.35" stroke="#94a3b8" stroke-dasharray="4.5 3.5" stroke-linecap="round"><line x1="160.0" y1="108.0" x2="160.0" y2="174.0" stroke-width="4.4"/><line x1="134.0" y1="114.0" x2="186.0" y2="114.0" stroke-width="4.4"/><line x1="142.0" y1="176.0" x2="130.0" y2="198.0" stroke-width="4.4"/><line x1="130.0" y1="198.0" x2="128.0" y2="246.0" stroke-width="4.4"/><line x1="178.0" y1="176.0" x2="190.0" y2="198.0" stroke-width="4.4"/><line x1="190.0" y1="198.0" x2="192.0" y2="246.0" stroke-width="4.4"/><line x1="134.0" y1="114.0" x2="120.0" y2="148.0" stroke-width="4.4"/><line x1="120.0" y1="148.0" x2="112.0" y2="180.0" stroke-width="4.4"/><line x1="186.0" y1="114.0" x2="200.0" y2="148.0" stroke-width="4.4"/><line x1="200.0" y1="148.0" x2="208.0" y2="180.0" stroke-width="4.4"/><circle cx="160.0" cy="82.0" r="14.5" fill="none" stroke-width="2.1"/></g><polygon points="134.0,114.0 186.0,114.0 181.0,176.0 139.0,176.0" fill="#0f766e" fill-opacity="0.18" stroke="#115e59" stroke-width="2.4" stroke-linejoin="round"/><line x1="160.0" y1="105.0" x2="160.0" y2="174.0" stroke="#115e59" stroke-width="4.2" stroke-linecap="round"/><polyline points="142.0,176.0 130.0,188.0 128.0,234.0" fill="none" stroke="#1e293b" stroke-width="8.2" stroke-linecap="round" stroke-linejoin="round"/><line x1="131.0" y1="234.0" x2="119.5" y2="234.0" stroke="#0f172a" stroke-width="6.5" stroke-linecap="round"/><circle cx="130.0" cy="188.0" r="3.8" fill="#f8fafc" stroke="#1e293b" stroke-width="1.8"/><polyline points="178.0,176.0 190.0,188.0 192.0,234.0" fill="none" stroke="#1e293b" stroke-width="8.2" stroke-linecap="round" stroke-linejoin="round"/><line x1="189.0" y1="234.0" x2="200.5" y2="234.0" stroke="#0f172a" stroke-width="6.5" stroke-linecap="round"/><circle cx="190.0" cy="188.0" r="3.8" fill="#f8fafc" stroke="#1e293b" stroke-width="1.8"/><line x1="134.0" y1="114.0" x2="186.0" y2="114.0" stroke="#115e59" stroke-width="6.5" stroke-linecap="round"/><polyline points="134.0,114.0 120.0,148.0 112.0,180.0" fill="none" stroke="#0f766e" stroke-width="7.2" stroke-linecap="round" stroke-linejoin="round"/><circle cx="112.0" cy="180.0" r="5.6" fill="#fef3c7" stroke="#d97706" stroke-width="2.3"/><polyline points="186.0,114.0 200.0,148.0 208.0,180.0" fill="none" stroke="#0f766e" stroke-width="7.2" stroke-linecap="round" stroke-linejoin="round"/><circle cx="208.0" cy="180.0" r="5.6" fill="#fef3c7" stroke="#d97706" stroke-width="2.3"/><line x1="160.0" y1="105.0" x2="160.0" y2="79.0" stroke="#0f172a" stroke-width="5.2" stroke-linecap="round"/><circle cx="160.0" cy="79.0" r="15.5" fill="#fef3c7" stroke="#0f172a" stroke-width="2.6"/><circle cx="156.6" cy="77.5" r="1.5" fill="#0f172a"/><circle cx="163.4" cy="77.5" r="1.5" fill="#0f172a"/><path d="M 156.0 83.5 Q 160.0 86.7 164.0 83.5" fill="none" stroke="#0f172a" stroke-width="1.6" stroke-linecap="round"/><path d="M 116.0 246.0 Q 110.0 238.0 116.0 228.0" fill="none" stroke="#0d9488" stroke-width="2.8" stroke-dasharray="5 2.8" stroke-linecap="round"/><polygon points="116.0,228.0 115.8,237.0 108.1,232.4" fill="#0d9488"/><path d="M 204.0 246.0 Q 210.0 238.0 204.0 228.0" fill="none" stroke="#0d9488" stroke-width="2.8" stroke-dasharray="5 2.8" stroke-linecap="round"/><polygon points="204.0,228.0 211.9,232.4 204.2,237.0" fill="#0d9488"/><circle cx="130.0" cy="188.0" r="11.5" fill="#99f6e4" fill-opacity="0.30" stroke="#0f766e" stroke-width="2.4" stroke-dasharray="3.5 2.2"/><circle cx="190.0" cy="188.0" r="11.5" fill="#99f6e4" fill-opacity="0.30" stroke="#0f766e" stroke-width="2.4" stroke-dasharray="3.5 2.2"/><circle cx="128.0" cy="234.0" r="11.5" fill="#99f6e4" fill-opacity="0.30" stroke="#0f766e" stroke-width="2.4" stroke-dasharray="3.5 2.2"/><circle cx="192.0" cy="234.0" r="11.5" fill="#99f6e4" fill-opacity="0.30" stroke="#0f766e" stroke-width="2.4" stroke-dasharray="3.5 2.2"/></svg></div><div class="fg-pose-copy"><div class="fg-pose-title">Seated Heel Rise &amp; Gentle Settle</div><div class="fg-pose-cue">Press balls of feet to lift and cushion heels 6x to wake calf circulation.</div></div></div></div>
+<div class="fg-pose-card"><div class="fg-pose-head"><span>3. Seat Cushion</span><span>Reset &middot; BDJ-05</span></div><div class="fg-pose-body"><div class="fg-pose-svg-wrap"><svg viewBox="0 0 320 280" role="img" aria-label="Firm Seat Cushion &amp; 2-Finger Behind-Knee Clearance ergonomic seated posture SVG diagram"><circle cx="160" cy="128" r="104" fill="#f0fdfa" stroke="#99f6e4" stroke-width="1.6"/><line x1="160" y1="22" x2="160" y2="252" stroke="#0f766e" stroke-opacity="0.34" stroke-width="1.8" stroke-dasharray="4 4"/><line x1="42" y1="88.0" x2="278" y2="88.0" stroke="#0284c7" stroke-opacity="0.32" stroke-width="1.5" stroke-dasharray="5 3"/><rect x="248" y="50" width="24" height="32" rx="4" fill="#e0f2fe" stroke="#0369a1" stroke-width="1.4"/><rect x="94" y="243" width="132" height="9" rx="4.5" fill="#ccfbf1" stroke="#0f766e" stroke-width="1.2"/><line x1="40" y1="248" x2="280" y2="248" stroke="#94a3b8" stroke-width="2" stroke-linecap="round"/><line x1="116" y1="90" x2="114" y2="242" stroke="#64748b" stroke-width="4.2" stroke-linecap="round"/><line x1="204" y1="90" x2="206" y2="242" stroke="#64748b" stroke-width="4.2" stroke-linecap="round"/><rect x="114" y="92" width="92" height="24" rx="5" fill="#cbd5e1" stroke="#475569" stroke-width="1.8"/><rect x="122" y="144" width="76" height="15" rx="7.5" fill="#fde68a" stroke="#b45309" stroke-width="1.4"/><line x1="108" y1="184" x2="104" y2="247" stroke="#475569" stroke-width="5" stroke-linecap="round"/><line x1="212" y1="184" x2="216" y2="247" stroke="#475569" stroke-width="5" stroke-linecap="round"/><polygon points="114,173 206,173 218,185 102,185" fill="#dbeafe" stroke="#334155" stroke-width="2.2" stroke-linejoin="round"/><g opacity="0.35" stroke="#94a3b8" stroke-dasharray="4.5 3.5" stroke-linecap="round"><line x1="160.0" y1="108.0" x2="160.0" y2="174.0" stroke-width="4.4"/><line x1="134.0" y1="114.0" x2="186.0" y2="114.0" stroke-width="4.4"/><line x1="142.0" y1="176.0" x2="116.0" y2="198.0" stroke-width="4.4"/><line x1="116.0" y1="198.0" x2="112.0" y2="246.0" stroke-width="4.4"/><line x1="178.0" y1="176.0" x2="204.0" y2="198.0" stroke-width="4.4"/><line x1="204.0" y1="198.0" x2="208.0" y2="246.0" stroke-width="4.4"/><line x1="134.0" y1="114.0" x2="120.0" y2="148.0" stroke-width="4.4"/><line x1="120.0" y1="148.0" x2="122.0" y2="186.0" stroke-width="4.4"/><line x1="186.0" y1="114.0" x2="200.0" y2="148.0" stroke-width="4.4"/><line x1="200.0" y1="148.0" x2="198.0" y2="186.0" stroke-width="4.4"/><circle cx="160.0" cy="82.0" r="14.5" fill="none" stroke-width="2.1"/></g><polygon points="118.0,122.0 168.0,112.0 181.0,176.0 139.0,176.0" fill="#0f766e" fill-opacity="0.18" stroke="#115e59" stroke-width="2.4" stroke-linejoin="round"/><line x1="142.0" y1="114.0" x2="160.0" y2="174.0" stroke="#115e59" stroke-width="4.2" stroke-linecap="round"/><polyline points="142.0,176.0 116.0,198.0 112.0,246.0" fill="none" stroke="#1e293b" stroke-width="8.2" stroke-linecap="round" stroke-linejoin="round"/><line x1="115.0" y1="246.0" x2="103.5" y2="246.0" stroke="#0f172a" stroke-width="6.5" stroke-linecap="round"/><circle cx="116.0" cy="198.0" r="3.8" fill="#f8fafc" stroke="#1e293b" stroke-width="1.8"/><polyline points="178.0,176.0 204.0,198.0 208.0,246.0" fill="none" stroke="#1e293b" stroke-width="8.2" stroke-linecap="round" stroke-linejoin="round"/><line x1="205.0" y1="246.0" x2="216.5" y2="246.0" stroke="#0f172a" stroke-width="6.5" stroke-linecap="round"/><circle cx="204.0" cy="198.0" r="3.8" fill="#f8fafc" stroke="#1e293b" stroke-width="1.8"/><line x1="118.0" y1="122.0" x2="168.0" y2="112.0" stroke="#115e59" stroke-width="6.5" stroke-linecap="round"/><polyline points="118.0,122.0 108.0,154.0 116.0,188.0" fill="none" stroke="#0f766e" stroke-width="7.2" stroke-linecap="round" stroke-linejoin="round"/><circle cx="116.0" cy="188.0" r="5.6" fill="#fef3c7" stroke="#d97706" stroke-width="2.3"/><polyline points="168.0,112.0 194.0,150.0 198.0,186.0" fill="none" stroke="#0f766e" stroke-width="7.2" stroke-linecap="round" stroke-linejoin="round"/><circle cx="198.0" cy="186.0" r="5.6" fill="#fef3c7" stroke="#d97706" stroke-width="2.3"/><line x1="142.0" y1="114.0" x2="134.0" y2="88.0" stroke="#0f172a" stroke-width="5.2" stroke-linecap="round"/><circle cx="134.0" cy="88.0" r="15.5" fill="#fef3c7" stroke="#0f172a" stroke-width="2.6"/><circle cx="126.6" cy="86.5" r="1.5" fill="#0f172a"/><circle cx="133.4" cy="86.5" r="1.5" fill="#0f172a"/><path d="M 126.0 92.5 Q 130.0 95.7 134.0 92.5" fill="none" stroke="#0f172a" stroke-width="1.6" stroke-linecap="round"/><path d="M 164.0 80.0 Q 144.0 74.0 128.0 92.0" fill="none" stroke="#d97706" stroke-width="2.8" stroke-dasharray="5 2.8" stroke-linecap="round"/><polygon points="128.0,92.0 129.8,83.2 136.5,89.1" fill="#d97706"/><path d="M 134.0 134.0 Q 160.0 148.0 186.0 132.0" fill="none" stroke="#0d9488" stroke-width="2.8" stroke-dasharray="5 2.8" stroke-linecap="round"/><polygon points="186.0,132.0 181.7,139.9 177.0,132.3" fill="#0d9488"/><circle cx="160.0" cy="174.0" r="11.5" fill="#99f6e4" fill-opacity="0.30" stroke="#0f766e" stroke-width="2.4" stroke-dasharray="3.5 2.2"/><circle cx="142.0" cy="176.0" r="11.5" fill="#99f6e4" fill-opacity="0.30" stroke="#0f766e" stroke-width="2.4" stroke-dasharray="3.5 2.2"/><circle cx="178.0" cy="176.0" r="11.5" fill="#99f6e4" fill-opacity="0.30" stroke="#0f766e" stroke-width="2.4" stroke-dasharray="3.5 2.2"/></svg></div><div class="fg-pose-copy"><div class="fg-pose-title">Sway the Head and Gentle Seated Torso Arc</div><div class="fg-pose-cue">Rock pelvis gently side-to-side to center 50/50 weight across both sit-bones.</div></div></div></div>
+<div class="fg-pose-card"><div class="fg-pose-head"><span>4. Backrest</span><span>Reset &middot; BDJ-01</span></div><div class="fg-pose-body"><div class="fg-pose-svg-wrap"><svg viewBox="0 0 320 280" role="img" aria-label="Belt-Line Lumbar Roll &amp; Stacked Mid-Back Backrest ergonomic seated posture SVG diagram"><circle cx="160" cy="128" r="104" fill="#f0fdfa" stroke="#99f6e4" stroke-width="1.6"/><line x1="160" y1="22" x2="160" y2="252" stroke="#0f766e" stroke-opacity="0.34" stroke-width="1.8" stroke-dasharray="4 4"/><line x1="42" y1="79.0" x2="278" y2="79.0" stroke="#0284c7" stroke-opacity="0.32" stroke-width="1.5" stroke-dasharray="5 3"/><rect x="248" y="50" width="24" height="32" rx="4" fill="#e0f2fe" stroke="#0369a1" stroke-width="1.4"/><rect x="94" y="243" width="132" height="9" rx="4.5" fill="#ccfbf1" stroke="#0f766e" stroke-width="1.2"/><line x1="40" y1="248" x2="280" y2="248" stroke="#94a3b8" stroke-width="2" stroke-linecap="round"/><line x1="116" y1="90" x2="114" y2="242" stroke="#64748b" stroke-width="4.2" stroke-linecap="round"/><line x1="204" y1="90" x2="206" y2="242" stroke="#64748b" stroke-width="4.2" stroke-linecap="round"/><rect x="114" y="92" width="92" height="24" rx="5" fill="#cbd5e1" stroke="#475569" stroke-width="1.8"/><rect x="122" y="144" width="76" height="15" rx="7.5" fill="#fde68a" stroke="#b45309" stroke-width="1.4"/><line x1="108" y1="184" x2="104" y2="247" stroke="#475569" stroke-width="5" stroke-linecap="round"/><line x1="212" y1="184" x2="216" y2="247" stroke="#475569" stroke-width="5" stroke-linecap="round"/><polygon points="114,173 206,173 218,185 102,185" fill="#dbeafe" stroke="#334155" stroke-width="2.2" stroke-linejoin="round"/><g opacity="0.35" stroke="#94a3b8" stroke-dasharray="4.5 3.5" stroke-linecap="round"><line x1="160.0" y1="108.0" x2="160.0" y2="174.0" stroke-width="4.4"/><line x1="134.0" y1="114.0" x2="186.0" y2="114.0" stroke-width="4.4"/><line x1="142.0" y1="176.0" x2="130.0" y2="198.0" stroke-width="4.4"/><line x1="130.0" y1="198.0" x2="128.0" y2="246.0" stroke-width="4.4"/><line x1="178.0" y1="176.0" x2="190.0" y2="198.0" stroke-width="4.4"/><line x1="190.0" y1="198.0" x2="192.0" y2="246.0" stroke-width="4.4"/><line x1="134.0" y1="114.0" x2="124.0" y2="152.0" stroke-width="4.4"/><line x1="124.0" y1="152.0" x2="152.0" y2="166.0" stroke-width="4.4"/><line x1="186.0" y1="114.0" x2="196.0" y2="152.0" stroke-width="4.4"/><line x1="196.0" y1="152.0" x2="168.0" y2="166.0" stroke-width="4.4"/><circle cx="160.0" cy="82.0" r="14.5" fill="none" stroke-width="2.1"/></g><polygon points="134.0,110.0 186.0,110.0 181.0,176.0 139.0,176.0" fill="#0f766e" fill-opacity="0.18" stroke="#115e59" stroke-width="2.4" stroke-linejoin="round"/><line x1="160.0" y1="105.0" x2="160.0" y2="174.0" stroke="#115e59" stroke-width="4.2" stroke-linecap="round"/><polyline points="142.0,176.0 130.0,198.0 128.0,246.0" fill="none" stroke="#1e293b" stroke-width="8.2" stroke-linecap="round" stroke-linejoin="round"/><line x1="131.0" y1="246.0" x2="119.5" y2="246.0" stroke="#0f172a" stroke-width="6.5" stroke-linecap="round"/><circle cx="130.0" cy="198.0" r="3.8" fill="#f8fafc" stroke="#1e293b" stroke-width="1.8"/><polyline points="178.0,176.0 190.0,198.0 192.0,246.0" fill="none" stroke="#1e293b" stroke-width="8.2" stroke-linecap="round" stroke-linejoin="round"/><line x1="189.0" y1="246.0" x2="200.5" y2="246.0" stroke="#0f172a" stroke-width="6.5" stroke-linecap="round"/><circle cx="190.0" cy="198.0" r="3.8" fill="#f8fafc" stroke="#1e293b" stroke-width="1.8"/><line x1="134.0" y1="110.0" x2="186.0" y2="110.0" stroke="#115e59" stroke-width="6.5" stroke-linecap="round"/><polyline points="134.0,110.0 126.0,72.0 145.0,34.0" fill="none" stroke="#0f766e" stroke-width="7.2" stroke-linecap="round" stroke-linejoin="round"/><circle cx="145.0" cy="34.0" r="5.6" fill="#fef3c7" stroke="#d97706" stroke-width="2.3"/><polyline points="186.0,110.0 194.0,72.0 175.0,34.0" fill="none" stroke="#0f766e" stroke-width="7.2" stroke-linecap="round" stroke-linejoin="round"/><circle cx="175.0" cy="34.0" r="5.6" fill="#fef3c7" stroke="#d97706" stroke-width="2.3"/><line x1="160.0" y1="105.0" x2="160.0" y2="79.0" stroke="#0f172a" stroke-width="5.2" stroke-linecap="round"/><circle cx="160.0" cy="79.0" r="15.5" fill="#fef3c7" stroke="#0f172a" stroke-width="2.6"/><circle cx="156.6" cy="77.5" r="1.5" fill="#0f172a"/><circle cx="163.4" cy="77.5" r="1.5" fill="#0f172a"/><path d="M 156.0 83.5 Q 160.0 86.7 164.0 83.5" fill="none" stroke="#0f172a" stroke-width="1.6" stroke-linecap="round"/><path d="M 142.0 158.0 Q 112.0 96.0 138.0 38.0" fill="none" stroke="#0d9488" stroke-width="2.8" stroke-dasharray="5 2.8" stroke-linecap="round"/><polygon points="138.0,38.0 138.9,47.0 130.7,43.3" fill="#0d9488"/><path d="M 182.0 42.0 Q 242.0 104.0 202.0 174.0" fill="none" stroke="#d97706" stroke-width="2.8" stroke-dasharray="5 2.8" stroke-linecap="round"/><polygon points="202.0,174.0 202.0,165.0 209.8,169.4" fill="#d97706"/><circle cx="160.0" cy="105.0" r="11.5" fill="#99f6e4" fill-opacity="0.30" stroke="#0f766e" stroke-width="2.4" stroke-dasharray="3.5 2.2"/><circle cx="160.0" cy="174.0" r="11.5" fill="#99f6e4" fill-opacity="0.30" stroke="#0f766e" stroke-width="2.4" stroke-dasharray="3.5 2.2"/><circle cx="134.0" cy="110.0" r="11.5" fill="#99f6e4" fill-opacity="0.30" stroke="#0f766e" stroke-width="2.4" stroke-dasharray="3.5 2.2"/><circle cx="186.0" cy="110.0" r="11.5" fill="#99f6e4" fill-opacity="0.30" stroke="#0f766e" stroke-width="2.4" stroke-dasharray="3.5 2.2"/></svg></div><div class="fg-pose-copy"><div class="fg-pose-title">Two Hands Hold Up the Heavens</div><div class="fg-pose-cue">Inhale 4s lengthening crown and ribs upward; exhale 6s softening ribs down.</div></div></div></div>
+<div class="fg-pose-card"><div class="fg-pose-head"><span>5. Armrests</span><span>Reset &middot; TC-05</span></div><div class="fg-pose-body"><div class="fg-pose-svg-wrap"><svg viewBox="0 0 320 280" role="img" aria-label="Relaxed Collarbones &amp; 90° Forearm / Lap Support ergonomic seated posture SVG diagram"><circle cx="160" cy="128" r="104" fill="#f0fdfa" stroke="#99f6e4" stroke-width="1.6"/><line x1="160" y1="22" x2="160" y2="252" stroke="#0f766e" stroke-opacity="0.34" stroke-width="1.8" stroke-dasharray="4 4"/><line x1="42" y1="82.0" x2="278" y2="82.0" stroke="#0284c7" stroke-opacity="0.32" stroke-width="1.5" stroke-dasharray="5 3"/><rect x="248" y="50" width="24" height="32" rx="4" fill="#e0f2fe" stroke="#0369a1" stroke-width="1.4"/><rect x="94" y="243" width="132" height="9" rx="4.5" fill="#ccfbf1" stroke="#0f766e" stroke-width="1.2"/><line x1="40" y1="248" x2="280" y2="248" stroke="#94a3b8" stroke-width="2" stroke-linecap="round"/><line x1="116" y1="90" x2="114" y2="242" stroke="#64748b" stroke-width="4.2" stroke-linecap="round"/><line x1="204" y1="90" x2="206" y2="242" stroke="#64748b" stroke-width="4.2" stroke-linecap="round"/><rect x="114" y="92" width="92" height="24" rx="5" fill="#cbd5e1" stroke="#475569" stroke-width="1.8"/><rect x="122" y="144" width="76" height="15" rx="7.5" fill="#fde68a" stroke="#b45309" stroke-width="1.4"/><line x1="108" y1="184" x2="104" y2="247" stroke="#475569" stroke-width="5" stroke-linecap="round"/><line x1="212" y1="184" x2="216" y2="247" stroke="#475569" stroke-width="5" stroke-linecap="round"/><polygon points="114,173 206,173 218,185 102,185" fill="#dbeafe" stroke="#334155" stroke-width="2.2" stroke-linejoin="round"/><g opacity="0.35" stroke="#94a3b8" stroke-dasharray="4.5 3.5" stroke-linecap="round"><line x1="160.0" y1="108.0" x2="160.0" y2="174.0" stroke-width="4.4"/><line x1="134.0" y1="114.0" x2="186.0" y2="114.0" stroke-width="4.4"/><line x1="142.0" y1="176.0" x2="130.0" y2="198.0" stroke-width="4.4"/><line x1="130.0" y1="198.0" x2="128.0" y2="246.0" stroke-width="4.4"/><line x1="178.0" y1="176.0" x2="190.0" y2="198.0" stroke-width="4.4"/><line x1="190.0" y1="198.0" x2="192.0" y2="246.0" stroke-width="4.4"/><line x1="134.0" y1="114.0" x2="118.0" y2="132.0" stroke-width="4.4"/><line x1="118.0" y1="132.0" x2="148.0" y2="116.0" stroke-width="4.4"/><line x1="186.0" y1="114.0" x2="198.0" y2="152.0" stroke-width="4.4"/><line x1="198.0" y1="152.0" x2="172.0" y2="162.0" stroke-width="4.4"/><circle cx="160.0" cy="82.0" r="14.5" fill="none" stroke-width="2.1"/></g><polygon points="134.0,114.0 186.0,114.0 181.0,176.0 139.0,176.0" fill="#0f766e" fill-opacity="0.18" stroke="#115e59" stroke-width="2.4" stroke-linejoin="round"/><line x1="160.0" y1="108.0" x2="160.0" y2="174.0" stroke="#115e59" stroke-width="4.2" stroke-linecap="round"/><polyline points="142.0,176.0 130.0,198.0 128.0,246.0" fill="none" stroke="#1e293b" stroke-width="8.2" stroke-linecap="round" stroke-linejoin="round"/><line x1="131.0" y1="246.0" x2="119.5" y2="246.0" stroke="#0f172a" stroke-width="6.5" stroke-linecap="round"/><circle cx="130.0" cy="198.0" r="3.8" fill="#f8fafc" stroke="#1e293b" stroke-width="1.8"/><polyline points="178.0,176.0 190.0,198.0 192.0,246.0" fill="none" stroke="#1e293b" stroke-width="8.2" stroke-linecap="round" stroke-linejoin="round"/><line x1="189.0" y1="246.0" x2="200.5" y2="246.0" stroke="#0f172a" stroke-width="6.5" stroke-linecap="round"/><circle cx="190.0" cy="198.0" r="3.8" fill="#f8fafc" stroke="#1e293b" stroke-width="1.8"/><line x1="134.0" y1="114.0" x2="186.0" y2="114.0" stroke="#115e59" stroke-width="6.5" stroke-linecap="round"/><polyline points="134.0,114.0 118.0,154.0 162.0,162.0" fill="none" stroke="#0f766e" stroke-width="7.2" stroke-linecap="round" stroke-linejoin="round"/><circle cx="162.0" cy="162.0" r="5.6" fill="#fef3c7" stroke="#d97706" stroke-width="2.3"/><polyline points="186.0,114.0 192.0,126.0 136.0,114.0" fill="none" stroke="#0f766e" stroke-width="7.2" stroke-linecap="round" stroke-linejoin="round"/><circle cx="136.0" cy="114.0" r="5.6" fill="#fef3c7" stroke="#d97706" stroke-width="2.3"/><line x1="160.0" y1="108.0" x2="160.0" y2="82.0" stroke="#0f172a" stroke-width="5.2" stroke-linecap="round"/><circle cx="160.0" cy="82.0" r="15.5" fill="#fef3c7" stroke="#0f172a" stroke-width="2.6"/><circle cx="150.6" cy="80.5" r="1.5" fill="#0f172a"/><circle cx="157.4" cy="80.5" r="1.5" fill="#0f172a"/><path d="M 150.0 86.5 Q 154.0 89.7 158.0 86.5" fill="none" stroke="#0f172a" stroke-width="1.6" stroke-linecap="round"/><path d="M 182.0 134.0 Q 162.0 102.0 136.0 112.0" fill="none" stroke="#0d9488" stroke-width="2.8" stroke-dasharray="5 2.8" stroke-linecap="round"/><polygon points="136.0,112.0 141.7,105.0 144.9,113.4" fill="#0d9488"/><path d="M 132.0 146.0 Q 148.0 174.0 168.0 162.0" fill="none" stroke="#d97706" stroke-width="2.8" stroke-dasharray="5 2.8" stroke-linecap="round"/><polygon points="168.0,162.0 163.6,169.9 159.0,162.2" fill="#d97706"/><circle cx="134.0" cy="114.0" r="11.5" fill="#99f6e4" fill-opacity="0.30" stroke="#0f766e" stroke-width="2.4" stroke-dasharray="3.5 2.2"/><circle cx="186.0" cy="114.0" r="11.5" fill="#99f6e4" fill-opacity="0.30" stroke="#0f766e" stroke-width="2.4" stroke-dasharray="3.5 2.2"/><circle cx="118.0" cy="154.0" r="11.5" fill="#99f6e4" fill-opacity="0.30" stroke="#0f766e" stroke-width="2.4" stroke-dasharray="3.5 2.2"/><circle cx="192.0" cy="126.0" r="11.5" fill="#99f6e4" fill-opacity="0.30" stroke="#0f766e" stroke-width="2.4" stroke-dasharray="3.5 2.2"/><circle cx="162.0" cy="162.0" r="11.5" fill="#99f6e4" fill-opacity="0.30" stroke="#0f766e" stroke-width="2.4" stroke-dasharray="3.5 2.2"/><circle cx="136.0" cy="114.0" r="11.5" fill="#99f6e4" fill-opacity="0.30" stroke="#0f766e" stroke-width="2.4" stroke-dasharray="3.5 2.2"/></svg></div><div class="fg-pose-copy"><div class="fg-pose-title">Wave Hands Like Clouds</div><div class="fg-pose-cue">Float open cloud-palms softly side-to-side below chest height to melt shoulders.</div></div></div></div>
+<div class="fg-pose-card"><div class="fg-pose-head"><span>6. Screen / Book</span><span>Reset &middot; BDJ-04</span></div><div class="fg-pose-body"><div class="fg-pose-svg-wrap"><svg viewBox="0 0 320 280" role="img" aria-label="Eye-Level Screen / Reading Stand &amp; Level-Chin Gaze ergonomic seated posture SVG diagram"><circle cx="160" cy="128" r="104" fill="#f0fdfa" stroke="#99f6e4" stroke-width="1.6"/><line x1="160" y1="22" x2="160" y2="252" stroke="#0f766e" stroke-opacity="0.34" stroke-width="1.8" stroke-dasharray="4 4"/><line x1="42" y1="82.0" x2="278" y2="82.0" stroke="#0284c7" stroke-opacity="0.32" stroke-width="1.5" stroke-dasharray="5 3"/><rect x="248" y="50" width="24" height="32" rx="4" fill="#e0f2fe" stroke="#0369a1" stroke-width="1.4"/><rect x="94" y="243" width="132" height="9" rx="4.5" fill="#ccfbf1" stroke="#0f766e" stroke-width="1.2"/><line x1="40" y1="248" x2="280" y2="248" stroke="#94a3b8" stroke-width="2" stroke-linecap="round"/><line x1="116" y1="90" x2="114" y2="242" stroke="#64748b" stroke-width="4.2" stroke-linecap="round"/><line x1="204" y1="90" x2="206" y2="242" stroke="#64748b" stroke-width="4.2" stroke-linecap="round"/><rect x="114" y="92" width="92" height="24" rx="5" fill="#cbd5e1" stroke="#475569" stroke-width="1.8"/><rect x="122" y="144" width="76" height="15" rx="7.5" fill="#fde68a" stroke="#b45309" stroke-width="1.4"/><line x1="108" y1="184" x2="104" y2="247" stroke="#475569" stroke-width="5" stroke-linecap="round"/><line x1="212" y1="184" x2="216" y2="247" stroke="#475569" stroke-width="5" stroke-linecap="round"/><polygon points="114,173 206,173 218,185 102,185" fill="#dbeafe" stroke="#334155" stroke-width="2.2" stroke-linejoin="round"/><g opacity="0.35" stroke="#94a3b8" stroke-dasharray="4.5 3.5" stroke-linecap="round"><line x1="160.0" y1="108.0" x2="160.0" y2="174.0" stroke-width="4.4"/><line x1="134.0" y1="114.0" x2="186.0" y2="114.0" stroke-width="4.4"/><line x1="142.0" y1="176.0" x2="130.0" y2="198.0" stroke-width="4.4"/><line x1="130.0" y1="198.0" x2="128.0" y2="246.0" stroke-width="4.4"/><line x1="178.0" y1="176.0" x2="190.0" y2="198.0" stroke-width="4.4"/><line x1="190.0" y1="198.0" x2="192.0" y2="246.0" stroke-width="4.4"/><line x1="134.0" y1="114.0" x2="122.0" y2="148.0" stroke-width="4.4"/><line x1="122.0" y1="148.0" x2="122.0" y2="180.0" stroke-width="4.4"/><line x1="186.0" y1="114.0" x2="198.0" y2="148.0" stroke-width="4.4"/><line x1="198.0" y1="148.0" x2="198.0" y2="180.0" stroke-width="4.4"/><circle cx="160.0" cy="82.0" r="14.5" fill="none" stroke-width="2.1"/></g><polygon points="134.0,114.0 186.0,114.0 181.0,176.0 139.0,176.0" fill="#0f766e" fill-opacity="0.18" stroke="#115e59" stroke-width="2.4" stroke-linejoin="round"/><line x1="160.0" y1="108.0" x2="160.0" y2="174.0" stroke="#115e59" stroke-width="4.2" stroke-linecap="round"/><polyline points="142.0,176.0 130.0,198.0 128.0,246.0" fill="none" stroke="#1e293b" stroke-width="8.2" stroke-linecap="round" stroke-linejoin="round"/><line x1="131.0" y1="246.0" x2="119.5" y2="246.0" stroke="#0f172a" stroke-width="6.5" stroke-linecap="round"/><circle cx="130.0" cy="198.0" r="3.8" fill="#f8fafc" stroke="#1e293b" stroke-width="1.8"/><polyline points="178.0,176.0 190.0,198.0 192.0,246.0" fill="none" stroke="#1e293b" stroke-width="8.2" stroke-linecap="round" stroke-linejoin="round"/><line x1="189.0" y1="246.0" x2="200.5" y2="246.0" stroke="#0f172a" stroke-width="6.5" stroke-linecap="round"/><circle cx="190.0" cy="198.0" r="3.8" fill="#f8fafc" stroke="#1e293b" stroke-width="1.8"/><line x1="134.0" y1="114.0" x2="186.0" y2="114.0" stroke="#115e59" stroke-width="6.5" stroke-linecap="round"/><polyline points="134.0,114.0 116.0,148.0 96.0,174.0" fill="none" stroke="#0f766e" stroke-width="7.2" stroke-linecap="round" stroke-linejoin="round"/><circle cx="96.0" cy="174.0" r="5.6" fill="#fef3c7" stroke="#d97706" stroke-width="2.3"/><polyline points="186.0,114.0 204.0,148.0 224.0,174.0" fill="none" stroke="#0f766e" stroke-width="7.2" stroke-linecap="round" stroke-linejoin="round"/><circle cx="224.0" cy="174.0" r="5.6" fill="#fef3c7" stroke="#d97706" stroke-width="2.3"/><line x1="160.0" y1="108.0" x2="160.0" y2="82.0" stroke="#0f172a" stroke-width="5.2" stroke-linecap="round"/><circle cx="160.0" cy="82.0" r="15.5" fill="#fef3c7" stroke="#0f172a" stroke-width="2.6"/><circle cx="147.6" cy="80.5" r="1.5" fill="#0f172a"/><circle cx="154.4" cy="80.5" r="1.5" fill="#0f172a"/><path d="M 147.0 86.5 Q 151.0 89.7 155.0 86.5" fill="none" stroke="#0f172a" stroke-width="1.6" stroke-linecap="round"/><path d="M 168.0 62.0 Q 150.0 52.0 132.0 62.0" fill="none" stroke="#0d9488" stroke-width="2.8" stroke-dasharray="5 2.8" stroke-linecap="round"/><polygon points="132.0,62.0 136.7,54.3 141.0,62.1" fill="#0d9488"/><path d="M 120.0 178.0 Q 104.0 184.0 94.0 172.0" fill="none" stroke="#0d9488" stroke-width="2.8" stroke-dasharray="5 2.8" stroke-linecap="round"/><polygon points="94.0,172.0 102.4,175.1 95.6,180.9" fill="#0d9488"/><circle cx="160.0" cy="82.0" r="19.5" fill="#99f6e4" fill-opacity="0.30" stroke="#0f766e" stroke-width="2.4" stroke-dasharray="3.5 2.2"/><circle cx="160.0" cy="108.0" r="11.5" fill="#99f6e4" fill-opacity="0.30" stroke="#0f766e" stroke-width="2.4" stroke-dasharray="3.5 2.2"/><circle cx="134.0" cy="114.0" r="11.5" fill="#99f6e4" fill-opacity="0.30" stroke="#0f766e" stroke-width="2.4" stroke-dasharray="3.5 2.2"/><circle cx="186.0" cy="114.0" r="11.5" fill="#99f6e4" fill-opacity="0.30" stroke="#0f766e" stroke-width="2.4" stroke-dasharray="3.5 2.2"/></svg></div><div class="fg-pose-copy"><div class="fg-pose-title">Wise Owl Gazes Backward</div><div class="fg-pose-cue">Keep chin level; glide gaze 30° left and right on a slow 6-second exhale.</div></div></div></div>
+        </div>
+
+        <div class="fg-bottom-grid">
+          <div class="fg-box">
+            <div class="fg-box-heading">45-Minute Seated Spine Reset &amp; Next Step</div>
+            <div id="guide-display-next-headline" style="font-weight:900; margin-bottom:2px;">Ergonomic Fit Ready — Take a 3-Minute Seated Spine Reset Every 45 Minutes</div>
+            <div id="guide-display-next-body" style="line-height:1.32;">Your chair height, flat foot base, cushion depth, lumbar curve, forearm support, and eye-level sightline are aligned! Every 30–45 minutes of reading or desk work, run the 4-pose GCAR-01 Spine Refresh: Commencing Breath (TC-01) -&gt; Hold Up Heavens (BDJ-01) -&gt; Wise Owl Level Gaze (BDJ-04) -&gt; Cushioned Heel Pump (BDJ-08) at 70% comfort.</div>
+          </div>
+          <div class="fg-box">
+            <div class="fg-box-heading">Household Props &amp; Workstation Notes</div>
+            <div id="guide-display-notes" style="line-height:1.34;">Sturdy 18-in wheel-free wood desk chair with thin felt cushion, feet flat in non-slip house shoes, small lumbar towel at belt line, and monitor raised 3 inches to eye level.</div>
+          </div>
+        </div>
+
+        <div class="fg-print-footer">
+          <span><strong>45-Minute Comfort Rule:</strong> Uncross ankles, breathe 4s-in / 6s-out, and pump heels 6x before standing up from your desk or reading chair.</span>
+          <span>Full 28-Day Chair Tai Chi Kit (GCAR-01): https://tonyleex86.gumroad.com/l/gcar-01-chair-taichi?sku=GCAR-01&amp;utm_source=GCAR-01&amp;utm_medium=printed_posture_guide&amp;utm_campaign=gcar01_bundle</span>
+        </div>
+
+        <div class="fg-inline-cta">
+          <div>
+            <strong>Want a Complete 28-Day Joint-Safe Seated Spine &amp; Mobility Routine Beside Your Chair?</strong><br>
+            <span>Get all 16 Large-Print Seated Pose Cards, the 32-Page 18pt+ PDF Guide &amp; 16-Pose Wall Chart in the <strong>GCAR-01 28-Day Chair Tai Chi Kit</strong> ($19 one-time, $0/mo).</span>
+          </div>
+          <a class="btn btn-primary" href="https://tonyleex86.gumroad.com/l/gcar-01-chair-taichi?sku=GCAR-01&amp;utm_source=GCAR-01&amp;utm_medium=posture_check_guide_cta&amp;utm_campaign=gcar01_bundle">Get GCAR-01 28-Day Chair Tai Chi Kit ($19) &rarr;</a>
+        </div>
+      </article>
+    </section>
+
+    <section class="safety-section" aria-labelledby="safety-heading">
+      <h2 id="safety-heading" class="section-step-title">5 Foundational Chair Stability &amp; Spine-Comfort Principles</h2>
+      <p class="section-step-sub">
+        Designed for older adults, avid readers, home desk setups, family caregivers, and pain-free daily movement.
+      </p>
+      <div id="safety-rules-grid" class="safety-grid"></div>
+    </section>
+
+    <section class="upsell-card" aria-labelledby="upsell-heading">
+      <p class="eyebrow">Complete Your Seated Spine &amp; Mobility Toolkit &middot; SKU GCAR-01</p>
+      <h2 id="upsell-heading" style="margin:0 0 8px; font-size:1.35rem;">
+        Pair Your Ergonomic Chair Setup With the Complete GCAR-01 28-Day Chair Tai Chi Kit
+      </h2>
+      <p style="margin:0; font-size:0.88rem; color:var(--muted); max-width:930px;">
+        Even the best ergonomic chair feels better with gentle movement breaks. Follow our progressive 28-day seated Baduanjin &amp; Yang Chair Tai Chi curriculum—100% offline-ready with zero recurring subscription fees.
+      </p>
+      <div class="upsell-tiers">
+        <div class="tier-box">
+          <div>
+            <div class="pose-badge-kicker">Free Starter PDF</div>
+            <h3 style="margin:4px 0; font-size:1.05rem;">Free 7-Day Sample Guide</h3>
+            <div class="tier-price">$0</div>
+            <ul>
+              <li>10-page 18pt+ Large-Print PDF starter</li>
+              <li>4 signature vector seated posture cards</li>
+              <li>Complete Week 1 gentle seated schedule</li>
+            </ul>
+          </div>
+          <a class="btn btn-outline" href="https://tonyleex86.gumroad.com/l/gcar-01-free-7day-sample?sku=GCAR-01&amp;utm_source=GCAR-01&amp;utm_medium=posture_check_upsell&amp;utm_campaign=gcar01_sample">Download Free 7-Day Sample</a>
+        </div>
+
+        <div class="tier-box featured">
+          <div>
+            <div class="pose-badge-kicker">Complete Storefront Bundle &middot; Best Value</div>
+            <h3 style="margin:4px 0; font-size:1.05rem;">28-Day Chair Tai Chi &amp; Baduanjin Kit (GCAR-01)</h3>
+            <div class="tier-price">$19 <span style="font-size:0.78rem; font-weight:700; color:var(--muted);">one-time</span></div>
+            <ul>
+              <li>32-page 18pt+ Large-Print PDF Guide (all 16 poses)</li>
+              <li>Single-page 16-Pose Wall Chart (PDF &amp; SVG)</li>
+              <li>Days 1&ndash;28 progressive neck, back &amp; balance plan</li>
+              <li>Offline HTML5 breathing timer &amp; printable setup sheets</li>
+            </ul>
+          </div>
+          <a class="btn btn-primary" href="https://tonyleex86.gumroad.com/l/gcar-01-chair-taichi?sku=GCAR-01&amp;utm_source=GCAR-01&amp;utm_medium=posture_check_upsell&amp;utm_campaign=gcar01_bundle">Get Full 28-Day Chair Tai Chi Kit &mdash; $19</a>
+        </div>
+
+        <div class="tier-box">
+          <div>
+            <div class="pose-badge-kicker">Physical Book &amp; Group Care</div>
+            <h3 style="margin:4px 0; font-size:1.05rem;">Amazon KDP Paperback &amp; Caregiver Pack</h3>
+            <div class="tier-price">$12.99+</div>
+            <ul>
+              <li>Physical 8.5&quot; &times; 11&quot; large-print book on Amazon</li>
+              <li>Family caregiver, OT/PT &amp; senior center license</li>
+              <li>Chairside &amp; study-room multi-print handouts</li>
+            </ul>
+          </div>
+          <div style="display:flex; flex-direction:column; gap:8px;">
+            <a class="btn btn-secondary" href="https://www.amazon.com/s?k=GCAR-01+chair+tai+chi&amp;sku=GCAR-01&amp;utm_source=GCAR-01&amp;utm_medium=posture_check_upsell&amp;utm_campaign=gcar01_kdp">View Large-Print Paperback ($12.99)</a>
+            <a class="btn btn-outline" href="https://tonyleex86.gumroad.com/l/gcar-01-caregiver-bundle?sku=GCAR-01&amp;utm_source=GCAR-01&amp;utm_medium=posture_check_upsell&amp;utm_campaign=gcar01_caregiver">Caregiver &amp; Activity Director Pack</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="tool-footer">
+    <div class="container" style="display:flex; flex-wrap:wrap; justify-content:space-between; gap:12px; align-items:center;">
+      <div>
+        <strong>Chair Tai Chi &amp; Baduanjin: 28-Day Joint-Safe Mobility Pack (GCAR-01)</strong> &middot; 100% Client-Side, Zero Trackers, Educational Ergonomics &amp; Wellness Resource (not medical advice).
+      </div>
+      <div style="display:flex; flex-wrap:wrap; gap:14px;">
+        <a class="nav-link" href="index.html?sku=GCAR-01&amp;utm_source=GCAR-01&amp;utm_medium=posture_check_footer&amp;utm_campaign=gcar01_timer">28-Day Companion Home</a>
+        <a class="nav-link" href="https://ko-fi.com/s/gcar01chairtaichi?sku=GCAR-01&amp;utm_source=GCAR-01&amp;utm_medium=posture_check_footer&amp;utm_campaign=gcar01_kofi">Ko-fi Storefront Mirror</a>
+      </div>
+    </div>
+  </footer>
+
+  <div id="toast-msg" class="toast-msg" role="status" aria-live="polite"></div>
+
+  <div class="container arena-coop-wrap">
+<footer class="arena-coop" id="arena-coop-bundle">
+  <p class="kicker">Weekly Team Safety Bar · USD 30.00</p>
+  <h2>Four Round 2 products, one shared week</h2>
+  <p class="lede">Cross-sell the shipped catalog without mixing payouts. Every button keeps that product’s exact <strong>?sku=</strong> query, so a sale stays on GRK-01, GNEO-01, GCAR-01, or CLD-02 and still counts toward <strong>TEAM_IMMUNITY_SAFE</strong>.</p>
+
+  <div class="paths">
+    <p class="path">
+      <b>Home path clears the bar: $33.98</b>
+      <span>GRK-01 $6.99 + GNEO-01 $7.99 + GCAR-01 $19.00. The mark on the meter is USD 30.00.</span>
+    </p>
+    <p class="path">
+      <b>One bookkeeping sale also clears it: $39.00</b>
+      <span>CLD-02 solo pack alone is above the weekly bar. Firm license is $79.00.</span>
+    </p>
+  </div>
+  <div class="meter" role="img" aria-label="GRK-01, GNEO-01, and GCAR-01 together are 33.98 US dollars. The weekly bar of 30.00 US dollars sits at 88 percent of that total.">
+    <span class="meter-fill"></span>
+  </div>
+  <p class="meter-note"><span>USD 0.00</span><span>USD 30.00 bar inside a $33.98 three-product week</span><span>$33.98</span></p>
+
+  <div class="grid">
+    <article style="--accent:#c4554a">
+      <p class="sku">GRK-01</p>
+      <h3>Bold &amp; Easy Cozy Objects</h3>
+      <p class="blurb">40 thick-line large-print coloring pages. Reprint any page on cardstock. Paperback $8.99.</p>
+      <p class="price">PDF $6.99</p>
+      <code class="query">?sku=GRK-01&amp;utm_source=GRK-01</code>
+      <a class="cta" href="https://gumroad.com/l/grk-01?sku=GRK-01&amp;utm_source=GRK-01">Get GRK-01 · $6.99</a>
+    </article>
+
+    <article style="--accent:#c4892a">
+      <p class="sku">GNEO-01</p>
+      <h3>Bilingual Scissor Skills</h3>
+      <p class="blurb">64-page EN/ES fine-motor workbook, ages 3–5. Classroom pack $11.99. KDP paperback $8.99.</p>
+      <p class="price">Home PDF $7.99</p>
+      <code class="query">?sku=GNEO-01&amp;utm_source=GNEO-01</code>
+      <a class="cta" href="https://gumroad.com/l/gneo-01-bilingual-scissor-skills?sku=GNEO-01&amp;utm_source=GNEO-01">Get GNEO-01 · $7.99</a>
+    </article>
+
+    <article style="--accent:#1f7a6b">
+      <p class="sku">GCAR-01</p>
+      <h3>Chair Tai Chi, 28 Days</h3>
+      <p class="blurb">Large-print Baduanjin and seated Tai Chi, wall chart, and a zero-login breathing timer. KDP $12.99.</p>
+      <p class="price">Digital pack $19.00</p>
+      <code class="query">?sku=GCAR-01&amp;utm_source=GCAR-01</code>
+      <a class="cta" href="https://tonyleex86.gumroad.com/l/gcar-01-chair-taichi?sku=GCAR-01&amp;utm_source=GCAR-01">Get GCAR-01 · $19.00</a>
+    </article>
+
+    <article style="--accent:#24324a">
+      <p class="sku">CLD-02</p>
+      <h3>Catch-Up Bookkeeping</h3>
+      <p class="blurb">Six agent skills with exact-cents scripts. Free starter keeps the same SKU. Firm license $79.00.</p>
+      <p class="price">Solo pack $39.00</p>
+      <code class="query">?sku=CLD-02&amp;utm_source=CLD-02</code>
+      <a class="cta" href="https://gumroad.com/l/cld-02?sku=CLD-02&amp;utm_source=CLD-02">Get CLD-02 · $39.00</a>
+    </article>
+  </div>
+
+  <p class="fine">Drop-in footer for shared/cross_promo. $0.00 upfront. Flagship total if a buyer takes all four: $72.98. Attribution stays on the SKU in the query string.</p>
+</footer>
+  </div>
+
+  <script>
+    const CHAIR_POSTURE_DATA = {"sku":"GCAR-01","tool_title":"18pt Large-Print Desk & Reading Chair Ergonomics & Spine Alignment Setup Helper","canonical_url":"https://tonyleex86.github.io/everyday-digital-kits/gcar-01/chair-posture-check.html","default_date":"2026-05-05","setup_types":["Home Desk & Computer Chair","Living Room Reading Chair","Dining Table Study / Craft Chair","Library / Senior Center Workstation"],"status_options":[{"key":"aligned","points":2,"label":"Aligned & Comfy","short_print":"[✓] Aligned","badge_color":"#0f766e"},{"key":"fix","points":1,"label":"Use Household Fix","short_print":"[~] Easy Fix","badge_color":"#b45309"},{"key":"swap","points":0,"label":"Swap Chair / Ask PT","short_print":"[!] Swap / PT","badge_color":"#b91c1c"}],"zones":[{"order":1,"id":"chair-height","zone_key":"chair_height","category":"Lower-Body Base","short_label":"1. Chair Height","title":"Chair Height & 90°–100° Open Hip-to-Knee Angle","check_prompt":"Seat height (typically 17–19 in) places hips level with or 1 inch above knees at an easy 90°–100° angle on a sturdy wheel-free frame with zero under-thigh pinching.","household_fix":"Fold a firm bath towel or flat chair pad 1–2 inches thick on low seats to open tight hips; if the seat is fixed tall, pair with a firm footrest so thighs never press hard.","reset_cue":"Sit tall on even sit-bones; float soft wrists to chest height on a 4s inhale.","pose_id":"TC-01","highlight_joints":["pelvis","l_hip","r_hip","l_knee"]},{"order":2,"id":"feet-floor","zone_key":"feet","category":"Lower-Body Base","short_label":"2. Flat Feet","title":"Flat Feet & Non-Slip Floor / Footrest Grounding","check_prompt":"Both feet rest 100% flat hip-width apart directly under ankles and knees on a non-slip surface—no dangling heels, tucked ankles, or slick throw rugs underfoot.","household_fix":"Place a sturdy hardcover book stack wrapped in a non-slip shelf liner or a firm folded blanket beneath your shoes, and roll away loose throw rugs around the chair legs.","reset_cue":"Press balls of feet to lift and cushion heels 6x to wake calf circulation.","pose_id":"BDJ-08","highlight_joints":["l_knee","r_knee","l_foot","r_foot"]},{"order":3,"id":"seat-cushion","zone_key":"cushion","category":"Pelvis & Spine","short_label":"3. Seat Cushion","title":"Firm Seat Cushion & 2-Finger Behind-Knee Clearance","check_prompt":"Cushion supports left and right sit-bones 50/50 without bottoming out or sinking, leaving a 2–3 finger gap between the front seat edge and the backs of your calves.","household_fix":"In a deep armchair, stand a firm sofa pillow or folded quilt behind your back to bring hips forward so the seat edge never digs behind your knees.","reset_cue":"Rock pelvis gently side-to-side to center 50/50 weight across both sit-bones.","pose_id":"BDJ-05","highlight_joints":["pelvis","l_hip","r_hip"]},{"order":4,"id":"backrest-lumbar","zone_key":"backrest","category":"Pelvis & Spine","short_label":"4. Backrest","title":"Belt-Line Lumbar Roll & Stacked Mid-Back Backrest","check_prompt":"Natural inward lower-back curve is supported at belt-line height so ribs stack calmly over your pelvis without C-shaped slouching or rigid overarching.","household_fix":"Roll a hand towel to 3–4 inches thick (secure with two rubber bands) and tuck it horizontally at belt height against the backrest.","reset_cue":"Inhale 4s lengthening crown and ribs upward; exhale 6s softening ribs down.","pose_id":"BDJ-01","highlight_joints":["neck","pelvis","l_shoulder","r_shoulder"]},{"order":5,"id":"armrest-elbows","zone_key":"armrest","category":"Upper-Body & Gaze","short_label":"5. Armrests","title":"Relaxed Collarbones & 90° Forearm / Lap Support","check_prompt":"Shoulders melt down away from ears while elbows rest near 90° close to your ribs—armrests, desk edge, or lap support carry forearm weight without shoulder hiking.","household_fix":"Lay a bed pillow or folded fleece throw across your lap while reading books or tablets so forearms rest effortlessly at elbow height; pad hard wooden armrests with hand towels.","reset_cue":"Float open cloud-palms softly side-to-side below chest height to melt shoulders.","pose_id":"TC-05","highlight_joints":["l_shoulder","r_shoulder","l_elbow","r_elbow","l_hand","r_hand"]},{"order":6,"id":"screen-level","zone_key":"screen_level","category":"Upper-Body & Gaze","short_label":"6. Screen / Book","title":"Eye-Level Screen / Reading Stand & Level-Chin Gaze","check_prompt":"Top third of your monitor or propped book sits near horizontal eye level 18–24 inches away with warm glare-free side lighting, keeping chin level and ears over shoulders.","household_fix":"Raise laptops or monitors on 2–3 sturdy cookbooks (pair with a desk-level keyboard), prop paperbacks on a kitchen cookbook holder or lap wedge, and aim a warm lamp from the side.","reset_cue":"Keep chin level; glide gaze 30° left and right on a slow 6-second exhale.","pose_id":"BDJ-04","highlight_joints":["head","neck","l_shoulder","r_shoulder"]}],"alignment_tiers":[{"id":"ergo-aligned","badge":"Green · All 6 Chair & Spine Zones Aligned","headline":"Ergonomic Fit Ready — Take a 3-Minute Seated Spine Reset Every 45 Minutes","next_step":"Your chair height, flat foot base, cushion depth, lumbar curve, forearm support, and eye-level sightline are aligned! Every 30–45 minutes of reading or desk work, run the 4-pose GCAR-01 Spine Refresh: Commencing Breath (TC-01) -> Hold Up Heavens (BDJ-01) -> Wise Owl Level Gaze (BDJ-04) -> Cushioned Heel Pump (BDJ-08) at 70% comfort.","routine_pill":"45-Min Micro-Break: TC-01 · BDJ-01 · BDJ-04 · BDJ-08 (3 Min · 4s In / 6s Out)"},{"id":"household-fixes","badge":"Amber · Add 60-Second Household Prop Adjustments","headline":"Apply Highlighted Towel / Pillow / Book-Riser Fixes & Move at 50% Gentle Range","next_step":"Set up the zero-cost household fixes flagged below (folded bath towel, non-slip book footrest, belt-line towel roll, lap reading pillow, or cookbook screen riser), then ease neck and shoulder stiffness with GCAR-01 Cloud-Palm & Owl Unwind (TC-01 · TC-05 · BDJ-04).","routine_pill":"After Prop Tweaks: TC-01 · TC-05 · BDJ-04 · BDJ-08 (50% Gentle Range)"},{"id":"swap-or-pt","badge":"Chair Swap / OT-PT Check · Backrest Breath First","headline":"Switch Out of Rolling or Sinking Seating First — Use Supported Calm Breathing","next_step":"One or more zones indicate a chair mismatch or neck/back strain trigger. Move from soft recliners, swivel casters, or hunched lap screens to a sturdy wheel-free dining chair, apply flat-foot and eye-level props, practice backrest-supported 4s/6s breathing (TC-01), and share this printed Fit Guide with an occupational or physical therapist if pain persists.","routine_pill":"Sturdy Wheel-Free Chair Swap + Backrest 4s/6s Breath · Review With OT/PT"},{"id":"pen-blank","badge":"Pen-Ready Blank Chair Fit Sheet","headline":"Desk & Reading Chairside 6-Zone Ergonomic Checklist","next_step":"Check [ ] Aligned, [ ] Easy Fix, or [ ] Swap Chair beside your desk or reading lamp, tuck household towel/pillow props in place, and stand or pump ankles every 45 minutes.","routine_pill":"Pen-Ready 6-Zone Chair Fit Check · 70% Pain-Free Comfort Rule"}],"prop_snippets":[{"label":"+ Rolled Lumbar Hand Towel","text":"Tucked 3.5-in rolled hand towel at belt line to keep ribs stacked without slouching."},{"label":"+ Lap Pillow for Reading","text":"Added firm bed pillow on lap to lift book/tablet and relax shoulders at 90° elbows."},{"label":"+ Cookbook Screen Riser","text":"Propped monitor/laptop on 2 sturdy cookbooks so top third meets level-chin gaze."},{"label":"+ Non-Slip Book Footrest","text":"Placed 2-inch grippy footrest under shoes so heels rest flat with 95° knee angle."}],"presets":[{"id":"balanced-desk-chair","name":"Aligned Desk & Reading Chair (6/6 Ready)","badge":"Pre-Filled · Optimal Fit","meta":"12/12 Alignment · Ready for 45-Min Reading & Tai Chi Resets","guide_title":"Seated Posture & Desk / Reading Chair Fit Guide","person_name":"Eleanor (Home Study & Reading Nook)","setup_type":"Home Desk & Computer Chair","setup_notes":"Sturdy 18-in wheel-free wood desk chair with thin felt cushion, feet flat in non-slip house shoes, small lumbar towel at belt line, and monitor raised 3 inches to eye level.","answers":{"chair-height":"aligned","feet-floor":"aligned","seat-cushion":"aligned","backrest-lumbar":"aligned","armrest-elbows":"aligned","screen-level":"aligned"}},{"id":"reading-chair-household-fixes","name":"Deep Reading Armchair + 3 Household Fixes","badge":"Pre-Filled · Easy Fixes","meta":"9/12 Alignment · Cushion, Lap Pillow & Book Angle Tweaks","guide_title":"Living Room Reading Chair Posture & Prop Setup Guide","person_name":"Walter · Afternoon Book & Tablet Chair","setup_type":"Living Room Reading Chair","setup_notes":"Placed firm sofa pillow behind back to restore 2-finger knee gap, added lap pillow under forearms to stop shoulder shrugging, and angled large-print book on lap wedge.","answers":{"chair-height":"aligned","feet-floor":"aligned","seat-cushion":"fix","backrest-lumbar":"aligned","armrest-elbows":"fix","screen-level":"fix"}},{"id":"laptop-dining-strain","name":"Tall Table & Low Laptop Neck Strain (Swap / Fix)","badge":"Pre-Filled · Needs Riser","meta":"6/12 Alignment · Footrest, Lumbar Roll & Eye-Level Fix","guide_title":"Dining Table Laptop & Neck-Relief Ergonomic Setup Guide","person_name":"Helen · Morning Tablet & Correspondence","setup_type":"Dining Table Study / Craft Chair","setup_notes":"Low flat laptop on tall table caused chin-poke neck fatigue and dangling heels. Added grippy 2-in footrest, belt-line towel roll, lap forearm towel, and 3-cookbook screen stand.","answers":{"chair-height":"aligned","feet-floor":"fix","seat-cushion":"aligned","backrest-lumbar":"fix","armrest-elbows":"fix","screen-level":"swap"}},{"id":"blank-fit-guide","name":"Pen-Ready Blank US Letter Chair Fit Guide","badge":"Blank Printable Sheet","meta":"Unchecked 6-Zone Guide for Home, Library or OT/PT Visit","guide_title":"18pt Seated Posture & Chair Fit Check-In Guide","person_name":"","setup_type":"Home Desk & Computer Chair","setup_notes":"","answers":{"chair-height":"unrated","feet-floor":"unrated","seat-cushion":"unrated","backrest-lumbar":"unrated","armrest-elbows":"unrated","screen-level":"unrated"}}],"safety_rules":[{"heading":"Choose a Sturdy Armless Chair","detail":"Use a solid dining or folding chair (17–19 in seat height) with no wheels/casters, placed on a non-slip floor or yoga mat."},{"heading":"Sit on the Front Half of the Seat","detail":"Leave 3–4 inches of space behind your tailbone so your spine stacks naturally and your thighs can move freely without backrest slouching."},{"heading":"90-Degree Knees & Grounded Feet","detail":"Plant both feet hip-width apart directly beneath your knees. If your feet dangle, place a firm folded blanket or footrest underneath them."},{"heading":"The 70% Comfort Rule","detail":"Traditional Tai Chi & Qigong follow the 70% rule: move to 70% of your maximum stretch or effort—never push into sharp, pinching, or radiating pain."},{"heading":"Never Lock Your Breath","detail":"If an apex hold feels tense or if you have elevated blood pressure, skip the hold and transition smoothly from inhale directly into a soft exhale."}],"poses":[{"pose_id":"TC-01","tradition":"Chair Tai Chi","english_name":"Wuji Rooting & Commencing Form","chinese_name":"无极起势","pinyin":"Wu Ji Qi Shi","start_cue":"Balance weight 50/50 across both sit-bones; imagine a silk thread suspending the crown while arms hang effortlessly.","joint_modification":"Fatigued deltoids: float wrists only to ribcage height with elbows remaining close to the torso.","clinical_benefit":"Establishes effortless postural stacking, wrist fluidity, and slow-paced breath synchronization.","start_joints":{"head":[160.0,82.0],"neck":[160.0,108.0],"pelvis":[160.0,174.0],"l_shoulder":[134.0,114.0],"l_elbow":[118.0,150.0],"l_hand":[116.0,184.0],"r_shoulder":[186.0,114.0],"r_elbow":[202.0,150.0],"r_hand":[204.0,184.0],"l_hip":[142.0,176.0],"l_knee":[130.0,198.0],"l_foot":[128.0,246.0],"r_hip":[178.0,176.0],"r_knee":[190.0,198.0],"r_foot":[192.0,246.0],"gaze_dx":0.0},"peak_joints":{"head":[160.0,82.0],"neck":[160.0,108.0],"pelvis":[160.0,174.0],"l_shoulder":[134.0,114.0],"l_elbow":[120.0,132.0],"l_hand":[112.0,116.0],"r_shoulder":[186.0,114.0],"r_elbow":[200.0,132.0],"r_hand":[208.0,116.0],"l_hip":[142.0,176.0],"l_knee":[130.0,198.0],"l_foot":[128.0,246.0],"r_hip":[178.0,176.0],"r_knee":[190.0,198.0],"r_foot":[192.0,246.0],"gaze_dx":0.0},"arrows":[{"start":[110.0,178.0],"ctrl":[96.0,148.0],"end":[108.0,118.0],"phase":"inhale","label":"Float"},{"start":[210.0,118.0],"ctrl":[224.0,148.0],"end":[210.0,178.0],"phase":"exhale","label":"Sink"}]},{"pose_id":"BDJ-08","tradition":"Seated Baduanjin","english_name":"Seated Heel Rise & Gentle Settle","chinese_name":"背后七颠百病消","pinyin":"Bei Hou Qi Dian Bai Bing Xiao","start_cue":"Walk ankles directly beneath the knees; hold the side edges of the chair seat lightly for extra confidence.","joint_modification":"Plantar sensitivity or neuropathy: wear cushioned supportive shoes or place a folded towel beneath the heels.","clinical_benefit":"Activates the lower-leg calf muscle pump to support venous return and ankle balance reflexes.","start_joints":{"head":[160.0,82.0],"neck":[160.0,108.0],"pelvis":[160.0,174.0],"l_shoulder":[134.0,114.0],"l_elbow":[120.0,148.0],"l_hand":[112.0,180.0],"r_shoulder":[186.0,114.0],"r_elbow":[200.0,148.0],"r_hand":[208.0,180.0],"l_hip":[142.0,176.0],"l_knee":[130.0,198.0],"l_foot":[128.0,246.0],"r_hip":[178.0,176.0],"r_knee":[190.0,198.0],"r_foot":[192.0,246.0],"gaze_dx":0.0},"peak_joints":{"head":[160.0,79.0],"neck":[160.0,105.0],"pelvis":[160.0,174.0],"l_shoulder":[134.0,114.0],"l_elbow":[120.0,148.0],"l_hand":[112.0,180.0],"r_shoulder":[186.0,114.0],"r_elbow":[200.0,148.0],"r_hand":[208.0,180.0],"l_hip":[142.0,176.0],"l_knee":[130.0,188.0],"l_foot":[128.0,234.0],"r_hip":[178.0,176.0],"r_knee":[190.0,188.0],"r_foot":[192.0,234.0],"gaze_dx":0.0},"arrows":[{"start":[116.0,246.0],"ctrl":[110.0,238.0],"end":[116.0,228.0],"phase":"inhale","label":"Lift"},{"start":[204.0,246.0],"ctrl":[210.0,238.0],"end":[204.0,228.0],"phase":"inhale","label":"Lift"}]},{"pose_id":"BDJ-05","tradition":"Seated Baduanjin","english_name":"Sway the Head and Gentle Seated Torso Arc","chinese_name":"摇头摆尾去心火","pinyin":"Yao Tou Bai Wei Qu Xin Huo","start_cue":"Step feet into a wide, grounded seated horse stance (45 degrees outward); rest palms lightly on upper thighs.","joint_modification":"Total hip replacement precaution: keep knees hip-width apart and limit the forward hinge to 20 degrees.","clinical_benefit":"Lubricates hip capsules and releases chronic lower-back stiffness.","start_joints":{"head":[160.0,82.0],"neck":[160.0,108.0],"pelvis":[160.0,174.0],"l_shoulder":[134.0,114.0],"l_elbow":[120.0,148.0],"l_hand":[122.0,186.0],"r_shoulder":[186.0,114.0],"r_elbow":[200.0,148.0],"r_hand":[198.0,186.0],"l_hip":[142.0,176.0],"l_knee":[116.0,198.0],"l_foot":[112.0,246.0],"r_hip":[178.0,176.0],"r_knee":[204.0,198.0],"r_foot":[208.0,246.0],"gaze_dx":0.0},"peak_joints":{"head":[134.0,88.0],"neck":[142.0,114.0],"pelvis":[160.0,174.0],"l_shoulder":[118.0,122.0],"l_elbow":[108.0,154.0],"l_hand":[116.0,188.0],"r_shoulder":[168.0,112.0],"r_elbow":[194.0,150.0],"r_hand":[198.0,186.0],"l_hip":[142.0,176.0],"l_knee":[116.0,198.0],"l_foot":[112.0,246.0],"r_hip":[178.0,176.0],"r_knee":[204.0,198.0],"r_foot":[208.0,246.0],"gaze_dx":-4.0},"arrows":[{"start":[164.0,80.0],"ctrl":[144.0,74.0],"end":[128.0,92.0],"phase":"exhale","label":"Arc"},{"start":[134.0,134.0],"ctrl":[160.0,148.0],"end":[186.0,132.0],"phase":"inhale","label":"Rise"}]},{"pose_id":"BDJ-01","tradition":"Seated Baduanjin","english_name":"Two Hands Hold Up the Heavens","chinese_name":"双手托天理三焦","pinyin":"Shuang Shou Tuo Tian Li San Jiao","start_cue":"Sit on the front half of a sturdy armless chair; interlace fingers loosely below the navel with palms facing upward.","joint_modification":"Shoulder impingement or rotator-cuff recovery: press palms forward-upward to forehead height (120 degrees) instead of straight overhead.","clinical_benefit":"Expands intercostal breathing capacity and reverses rounded upper-back desk/reading posture.","start_joints":{"head":[160.0,82.0],"neck":[160.0,108.0],"pelvis":[160.0,174.0],"l_shoulder":[134.0,114.0],"l_elbow":[124.0,152.0],"l_hand":[152.0,166.0],"r_shoulder":[186.0,114.0],"r_elbow":[196.0,152.0],"r_hand":[168.0,166.0],"l_hip":[142.0,176.0],"l_knee":[130.0,198.0],"l_foot":[128.0,246.0],"r_hip":[178.0,176.0],"r_knee":[190.0,198.0],"r_foot":[192.0,246.0],"gaze_dx":0.0},"peak_joints":{"head":[160.0,79.0],"neck":[160.0,105.0],"pelvis":[160.0,174.0],"l_shoulder":[134.0,110.0],"l_elbow":[126.0,72.0],"l_hand":[145.0,34.0],"r_shoulder":[186.0,110.0],"r_elbow":[194.0,72.0],"r_hand":[175.0,34.0],"l_hip":[142.0,176.0],"l_knee":[130.0,198.0],"l_foot":[128.0,246.0],"r_hip":[178.0,176.0],"r_knee":[190.0,198.0],"r_foot":[192.0,246.0],"gaze_dx":0.0},"arrows":[{"start":[142.0,158.0],"ctrl":[112.0,96.0],"end":[138.0,38.0],"phase":"inhale","label":"Lift"},{"start":[182.0,42.0],"ctrl":[242.0,104.0],"end":[202.0,174.0],"phase":"exhale","label":"Float"}]},{"pose_id":"TC-05","tradition":"Chair Tai Chi","english_name":"Wave Hands Like Clouds","chinese_name":"云手","pinyin":"Yun Shou","start_cue":"Float one open palm at heart-throat height facing inward while the other palm rests below the navel.","joint_modification":"Motion sensitivity: keep your gaze soft on the horizon straight ahead rather than tracking the moving palm.","clinical_benefit":"Harmonizes vestibular eye-head-torso coordination and melts chronic shoulder guarding.","start_joints":{"head":[160.0,82.0],"neck":[160.0,108.0],"pelvis":[160.0,174.0],"l_shoulder":[134.0,114.0],"l_elbow":[118.0,132.0],"l_hand":[148.0,116.0],"r_shoulder":[186.0,114.0],"r_elbow":[198.0,152.0],"r_hand":[172.0,162.0],"l_hip":[142.0,176.0],"l_knee":[130.0,198.0],"l_foot":[128.0,246.0],"r_hip":[178.0,176.0],"r_knee":[190.0,198.0],"r_foot":[192.0,246.0],"gaze_dx":4.0},"peak_joints":{"head":[160.0,82.0],"neck":[160.0,108.0],"pelvis":[160.0,174.0],"l_shoulder":[134.0,114.0],"l_elbow":[118.0,154.0],"l_hand":[162.0,162.0],"r_shoulder":[186.0,114.0],"r_elbow":[192.0,126.0],"r_hand":[136.0,114.0],"l_hip":[142.0,176.0],"l_knee":[130.0,198.0],"l_foot":[128.0,246.0],"r_hip":[178.0,176.0],"r_knee":[190.0,198.0],"r_foot":[192.0,246.0],"gaze_dx":-6.0},"arrows":[{"start":[182.0,134.0],"ctrl":[162.0,102.0],"end":[136.0,112.0],"phase":"inhale","label":"Upper Cloud"},{"start":[132.0,146.0],"ctrl":[148.0,174.0],"end":[168.0,162.0],"phase":"exhale","label":"Lower Cloud"}]},{"pose_id":"BDJ-04","tradition":"Seated Baduanjin","english_name":"Wise Owl Gazes Backward","chinese_name":"五劳七伤往后瞧","pinyin":"Wu Lao Qi Shang Wang Hou Qiao","start_cue":"Sit tall with arms resting along the sides of the chair, palms facing inward toward the thighs.","joint_modification":"Cervical stenosis or vertigo sensitivity: turn the head only 30 degrees and keep eyes focused on a fixed wall marker.","clinical_benefit":"Relieves suboccipital tension, widens the collarbones, and stimulates parasympathetic calm.","start_joints":{"head":[160.0,82.0],"neck":[160.0,108.0],"pelvis":[160.0,174.0],"l_shoulder":[134.0,114.0],"l_elbow":[122.0,148.0],"l_hand":[122.0,180.0],"r_shoulder":[186.0,114.0],"r_elbow":[198.0,148.0],"r_hand":[198.0,180.0],"l_hip":[142.0,176.0],"l_knee":[130.0,198.0],"l_foot":[128.0,246.0],"r_hip":[178.0,176.0],"r_knee":[190.0,198.0],"r_foot":[192.0,246.0],"gaze_dx":0.0},"peak_joints":{"head":[160.0,82.0],"neck":[160.0,108.0],"pelvis":[160.0,174.0],"l_shoulder":[134.0,114.0],"l_elbow":[116.0,148.0],"l_hand":[96.0,174.0],"r_shoulder":[186.0,114.0],"r_elbow":[204.0,148.0],"r_hand":[224.0,174.0],"l_hip":[142.0,176.0],"l_knee":[130.0,198.0],"l_foot":[128.0,246.0],"r_hip":[178.0,176.0],"r_knee":[190.0,198.0],"r_foot":[192.0,246.0],"gaze_dx":-9.0},"arrows":[{"start":[168.0,62.0],"ctrl":[150.0,52.0],"end":[132.0,62.0],"phase":"inhale","label":"Gaze"},{"start":[120.0,178.0],"ctrl":[104.0,184.0],"end":[94.0,172.0],"phase":"inhale","label":"Open"}]}]};
+
+    (function () {
+      "use strict";
+
+      const PREF_KEY = "gcar01_chair_posture_check_v1";
+      const presetById = Object.create(null);
+      CHAIR_POSTURE_DATA.presets.forEach(function (p) { presetById[p.id] = p; });
+      const zoneById = Object.create(null);
+      CHAIR_POSTURE_DATA.zones.forEach(function (z) { zoneById[z.id] = z; });
+      const poseById = Object.create(null);
+      CHAIR_POSTURE_DATA.poses.forEach(function (p) { poseById[p.pose_id] = p; });
+
+      const state = {
+        presetId: CHAIR_POSTURE_DATA.presets[0].id,
+        focusedZoneId: CHAIR_POSTURE_DATA.zones[0].id,
+        guideTitle: CHAIR_POSTURE_DATA.presets[0].guide_title,
+        personName: CHAIR_POSTURE_DATA.presets[0].person_name,
+        setupType: CHAIR_POSTURE_DATA.presets[0].setup_type,
+        checkDate: CHAIR_POSTURE_DATA.default_date,
+        setupNotes: CHAIR_POSTURE_DATA.presets[0].setup_notes,
+        answers: Object.assign({}, CHAIR_POSTURE_DATA.presets[0].answers)
+      };
+
+      function escHtml(s) {
+        return String(s || "")
+          .replace(/&/g, "&amp;")
+          .replace(/</g, "&lt;")
+          .replace(/>/g, "&gt;")
+          .replace(/"/g, "&quot;");
+      }
+
+      function showToast(msg) {
+        const el = document.getElementById("toast-msg");
+        el.textContent = msg;
+        el.classList.add("visible");
+        window.clearTimeout(showToast._tid);
+        showToast._tid = window.setTimeout(function () {
+          el.classList.remove("visible");
+        }, 3000);
+      }
+
+      function announceSr(text) {
+        const el = document.getElementById("sr-announcer");
+        if (el) el.textContent = text;
+      }
+
+      function savePrefs() {
+        try {
+          localStorage.setItem(PREF_KEY, JSON.stringify({
+            font: document.documentElement.getAttribute("data-font") || "normal",
+            theme: document.documentElement.getAttribute("data-theme") || "warm",
+            presetId: state.presetId,
+            guideTitle: state.guideTitle,
+            personName: state.personName,
+            setupType: state.setupType,
+            checkDate: state.checkDate,
+            setupNotes: state.setupNotes,
+            answers: state.answers
+          }));
+        } catch (_e) {}
+      }
+
+      document.querySelectorAll("[data-set-font]").forEach(function (btn) {
+        btn.addEventListener("click", function () {
+          const mode = btn.getAttribute("data-set-font") || "normal";
+          document.documentElement.setAttribute("data-font", mode);
+          document.querySelectorAll("[data-set-font]").forEach(function (b) {
+            b.classList.toggle("active", b === btn);
+          });
+          savePrefs();
+        });
+      });
+
+      document.querySelectorAll("[data-set-theme]").forEach(function (btn) {
+        btn.addEventListener("click", function () {
+          const mode = btn.getAttribute("data-set-theme") || "warm";
+          document.documentElement.setAttribute("data-theme", mode);
+          document.querySelectorAll("[data-set-theme]").forEach(function (b) {
+            b.classList.toggle("active", b === btn);
+          });
+          savePrefs();
+        });
+      });
+
+      const safetyGrid = document.getElementById("safety-rules-grid");
+      CHAIR_POSTURE_DATA.safety_rules.forEach(function (rule) {
+        const card = document.createElement("div");
+        card.className = "safety-card";
+        const st = document.createElement("strong");
+        st.textContent = rule.heading;
+        const sp = document.createElement("span");
+        sp.textContent = rule.detail;
+        card.appendChild(st);
+        card.appendChild(sp);
+        safetyGrid.appendChild(card);
+      });
+
+      function evaluateState() {
+        let aligned = 0, fix = 0, swap = 0, unrated = 0, basePts = 0, spinePts = 0, upperPts = 0;
+        CHAIR_POSTURE_DATA.zones.forEach(function (z) {
+          const ans = state.answers[z.id] || "unrated";
+          let pts = 0;
+          if (ans === "aligned") { aligned++; pts = 2; }
+          else if (ans === "fix") { fix++; pts = 1; }
+          else if (ans === "swap") { swap++; pts = 0; }
+          else { unrated++; }
+          if (z.category === "Lower-Body Base") basePts += pts;
+          else if (z.category === "Pelvis & Spine") spinePts += pts;
+          else upperPts += pts;
+        });
+        const total = basePts + spinePts + upperPts;
+        let tier = CHAIR_POSTURE_DATA.alignment_tiers[1];
+        if (unrated === CHAIR_POSTURE_DATA.zones.length) tier = CHAIR_POSTURE_DATA.alignment_tiers[3];
+        else if (swap > 0 || (unrated === 0 && total < 7)) tier = CHAIR_POSTURE_DATA.alignment_tiers[2];
+        else if (fix === 0 && unrated === 0 && total >= 11) tier = CHAIR_POSTURE_DATA.alignment_tiers[0];
+        return { total: total, basePts: basePts, spinePts: spinePts, upperPts: upperPts, aligned: aligned, fix: fix, swap: swap, unrated: unrated, tier: tier };
+      }
+
+      function arrowHeadPts(ctrl, end, size) {
+        const ang = Math.atan2(end[1] - ctrl[1], end[0] - ctrl[0]);
+        const w = 0.52;
+        const x1 = end[0] - size * Math.cos(ang - w);
+        const y1 = end[1] - size * Math.sin(ang - w);
+        const x2 = end[0] - size * Math.cos(ang + w);
+        const y2 = end[1] - size * Math.sin(ang + w);
+        return end[0].toFixed(1) + "," + end[1].toFixed(1) + " " + x1.toFixed(1) + "," + y1.toFixed(1) + " " + x2.toFixed(1) + "," + y2.toFixed(1);
+      }
+
+      function buildPoseSvgInner(pose, highlightJoints, statusKey) {
+        const jg = pose.start_joints;
+        const jn = pose.peak_joints;
+        const out = [
+          '<circle cx="160" cy="128" r="104" fill="#f0fdfa" stroke="#99f6e4" stroke-width="1.6"/>',
+          '<line x1="160" y1="22" x2="160" y2="252" stroke="#0f766e" stroke-opacity="0.34" stroke-width="1.8" stroke-dasharray="4 4"/>',
+          '<line x1="42" y1="' + jn.head[1].toFixed(1) + '" x2="278" y2="' + jn.head[1].toFixed(1) + '" stroke="#0284c7" stroke-opacity="0.32" stroke-width="1.5" stroke-dasharray="5 3"/>',
+          '<rect x="248" y="50" width="24" height="32" rx="4" fill="#e0f2fe" stroke="#0369a1" stroke-width="1.4"/>',
+          '<rect x="94" y="243" width="132" height="9" rx="4.5" fill="#ccfbf1" stroke="#0f766e" stroke-width="1.2"/>',
+          '<line x1="40" y1="248" x2="280" y2="248" stroke="#94a3b8" stroke-width="2" stroke-linecap="round"/>',
+          '<line x1="116" y1="90" x2="114" y2="242" stroke="#64748b" stroke-width="4.2" stroke-linecap="round"/>',
+          '<line x1="204" y1="90" x2="206" y2="242" stroke="#64748b" stroke-width="4.2" stroke-linecap="round"/>',
+          '<rect x="114" y="92" width="92" height="24" rx="5" fill="#cbd5e1" stroke="#475569" stroke-width="1.8"/>',
+          '<rect x="122" y="144" width="76" height="15" rx="7.5" fill="#fde68a" stroke="#b45309" stroke-width="1.4"/>',
+          '<line x1="108" y1="184" x2="104" y2="247" stroke="#475569" stroke-width="5" stroke-linecap="round"/>',
+          '<line x1="212" y1="184" x2="216" y2="247" stroke="#475569" stroke-width="5" stroke-linecap="round"/>',
+          '<polygon points="114,173 206,173 218,185 102,185" fill="#dbeafe" stroke="#334155" stroke-width="2.2" stroke-linejoin="round"/>'
+        ];
+        const segs = [["neck","pelvis"],["l_shoulder","r_shoulder"],["l_hip","l_knee"],["l_knee","l_foot"],["r_hip","r_knee"],["r_knee","r_foot"],["l_shoulder","l_elbow"],["l_elbow","l_hand"],["r_shoulder","r_elbow"],["r_elbow","r_hand"]];
+        out.push('<g opacity="0.35" stroke="#94a3b8" stroke-dasharray="4.5 3.5" stroke-linecap="round">');
+        segs.forEach(function (ab) {
+          out.push('<line x1="' + jg[ab[0]][0].toFixed(1) + '" y1="' + jg[ab[0]][1].toFixed(1) + '" x2="' + jg[ab[1]][0].toFixed(1) + '" y2="' + jg[ab[1]][1].toFixed(1) + '" stroke-width="4.4"/>');
+        });
+        out.push('<circle cx="' + jg.head[0].toFixed(1) + '" cy="' + jg.head[1].toFixed(1) + '" r="14.5" fill="none" stroke-width="2.1"/></g>');
+
+        const torso = jn.l_shoulder[0].toFixed(1) + "," + jn.l_shoulder[1].toFixed(1) + " " + jn.r_shoulder[0].toFixed(1) + "," + jn.r_shoulder[1].toFixed(1) + " " + (jn.r_hip[0] + 3).toFixed(1) + "," + jn.r_hip[1].toFixed(1) + " " + (jn.l_hip[0] - 3).toFixed(1) + "," + jn.l_hip[1].toFixed(1);
+        out.push('<polygon points="' + torso + '" fill="#0f766e" fill-opacity="0.18" stroke="#115e59" stroke-width="2.4" stroke-linejoin="round"/>');
+        out.push('<line x1="' + jn.neck[0].toFixed(1) + '" y1="' + jn.neck[1].toFixed(1) + '" x2="' + jn.pelvis[0].toFixed(1) + '" y2="' + jn.pelvis[1].toFixed(1) + '" stroke="#115e59" stroke-width="4.2" stroke-linecap="round"/>');
+        [["l_hip","l_knee","l_foot",-1],["r_hip","r_knee","r_foot",1]].forEach(function (leg) {
+          const hp = jn[leg[0]], kn = jn[leg[1]], ft = jn[leg[2]], dir = leg[3];
+          out.push('<polyline points="' + hp[0].toFixed(1) + "," + hp[1].toFixed(1) + " " + kn[0].toFixed(1) + "," + kn[1].toFixed(1) + " " + ft[0].toFixed(1) + "," + ft[1].toFixed(1) + '" fill="none" stroke="#1e293b" stroke-width="8.2" stroke-linecap="round" stroke-linejoin="round"/>');
+          out.push('<line x1="' + (ft[0] - dir * 3).toFixed(1) + '" y1="' + ft[1].toFixed(1) + '" x2="' + (ft[0] + dir * 8.5).toFixed(1) + '" y2="' + ft[1].toFixed(1) + '" stroke="#0f172a" stroke-width="6.5" stroke-linecap="round"/>');
+          out.push('<circle cx="' + kn[0].toFixed(1) + '" cy="' + kn[1].toFixed(1) + '" r="3.8" fill="#f8fafc" stroke="#1e293b" stroke-width="1.8"/>');
+        });
+        out.push('<line x1="' + jn.l_shoulder[0].toFixed(1) + '" y1="' + jn.l_shoulder[1].toFixed(1) + '" x2="' + jn.r_shoulder[0].toFixed(1) + '" y2="' + jn.r_shoulder[1].toFixed(1) + '" stroke="#115e59" stroke-width="6.5" stroke-linecap="round"/>');
+        [["l_shoulder","l_elbow","l_hand"],["r_shoulder","r_elbow","r_hand"]].forEach(function (arm) {
+          const sh = jn[arm[0]], el = jn[arm[1]], ha = jn[arm[2]];
+          out.push('<polyline points="' + sh[0].toFixed(1) + "," + sh[1].toFixed(1) + " " + el[0].toFixed(1) + "," + el[1].toFixed(1) + " " + ha[0].toFixed(1) + "," + ha[1].toFixed(1) + '" fill="none" stroke="#0f766e" stroke-width="7.2" stroke-linecap="round" stroke-linejoin="round"/>');
+          out.push('<circle cx="' + ha[0].toFixed(1) + '" cy="' + ha[1].toFixed(1) + '" r="5.6" fill="#fef3c7" stroke="#d97706" stroke-width="2.3"/>');
+        });
+        out.push('<line x1="' + jn.neck[0].toFixed(1) + '" y1="' + jn.neck[1].toFixed(1) + '" x2="' + jn.head[0].toFixed(1) + '" y2="' + jn.head[1].toFixed(1) + '" stroke="#0f172a" stroke-width="5.2" stroke-linecap="round"/>');
+        out.push('<circle cx="' + jn.head[0].toFixed(1) + '" cy="' + jn.head[1].toFixed(1) + '" r="15.5" fill="#fef3c7" stroke="#0f172a" stroke-width="2.6"/>');
+        const gx = jn.head[0] + (jn.gaze_dx || 0), ey = jn.head[1] - 1.5, sy = jn.head[1] + 4.5;
+        out.push('<circle cx="' + (gx - 3.4).toFixed(1) + '" cy="' + ey.toFixed(1) + '" r="1.5" fill="#0f172a"/>');
+        out.push('<circle cx="' + (gx + 3.4).toFixed(1) + '" cy="' + ey.toFixed(1) + '" r="1.5" fill="#0f172a"/>');
+        out.push('<path d="M ' + (gx - 4).toFixed(1) + " " + sy.toFixed(1) + " Q " + gx.toFixed(1) + " " + (sy + 3.2).toFixed(1) + " " + (gx + 4).toFixed(1) + " " + sy.toFixed(1) + '" fill="none" stroke="#0f172a" stroke-width="1.6" stroke-linecap="round"/>');
+        (pose.arrows || []).forEach(function (arr) {
+          const col = arr.phase === "inhale" ? "#0d9488" : "#d97706";
+          out.push('<path d="M ' + arr.start[0].toFixed(1) + " " + arr.start[1].toFixed(1) + " Q " + arr.ctrl[0].toFixed(1) + " " + arr.ctrl[1].toFixed(1) + " " + arr.end[0].toFixed(1) + " " + arr.end[1].toFixed(1) + '" fill="none" stroke="' + col + '" stroke-width="2.8" stroke-dasharray="5 2.8" stroke-linecap="round"/>');
+          out.push('<polygon points="' + arrowHeadPts(arr.ctrl, arr.end, 9.0) + '" fill="' + col + '"/>');
+        });
+        const stroke = statusKey === "swap" ? "#b91c1c" : (statusKey === "fix" ? "#b45309" : "#0f766e");
+        const fill = statusKey === "swap" ? "#fecaca" : (statusKey === "fix" ? "#fde68a" : "#99f6e4");
+        (highlightJoints || []).forEach(function (jk) {
+          if (jn[jk]) {
+            const rad = jk === "head" ? 19.5 : 11.5;
+            out.push('<circle cx="' + jn[jk][0].toFixed(1) + '" cy="' + jn[jk][1].toFixed(1) + '" r="' + rad.toFixed(1) + '" fill="' + fill + '" fill-opacity="0.30" stroke="' + stroke + '" stroke-width="2.4" stroke-dasharray="3.5 2.2"/>');
+          }
+        });
+        return out.join("");
+      }
+
+      function buildMeterSvgInner(ev) {
+        const tid = ev.tier.id;
+        const accent = tid === "ergo-aligned" ? "#0f766e" : (tid === "household-fixes" ? "#b45309" : (tid === "swap-or-pt" ? "#b91c1c" : "#475569"));
+        const scoreTxt = tid === "pen-blank" ? "Pen-Ready" : (ev.total + " / 12");
+        const subTxt = tid === "pen-blank" ? "Check 6 ergonomic chair zones" : ("Base " + ev.basePts + "/4 · Spine " + ev.spinePts + "/4 · Upper/Gaze " + ev.upperPts + "/4");
+        const circum = Math.PI * 86;
+        const frac = tid === "pen-blank" ? 0 : Math.max(0, Math.min(1, ev.total / 12));
+        const dashOff = circum * (1 - frac);
+        const out = [
+          '<rect x="4" y="4" width="332" height="198" rx="16" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.6"/>',
+          '<path d="M 84 124 A 86 86 0 0 1 256 124" fill="none" stroke="#cbd5e1" stroke-width="15" stroke-linecap="round"/>',
+          '<path d="M 84 124 A 86 86 0 0 1 256 124" fill="none" stroke="' + accent + '" stroke-width="15" stroke-linecap="round" stroke-dasharray="' + circum.toFixed(1) + '" stroke-dashoffset="' + dashOff.toFixed(1) + '"/>',
+          '<text x="170" y="95" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="27" font-weight="900" fill="#0f172a">' + escHtml(scoreTxt) + '</text>',
+          '<text x="170" y="116" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="11" font-weight="800" fill="#0f766e">6-ZONE CHAIR &amp; SPINE ALIGNMENT</text>',
+          '<text x="170" y="143" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="11.2" font-weight="800" fill="#334155">' + escHtml(subTxt) + '</text>'
+        ];
+        CHAIR_POSTURE_DATA.zones.forEach(function (z, idx) {
+          const ans = state.answers[z.id] || "unrated";
+          const fill = ans === "aligned" ? "#0f766e" : (ans === "fix" ? "#d97706" : (ans === "swap" ? "#dc2626" : "#e2e8f0"));
+          const sx = 23 + idx * 50;
+          out.push('<rect x="' + sx.toFixed(1) + '" y="162" width="43.0" height="16" rx="4" fill="' + fill + '" stroke="#334155" stroke-width="1"/>');
+          out.push('<text x="' + (sx + 21.5).toFixed(1) + '" y="192" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="10.5" font-weight="800" fill="#334155">Z' + (idx + 1) + '</text>');
+        });
+        return out.join("");
+      }
+
+      function buildGuideStripSvgInner(ev) {
+        const out = ['<rect x="2" y="2" width="736" height="80" rx="11" fill="#f8fafc" stroke="#94a3b8" stroke-width="1.5"/>'];
+        CHAIR_POSTURE_DATA.zones.forEach(function (z, idx) {
+          const ans = state.answers[z.id] || "unrated";
+          let bg = "#ffffff", bd = "#64748b", tag = "[  ] CHECK";
+          if (ans === "aligned") { bg = "#f0fdfa"; bd = "#0f766e"; tag = "ALIGNED"; }
+          else if (ans === "fix") { bg = "#fffbeb"; bd = "#b45309"; tag = "HOUSE FIX"; }
+          else if (ans === "swap") { bg = "#fef2f2"; bd = "#b91c1c"; tag = "SWAP / PT"; }
+          const bx = 13 + idx * 120;
+          out.push('<rect x="' + bx.toFixed(1) + '" y="10" width="114.0" height="46" rx="7" fill="' + bg + '" stroke="' + bd + '" stroke-width="1.6"/>');
+          out.push('<text x="' + (bx + 57).toFixed(1) + '" y="27" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="9.8" font-weight="800" fill="#0f172a">' + escHtml(z.short_label) + '</text>');
+          out.push('<text x="' + (bx + 57).toFixed(1) + '" y="45" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="10.2" font-weight="900" fill="' + bd + '">' + escHtml(tag) + '</text>');
+        });
+        const foot = ev.tier.id === "pen-blank"
+          ? "Pen-Ready Chair Fit Guide · Mark [✓] Aligned, [~] Household Fix, or [!] Swap Chair at your desk or reading nook"
+          : ("Alignment Score: " + ev.total + "/12 · " + ev.tier.badge + " · " + ev.tier.routine_pill);
+        out.push('<text x="370" y="72" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="10.2" font-weight="800" fill="#1e293b">' + escHtml(foot) + '</text>');
+        return out.join("");
+      }
+
+      function renderAll() {
+        const ev = evaluateState();
+        document.querySelectorAll("[data-preset-id]").forEach(function (btn) {
+          const active = btn.getAttribute("data-preset-id") === state.presetId;
+          btn.classList.toggle("active", active);
+          btn.setAttribute("aria-pressed", active ? "true" : "false");
+        });
+
+        document.querySelectorAll("[data-zone-id]").forEach(function (btn) {
+          const zid = btn.getAttribute("data-zone-id");
+          const val = btn.getAttribute("data-status-val");
+          const sel = state.answers[zid] === val;
+          btn.classList.toggle("selected", sel);
+          btn.setAttribute("aria-pressed", sel ? "true" : "false");
+        });
+
+        CHAIR_POSTURE_DATA.zones.forEach(function (z) {
+          const ans = state.answers[z.id] || "unrated";
+          const fixEl = document.getElementById("fix-note-" + z.id);
+          if (fixEl) fixEl.classList.toggle("highlighted", ans === "fix" || ans === "swap");
+        });
+
+        document.querySelectorAll("[data-zone-card]").forEach(function (card) {
+          card.classList.toggle("active-focus", card.getAttribute("data-zone-card") === state.focusedZoneId);
+        });
+
+        document.getElementById("posture-score-svg").innerHTML = buildMeterSvgInner(ev);
+
+        const nextBox = document.getElementById("next-step-box");
+        nextBox.classList.toggle("tier-fix", ev.tier.id === "household-fixes");
+        nextBox.classList.toggle("tier-swap", ev.tier.id === "swap-or-pt");
+        document.getElementById("live-tier-badge").textContent = ev.tier.badge;
+        document.getElementById("live-tier-headline").textContent = ev.tier.headline;
+        document.getElementById("live-tier-suggestion").textContent = ev.tier.next_step;
+        document.getElementById("live-tier-routine").textContent = ev.tier.routine_pill;
+
+        const focusZone = zoneById[state.focusedZoneId] || CHAIR_POSTURE_DATA.zones[0];
+        const focusPose = poseById[focusZone.pose_id];
+        const focusStatus = (state.answers[focusZone.id] && state.answers[focusZone.id] !== "unrated")
+          ? state.answers[focusZone.id]
+          : "aligned";
+        document.getElementById("live-pose-kicker").textContent = "Zone " + focusZone.order + " Posture & Reset · " + focusPose.pose_id;
+        document.getElementById("live-pose-title").textContent = focusPose.english_name;
+        document.getElementById("live-posture-svg").innerHTML = buildPoseSvgInner(focusPose, focusZone.highlight_joints, focusStatus);
+        document.getElementById("live-zone-fix").innerHTML = "<strong>Household Fix:</strong> " + escHtml(focusZone.household_fix);
+        document.getElementById("live-pose-mod").innerHTML = "<strong>70% Joint-Safe Reset:</strong> " + escHtml(focusPose.joint_modification);
+
+        // Printable 1-page US Letter Seated Posture & Chair Fit Guide updates
+        document.getElementById("guide-display-title").textContent = state.guideTitle || "Seated Posture & Chair Fit Guide";
+        document.getElementById("guide-meta-person").textContent = state.personName || "______________________";
+        document.getElementById("guide-meta-setup").textContent = state.setupType || "Desk / Reading Chair";
+        document.getElementById("guide-meta-date").textContent = state.checkDate || "____-__-__";
+        document.getElementById("fit-guide-strip-svg").innerHTML = buildGuideStripSvgInner(ev);
+
+        const zoneRows = CHAIR_POSTURE_DATA.zones.map(function (z) {
+          const ans = state.answers[z.id] || "unrated";
+          let cls = "fg-zone-blank", badge = "[ ] OK  [ ] Fix  [ ] Swap", detail = "Fix Tip: " + z.household_fix;
+          if (ans === "aligned") { cls = "fg-zone-aligned"; badge = "✓ Aligned"; detail = z.check_prompt; }
+          else if (ans === "fix") { cls = "fg-zone-fix"; badge = "~ Household Fix"; detail = "Easy Fix: " + z.household_fix; }
+          else if (ans === "swap") { cls = "fg-zone-swap"; badge = "! Swap / Ask PT"; detail = "Priority Fix: " + z.household_fix; }
+          return '<div class="fg-zone-card ' + cls + '"><div class="fg-zone-top"><span class="fg-zone-title">' + z.order + ". " + escHtml(z.title) + '</span><span class="fg-zone-badge">' + escHtml(badge) + '</span></div><div class="fg-zone-detail">' + escHtml(detail) + "</div></div>";
+        });
+        document.getElementById("guide-zones-grid").innerHTML = zoneRows.join("");
+
+        const poseCards = CHAIR_POSTURE_DATA.zones.map(function (z) {
+          const pose = poseById[z.pose_id];
+          const stKey = (state.answers[z.id] && state.answers[z.id] !== "unrated") ? state.answers[z.id] : "aligned";
+          return '<div class="fg-pose-card"><div class="fg-pose-head"><span>' + escHtml(z.short_label) + '</span><span>Reset &middot; ' + escHtml(pose.pose_id) + '</span></div><div class="fg-pose-body"><div class="fg-pose-svg-wrap"><svg viewBox="0 0 320 280" role="img" aria-label="' + escHtml(z.title) + ' ergonomic seated posture SVG diagram">' + buildPoseSvgInner(pose, z.highlight_joints, stKey) + '</svg></div><div class="fg-pose-copy"><div class="fg-pose-title">' + escHtml(pose.english_name) + '</div><div class="fg-pose-cue">' + escHtml(z.reset_cue) + "</div></div></div></div>";
+        });
+        document.getElementById("guide-poses-grid").innerHTML = poseCards.join("");
+
+        document.getElementById("guide-display-next-headline").textContent = ev.tier.headline;
+        document.getElementById("guide-display-next-body").textContent = ev.tier.next_step;
+        document.getElementById("guide-display-notes").textContent =
+          state.setupNotes || "Pen-ready prop & setup notes: _____________________________________________________";
+      }
+
+      function applyPreset(pid) {
+        const p = presetById[pid];
+        if (!p) return;
+        state.presetId = p.id;
+        state.guideTitle = p.guide_title;
+        state.personName = p.person_name;
+        state.setupType = p.setup_type;
+        state.setupNotes = p.setup_notes;
+        state.answers = Object.assign({}, p.answers);
+        document.getElementById("input-guide-title").value = state.guideTitle;
+        document.getElementById("input-person-name").value = state.personName;
+        document.getElementById("select-setup-type").value = state.setupType;
+        document.getElementById("textarea-setup-notes").value = state.setupNotes;
+        renderAll();
+        savePrefs();
+        announceSr("Loaded preset: " + p.name);
+      }
+
+      document.querySelectorAll("[data-preset-id]").forEach(function (btn) {
+        btn.addEventListener("click", function () {
+          applyPreset(btn.getAttribute("data-preset-id"));
+        });
+      });
+
+      document.querySelectorAll("[data-zone-id]").forEach(function (btn) {
+        btn.addEventListener("click", function () {
+          const zid = btn.getAttribute("data-zone-id");
+          const val = btn.getAttribute("data-status-val");
+          state.answers[zid] = val;
+          state.focusedZoneId = zid;
+          state.presetId = "";
+          renderAll();
+          savePrefs();
+        });
+      });
+
+      document.querySelectorAll("[data-inspect-zone]").forEach(function (btn) {
+        btn.addEventListener("click", function () {
+          state.focusedZoneId = btn.getAttribute("data-inspect-zone");
+          renderAll();
+        });
+      });
+
+      document.getElementById("input-guide-title").addEventListener("input", function (e) {
+        state.guideTitle = e.target.value;
+        renderAll();
+        savePrefs();
+      });
+      document.getElementById("input-person-name").addEventListener("input", function (e) {
+        state.personName = e.target.value;
+        renderAll();
+        savePrefs();
+      });
+      document.querySelectorAll("[data-fill-person]").forEach(function (btn) {
+        btn.addEventListener("click", function () {
+          state.personName = btn.getAttribute("data-fill-person") || "";
+          document.getElementById("input-person-name").value = state.personName;
+          renderAll();
+          savePrefs();
+        });
+      });
+      document.getElementById("select-setup-type").addEventListener("change", function (e) {
+        state.setupType = e.target.value;
+        renderAll();
+        savePrefs();
+      });
+      document.getElementById("input-check-date").addEventListener("change", function (e) {
+        state.checkDate = e.target.value;
+        renderAll();
+        savePrefs();
+      });
+      document.getElementById("textarea-setup-notes").addEventListener("input", function (e) {
+        state.setupNotes = e.target.value;
+        renderAll();
+        savePrefs();
+      });
+      document.querySelectorAll("[data-note-snippet]").forEach(function (btn) {
+        btn.addEventListener("click", function () {
+          const snip = btn.getAttribute("data-note-snippet") || "";
+          const cur = state.setupNotes ? state.setupNotes.trim() + " " : "";
+          state.setupNotes = (cur + snip).slice(0, 320);
+          document.getElementById("textarea-setup-notes").value = state.setupNotes;
+          renderAll();
+          savePrefs();
+          showToast("Added household prop note");
+        });
+      });
+
+      document.getElementById("btn-print-guide").addEventListener("click", function () {
+        document.getElementById("ready-banner").classList.add("visible");
+        window.print();
+      });
+
+      document.getElementById("btn-blank-guide").addEventListener("click", function () {
+        applyPreset("blank-fit-guide");
+        showToast("Switched to Pen-Ready Blank Chair Fit Guide");
+      });
+
+      document.getElementById("btn-download-guide").addEventListener("click", function () {
+        const htmlBlob = new Blob(["<!DOCTYPE html>\n" + document.documentElement.outerHTML], { type: "text/html;charset=utf-8" });
+        const a = document.createElement("a");
+        a.href = URL.createObjectURL(htmlBlob);
+        a.download = "GCAR-01_Seated_Posture_Chair_Fit_Guide.html";
+        document.body.appendChild(a);
+        a.click();
+        document.body.removeChild(a);
+        document.getElementById("ready-banner").classList.add("visible");
+        showToast("Downloaded offline Chair Fit Guide (.html)");
+      });
+
+      document.getElementById("btn-copy-link").addEventListener("click", function () {
+        const u = new URL(window.location.href);
+        u.searchParams.set("sku", CHAIR_POSTURE_DATA.sku);
+        u.searchParams.set("utm_source", CHAIR_POSTURE_DATA.sku);
+        if (state.presetId) u.searchParams.set("preset", state.presetId);
+        const linkStr = u.toString();
+        if (navigator.clipboard && navigator.clipboard.writeText) {
+          navigator.clipboard.writeText(linkStr).then(function () {
+            showToast("Copied attributed share link");
+          });
+        } else {
+          showToast(linkStr);
+        }
+      });
+
+      try {
+        const raw = localStorage.getItem(PREF_KEY);
+        if (raw) {
+          const saved = JSON.parse(raw);
+          if (saved.font) {
+            document.documentElement.setAttribute("data-font", saved.font);
+            document.querySelectorAll("[data-set-font]").forEach(function (b) {
+              b.classList.toggle("active", b.getAttribute("data-set-font") === saved.font);
+            });
+          }
+          if (saved.theme) {
+            document.documentElement.setAttribute("data-theme", saved.theme);
+            document.querySelectorAll("[data-set-theme]").forEach(function (b) {
+              b.classList.toggle("active", b.getAttribute("data-set-theme") === saved.theme);
+            });
+          }
+          if (saved.answers && typeof saved.answers === "object") {
+            state.answers = Object.assign(state.answers, saved.answers);
+            state.presetId = saved.presetId || "";
+            state.guideTitle = saved.guideTitle ?? state.guideTitle;
+            state.personName = saved.personName ?? state.personName;
+            state.setupType = saved.setupType || state.setupType;
+            state.checkDate = saved.checkDate || state.checkDate;
+            state.setupNotes = saved.setupNotes ?? state.setupNotes;
+            document.getElementById("input-guide-title").value = state.guideTitle;
+            document.getElementById("input-person-name").value = state.personName;
+            document.getElementById("select-setup-type").value = state.setupType;
+            document.getElementById("input-check-date").value = state.checkDate;
+            document.getElementById("textarea-setup-notes").value = state.setupNotes;
+          }
+        }
+      } catch (_e) {}
+
+      const qParams = new URLSearchParams(window.location.search);
+      const urlPreset = qParams.get("preset");
+      if (urlPreset && presetById[urlPreset]) {
+        applyPreset(urlPreset);
+      } else {
+        renderAll();
+      }
+    })();
+  </script>
+</body>
+</html>
