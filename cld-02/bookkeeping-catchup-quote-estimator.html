@@ -1,0 +1,361 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Catch-Up Bookkeeping Backlog Quote &amp; Scope Estimator</title>
+<meta name="description" content="Estimate bookkeeping cleanup hours and a fixed-fee range, plan milestone payments, and export a client proposal and scope of work.">
+<style>
+  * { box-sizing: border-box; }
+  body { margin: 0; background: #f4f6f2; color: #172c27; font: 1rem/1.5 system-ui, sans-serif; }
+  header { background: #123d34; color: white; padding: 2.75rem 0 2rem; }
+  main, .wrap { width: min(68rem, calc(100% - 2rem)); margin: auto; }
+  main { padding: 1.5rem 0 3rem; }
+  h1 { margin: 0; max-width: 27ch; font: 700 clamp(2rem, 5vw, 3.5rem)/1.1 Georgia, serif; }
+  h2 { margin: 0 0 .6rem; }
+  p { margin: .6rem 0; }
+  section { background: white; border: 1px solid #d6dfd8; border-radius: .8rem; padding: clamp(1rem, 3vw, 1.6rem); margin-bottom: 1rem; }
+  .row, .fields { display: flex; flex-wrap: wrap; gap: .75rem; margin: .75rem 0; }
+  .fields > label { flex: 1 1 12rem; }
+  label, legend { font-weight: 650; }
+  fieldset { border: 1px solid #d6dfd8; border-radius: .35rem; margin: 0; }
+  label > small { display: block; font-weight: normal; }
+  input, select, textarea, button { font: inherit; color: inherit; }
+  input[type=number], select, textarea { display: block; width: 100%; border: 1px solid #778d81; border-radius: .35rem; padding: .5rem; background: #fbfdfb; }
+  input:invalid { border-color: #a34621; }
+  textarea { resize: vertical; }
+  button, .cta { display: inline-block; border: 1px solid #225b4d; border-radius: .35rem; padding: .5rem .8rem; background: white; color: #194e41; cursor: pointer; text-decoration: none; }
+  .primary { background: #194e41; color: white; }
+  :focus-visible { outline: 3px solid #b45915; outline-offset: 2px; }
+  .totals { background: #e9f3ed; border-radius: .5rem; padding: .8rem 1rem; }
+  #fee { display: block; font: 700 clamp(1.6rem, 4vw, 2.6rem)/1.2 Georgia, serif; overflow-wrap: anywhere; }
+  .table-wrap { overflow-x: auto; margin-block: .8rem; }
+  table { width: 100%; border-collapse: collapse; }
+  caption { text-align: left; font-weight: 700; }
+  th, td { text-align: left; padding: .55rem; border-bottom: 1px solid #d6dfd8; }
+  td:nth-child(n+2), th:nth-child(n+2) { text-align: right; }
+  summary { cursor: pointer; font-weight: 650; }
+</style>
+</head>
+<body>
+<header><div class="wrap">
+  <h1>Catch-Up Bookkeeping Backlog Quote &amp; Scope Estimator</h1>
+  <p>Estimate the cleanup effort, propose a fixed fee, and draft a scope your client can review.</p>
+</div></header>
+<main>
+  <section aria-labelledby="inputs-heading">
+    <h2 id="inputs-heading">Backlog and pricing</h2>
+    <form id="inputs">
+      <div class="fields">
+        <label>Months behind <input name="months" type="number" required min="1" max="36" value="6"></label>
+        <label>Bank accounts <input name="bank" type="number" required min="0" max="100" value="1"></label>
+        <label>Credit card accounts <input name="cards" type="number" required min="0" max="100" value="1"></label>
+        <label>Monthly transactions <input name="transactions" type="number" required min="0" max="100000" value="150"><small>Average total across all accounts</small></label>
+      </div>
+      <fieldset>
+        <legend>Include in the cleanup</legend>
+        <div class="row">
+          <label><input name="payroll" type="checkbox"> Payroll</label>
+          <label><input name="inventory" type="checkbox"> Inventory</label>
+          <label><input name="contractors" type="checkbox"> 1099 contractor review</label>
+          <label><input name="salesTax" type="checkbox"> Sales tax</label>
+        </div>
+      </fieldset>
+      <div class="fields">
+        <label>Pricing basis
+          <select name="pricing">
+            <option value="hourly">Hourly rate converted to a fixed fee</option>
+            <option value="standard">Standard flat-rate tier</option>
+            <option value="priority">Priority flat-rate tier</option>
+          </select>
+        </label>
+        <label id="rate-field">Hourly rate (USD) <input name="rate" type="number" required min="1" max="10000" value="85"></label>
+      </div>
+    </form>
+    <div class="row">
+      <button id="save" type="button">Save inputs on this device</button>
+      <button id="reset" type="button">Clear saved inputs and reset</button>
+    </div>
+    <p id="storage-status" role="status"></p>
+    <p id="validation" role="status"></p>
+  </section>
+  <div id="results">
+    <section aria-labelledby="quote-heading">
+      <h2 id="quote-heading">Estimated fixed fee</h2>
+      <div class="totals">
+        <strong id="fee"></strong>
+        <span id="hours"></span>
+      </div>
+      <div class="table-wrap" role="region" aria-label="Itemized cleanup quote" tabindex="0">
+        <table>
+          <caption>Itemized cleanup quote</caption>
+          <thead><tr><th scope="col">Work</th><th scope="col">Hours</th><th scope="col">Fee (USD)</th></tr></thead>
+          <tbody id="line-items"></tbody>
+        </table>
+      </div>
+      <details>
+        <summary>Pricing assumptions</summary>
+        <p>Base effort uses 3 hours for setup and handoff, 30 minutes per account-month for reconciliation, and 1 minute per transaction for review. Add-ons use 45 minutes per backlog month for payroll, 60 for inventory, 30 for sales tax, and 90 per started 12 months for the 1099 contractor review. Confirm actual tax-year coverage and record quality at intake.</p>
+        <p>Hourly pricing converts the estimated effort to a fixed-fee range at your entered rate. Flat tiers price each unit of work. Standard rates are $240 for setup and handoff, $40 per account-month, $1.50 per transaction, $60 per payroll month, $80 per inventory month, $40 per sales-tax month, and $120 per 1099 review block. Priority adds 25% to each unit price.</p>
+        <p>The upper estimate adds 25% to base effort and pricing. Each fee line rounds up to the next whole dollar. These are planning assumptions in USD. Confirm the final fee after reviewing the records.</p>
+      </details>
+      <div class="table-wrap" role="region" aria-label="Milestone payment schedule" tabindex="0">
+        <table>
+          <caption>Milestone payment schedule</caption>
+          <thead><tr><th scope="col">Milestone</th><th scope="col">Share</th><th scope="col">Payment (USD)</th></tr></thead>
+          <tbody id="milestones"></tbody>
+        </table>
+      </div>
+      <p>Apply the same 40/35/25 split to the confirmed fixed fee.</p>
+    </section>
+    <section aria-labelledby="drafts-heading">
+      <h2 id="drafts-heading">Client drafts</h2>
+      <label for="proposal">Proposal</label>
+      <textarea id="proposal" rows="9" readonly></textarea>
+      <div class="row"><button type="button" data-copy="proposal">Copy proposal</button></div>
+      <label for="sow">Statement of work snippet</label>
+      <textarea id="sow" rows="10" readonly></textarea>
+      <div class="row"><button type="button" data-copy="sow">Copy SOW snippet</button></div>
+      <p id="copy-status" role="status"></p>
+    </section>
+    <section aria-labelledby="export-heading">
+      <h2 id="export-heading">Export quote</h2>
+      <div class="row">
+        <button type="button" class="primary" data-format="md">Download Markdown</button>
+        <button type="button" data-format="json">Download JSON</button>
+        <button type="button" data-format="csv">Download CSV</button>
+      </div>
+    </section>
+  </div>
+  <section aria-labelledby="kits-heading">
+    <h2 id="kits-heading">Workflow kits</h2>
+    <div class="row">
+      <a class="cta primary" href="https://gumroad.com/l/cld-02?sku=CLD-02&amp;utm_source=CLD-02">CLD-02 Catch-Up Bookkeeping Skill Pack</a>
+      <a class="cta" href="https://tonyleex86.gumroad.com/l/oai-01-redesign-kickoff-kit?sku=OAI-01&amp;utm_campaign=OAI-01">OAI-01 Website Redesign Kickoff Kit</a>
+    </div>
+  </section>
+</main>
+<script>
+"use strict";
+
+const $ = id => document.getElementById(id);
+const storageKey = "arena.bookkeeping-catchup-quote.v1";
+const pricingLabels = {
+  hourly: "Hourly rate converted to a fixed fee",
+  standard: "Standard flat-rate tier",
+  priority: "Priority flat-rate tier"
+};
+const dollars = new Intl.NumberFormat("en-US", { style: "currency", currency: "USD", maximumFractionDigits: 0 });
+const hours = new Intl.NumberFormat("en-US", { maximumFractionDigits: 2 });
+const range = (low, high, formatter) => `${formatter.format(low)}–${formatter.format(high)}`;
+
+function estimate(inputs) {
+  const { months, bank, cards, transactions, pricing, rate } = inputs;
+  const accountMonths = (bank + cards) * months;
+  const totalTransactions = transactions * months;
+  const units = [
+    ["Setup and handoff", 1, 180, 240],
+    ["Account reconciliation", accountMonths, 30, 40],
+    ["Transaction review and categorization", totalTransactions, 1, 1.5]
+  ];
+  if (inputs.payroll) units.push(["Payroll reconciliation", months, 45, 60]);
+  if (inputs.inventory) units.push(["Inventory balance review", months, 60, 80]);
+  if (inputs.contractors) units.push(["1099 contractor payment review", Math.ceil(months / 12), 90, 120]);
+  if (inputs.salesTax) units.push(["Sales-tax liability reconciliation", months, 30, 40]);
+
+  const items = units.filter(([, quantity]) => quantity > 0).map(([name, quantity, minutesPerUnit, pricePerUnit]) => {
+    const minutes = quantity * minutesPerUnit;
+    const flatFee = quantity * pricePerUnit * (pricing === "priority" ? 1.25 : 1);
+    const lowFee = pricing === "hourly" ? Math.ceil(minutes * rate / 60) : Math.ceil(flatFee);
+    const highFee = pricing === "hourly" ? Math.ceil(minutes * rate * 5 / 240) : Math.ceil(flatFee * 1.25);
+    return { name, minutes, lowFee, highFee };
+  });
+  const totalMinutes = items.reduce((sum, item) => sum + item.minutes, 0);
+  const lowFee = items.reduce((sum, item) => sum + item.lowFee, 0);
+  const highFee = items.reduce((sum, item) => sum + item.highFee, 0);
+  const totals = { lowHours: totalMinutes / 60, highHours: totalMinutes * 1.25 / 60, lowFee, highFee };
+  function split(amount) {
+    const deposit = Math.round(amount * 0.40);
+    const review = Math.round(amount * 0.35);
+    return [deposit, review, amount - deposit - review];
+  }
+  const lowerPayments = split(lowFee);
+  const upperPayments = split(highFee);
+  const milestones = [
+    ["Kickoff deposit, before work begins", 40],
+    ["Reconciliations ready for client review", 35],
+    ["Final reports and handoff", 25]
+  ].map(([name, percent], index) => ({
+    name, percent, lowFee: lowerPayments[index], highFee: upperPayments[index]
+  }));
+  const feeRange = range(lowFee, highFee, dollars);
+  const hourRange = range(totals.lowHours, totals.highHours, hours);
+  const term = pricing === "hourly" ? `${dollars.format(rate)}/hour estimate basis` : pricingLabels[pricing];
+  const scope = `${months} month(s), ${bank} bank account(s), ${cards} credit card account(s), and ${transactions} transaction(s) per month across all accounts (${totalTransactions.toLocaleString("en-US")} estimated total)`;
+  const paymentLines = milestones.map(m => `- ${m.name} (${m.percent}%) · ${paymentRange(m)}`);
+  const proposal = [
+    "Subject: Catch-up bookkeeping proposal", "", "Hi there,", "",
+    `Based on the backlog we discussed, the estimated fixed fee is ${feeRange} USD (${term}) for approximately ${hourRange} cleanup hours.`,
+    `Estimate covers ${scope}.`, "",
+    "Included work", ...items.map(item => `- ${item.name}`), "",
+    "Proposed payments", ...paymentLines, "",
+    "If this range works for you, please confirm the months and accounts in scope and share statements and ledger access through our agreed secure channel. We’ll confirm the fixed fee and delivery dates after reviewing the records."
+  ].join("\n");
+  const sow = [
+    "Catch-up bookkeeping | Scope of work", "",
+    `Coverage: ${scope}. Confirm the exact date range before kickoff.`,
+    "Included work", ...items.map(item => `- ${item.name}`), "",
+    "Deliverables: Updated ledger, reconciliation summaries for the accounts in scope, an unresolved-items list, and period-end profit and loss and balance sheet reports.",
+    "Client responsibilities: Provide complete statements, ledger access, selected add-on records, and timely answers to transaction questions.",
+    "Completion: Review the reconciliation summaries and period-end reports together and document any open exceptions at handoff.",
+    "Exclusions: Tax or 1099 filing, payroll processing, physical inventory counts, and ongoing bookkeeping. Agree to changes in scope, fee, and schedule in writing before extra work starts.",
+    "", `Estimated fixed fee: ${feeRange} USD. Confirm after intake.`, "Payment schedule", ...paymentLines
+  ].join("\n");
+  return { currency: "USD", inputs, pricingBasis: term, items, totals, milestones, proposal, sow };
+}
+
+const itemHours = item => range(item.minutes / 60, item.minutes * 1.25 / 60, hours);
+const paymentRange = ({ lowFee, highFee }) => range(lowFee, highFee, dollars);
+
+function exportText(quote, format) {
+  const { items, totals, milestones, pricingBasis, proposal, sow } = quote;
+  if (format === "json") return JSON.stringify(quote, null, 2) + "\n";
+  if (format === "csv") {
+    const csvRows = [
+      ["Type", "Description", "Low hours", "High hours", "Fee at low quote (USD)", "Fee at high quote (USD)", "Payment percent"],
+      ...items.map(item => ["Work", item.name, item.minutes / 60, item.minutes * 1.25 / 60, item.lowFee, item.highFee, ""]),
+      ["Total", pricingBasis, totals.lowHours, totals.highHours, totals.lowFee, totals.highFee, ""],
+      ...milestones.map(m => ["Milestone", m.name, "", "", m.lowFee, m.highFee, m.percent]),
+      ["Draft", "Proposal", "", "", "", "", ""],
+      ["Text", proposal, "", "", "", "", ""],
+      ["Draft", "Statement of work", "", "", "", "", ""],
+      ["Text", sow, "", "", "", "", ""]
+    ];
+    return csvRows.map(row => row.map(value => '"' + String(value).replaceAll('"', '""') + '"').join(",")).join("\r\n") + "\r\n";
+  }
+  return [
+    "# Catch-up bookkeeping estimate", "", `Pricing basis: ${pricingBasis}`, "",
+    `Total: ${range(totals.lowFee, totals.highFee, dollars)} USD · ${range(totals.lowHours, totals.highHours, hours)} hours`,
+    "", "## Itemized quote", "",
+    ...items.map(item => `- ${item.name} · ${itemHours(item)} hours · ${range(item.lowFee, item.highFee, dollars)}`),
+    "", "## Client proposal", "", proposal, "", "## Statement of work", "", sow, ""
+  ].join("\n");
+}
+
+const form = $("inputs");
+const fields = Array.from(form.elements);
+const pricing = form.elements.namedItem("pricing");
+const rate = form.elements.namedItem("rate");
+let quote;
+
+function readInputs() {
+  return Object.fromEntries(fields.map(field => {
+    let value = field.value;
+    if (field.type === "checkbox") value = field.checked;
+    if (field.type === "number") value = field.disabled ? null : field.valueAsNumber;
+    return [field.name, value];
+  }));
+}
+
+function renderRows(id, rows) {
+  const body = document.createDocumentFragment();
+  for (const values of rows) {
+    const row = document.createElement("tr");
+    const label = document.createElement("th");
+    label.scope = "row";
+    label.textContent = values[0];
+    row.append(label);
+    for (const value of values.slice(1)) row.insertCell().textContent = value;
+    body.append(row);
+  }
+  $(id).replaceChildren(body);
+}
+
+function render() {
+  $("rate-field").hidden = rate.disabled = pricing.value !== "hourly";
+  const valid = form.checkValidity();
+  $("validation").textContent = valid ? "" : "Enter whole numbers within each field’s allowed range to generate a quote.";
+  $("results").hidden = !valid;
+  $("save").disabled = !valid;
+  $("copy-status").textContent = "";
+  quote = valid ? estimate(readInputs()) : null;
+  if (!quote) return;
+  const { totals, items, milestones, proposal, sow } = quote;
+  $("fee").textContent = `${range(totals.lowFee, totals.highFee, dollars)} USD`;
+  $("hours").textContent = `${range(totals.lowHours, totals.highHours, hours)} estimated cleanup hours`;
+  renderRows("line-items", items.map(item => [item.name, itemHours(item), range(item.lowFee, item.highFee, dollars)]));
+  renderRows("milestones", milestones.map(m => [m.name, m.percent + "%", paymentRange(m)]));
+  $("proposal").value = proposal;
+  $("sow").value = sow;
+}
+
+function restore() {
+  try {
+    const saved = JSON.parse(localStorage.getItem(storageKey));
+    if (!saved) return;
+    for (const field of fields) {
+      const value = saved[field.name];
+      if (field.type === "checkbox" && typeof value === "boolean") field.checked = value;
+      if (field.type === "number" && Number.isInteger(value) && value >= Number(field.min) && value <= Number(field.max)) field.value = value;
+      if (field === pricing && Object.hasOwn(pricingLabels, value)) field.value = value;
+    }
+    $("storage-status").textContent = "Saved inputs restored.";
+  } catch {
+    $("storage-status").textContent = "Saved inputs could not be loaded.";
+  }
+}
+
+form.addEventListener("submit", event => event.preventDefault());
+form.addEventListener("input", () => {
+  $("storage-status").textContent = "Edits are unsaved.";
+  render();
+});
+$("save").addEventListener("click", () => {
+  if (!quote) return;
+  try {
+    localStorage.setItem(storageKey, JSON.stringify({ ...quote.inputs, rate: rate.validity.valid ? rate.valueAsNumber : null }));
+    $("storage-status").textContent = "Inputs saved on this device.";
+  } catch {
+    $("storage-status").textContent = "Browser storage is unavailable. Download an export to keep this estimate.";
+  }
+});
+$("reset").addEventListener("click", () => {
+  form.reset();
+  render();
+  try {
+    localStorage.removeItem(storageKey);
+    $("storage-status").textContent = "Defaults restored and saved inputs cleared.";
+  } catch {
+    $("storage-status").textContent = "Defaults restored. Browser storage could not be cleared.";
+  }
+});
+document.querySelectorAll("[data-copy]").forEach(button => button.addEventListener("click", async () => {
+  const draft = $(button.dataset.copy);
+  try {
+    await navigator.clipboard.writeText(draft.value);
+    $("copy-status").textContent = "Draft copied.";
+  } catch {
+    draft.focus();
+    draft.select();
+    $("copy-status").textContent = "Draft selected. Use your browser’s copy shortcut.";
+  }
+}));
+document.querySelectorAll("[data-format]").forEach(button => button.addEventListener("click", () => {
+  if (!quote) return;
+  const format = button.dataset.format;
+  const types = { md: "text/markdown", json: "application/json", csv: "text/csv" };
+  const url = URL.createObjectURL(new Blob([exportText(quote, format)], { type: types[format] + ";charset=utf-8" }));
+  const link = document.createElement("a");
+  link.href = url;
+  link.download = "bookkeeping-catchup-quote." + format;
+  document.body.append(link);
+  link.click();
+  link.remove();
+  setTimeout(() => URL.revokeObjectURL(url), 1000);
+}));
+
+restore();
+render();
+</script>
+</body>
+</html>
