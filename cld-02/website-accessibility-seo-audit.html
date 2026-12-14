@@ -1,0 +1,585 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Website Pre-Launch Accessibility, Contrast &amp; Meta/SEO Readiness Checker</title>
+<meta name="description" content="Review pasted website source for accessibility and metadata issues, test text contrast, and download a client sign-off report.">
+<link rel="canonical" href="https://tonyleex86.github.io/everyday-digital-kits/oai-01/website-accessibility-seo-audit.html">
+<meta property="og:url" content="https://tonyleex86.github.io/everyday-digital-kits/oai-01/website-accessibility-seo-audit.html">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebApplication",
+  "name": "Website Pre-Launch Accessibility, Contrast & Meta/SEO Readiness Checker",
+  "url": "https://tonyleex86.github.io/everyday-digital-kits/oai-01/website-accessibility-seo-audit.html",
+  "description": "Review pasted website source for accessibility and metadata issues, test text contrast, and download a client sign-off report.",
+  "applicationCategory": "DeveloperApplication",
+  "operatingSystem": "Any",
+  "isAccessibleForFree": true,
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "USD"
+  }
+}
+</script>
+<style>
+  * { box-sizing: border-box; }
+  body { margin: 0; background: #f4f6f2; color: #172c27; font: 1rem/1.55 system-ui, sans-serif; }
+  header { background: #123d34; color: white; padding: 2.5rem 0; }
+  main, .wrap { width: min(72rem, calc(100% - 2rem)); margin: auto; }
+  main { padding: 1.25rem 0 2rem; }
+  h1, h2 { font-family: Georgia, serif; line-height: 1.1; margin: 0; }
+  h1 { font-size: clamp(2rem, 5vw, 3.5rem); max-width: 27ch; }
+  h2 { font-size: 1.65rem; margin-bottom: .65rem; }
+  p { margin: .6rem 0; }
+  .grid { display: grid; grid-template-columns: 3fr 2fr; gap: 1rem; }
+  section { min-width: 0; background: #fff; border: 1px solid #d6dfd8; border-radius: .8rem; padding: clamp(1rem, 3vw, 1.6rem); margin-bottom: 1rem; }
+  .row { display: flex; flex-wrap: wrap; align-items: end; gap: .55rem; margin: .75rem 0; }
+  .colors > label { flex: 1 1 8rem; }
+  label { font-weight: 650; }
+  input, select, textarea, button { font: inherit; color: inherit; }
+  input, select, textarea { display: block; width: 100%; border: 1px solid #778d81; border-radius: .35rem; padding: .5rem; background: #fbfdfb; }
+  textarea { resize: vertical; font-family: ui-monospace, monospace; }
+  button, .cta { display: inline-block; border: 1px solid #225b4d; border-radius: .35rem; padding: .5rem .8rem; background: white; color: #194e41; cursor: pointer; text-decoration: none; }
+  .primary { background: #194e41; color: white; }
+  :focus-visible { outline: 3px solid #a44c16; outline-offset: 3px; }
+  .muted { color: #435950; }
+  .summary { background: #e9f3ed; border-radius: .45rem; padding: .65rem .85rem; }
+  #swatch { border: 1px solid #778d81; border-radius: .35rem; padding: 1rem; font-weight: 700; }
+  #findings { padding-left: 1.5rem; overflow-wrap: anywhere; }
+  #findings li + li { margin-top: .6rem; }
+  .high { color: #922a22; }
+  .medium { color: #704305; }
+  footer a { color: #194e41; }
+  @media (max-width: 50rem) { .grid { grid-template-columns: 1fr; gap: 0; } }
+</style>
+</head>
+<body>
+<header><div class="wrap">
+  <h1>Website Pre-Launch Accessibility, Contrast &amp; Meta/SEO Readiness Checker</h1>
+  <p>Review page source, test text colors, and prepare a client sign-off report. Your inputs stay in this browser.</p>
+</div></header>
+<main>
+  <form id="audit-form">
+    <div class="grid">
+      <section aria-labelledby="source-heading">
+        <h2 id="source-heading">Page source</h2>
+        <label for="source">HTML source</label>
+        <textarea id="source" rows="13" spellcheck="false" required placeholder="Paste the HTML for one page, including its head and body."></textarea>
+        <div class="row">
+          <button type="button" data-sample="draft">Load agency draft</button>
+          <button type="button" data-sample="reviewed">Load revised agency page</button>
+        </div>
+      </section>
+      <section aria-labelledby="contrast-heading">
+        <h2 id="contrast-heading">Text contrast</h2>
+        <p id="contrast-help">Enter the foreground and background colors from the page. Use opaque hex colors such as <code>#123d34</code> or <code>#fff</code>.</p>
+        <div class="row colors">
+          <label>Foreground <input id="foreground" value="#172c27" required pattern="#?(?:[a-fA-F0-9]{3}|[a-fA-F0-9]{6})" aria-describedby="contrast-help" spellcheck="false"></label>
+          <label>Background <input id="background" value="#ffffff" required pattern="#?(?:[a-fA-F0-9]{3}|[a-fA-F0-9]{6})" aria-describedby="contrast-help" spellcheck="false"></label>
+        </div>
+        <p id="swatch" aria-hidden="true">Website launch preview</p>
+        <p id="contrast-result" role="status"></p>
+        <p class="muted">Large text is at least 18 pt, or 14 pt bold. <a href="https://www.w3.org/WAI/WCAG22/Understanding/contrast-minimum.html">WCAG AA</a> · <a href="https://www.w3.org/WAI/WCAG22/Understanding/contrast-enhanced.html">WCAG AAA</a></p>
+        <label for="target">Contrast target for fix list</label>
+        <select id="target">
+          <option value="normalAA">Normal text · AA</option>
+          <option value="normalAAA">Normal text · AAA</option>
+          <option value="largeAA">Large text · AA</option>
+          <option value="largeAAA">Large text · AAA</option>
+        </select>
+      </section>
+    </div>
+    <section aria-labelledby="fix-heading">
+      <h2 id="fix-heading">Prioritized fix list</h2>
+      <div class="row">
+        <button class="primary" type="submit">Run audit</button>
+        <button id="save" type="button">Save inputs on this device</button>
+        <button id="reset-inputs" type="button">Clear saved inputs and reset</button>
+      </div>
+      <p id="storage-status" role="status"></p>
+      <p id="audit-status" class="summary" role="status">Paste HTML or load a sample to start.</p>
+      <ul id="findings" hidden></ul>
+      <p id="measurements" hidden></p>
+      <p class="muted" id="scope">This static review covers source markup and the supplied color pair. Confirm keyboard navigation, accessible names, rendered styles, live metadata and structured-data eligibility on the launch site.</p>
+    </section>
+    <section aria-labelledby="signoff-heading">
+      <h2 id="signoff-heading">Client sign-off</h2>
+      <label>Project or page name (optional) <input id="project" maxlength="160" placeholder="Example: Northline Studio homepage"></label>
+      <div class="row">
+        <button type="button" data-format="md">Download Markdown</button>
+        <button type="button" data-format="json">Download JSON</button>
+        <button type="button" data-format="csv">Download CSV</button>
+      </div>
+      <p id="export-status" role="status"></p>
+    </section>
+  </form>
+  <footer class="row">
+    <a class="cta primary" href="https://tonyleex86.gumroad.com/l/oai-01-redesign-kickoff-kit?sku=OAI-01&amp;utm_campaign=OAI-01">Get the OAI-01 Website Redesign Kickoff Kit</a>
+    <a class="cta" href="https://gumroad.com/l/cld-02?sku=CLD-02&amp;utm_source=CLD-02">Get the CLD-02 Catch-Up Bookkeeping Skill Pack</a>
+  </footer>
+</main>
+<script>
+'use strict';
+
+const $ = id => document.getElementById(id);
+const storageKey = 'website-accessibility-seo-audit.v1';
+const fields = ['source', 'foreground', 'background', 'target', 'project'];
+const thresholds = { normalAA: 4.5, normalAAA: 7, largeAA: 3, largeAAA: 4.5 };
+const priorities = ['High', 'Medium', 'Low'];
+const scriptEnd = '</' + 'script>';
+
+const samples = {
+  draft: {
+    project: 'Harbor & Field Studio — launch draft',
+    foreground: '#a3a3a3',
+    background: '#ffffff',
+    source: `<!doctype html>
+<html lang="en">
+<head>
+<title>Home</title>
+<meta name="description" content="We build websites.">
+<link rel="canonical" href="/services">
+<meta property="og:title" content="Harbor &amp; Field Studio">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Organization","name":"Harbor & Field Studio",}
+${scriptEnd}
+</head>
+<body>
+<main style="color:#a3a3a3;background:#fff">
+<h1>Web design for independent hospitality brands</h1>
+<img src="/images/harbor-lodge-homepage.webp">
+<h3>Start your redesign</h3>
+<form action="/enquire" method="post">
+  <input name="email" type="email" placeholder="Work email">
+  <button>Request a proposal</button>
+</form>
+</main>
+</body>
+</html>`
+  },
+  reviewed: {
+    project: 'Northline Studio — revised landing page',
+    foreground: '#183c33',
+    background: '#ffffff',
+    source: `<!doctype html>
+<html lang="en">
+<head>
+<title>Web Design for Independent Hotels | Northline Studio</title>
+<meta name="description" content="Northline Studio designs booking-focused websites for independent hotels. Explore our hospitality work and tell us about your next redesign.">
+<link rel="canonical" href="https://northline.example/hotel-web-design">
+<meta property="og:title" content="Web Design for Independent Hotels">
+<meta property="og:description" content="Booking-focused websites for independent hotels.">
+<meta property="og:url" content="https://northline.example/hotel-web-design">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://northline.example/images/hotel-preview.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Web Design for Independent Hotels">
+<meta name="twitter:description" content="Booking-focused websites for independent hotels.">
+<meta name="twitter:image" content="https://northline.example/images/hotel-preview.jpg">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Organization","name":"Northline Studio","url":"https://northline.example"}
+${scriptEnd}
+</head>
+<body>
+<main style="color:#183c33;background:#fff">
+<h1>Web design for independent hotels</h1>
+<img src="/images/lodge-booking.webp" alt="The Ridge Lodge homepage with a room availability picker">
+<h2>Tell us about your project</h2>
+<form action="/enquire" method="post">
+  <label for="email">Work email</label>
+  <input id="email" name="email" type="email" autocomplete="email" required>
+  <button>Request a proposal</button>
+</form>
+</main>
+</body>
+</html>`
+  }
+};
+
+function normalizeHex(value) {
+  const hex = value.trim().replace(/^#/, '').toLowerCase();
+  if (!/^(?:[a-f0-9]{3}|[a-f0-9]{6})$/.test(hex)) return null;
+  return '#' + (hex.length === 3 ? [...hex].map(char => char.repeat(2)).join('') : hex);
+}
+
+function luminance(hex) {
+  const channels = hex.slice(1).match(/../g).map(pair => {
+    const value = parseInt(pair, 16) / 255;
+    return value <= 0.04045 ? value / 12.92 : ((value + 0.055) / 1.055) ** 2.4;
+  });
+  return 0.2126 * channels[0] + 0.7152 * channels[1] + 0.0722 * channels[2];
+}
+
+function contrastFor(foreground, background) {
+  foreground = normalizeHex(foreground);
+  background = normalizeHex(background);
+  if (!foreground || !background) return null;
+  const a = luminance(foreground);
+  const b = luminance(background);
+  const ratio = (Math.max(a, b) + 0.05) / (Math.min(a, b) + 0.05);
+  const passes = Object.fromEntries(Object.entries(thresholds).map(([key, minimum]) => [key, ratio >= minimum]));
+  return { foreground, background, ratio, passes };
+}
+
+const clean = value => (value ?? '').replace(/\s+/g, ' ').trim();
+const excerpt = value => clean(value).slice(0, 90);
+const textOf = element => clean(element?.textContent);
+const attribute = (element, name) => element.getAttribute(name)?.trim() ?? '';
+
+function absoluteHttp(value) {
+  if (!/^https?:\/\//i.test(value) || /\s/.test(value)) return false;
+  try {
+    const url = new URL(value);
+    return Boolean(url.hostname && !url.username && !url.password);
+  } catch {
+    return false;
+  }
+}
+
+function auditSource(source) {
+  // Template contents stay detached so supplied scripts, styles and assets stay inert.
+  const template = document.createElement('template');
+  template.innerHTML = source;
+  const root = template.content;
+  const all = selector => [...root.querySelectorAll(selector)];
+  const findings = [];
+  const add = (priority, category, location, fix) => findings.push({ priority, category, location, fix });
+  const headings = all('h1,h2,h3,h4,h5,h6');
+  const images = all('img');
+  const controls = all('input,select,textarea,button').filter(control => {
+    return control.type !== 'hidden' && !control.closest('[hidden], [inert], [aria-hidden="true" i]');
+  });
+  const ids = new Map();
+  const labels = new Map();
+  for (const node of all('[id]')) if (!ids.has(node.id)) ids.set(node.id, node);
+  for (const label of all('label[for]')) {
+    if (textOf(label) || label.querySelector('img[alt]:not([alt=""])')) labels.set(label.htmlFor, true);
+  }
+
+  const h1Count = headings.filter(heading => heading.localName === 'h1').length;
+  if (!h1Count) add('Medium', 'Headings', 'Page', 'Add an H1 that describes the main page topic.');
+  if (h1Count > 1) add('Low', 'Headings', 'Page', `Review ${h1Count} H1 headings. Use one main H1 where it fits the page structure.`);
+  let previous = 0;
+  headings.forEach((heading, index) => {
+    const level = Number(heading.localName[1]);
+    const location = `Heading ${index + 1} <${heading.localName}> ${excerpt(textOf(heading))}`.trim();
+    if (level > previous + 1) {
+      add('Medium', 'Headings', location, previous
+        ? `Review the jump from H${previous} to H${level} and use the next level for a subsection.`
+        : 'Start the heading hierarchy with an H1.');
+    }
+    if (!textOf(heading) && !attribute(heading, 'aria-label') && !attribute(heading, 'aria-labelledby') &&
+        !heading.querySelector('img[alt]:not([alt=""])')) {
+      add('Medium', 'Headings', location, 'Give this heading meaningful text or remove it.');
+    }
+    previous = level;
+  });
+
+  images.forEach((image, index) => {
+    const location = `Image ${index + 1} ${excerpt(attribute(image, 'src'))}`.trim();
+    if (!image.hasAttribute('alt')) {
+      add('High', 'Images', location, 'Add descriptive alt text for an informative image or alt="" for a decorative image.');
+    } else if (!attribute(image, 'alt') && attribute(image, 'alt') !== image.getAttribute('alt')) {
+      add('Medium', 'Images', location, 'Replace the whitespace-only alt value with descriptive text or an explicitly empty value.');
+    }
+  });
+
+  function hasText(element) {
+    return Boolean(textOf(element) || [...element.querySelectorAll('img[alt]')].some(img => attribute(img, 'alt')));
+  }
+
+  controls.forEach((control, index) => {
+    const wrappingLabel = control.closest('label:not([for])');
+    const references = attribute(control, 'aria-labelledby').split(/\s+/).filter(Boolean);
+    const hasReference = references.some(id => ids.has(id) && hasText(ids.get(id)));
+    const hasLabel = control.id && ids.get(control.id) === control && labels.has(control.id);
+    const inputButton = control.localName === 'input' && (
+      ['submit', 'reset'].includes(control.type) && (!control.hasAttribute('value') || clean(control.value)) ||
+      control.type === 'button' && clean(control.value) ||
+      control.type === 'image' && attribute(control, 'alt')
+    );
+    if (hasReference || attribute(control, 'aria-label') || hasLabel || (wrappingLabel && hasText(wrappingLabel)) ||
+        (control.localName === 'button' && hasText(control)) || inputButton) return;
+    const identifier = excerpt(control.id ? '#' + control.id : attribute(control, 'name'));
+    add('High', 'Forms', `Control ${index + 1} <${control.localName}> ${identifier}`.trim(),
+      'Provide a visible associated label or a meaningful accessible name. Placeholder text alone is insufficient.');
+  });
+
+  const meta = new Map();
+  for (const element of all('meta[name],meta[property]')) {
+    for (const attributeName of ['name', 'property']) {
+      const key = attribute(element, attributeName).toLowerCase();
+      if (!key) continue;
+      if (!meta.has(key)) meta.set(key, new Set());
+      meta.get(key).add(element);
+    }
+  }
+  const contents = key => [...(meta.get(key) ?? [])].map(element => attribute(element, 'content'));
+  const titles = all('title').filter(element => element.namespaceURI === 'http://www.w3.org/1999/xhtml');
+  function checkLength(values, location, minimum, maximum) {
+    const length = [...clean(values[0])].length;
+    if (!length) add('High', 'SEO', location, `Add a non-empty ${location}.`);
+    else if (length < minimum || length > maximum) {
+      add('Low', 'SEO', location, `${length} characters. Review against the suggested ${minimum}–${maximum} character range.`);
+    }
+    if (values.length > 1) add('Medium', 'SEO', location, `Keep one ${location}.`);
+    return length;
+  }
+  const titleLength = checkLength(titles.map(textOf), 'Page title', 30, 60);
+  const descriptionLength = checkLength(contents('description'), 'Meta description', 70, 160);
+  const canonicals = all('link[rel]').filter(link => attribute(link, 'rel').toLowerCase().split(/\s+/).includes('canonical'));
+  if (!canonicals.length) add('Medium', 'SEO', 'Canonical', 'Add a canonical link with the preferred absolute production URL.');
+  if (canonicals.length > 1) add('Medium', 'SEO', 'Canonical', 'Keep one canonical link for the page.');
+  for (const link of canonicals) {
+    const href = attribute(link, 'href');
+    if (!absoluteHttp(href) || href.includes('#')) {
+      add('Medium', 'SEO', 'Canonical', 'Use an absolute HTTP(S) production URL without a fragment.');
+    }
+  }
+
+  const socialTags = ['og:title', 'og:description', 'og:type', 'og:url', 'og:image',
+    'twitter:card', 'twitter:title', 'twitter:description', 'twitter:image'];
+  for (const tag of socialTags) {
+    const values = contents(tag);
+    const fallback = tag.startsWith('twitter:') && tag !== 'twitter:card' &&
+      contents(tag.replace('twitter:', 'og:')).some(Boolean);
+    if (!values.some(Boolean)) {
+      add('Low', 'Social', tag, fallback
+        ? 'Add an explicit tag if the X card needs different content from its Open Graph fallback.'
+        : 'Provide a non-empty tag for the social sharing preview.');
+    }
+    if (values.length > 1 && tag !== 'og:image') add('Low', 'Social', tag, 'Review duplicate tags and keep one intended value.');
+    if (['og:url', 'og:image', 'twitter:image'].includes(tag) && values.some(value => value && !absoluteHttp(value))) {
+      add('Medium', 'Social', tag, 'Use an absolute HTTP(S) URL for the social preview.');
+    }
+  }
+
+  const structuredData = all('script[type]').filter(script =>
+    attribute(script, 'type').toLowerCase() === 'application/ld+json');
+  if (!structuredData.length) add('Low', 'Structured data', 'JSON-LD', 'Consider JSON-LD if the page has applicable structured data.');
+  structuredData.forEach((block, index) => {
+    const location = `JSON-LD block ${index + 1}`;
+    try {
+      const parsed = JSON.parse(block.textContent);
+      if (!parsed || typeof parsed !== 'object') {
+        add('Medium', 'Structured data', location, 'Use a JSON object or array for the JSON-LD document.');
+      }
+    } catch {
+      add('Medium', 'Structured data', location, 'Fix invalid JSON syntax. Check quotes, commas and matching brackets.');
+    }
+  });
+
+  const measurements = { headings: headings.length, h1: h1Count, images: images.length,
+    formControls: controls.length, titleLength, descriptionLength, jsonLdBlocks: structuredData.length };
+  return { findings, measurements };
+}
+
+function displayRatio(ratio) {
+  return ratio.toFixed(3) + ':1';
+}
+
+function contrastSummary(contrast) {
+  const status = key => contrast.passes[key] ? 'pass' : 'fail';
+  return `${displayRatio(contrast.ratio)} · Normal AA ${status('normalAA')}, AAA ${status('normalAAA')} · Large AA ${status('largeAA')}, AAA ${status('largeAAA')}`;
+}
+
+function measurementSummary(measurements) {
+  const { headings, h1, images, formControls, titleLength, descriptionLength, jsonLdBlocks } = measurements;
+  return `Headings ${headings} (H1 ${h1}) · Images ${images} · Form controls ${formControls} · Title ${titleLength} characters · Description ${descriptionLength} characters · JSON-LD blocks ${jsonLdBlocks}`;
+}
+
+function updateContrast() {
+  const contrast = contrastFor($('foreground').value, $('background').value);
+  $('swatch').hidden = !contrast;
+  $('contrast-result').textContent = contrast ? contrastSummary(contrast) : 'Enter two valid hex colors.';
+  if (contrast) {
+    $('swatch').style.color = contrast.foreground;
+    $('swatch').style.backgroundColor = contrast.background;
+  }
+  return contrast;
+}
+
+const form = $('audit-form');
+
+function runAudit() {
+  if (!form.reportValidity()) return null;
+  if (!$('source').value.trim()) {
+    $('audit-status').textContent = 'Paste HTML source before auditing.';
+    $('source').focus();
+    return null;
+  }
+  const contrast = updateContrast();
+  if (!contrast) return null;
+  const target = $('target').value;
+  const targetLabel = $('target').selectedOptions[0].textContent;
+  const { findings, measurements } = auditSource($('source').value);
+  if (!contrast.passes[target]) {
+    findings.push({
+      priority: target.endsWith('AAA') ? 'Medium' : 'High',
+      category: 'Contrast',
+      location: `${contrast.foreground} on ${contrast.background}`,
+      fix: `Adjust the text or background color to reach at least ${thresholds[target]}:1 for ${targetLabel}. Measured ${displayRatio(contrast.ratio)}.`
+    });
+  }
+  findings.sort((a, b) => priorities.indexOf(a.priority) - priorities.indexOf(b.priority));
+  const counts = Object.fromEntries(priorities.map(priority => [
+    priority, findings.filter(finding => finding.priority === priority).length
+  ]));
+  $('audit-status').textContent = findings.length
+    ? `${findings.length} findings · ${counts.High} high · ${counts.Medium} medium · ${counts.Low} low`
+    : 'No findings in the checks run. Review the live page before signing off.';
+  $('findings').replaceChildren(...findings.map(finding => {
+    const li = document.createElement('li');
+    const label = document.createElement('strong');
+    label.className = finding.priority.toLowerCase();
+    label.textContent = `${finding.priority} · ${finding.category} · ${finding.location}`;
+    li.append(label, document.createElement('br'), finding.fix);
+    return li;
+  }));
+  $('findings').hidden = !findings.length;
+  $('measurements').textContent = measurementSummary(measurements);
+  $('measurements').hidden = false;
+  return {
+    project: $('project').value.trim(),
+    auditedAt: new Date().toISOString(),
+    scope: $('scope').textContent,
+    contrast: { ...contrast, target: targetLabel, minimum: thresholds[target], targetPassed: contrast.passes[target] },
+    measurements, counts, findings,
+    signOff: { decision: 'Pending', approvedBy: '', approvalDate: '', exceptions: '' }
+  };
+}
+
+const markdown = value => clean(value).replace(/[\\`*_{}\[\]()<>#!|~]/g, '\\$&');
+function csvCell(value) {
+  const text = String(value);
+  const safe = /^[\s\uFEFF]*[=+@-]|^[\t\r\n]/.test(text) ? "'" + text : text;
+  return '"' + safe.replaceAll('"', '""') + '"';
+}
+
+function exportText(report, format) {
+  const { project, auditedAt, scope, contrast, measurements, counts, findings, signOff } = report;
+  if (format === 'json') return JSON.stringify(report, null, 2) + '\n';
+  const summary = `${counts.High} high · ${counts.Medium} medium · ${counts.Low} low`;
+  const colorResult = `${contrast.foreground} on ${contrast.background} · ${contrastSummary(contrast)} · Target ${contrast.target} (${contrast.minimum}:1)`;
+  if (format === 'csv') {
+    const rows = [
+      ['Section', 'Priority', 'Category', 'Location or field', 'Result or action'],
+      ['Audit', '', '', 'Project', project],
+      ['Audit', '', '', 'Audited at', auditedAt],
+      ['Audit', '', '', 'Scope', scope],
+      ['Audit', '', '', 'Findings summary', summary],
+      ['Audit', '', '', 'Contrast', colorResult],
+      ['Audit', '', '', 'Source measurements', measurementSummary(measurements)],
+      ...findings.map(item => ['Finding', item.priority, item.category, item.location, item.fix]),
+      ['Sign-off', '', '', 'Decision', signOff.decision],
+      ['Sign-off', '', '', 'Approved by', signOff.approvedBy],
+      ['Sign-off', '', '', 'Approval date', signOff.approvalDate],
+      ['Sign-off', '', '', 'Exceptions', signOff.exceptions]
+    ];
+    return rows.map(row => row.map(csvCell).join(',')).join('\r\n') + '\r\n';
+  }
+  return [
+    '# Website pre-launch audit and client sign-off', '',
+    `- Project · ${markdown(project) || '________________'}`,
+    `- Audited at · ${auditedAt}`,
+    `- Scope · ${markdown(scope)}`,
+    `- Contrast · ${markdown(colorResult)}`,
+    `- Source measurements · ${measurementSummary(measurements)}`,
+    '', '## Prioritized fixes', '', summary, '',
+    ...findings.map(item => `- **${item.priority} · ${item.category}** · ${markdown(item.location)}. ${markdown(item.fix)}`),
+    '', '## Client sign-off', '',
+    '- [ ] Approved to launch',
+    '- [ ] Approved with exceptions',
+    '- [ ] Changes required before launch',
+    '', 'Approved by __________________', '', 'Approval date __________________', '',
+    'Exceptions or follow-up __________________', ''
+  ].join('\n');
+}
+
+function clearResults(message) {
+  $('audit-status').textContent = message;
+  $('findings').replaceChildren();
+  $('findings').hidden = true;
+  $('measurements').hidden = true;
+  $('export-status').textContent = '';
+}
+
+function restore() {
+  try {
+    const saved = JSON.parse(localStorage.getItem(storageKey));
+    if (!saved) return;
+    for (const id of fields) {
+      if (typeof saved[id] === 'string' && (id !== 'target' || Object.hasOwn(thresholds, saved[id]))) {
+        $(id).value = saved[id];
+      }
+    }
+    $('storage-status').textContent = 'Saved inputs restored.';
+    if ($('source').value.trim()) clearResults('Saved source is ready to audit.');
+  } catch {
+    $('storage-status').textContent = 'Saved inputs could not be restored.';
+  }
+}
+
+form.addEventListener('submit', event => {
+  event.preventDefault();
+  runAudit();
+});
+form.addEventListener('input', event => {
+  $('storage-status').textContent = 'Edits are unsaved.';
+  $('export-status').textContent = '';
+  if (event.target.id !== 'project') clearResults('Inputs changed. Run the audit to refresh the fix list.');
+  if (['foreground', 'background'].includes(event.target.id)) updateContrast();
+});
+document.querySelectorAll('[data-sample]').forEach(button => button.addEventListener('click', () => {
+  for (const [id, value] of Object.entries(samples[button.dataset.sample])) $(id).value = value;
+  $('target').value = 'normalAA';
+  $('storage-status').textContent = 'Sample loaded. Save to keep these inputs.';
+  $('export-status').textContent = '';
+  runAudit();
+}));
+$('save').addEventListener('click', () => {
+  try {
+    localStorage.setItem(storageKey, JSON.stringify(Object.fromEntries(fields.map(id => [id, $(id).value]))));
+    $('storage-status').textContent = 'Inputs saved on this device.';
+  } catch {
+    $('storage-status').textContent = 'Browser storage is unavailable or full.';
+  }
+});
+$('reset-inputs').addEventListener('click', () => {
+  form.reset();
+  updateContrast();
+  clearResults('Paste HTML or load a sample to start.');
+  try {
+    localStorage.removeItem(storageKey);
+    $('storage-status').textContent = 'Inputs reset and saved inputs cleared.';
+  } catch {
+    $('storage-status').textContent = 'Inputs reset. Browser storage could not be cleared.';
+  }
+});
+document.querySelectorAll('[data-format]').forEach(button => button.addEventListener('click', () => {
+  const report = runAudit();
+  if (!report) {
+    $('export-status').textContent = 'Provide valid inputs before downloading.';
+    return;
+  }
+  const format = button.dataset.format;
+  const types = { md: 'text/markdown', json: 'application/json', csv: 'text/csv' };
+  const url = URL.createObjectURL(new Blob([exportText(report, format)], { type: types[format] + ';charset=utf-8' }));
+  const link = document.createElement('a');
+  link.href = url;
+  link.download = 'website-prelaunch-signoff.' + format;
+  document.body.append(link);
+  link.click();
+  link.remove();
+  setTimeout(() => URL.revokeObjectURL(url), 1000);
+  $('export-status').textContent = `${format.toUpperCase()} download requested.`;
+}));
+
+restore();
+updateContrast();
+</script>
+</body>
+</html>

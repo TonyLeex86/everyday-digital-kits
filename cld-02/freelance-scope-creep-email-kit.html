@@ -1,0 +1,243 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Client Scope-Creep &amp; Change-Order Email + Pricing Guardrail Generator</title>
+<meta name="description" content="Draft scope-creep replies and change-order emails. Calculate a minimum quote from your hours, rate, contingency, and fee floor.">
+<link rel="canonical" href="https://tonyleex86.github.io/everyday-digital-kits/shared/cross_promo/freelance_scope_creep_email_kit.html">
+<meta property="og:url" content="https://tonyleex86.github.io/everyday-digital-kits/shared/cross_promo/freelance_scope_creep_email_kit.html">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebApplication",
+  "name": "Client Scope-Creep & Change-Order Email + Pricing Guardrail Generator",
+  "url": "https://tonyleex86.github.io/everyday-digital-kits/shared/cross_promo/freelance_scope_creep_email_kit.html",
+  "description": "Draft scope-creep replies and change-order emails. Calculate a minimum quote from your hours, rate, contingency, and fee floor.",
+  "applicationCategory": "BusinessApplication",
+  "operatingSystem": "Any",
+  "isAccessibleForFree": true,
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "USD"
+  }
+}
+</script>
+<style>
+  * { box-sizing: border-box; }
+  body { margin: 0; background: #f4f6f2; color: #172c27; font: 1rem/1.55 system-ui, sans-serif; }
+  header { background: #123d34; color: white; padding: 2.5rem 0; }
+  main, .wrap { width: min(74rem, calc(100% - 2rem)); margin: auto; }
+  main { padding: 1.25rem 0 2rem; display: grid; grid-template-columns: 1.1fr 1fr; gap: 1rem; align-items: start; }
+  h1, h2, h3 { font-family: Georgia, serif; line-height: 1.12; margin: 0 0 .65rem; }
+  h1 { max-width: 30ch; font-size: clamp(2rem, 5vw, 3.4rem); }
+  h3 { margin-top: 1rem; }
+  p { margin: .55rem 0; }
+  section, form { min-width: 0; background: white; border: 1px solid #d6dfd8; border-radius: .8rem; padding: clamp(1rem, 3vw, 1.5rem); }
+  footer { grid-column: 1 / -1; }
+  .fields, .actions { display: flex; flex-wrap: wrap; gap: .65rem; margin: .75rem 0; }
+  label { display: block; font-weight: 650; min-width: 0; margin-bottom: .5rem; }
+  .fields label { flex: 1 1 12rem; }
+  input, select, textarea, button { font: inherit; color: inherit; }
+  input, select, textarea { display: block; width: 100%; border: 1px solid #778d81; border-radius: .35rem; padding: .45rem; background: #fbfdfb; }
+  textarea { resize: vertical; }
+  button, .cta { display: inline-block; border: 1px solid #225b4d; border-radius: .35rem; padding: .45rem .8rem; background: white; color: #194e41; cursor: pointer; text-decoration: none; }
+  .primary { background: #194e41; color: white; }
+  :focus-visible { outline: 3px solid #a44c16; outline-offset: 2px; }
+  .muted { color: #435950; }
+  .summary { background: #e9f3ed; border-radius: .45rem; padding: .65rem; }
+  h3 { font-size: 1.15rem; }
+  .fields { gap: .5rem .75rem; }
+  .fields label { flex-basis: 10rem; }
+  #email { min-height: 19rem; }
+  #print-email { display: none; }
+  #status { min-height: 1.55em; }
+  @media (max-width: 56rem) { main { grid-template-columns: 1fr; } }
+  @media print {
+    body { background: white; color: black; font-size: 11pt; }
+    header, form, footer, .screen-only, #email { display: none !important; }
+    main { display: block; width: auto; padding: 0; }
+    #draft { border: 0; padding: 0; }
+    #print-email { display: block; white-space: pre-wrap; overflow-wrap: anywhere; }
+  }
+</style>
+</head>
+<body>
+<header><div class="wrap">
+  <h1>Client Scope-Creep &amp; Change-Order Email + Pricing Guardrail Generator</h1>
+  <p>Respond to an out-of-scope request, price the extra work, and ask for written approval.</p>
+</div></header>
+<main>
+  <form id="details" autocomplete="off">
+    <h2>Describe the change</h2>
+    <label>Email template
+      <select id="template">
+        <option value="quote">Quote a change order</option>
+        <option value="clarify">Clarify scope before quoting</option>
+        <option value="defer">Defer the request</option>
+      </select>
+    </label>
+    <div class="fields">
+      <label>Client name <input id="client" maxlength="120"></label>
+      <label>Project <input id="project" maxlength="120"></label>
+      <label>Your name <input id="sender" maxlength="120"></label>
+    </div>
+    <label>Current agreement <textarea id="scope" rows="2" maxlength="1500" placeholder="Two revisions of the existing landing page"></textarea></label>
+    <label>New request <textarea id="request" rows="2" maxlength="1500" placeholder="Add a second landing page and contact form"></textarea></label>
+    <div id="pricing">
+      <h3>Pricing guardrail</h3>
+      <p class="muted">The suggested minimum is the greater of your fee floor and hours × rate plus contingency. Enter your currency in all price fields.</p>
+      <div class="fields">
+        <label>Currency
+          <select id="currency"><option>USD</option><option>CAD</option><option>GBP</option><option>EUR</option><option>AUD</option></select>
+        </label>
+        <label>Estimated hours <input id="hours" type="number" min="0.01" max="10000" step="0.01" required></label>
+        <label>Hourly rate <input id="rate" type="number" min="0.01" max="100000" step="0.01" required></label>
+        <label>Contingency (%) <input id="buffer" type="number" min="0" max="100" step="1" value="15" required></label>
+        <label>Minimum fee <input id="floor" type="number" min="0" max="1000000" step="0.01" value="0" required></label>
+        <label>Proposed fee (optional) <input id="fee" type="number" min="0.01" max="2000000000" step="0.01"></label>
+      </div>
+      <p id="guardrail" class="summary" role="status"></p>
+      <label>Schedule impact <input id="schedule" maxlength="200" placeholder="Adds three business days after approval"></label>
+    </div>
+    <div class="actions">
+      <button class="primary" type="submit">Generate email</button>
+      <button type="reset">Clear inputs</button>
+    </div>
+  </form>
+  <section id="draft" aria-labelledby="draft-title">
+    <h2 id="draft-title">Client email</h2>
+    <p class="muted screen-only" id="email-help">Generate a draft, then edit it before copying or printing. Generating again replaces your edits.</p>
+    <textarea id="email" aria-label="Editable client email" aria-describedby="email-help" rows="15" placeholder="Your draft will appear here."></textarea>
+    <div id="print-email"></div>
+    <div class="actions screen-only">
+      <button type="button" id="copy" class="primary">Copy email</button>
+      <button type="button" id="print">Print email</button>
+    </div>
+    <p id="status" class="screen-only" role="status"></p>
+  </section>
+  <footer><section>
+    <h2>Project kits</h2>
+    <div class="actions">
+      <a class="cta primary" href="https://tonyleex86.gumroad.com/l/oai-01-redesign-kickoff-kit?sku=OAI-01&amp;utm_campaign=OAI-01">Get the OAI-01 Website Redesign Kickoff Kit</a>
+      <a class="cta" href="https://gumroad.com/l/cld-02?sku=CLD-02&amp;utm_source=CLD-02">Get the CLD-02 Catch-Up Bookkeeping Skill Pack</a>
+    </div>
+  </section></footer>
+</main>
+<script>
+  'use strict';
+
+  const get = id => document.getElementById(id);
+  const form = get('details');
+  const email = get('email');
+  const status = get('status');
+  const priceInputs = ['hours', 'rate', 'buffer', 'floor', 'fee'].map(get);
+  const value = id => get(id).value.trim();
+  const money = cents => new Intl.NumberFormat(undefined, {
+    style: 'currency',
+    currency: value('currency'),
+    currencyDisplay: 'code'
+  }).format(cents / 100);
+
+  function minimumFee() {
+    const hundredthsOfHour = Math.round(get('hours').valueAsNumber * 100);
+    const rateCents = Math.round(get('rate').valueAsNumber * 100);
+    const floorCents = Math.round(get('floor').valueAsNumber * 100);
+    const withContingency = Math.ceil(hundredthsOfHour * rateCents * (100 + get('buffer').valueAsNumber) / 10000);
+    return Math.max(floorCents, withContingency);
+  }
+
+  function updatePricing() {
+    const quoting = value('template') === 'quote';
+    get('pricing').hidden = !quoting;
+    priceInputs.forEach(input => { input.disabled = !quoting; });
+    const fee = get('fee');
+    fee.setCustomValidity('');
+    if (!quoting) return;
+    if (priceInputs.slice(0, 4).some(input => !input.validity.valid)) {
+      get('guardrail').textContent = 'Enter valid hours, rate, contingency, and minimum fee to calculate the suggested minimum.';
+      return;
+    }
+
+    const minimum = minimumFee();
+    const belowMinimum = fee.value && fee.validity.valid && Math.round(fee.valueAsNumber * 100) < minimum;
+    const warning = `Enter a proposed fee of at least ${money(minimum)}, or clear it to use the suggested minimum.`;
+    fee.setCustomValidity(belowMinimum ? warning : '');
+    get('guardrail').textContent = belowMinimum ? warning : `Suggested minimum: ${money(minimum)}`;
+  }
+
+  form.addEventListener('input', updatePricing);
+  form.addEventListener('reset', () => {
+    email.value = '';
+    status.textContent = '';
+    requestAnimationFrame(updatePricing);
+  });
+
+  form.addEventListener('submit', event => {
+    event.preventDefault();
+    updatePricing();
+    if (!form.reportValidity()) return;
+
+    const project = value('project') || '[project name]';
+    const scope = value('scope') || '[agreed deliverables]';
+    const request = value('request') || '[requested work]';
+    let subject;
+    let nextStep;
+    switch (value('template')) {
+      case 'quote': {
+        const fee = value('fee') ? Math.round(get('fee').valueAsNumber * 100) : minimumFee();
+        subject = 'Change order for';
+        nextStep = `I can add this work for a fixed fee of ${money(fee)}.\nSchedule impact: ${value('schedule') || '[schedule impact]'}\n\nPlease reply to approve the added work, fee, and schedule before I start. Until then, I’ll continue with the current agreement.`;
+        break;
+      }
+      case 'clarify':
+        subject = 'Scope question for';
+        nextStep = 'Could you confirm which deliverables you need and your preferred deadline? I’ll confirm what fits the existing agreement and send pricing and timing for any extra work before starting it.';
+        break;
+      case 'defer':
+        subject = 'Follow-up on';
+        nextStep = 'I’ll keep this request for a future phase and continue with the current agreement. If it becomes a priority, let me know and we can discuss a separate quote and timeline.';
+        break;
+    }
+
+    email.value = [
+      `Subject: ${subject} ${project}`,
+      `Hi ${value('client') || '[client name]'},`,
+      'Thanks for sending the request. Here’s how it compares with our current agreement.',
+      `Current agreement:\n${scope}\n\nNew request:\n${request}`,
+      nextStep,
+      `Thanks,\n${value('sender') || '[your name]'}`
+    ].join('\n\n');
+    status.textContent = 'Draft ready. Review the wording and fill in any bracketed fields.';
+  });
+
+  function hasDraft() {
+    if (email.value.trim()) return true;
+    status.textContent = 'Generate or enter an email first.';
+    return false;
+  }
+
+  get('copy').addEventListener('click', async () => {
+    if (!hasDraft()) return;
+    try {
+      await navigator.clipboard.writeText(email.value);
+      status.textContent = 'Email copied.';
+    } catch {
+      email.focus();
+      email.select();
+      status.textContent = 'Email selected. Use your browser’s copy shortcut.';
+    }
+  });
+
+  window.addEventListener('beforeprint', () => {
+    get('print-email').textContent = email.value;
+  });
+  get('print').addEventListener('click', () => {
+    if (hasDraft()) window.print();
+  });
+
+  updatePricing();
+</script>
+</body>
+</html>

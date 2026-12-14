@@ -1,0 +1,375 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Website Launch &amp; Bookkeeping Close Client Handoff Pack Generator</title>
+<meta name="description" content="Prepare client sign-off, training links, warranty terms, and ongoing support for a website launch or bookkeeping close.">
+<link rel="canonical" href="https://tonyleex86.github.io/everyday-digital-kits/oai-01/client-project-handoff-pack-generator.html">
+<meta property="og:url" content="https://tonyleex86.github.io/everyday-digital-kits/oai-01/client-project-handoff-pack-generator.html">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebApplication",
+  "name": "Website Launch & Bookkeeping Close Client Handoff Pack Generator",
+  "url": "https://tonyleex86.github.io/everyday-digital-kits/oai-01/client-project-handoff-pack-generator.html",
+  "description": "Prepare client sign-off, training links, warranty terms, and ongoing support for a website launch or bookkeeping close.",
+  "applicationCategory": "BusinessApplication",
+  "operatingSystem": "Any",
+  "isAccessibleForFree": true,
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "USD"
+  }
+}
+</script>
+<style>
+  * { box-sizing: border-box; }
+  body { margin: 0; background: #f4f6f2; color: #172c27; font: 1rem/1.55 system-ui, sans-serif; }
+  header { background: #123d34; color: white; padding: 2.5rem 0; }
+  main, .wrap { width: min(74rem, calc(100% - 2rem)); margin: auto; }
+  main { padding: 1.25rem 0 2rem; display: grid; grid-template-columns: 1.1fr 1fr; gap: 1rem; align-items: start; }
+  h1, h2, h3 { font-family: Georgia, serif; line-height: 1.12; margin: 0 0 .65rem; }
+  h1 { max-width: 30ch; font-size: clamp(2rem, 5vw, 3.4rem); }
+  h3 { margin-top: 1rem; }
+  p { margin: .55rem 0; }
+  section, form { min-width: 0; background: white; border: 1px solid #d6dfd8; border-radius: .8rem; padding: clamp(1rem, 3vw, 1.5rem); }
+  footer { grid-column: 1 / -1; }
+  .fields, .actions { display: flex; flex-wrap: wrap; gap: .65rem; margin: .75rem 0; }
+  label { display: block; font-weight: 650; min-width: 0; margin-bottom: .5rem; }
+  .fields label { flex: 1 1 12rem; }
+  input, select, textarea, button { font: inherit; color: inherit; }
+  input, select, textarea { display: block; width: 100%; border: 1px solid #778d81; border-radius: .35rem; padding: .45rem; background: #fbfdfb; }
+  textarea { resize: vertical; }
+  button, .cta { display: inline-block; border: 1px solid #225b4d; border-radius: .35rem; padding: .45rem .8rem; background: white; color: #194e41; cursor: pointer; text-decoration: none; }
+  .primary { background: #194e41; color: white; }
+  :focus-visible { outline: 3px solid #a44c16; outline-offset: 2px; }
+  .muted { color: #435950; }
+  .summary { background: #e9f3ed; border-radius: .45rem; padding: .65rem; }
+  fieldset { min-width: 0; border: 1px solid #d6dfd8; margin: .8rem 0; border-radius: .4rem; }
+  legend { font-weight: 650; }
+  #preview { overflow-wrap: anywhere; }
+  #preview p { white-space: pre-wrap; }
+  #preview a { color: #194e41; }
+  #preview ul { padding-left: 1.3rem; }
+  @media (max-width: 56rem) { main { grid-template-columns: 1fr; } }
+  @media print {
+    body { background: white; color: black; font-size: 10.5pt; }
+    header, form, footer, .screen-only { display: none !important; }
+    main { display: block; width: auto; padding: 0; }
+    #pack { border: 0; padding: 0; }
+    h2, h3 { break-after: avoid; }
+    li { break-inside: avoid; }
+  }
+</style>
+</head>
+<body>
+<header><div class="wrap">
+  <h1>Website Launch &amp; Bookkeeping Close Client Handoff Pack Generator</h1>
+  <p>Prepare client sign-off, share training links, and spell out what support starts after handoff.</p>
+</div></header>
+<main>
+  <form id="editor">
+    <h2>Build your handoff pack</h2>
+    <label>Handoff preset
+      <select id="preset">
+        <option value="website">Website Redesign Handoff</option>
+        <option value="books">Catch-Up Bookkeeping Close Handoff</option>
+      </select>
+    </label>
+    <p class="muted">Switching presets replaces checklist statuses and support terms.</p>
+    <div class="fields">
+      <label>Client <input id="client" autocomplete="organization"></label>
+      <label>Project or close period <input id="project"></label>
+      <label>Handoff date <input id="date" type="date"></label>
+      <label>Prepared by <input id="provider"></label>
+    </div>
+    <h3>Sign-off checklist</h3>
+    <p class="muted">Record access transfer through provider invitations or a secure portal. Keep passwords, tokens and recovery codes out of the pack.</p>
+    <div id="checklist"></div>
+    <label>Open items, owners and due dates <textarea id="exceptions" rows="3"></textarea></label>
+    <label>Training documents <textarea id="training" rows="3" placeholder="Admin walkthrough | https://example.com/training"></textarea></label>
+    <p class="muted">Use one document per line in the format <code>Title | https://…</code>. Use links the client has permission to open.</p>
+    <h3>Support and transition</h3>
+    <label>Warranty terms <textarea id="warranty" rows="3"></textarea></label>
+    <label>Retainer transition terms <textarea id="retainer" rows="3"></textarea></label>
+    <div class="fields">
+      <label>Client approver <input id="approver"></label>
+      <label>Approval date <input id="approved" type="date"></label>
+      <label>Client decision
+        <select id="decision">
+          <option>Pending</option><option>Accepted</option><option>Accepted with open items</option>
+        </select>
+      </label>
+    </div>
+    <div class="actions">
+      <button type="button" class="primary" id="save-draft">Save draft</button>
+      <button type="button" id="reset-draft">Reset draft</button>
+    </div>
+    <p class="muted">Drafts save in this browser. Export a copy to share or keep.</p>
+    <p id="notice" role="status"></p>
+  </form>
+  <section id="pack" aria-labelledby="pack-title">
+    <h2 id="pack-title">Client handoff pack</h2>
+    <div class="actions screen-only">
+      <button type="button" class="primary" id="print-pack">Print / Save as PDF</button>
+      <button type="button" data-export="md">Markdown</button>
+      <button type="button" data-export="json">JSON</button>
+      <button type="button" data-export="csv">CSV</button>
+    </div>
+    <p id="training-error" class="screen-only" role="status"></p>
+    <div id="preview"></div>
+  </section>
+  <footer class="actions">
+    <a class="cta primary" href="https://tonyleex86.gumroad.com/l/oai-01-redesign-kickoff-kit?sku=OAI-01&amp;utm_campaign=OAI-01">Get the OAI-01 Website Redesign Kickoff Kit</a>
+    <a class="cta" href="https://gumroad.com/l/cld-02?sku=CLD-02&amp;utm_source=CLD-02">Get the CLD-02 Catch-Up Bookkeeping Skill Pack</a>
+  </footer>
+</main>
+<script>
+'use strict';
+
+const presets = {
+  website: {
+    title: 'Website Redesign Handoff',
+    groups: {
+      Deliverables: ['Production website and source or CMS inventory', 'Redirect map, backups and rollback instructions'],
+      'Credentials and access': ['Hosting, DNS and CMS admin invitations accepted', 'Project files and account ownership transferred'],
+      Analytics: ['Client access to analytics and Search Console confirmed', 'Launch events and conversion tracking verified'],
+      Reconciliation: ['Approved sitemap reconciled with live pages and redirects', 'Open launch issues assigned and documented']
+    },
+    warranty: 'Confirm the warranty start date and duration, covered launch defects, exclusions and support contact.',
+    retainer: 'Confirm the care plan start date, monthly fee, maintenance scope and approval. Assign the owner for updates and monitoring.'
+  },
+  books: {
+    title: 'Catch-Up Bookkeeping Close Handoff',
+    groups: {
+      Deliverables: ['Close reports, ledger exports and supporting schedules delivered', 'Close period and outstanding adjustments documented'],
+      'Credentials and access': ['Accounting platform and document portal access confirmed', 'Bank feed ownership and access reviewed'],
+      Analytics: ['Management reports and reporting cadence reviewed'],
+      Reconciliation: ['Bank, card and clearing balances tied to statements', 'Unreconciled items assigned and client close approval recorded']
+    },
+    warranty: 'Confirm the post-close correction window, covered correction scope and support contact. Document exclusions for new activity.',
+    retainer: 'Confirm the first ongoing close period, monthly fee, statement deadlines and who approves reconciliations.'
+  }
+};
+
+const states = ['Pending', 'Signed off', 'Needs follow-up', 'Not applicable'];
+const labels = {
+  client: 'Client', project: 'Project or close period', date: 'Handoff date', provider: 'Prepared by',
+  exceptions: 'Open items, owners and due dates', warranty: 'Warranty terms', retainer: 'Retainer transition terms',
+  approver: 'Client approver', approved: 'Approval date', decision: 'Client decision'
+};
+const storageKey = 'client-project-handoff-pack-v1';
+const get = id => document.getElementById(id);
+const editor = get('editor');
+const checklist = get('checklist');
+const preview = get('preview');
+
+function node(tag, text, parent) {
+  const element = document.createElement(tag);
+  element.textContent = text;
+  parent.append(element);
+  return element;
+}
+
+function loadPreset(saved = []) {
+  const preset = presets[get('preset').value];
+  checklist.replaceChildren();
+  let index = 0;
+  for (const [category, items] of Object.entries(preset.groups)) {
+    const group = node('fieldset', '', checklist);
+    node('legend', category, group);
+    for (const item of items) {
+      const label = node('label', item, group);
+      const select = node('select', '', label);
+      select.dataset.category = category;
+      select.dataset.item = item;
+      for (const state of states) node('option', state, select);
+      select.value = states.includes(saved[index]) ? saved[index] : states[0];
+      index += 1;
+    }
+  }
+  get('warranty').value = preset.warranty;
+  get('retainer').value = preset.retainer;
+}
+
+function parseTraining(value) {
+  const links = [];
+  const invalid = [];
+  for (const [index, line] of value.split(/\r?\n/).entries()) {
+    if (!line.trim()) continue;
+    const parts = line.split('|').map(part => part.trim());
+    try {
+      const url = new URL(parts[1]);
+      if (parts.length !== 2 || !parts[0] || !['http:', 'https:'].includes(url.protocol) ||
+          url.username || url.password) throw new Error('Invalid training link');
+      links.push({ title: parts[0], url: url.href });
+    } catch {
+      invalid.push(index + 1);
+    }
+  }
+  return { links, invalid };
+}
+
+function draft() {
+  const preset = get('preset').value;
+  const fields = Object.fromEntries(Object.keys(labels).map(key => [key, get(key).value]));
+  const items = Array.from(checklist.querySelectorAll('select'), select => ({
+    category: select.dataset.category, item: select.dataset.item, status: select.value
+  }));
+  return { preset, title: presets[preset].title, fields, items };
+}
+
+function render() {
+  const pack = draft();
+  const training = parseTraining(get('training').value);
+  get('training-error').textContent = training.invalid.length
+    ? 'Fix training links on lines ' + training.invalid.join(', ') + ' before exporting.' : '';
+  for (const button of document.querySelectorAll('[data-export], #print-pack')) {
+    button.disabled = training.invalid.length > 0;
+  }
+  preview.replaceChildren();
+  node('h3', pack.title, preview);
+  for (const key of ['client', 'project', 'date', 'provider']) {
+    node('p', labels[key] + ': ' + (pack.fields[key] || '—'), preview);
+  }
+  const signed = pack.items.filter(item => item.status === 'Signed off').length;
+  const applicable = pack.items.filter(item => item.status !== 'Not applicable').length;
+  node('p', signed + ' of ' + applicable + ' applicable items signed off', preview).className = 'summary';
+  for (const category of Object.keys(presets[pack.preset].groups)) {
+    node('h3', category, preview);
+    const list = node('ul', '', preview);
+    for (const item of pack.items.filter(item => item.category === category)) {
+      node('li', item.item + ' — ' + item.status, list);
+    }
+  }
+  node('h3', 'Training documents', preview);
+  if (training.links.length) {
+    const list = node('ul', '', preview);
+    for (const link of training.links) {
+      const item = node('li', '', list);
+      node('a', link.title, item).href = link.url;
+      node('div', link.url, item);
+    }
+  } else {
+    node('p', 'None recorded.', preview);
+  }
+  for (const key of ['exceptions', 'warranty', 'retainer']) {
+    node('h3', labels[key], preview);
+    node('p', pack.fields[key] || '—', preview);
+  }
+  node('h3', 'Client sign-off', preview);
+  for (const key of ['approver', 'approved', 'decision']) {
+    node('p', labels[key] + ': ' + (pack.fields[key] || '—'), preview);
+  }
+  if (!pack.fields.approver) node('p', 'Client signature: ______________________', preview);
+}
+
+function csvCell(value) {
+  const safe = /^[\s\uFEFF]*[=+@-]|^[\t\r\n]/.test(value) ? "'" + value : value;
+  return '"' + safe.replaceAll('"', '""') + '"';
+}
+
+function markdownText(value) {
+  return value.replace(/[&<>"'\\`*_{}\[\]()#+.!|~-]/g, character => '&#' + character.charCodeAt(0) + ';');
+}
+
+function encodePack(pack, format) {
+  if (format === 'json') return JSON.stringify(pack, null, 2) + '\n';
+  if (format === 'csv') {
+    const rows = [
+      ['Section', 'Item', 'Value'],
+      ['Handoff', 'Preset', pack.title],
+      ...Object.entries(pack.fields).map(([key, value]) => ['Handoff', labels[key], value]),
+      ...pack.items.map(item => [item.category, item.item, item.status]),
+      ...pack.training.map(link => ['Training documents', link.title, link.url])
+    ];
+    return rows.map(row => row.map(csvCell).join(',')).join('\r\n') + '\r\n';
+  }
+  const field = key => '- **' + labels[key] + '** — ' + (markdownText(pack.fields[key]).replace(/\r?\n/g, '\n  ') || '—');
+  const lines = ['# ' + pack.title, '', ...['client', 'project', 'date', 'provider'].map(field)];
+  for (const category of Object.keys(presets[pack.preset].groups)) {
+    lines.push('', '## ' + category, ...pack.items.filter(item => item.category === category)
+      .map(item => '- ' + markdownText(item.item) + ' — ' + item.status));
+  }
+  lines.push('', '## Training documents');
+  for (const link of pack.training) {
+    lines.push('- [' + markdownText(link.title) + '](<' + link.url + '>)');
+  }
+  if (!pack.training.length) lines.push('None recorded.');
+  for (const key of ['exceptions', 'warranty', 'retainer']) {
+    const escaped = markdownText(pack.fields[key]);
+    lines.push('', '## ' + labels[key], escaped || '—');
+  }
+  lines.push('', '## Client sign-off', ...['approver', 'approved', 'decision'].map(field));
+  return lines.join('\n') + '\n';
+}
+
+function download(format) {
+  const training = parseTraining(get('training').value);
+  if (training.invalid.length) return;
+  const types = { md: 'text/markdown', json: 'application/json', csv: 'text/csv' };
+  const contents = encodePack({ ...draft(), training: training.links }, format);
+  const url = URL.createObjectURL(new Blob([contents], { type: types[format] + ';charset=utf-8' }));
+  const link = document.createElement('a');
+  link.href = url;
+  link.download = 'client-handoff-pack.' + format;
+  document.body.append(link);
+  link.click();
+  link.remove();
+  setTimeout(() => URL.revokeObjectURL(url), 1000);
+}
+
+editor.addEventListener('submit', event => event.preventDefault());
+editor.addEventListener('input', event => {
+  get('notice').textContent = '';
+  if (event.target.id === 'preset') loadPreset();
+  render();
+});
+get('print-pack').addEventListener('click', () => window.print());
+for (const button of document.querySelectorAll('[data-export]')) {
+  button.addEventListener('click', () => download(button.dataset.export));
+}
+get('save-draft').addEventListener('click', () => {
+  try {
+    localStorage.setItem(storageKey, JSON.stringify({ ...draft(), trainingText: get('training').value }));
+    get('notice').textContent = 'Draft saved in this browser.';
+  } catch {
+    get('notice').textContent = 'Browser storage is unavailable. Export a copy to keep your work.';
+  }
+});
+get('reset-draft').addEventListener('click', () => {
+  if (!window.confirm('Clear this handoff and its saved draft?')) return;
+  try {
+    localStorage.removeItem(storageKey);
+  } catch {
+    get('notice').textContent = 'Could not remove the saved draft from browser storage.';
+    return;
+  }
+  editor.reset();
+  loadPreset();
+  render();
+  get('notice').textContent = 'Draft reset.';
+});
+
+loadPreset();
+try {
+  const saved = JSON.parse(localStorage.getItem(storageKey));
+  if (saved && Object.hasOwn(presets, saved.preset)) {
+    get('preset').value = saved.preset;
+    loadPreset(saved.items.map(item => item.status));
+    for (const key of Object.keys(labels)) {
+      if (typeof saved.fields[key] === 'string') get(key).value = saved.fields[key];
+    }
+    get('training').value = saved.trainingText || '';
+  }
+} catch {
+  editor.reset();
+  loadPreset();
+  get('notice').textContent = 'The saved draft could not be loaded.';
+}
+render();
+</script>
+</body>
+</html>
