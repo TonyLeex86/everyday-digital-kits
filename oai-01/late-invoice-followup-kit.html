@@ -1,0 +1,258 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Client Late-Invoice &amp; Payment Escalation Email + Late-Fee Clause Kit</title>
+<meta name="description" content="Draft late-invoice reminders, a work-pause notice, and a late-fee clause. Edit, copy, or print each draft in your browser.">
+<link rel="canonical" href="https://tonyleex86.github.io/everyday-digital-kits/oai-01/late-invoice-followup-kit.html">
+<meta property="og:url" content="https://tonyleex86.github.io/everyday-digital-kits/oai-01/late-invoice-followup-kit.html">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebApplication",
+  "name": "Client Late-Invoice & Payment Escalation Email + Late-Fee Clause Kit",
+  "url": "https://tonyleex86.github.io/everyday-digital-kits/oai-01/late-invoice-followup-kit.html",
+  "description": "Draft late-invoice reminders, a work-pause notice, and a late-fee clause. Edit, copy, or print each draft in your browser.",
+  "applicationCategory": "BusinessApplication",
+  "operatingSystem": "Any",
+  "isAccessibleForFree": true,
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "USD"
+  }
+}
+</script>
+<style>
+  * { box-sizing: border-box; }
+  body { margin: 0; background: #f4f6f2; color: #172c27; font: 1rem/1.55 system-ui, sans-serif; }
+  header { background: #123d34; color: white; padding: 2.5rem 0; }
+  main, .wrap { width: min(74rem, calc(100% - 2rem)); margin: auto; }
+  main { padding: 1.25rem 0 2rem; display: grid; grid-template-columns: 1.1fr 1fr; gap: 1rem; align-items: start; }
+  h1, h2, h3 { font-family: Georgia, serif; line-height: 1.12; margin: 0 0 .65rem; }
+  h1 { max-width: 30ch; font-size: clamp(2rem, 5vw, 3.4rem); }
+  h3 { margin-top: 1rem; }
+  p { margin: .55rem 0; }
+  section, form { min-width: 0; background: white; border: 1px solid #d6dfd8; border-radius: .8rem; padding: clamp(1rem, 3vw, 1.5rem); }
+  footer { grid-column: 1 / -1; }
+  .fields, .actions { display: flex; flex-wrap: wrap; gap: .65rem; margin: .75rem 0; }
+  label { display: block; font-weight: 650; min-width: 0; margin-bottom: .5rem; }
+  .fields label { flex: 1 1 12rem; }
+  input, select, textarea, button { font: inherit; color: inherit; }
+  input, select, textarea { display: block; width: 100%; border: 1px solid #778d81; border-radius: .35rem; padding: .45rem; background: #fbfdfb; }
+  textarea { resize: vertical; }
+  button, .cta { display: inline-block; border: 1px solid #225b4d; border-radius: .35rem; padding: .45rem .8rem; background: white; color: #194e41; cursor: pointer; text-decoration: none; }
+  .primary { background: #194e41; color: white; }
+  :focus-visible { outline: 3px solid #a44c16; outline-offset: 2px; }
+  .muted { color: #435950; }
+  h3 { font-size: 1.15rem; }
+  .fields { gap: .5rem .75rem; }
+  .fields label { flex-basis: 10rem; }
+  #email { min-height: 19rem; }
+  .print-text { display: none; }
+  #status { min-height: 1.55em; }
+  @media (max-width: 56rem) { main { grid-template-columns: 1fr; } }
+  @media print {
+    body { background: white; color: black; font-size: 11pt; }
+    header, form, footer, .screen-only, #draft textarea, #draft [hidden] { display: none !important; }
+    main { display: block; width: auto; padding: 0; }
+    #draft { border: 0; padding: 0; }
+    .print-text { display: block; white-space: pre-wrap; overflow-wrap: anywhere; margin-bottom: 1rem; }
+  }
+</style>
+</head>
+<body>
+<header><div class="wrap">
+  <h1>Client Late-Invoice &amp; Payment Escalation Email + Late-Fee Clause Kit</h1>
+  <p>Follow up on overdue invoices and draft late-fee terms for future agreements.</p>
+</div></header>
+<main>
+  <form id="details" autocomplete="off">
+    <h2>Invoice details</h2>
+    <label>Follow-up preset
+      <select id="preset">
+        <option value="friendly">3-day friendly nudge</option>
+        <option value="firm">14-day firm reminder</option>
+        <option value="pause">30-day work-pause &amp; late-fee notice</option>
+      </select>
+    </label>
+    <div class="fields">
+      <label>Client name <input id="client" maxlength="120"></label>
+      <label>Your name <input id="sender" maxlength="120"></label>
+      <label>Invoice number <input id="invoice" maxlength="80"></label>
+      <label>Outstanding balance and currency <input id="balance" maxlength="80" placeholder="USD 1,250.00"></label>
+      <label>Original due date <input id="due" type="date"></label>
+      <label>Requested payment date <input id="deadline" type="date"></label>
+    </div>
+    <label>Payment instructions <input id="payment" maxlength="400" placeholder="Use the payment link on the original invoice"></label>
+    <div id="escalation" hidden>
+      <h3>Agreed escalation terms</h3>
+      <label>Work pause details (optional)
+        <input id="pause-terms" maxlength="400" placeholder="Date and work covered by the agreed pause">
+      </label>
+      <label>Existing late-fee terms (optional)
+        <input id="fee-terms" maxlength="400" placeholder="Agreement section and applicable fee">
+      </label>
+      <p class="muted">Fill in these fields only if the signed agreement allows the action and any required notice has been given.</p>
+    </div>
+    <h3>Late-fee clause for future agreements</h3>
+    <div class="fields">
+      <label>Fee rate or amount <input id="clause-fee" maxlength="100"></label>
+      <label>Frequency <input id="frequency" maxlength="100" placeholder="One time or monthly"></label>
+      <label>Grace period (calendar days) <input id="grace" type="number" min="0" step="1"></label>
+    </div>
+    <div class="actions">
+      <button class="primary" type="submit">Generate drafts</button>
+      <button type="reset">Clear inputs</button>
+    </div>
+  </form>
+  <section id="draft" aria-labelledby="draft-title">
+    <h2 id="draft-title">Client email</h2>
+    <p class="muted screen-only" id="draft-help">Edit the drafts before copying or printing. Generating again replaces your edits.</p>
+    <textarea id="email" aria-label="Editable client email" aria-describedby="draft-help" rows="14" placeholder="Your draft will appear here."></textarea>
+    <div id="print-email" class="print-text"></div>
+    <div class="actions screen-only">
+      <button type="button" class="primary" data-copy="email">Copy email</button>
+    </div>
+    <h3 id="clause-title">Late-fee clause</h3>
+    <textarea id="clause" aria-label="Editable late-fee clause" rows="6" placeholder="Your clause will appear here."></textarea>
+    <div id="print-clause" class="print-text"></div>
+    <div class="actions screen-only">
+      <button type="button" class="primary" data-copy="clause">Copy clause</button>
+      <button type="button" id="print">Print drafts</button>
+    </div>
+    <p id="status" class="screen-only" role="status"></p>
+  </section>
+  <footer><section>
+    <h2>Project kits</h2>
+    <div class="actions">
+      <a class="cta primary" href="https://tonyleex86.gumroad.com/l/oai-01-redesign-kickoff-kit?sku=OAI-01&amp;utm_campaign=OAI-01">Get the OAI-01 Website Redesign Kickoff Kit</a>
+      <a class="cta" href="https://gumroad.com/l/cld-02?sku=CLD-02&amp;utm_source=CLD-02">Get the CLD-02 Catch-Up Bookkeeping Skill Pack</a>
+    </div>
+  </section></footer>
+</main>
+<script>
+  'use strict';
+
+  const get = id => document.getElementById(id);
+  const value = id => get(id).value.trim();
+  const form = get('details');
+  const email = get('email');
+  const clause = get('clause');
+  const status = get('status');
+
+  function updatePreset() {
+    get('escalation').hidden = value('preset') !== 'pause';
+  }
+
+  function formatDate(id, fallback) {
+    const date = get(id).valueAsDate;
+    return date ? date.toLocaleDateString('en', {
+      year: 'numeric', month: 'long', day: 'numeric', timeZone: 'UTC'
+    }) : fallback;
+  }
+
+  get('preset').addEventListener('change', updatePreset);
+  form.addEventListener('reset', () => {
+    email.value = '';
+    clause.value = '';
+    status.textContent = '';
+    requestAnimationFrame(updatePreset);
+  });
+
+  form.addEventListener('submit', event => {
+    event.preventDefault();
+
+    const invoice = value('invoice') || '[invoice number]';
+    const balance = value('balance') || '[outstanding balance and currency]';
+    const due = formatDate('due', '[original due date]');
+    const deadline = formatDate('deadline', '[requested payment date]');
+    const payment = value('payment') || 'Please use the payment instructions on the original invoice.';
+    let subject;
+    let request;
+    const escalation = [];
+
+    switch (value('preset')) {
+      case 'friendly':
+        subject = 'Quick reminder';
+        request = value('deadline')
+          ? `Could you arrange payment by ${deadline} or let me know when to expect it?`
+          : 'Could you let me know when to expect payment?';
+        escalation.push('If payment is already on its way, thank you. A remittance reference would help me match it to the invoice.');
+        break;
+      case 'firm':
+        subject = 'Payment requested';
+        request = `Please pay by ${deadline}. If there’s a billing issue, reply by then with the details and an expected payment date.`;
+        break;
+      case 'pause': {
+        subject = 'Overdue payment notice';
+        request = `Please pay by ${deadline} or reply by then with a confirmed payment date.`;
+        const pause = value('pause-terms');
+        const fee = value('fee-terms');
+        if (pause) escalation.push(`Work pause under our agreement: ${pause}`);
+        if (fee) escalation.push(`Late-fee terms under our agreement: ${fee}`);
+        if (!pause && !fee) escalation.push('If the balance remains open, I’ll contact you to confirm next steps.');
+        break;
+      }
+    }
+
+    email.value = [
+      `Subject: ${subject} — invoice ${invoice}`,
+      `Hi ${value('client') || '[client name]'},`,
+      `Invoice ${invoice} was due on ${due} and has an outstanding balance of ${balance}.`,
+      request,
+      ...escalation,
+      payment,
+      `Thanks,\n${value('sender') || '[your name]'}`
+    ].join('\n\n');
+
+    const grace = value('grace');
+    const timing = grace === '0' ? 'past its due date'
+      : `unpaid for more than ${grace || '[number of]'} calendar days after its due date`;
+    clause.value = `If an undisputed invoice balance remains ${timing}, the service provider may charge a late fee of ${value('clause-fee') || '[fee rate or fixed amount]'} (${value('frequency') || '[one time or billing frequency]'}), up to the limit permitted by applicable law. A percentage fee applies only to unpaid principal. Late fees do not compound.`;
+    status.textContent = 'Drafts ready. Review the wording and fill in any bracketed fields.';
+  });
+
+  document.querySelectorAll('[data-copy]').forEach(button => {
+    button.addEventListener('click', async () => {
+      const draft = get(button.dataset.copy);
+      if (!draft.value.trim()) {
+        status.textContent = 'Generate or enter a draft first.';
+        return;
+      }
+      try {
+        await navigator.clipboard.writeText(draft.value);
+        status.textContent = draft === email ? 'Email copied.' : 'Clause copied.';
+      } catch {
+        draft.focus();
+        draft.select();
+        status.textContent = 'Draft selected. Use your browser’s copy shortcut.';
+      }
+    });
+  });
+
+  window.addEventListener('beforeprint', () => {
+    for (const draft of [email, clause]) {
+      const printable = get(`print-${draft.id}`);
+      printable.textContent = draft.value;
+      printable.hidden = !draft.value.trim();
+    }
+    get('draft-title').hidden = !email.value.trim();
+    get('clause-title').hidden = !clause.value.trim();
+  });
+
+  window.addEventListener('afterprint', () => {
+    get('draft-title').hidden = false;
+    get('clause-title').hidden = false;
+  });
+
+  get('print').addEventListener('click', () => {
+    if (email.value.trim() || clause.value.trim()) window.print();
+    else status.textContent = 'Generate or enter a draft first.';
+  });
+
+  updatePreset();
+</script>
+</body>
+</html>

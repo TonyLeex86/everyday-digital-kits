@@ -1,0 +1,586 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Small-Business Receipt &amp; Tax-Deduction Category Organizer</title>
+<meta name="description" content="Organize business receipts, review Schedule C expense estimates, and export a CPA summary or QuickBooks and Xero bank CSVs.">
+<link rel="canonical" href="https://tonyleex86.github.io/everyday-digital-kits/cld-02/small-biz-receipt-expense-organizer.html">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Small-Business Receipt &amp; Tax-Deduction Category Organizer">
+<meta property="og:description" content="Organize business receipts and prepare a Schedule C expense review on your device.">
+<meta property="og:url" content="https://tonyleex86.github.io/everyday-digital-kits/cld-02/small-biz-receipt-expense-organizer.html">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebApplication",
+  "name": "Small-Business Receipt & Tax-Deduction Category Organizer",
+  "url": "https://tonyleex86.github.io/everyday-digital-kits/cld-02/small-biz-receipt-expense-organizer.html",
+  "description": "Organize receipts, estimate Schedule C expense totals, and export a CPA review or accounting bank CSV.",
+  "applicationCategory": "FinanceApplication",
+  "operatingSystem": "Any",
+  "isAccessibleForFree": true,
+  "offers": {"@type": "Offer", "price": 0, "priceCurrency": "USD"}
+}
+</script>
+<style>
+  * { box-sizing: border-box; }
+  body { margin: 0; background: #f4f6f2; color: #172c27; font: 1rem/1.5 system-ui, sans-serif; }
+  .wrap, main { width: min(77rem, calc(100% - 2rem)); margin: auto; }
+  header { background: #123d34; color: white; padding: 2.6rem 0 2rem; }
+  h1 { font: 700 clamp(2rem, 5vw, 3.65rem)/1.08 Georgia, serif; max-width: 27ch; margin: 0; }
+  h2 { margin: 0 0 .5rem; font: 700 1.6rem/1.2 Georgia, serif; }
+  p { margin: .55rem 0; }
+  main { padding: 1.25rem 0 2rem; }
+  section, footer { background: white; border: 1px solid #d6dfd8; border-radius: .75rem; padding: clamp(1rem, 3vw, 1.5rem); margin-bottom: 1rem; }
+  .entry-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 31rem), 1fr)); gap: 1rem; }
+  .fields { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 12rem), 1fr)); gap: .65rem; margin: .75rem 0; }
+  .actions { display: flex; align-items: center; flex-wrap: wrap; gap: .6rem; margin: .75rem 0; }
+  label { display: block; font-weight: 650; }
+  input, textarea, select, button { font: inherit; color: inherit; }
+  input, textarea, select { display: block; width: 100%; border: 1px solid #778d81; border-radius: .35rem; padding: .45rem; background: #fbfdfb; }
+  textarea { min-height: 7rem; resize: vertical; font: .9rem/1.5 ui-monospace, monospace; }
+  button, .cta { display: inline-block; border: 1px solid #225b4d; border-radius: .35rem; padding: .48rem .75rem; background: white; color: #194e41; cursor: pointer; text-decoration: none; }
+  .primary { background: #194e41; color: white; }
+  button:disabled { opacity: .55; cursor: default; }
+  a { color: #194e41; }
+  :focus-visible { outline: 3px solid #b45915; outline-offset: 2px; }
+  .table-wrap { overflow-x: auto; margin: .75rem 0; }
+  table { width: 100%; border-collapse: collapse; }
+  th, td { text-align: left; padding: .55rem; border-bottom: 1px solid #d6dfd8; vertical-align: top; overflow-wrap: anywhere; }
+  th { background: #e9f3ed; }
+  .number { text-align: right; white-space: nowrap; font-variant-numeric: tabular-nums; }
+  .flag { background: #fff0d7; }
+  .muted { color: #476057; }
+  .totals { display: flex; flex-wrap: wrap; gap: .5rem 1.8rem; background: #e9f3ed; border-radius: .5rem; padding: .75rem 1rem; }
+  .totals div { min-width: 8rem; }
+  .totals strong { display: block; font: 700 1.45rem Georgia, serif; }
+  #message { min-height: 1.5em; }
+  .error { color: #8b321c; }
+  @media print {
+    body, header { background: white; color: black; }
+    header { padding: 0 0 .5rem; }
+    h1 { font-size: 20pt; }
+    main, .wrap { width: 100%; }
+    main { padding: 0; }
+    .screen, footer { display: none !important; }
+    section { border: 0; padding: 0; }
+    .table-wrap { overflow: visible; }
+    th, td { padding: .25rem; }
+    tr { break-inside: avoid; }
+    thead { display: table-header-group; }
+    body { font-size: 9pt; }
+  }
+</style>
+</head>
+<body>
+<header><div class="wrap">
+  <h1>Small-Business Receipt &amp; Tax-Deduction Category Organizer</h1>
+  <p>Track receipt status, review U.S. Schedule C expenses, and prepare a summary for your CPA.</p>
+</div></header>
+<main>
+  <div class="entry-grid screen">
+    <section aria-labelledby="quick-title">
+      <h2 id="quick-title">Quick-add a receipt</h2>
+      <form id="receipt-form">
+        <div class="fields">
+          <label>Date <input name="date" type="date" required></label>
+          <label>Merchant <input name="merchant" required></label>
+          <label>Amount (USD) <input name="amount" inputmode="decimal" placeholder="75.00" required></label>
+          <label>Category <select name="category" id="category"></select></label>
+          <label>Supporting document <select name="receipt">
+            <option value="missing">Missing</option><option value="available">On file</option>
+          </select></label>
+          <label>Business use (%) <input name="business" type="number" min="0" max="100" step="1" value="100" required></label>
+        </div>
+        <label>Business purpose or document reference <input name="note"></label>
+        <div class="actions">
+          <button class="primary" id="submit-row">Add expense</button>
+          <button type="button" id="cancel-edit" hidden>Cancel edit</button>
+        </div>
+      </form>
+    </section>
+    <section aria-labelledby="import-title">
+      <h2 id="import-title">Import expense rows</h2>
+      <p class="muted" id="format">Use CSV or tab-separated rows with Date, Merchant, Amount and optional Category, Receipt, Business %, Note columns. Dates use YYYY-MM-DD or M/D/YYYY. Enter positive USD expense amounts and yes or no for receipts.</p>
+      <label for="paste">Paste rows</label>
+      <textarea id="paste" aria-describedby="format" placeholder="Date,Merchant,Amount,Category,Receipt"></textarea>
+      <div class="actions">
+        <button class="primary" id="import">Import pasted rows</button>
+        <button id="sample">Append sample expenses</button>
+      </div>
+      <label>Open a CSV or TSV file <input id="file" type="file" accept=".csv,.tsv,.txt,text/csv,text/tab-separated-values"></label>
+    </section>
+  </div>
+  <section class="screen" aria-labelledby="output-title">
+    <h2 id="output-title">Save and export</h2>
+    <p class="muted">Save keeps the ledger in this browser. Keep original documents separately. Bank uploads use full payment amounts. Assign accounts during reconciliation using the suggested mappings below and upload only payments missing from the relevant bank account.</p>
+    <div class="actions">
+      <button id="save">Save on this device</button><button id="clear-ledger">Reset ledger</button>
+      <button id="print" data-export>Print CPA summary</button><button id="markdown" data-export>Download Markdown</button>
+      <button id="quickbooks" data-export>QuickBooks CSV</button><button id="xero" data-export>Xero CSV</button>
+    </div>
+    <p id="message" role="status"></p>
+  </section>
+  <section aria-labelledby="summary-title">
+    <h2 id="summary-title">CPA expense summary</h2>
+    <label class="screen" for="year">Tax year</label>
+    <select class="screen" id="year"></select>
+    <p id="period"></p>
+    <div id="totals" class="totals" aria-live="polite"></div>
+    <p class="muted">Estimates apply business-use percentages and the standard 50% limit to ordinary eligible business meals. Review supporting evidence, expense eligibility and special limits with your CPA. Uncategorized, personal and special-treatment items contribute $0 to the estimate.</p>
+    <p class="muted">Track evidence for every expense. The missing-document list prioritizes lodging at any amount and all charges of $75 or more. The $75 documentary-evidence exception in <a href="https://www.irs.gov/publications/p463">IRS Publication 463</a> applies to covered expenses and has exceptions. See <a href="https://www.irs.gov/instructions/i1040sc">Schedule C instructions</a> for category details.</p>
+    <div class="table-wrap" tabindex="0" role="region" aria-label="Category totals">
+      <table>
+        <thead><tr><th>Schedule C category</th><th>QuickBooks suggestion</th><th>Xero suggestion</th><th class="number">Paid</th><th class="number">Est. deductible</th></tr></thead>
+        <tbody id="category-totals"></tbody>
+      </table>
+    </div>
+    <h2>Expense detail</h2>
+    <div class="table-wrap" tabindex="0" role="region" aria-label="Expense detail">
+      <table>
+        <thead><tr><th>Date</th><th>Merchant / purpose</th><th>Category</th><th class="number">Paid</th><th class="number">Business use</th><th class="number">Est. deductible</th><th>Evidence</th><th class="screen">Actions</th></tr></thead>
+        <tbody id="ledger"></tbody>
+      </table>
+    </div>
+  </section>
+  <footer>
+    <h2>Bookkeeping and client resources</h2>
+    <div class="actions">
+      <a class="cta primary" href="https://gumroad.com/l/cld-02?sku=CLD-02&amp;utm_source=CLD-02">Get the CLD-02 Catch-Up Bookkeeping Skill Pack</a>
+      <a class="cta" href="https://tonyleex86.gumroad.com/l/oai-01-redesign-kickoff-kit?sku=OAI-01&amp;utm_campaign=OAI-01">Get the OAI-01 Website Redesign Kickoff Kit</a>
+    </div>
+  </footer>
+</main>
+<script>
+"use strict";
+
+const categories = Object.fromEntries([
+  ["review", "Uncategorized · review", "", "Ask CPA", "Ask CPA", 0],
+  ["advertising", "Advertising", "8", "Advertising/Promotional", "Advertising", 100],
+  ["fees", "Commissions and fees", "10", "Commissions and fees", "Commissions", 100],
+  ["contractors", "Contract labor", "11", "Contract Labor", "Contractors", 100],
+  ["insurance", "Business insurance", "15", "Insurance", "Insurance", 100],
+  ["professional", "Legal and professional services", "17", "Legal & Professional Services", "Legal Expenses", 100],
+  ["office", "Office expense", "18", "Office Expenses", "Office Expenses", 100],
+  ["equipment rent", "Equipment rental", "20a", "Equipment Rental", "Hire of Equipment", 100],
+  ["rent", "Office rent", "20b", "Rent or Lease", "Rent", 100],
+  ["repairs", "Repairs and maintenance", "21", "Repair & Maintenance", "Repairs and Maintenance", 100],
+  ["supplies", "Supplies", "22", "Supplies & Materials", "General Expenses", 100],
+  ["licenses", "Taxes and licenses", "23", "Taxes & Licenses", "Licenses and Fees", 100],
+  ["travel", "Business travel", "24a", "Travel", "Travel - National", 100],
+  ["lodging", "Business lodging", "24a", "Travel", "Travel - National", 100],
+  ["meals", "Business meals (50%)", "24b", "Travel Meals", "Entertainment", 50],
+  ["utilities", "Utilities", "25", "Utilities", "Light, Power, Heating", 100],
+  ["software", "Software subscriptions", "Part V", "Dues & Subscriptions", "Subscriptions", 100],
+  ["vehicle", "Vehicle costs · method review", "9", "Auto", "Motor Vehicle Expenses", 0],
+  ["assets", "Equipment purchase · capitalization review", "13", "Fixed Assets", "Office Equipment", 0],
+  ["personal", "Personal", "", "Owner's Draw", "Drawings", 0]
+].map(([key, label, line, quickbooks, xero, rate]) => [key, {label, line, quickbooks, xero, rate}]));
+
+const threshold = 7500;
+const storageKey = "small-biz-receipt-expenses-v1";
+const currency = new Intl.NumberFormat("en-US", {style: "currency", currency: "USD"});
+const money = cents => currency.format(cents / 100);
+const amountText = cents => (cents / 100).toFixed(2);
+const categoryLabel = category => category.line ? category.line + " · " + category.label : category.label;
+
+function normalizeDate(text) {
+  const us = text.match(/^(\d{1,2})\/(\d{1,2})\/(\d{4})$/);
+  const iso = us ? [us[3], us[1].padStart(2, "0"), us[2].padStart(2, "0")].join("-") : text;
+  if (!/^\d{4}-\d{2}-\d{2}$/.test(iso) || iso.startsWith("0000")) return "";
+  const date = new Date(iso);
+  return Number.isFinite(+date) && date.toISOString().slice(0, 10) === iso ? iso : "";
+}
+
+function parseAmount(text) {
+  if (!/^\$?(?:\d+|\d{1,3}(?:,\d{3})+)(?:\.\d{1,2})?$/.test(text)) return 0;
+  const [dollars, fraction = ""] = text.replace(/[$,]/g, "").split(".");
+  const cents = Number(dollars) * 100 + Number(fraction.padEnd(2, "0"));
+  return cents <= 9999999999 ? cents : 0;
+}
+
+function normalizeKey(text) {
+  return text.trim().toLowerCase().replace(/\s+/g, " ");
+}
+
+function suggestCategory(merchant) {
+  const rules = [
+    ["advertising", /\b(ads|advertising)\b/i],
+    ["office", /\b(staples|office depot)\b/i],
+    ["software", /\b(adobe|figma|dropbox|notion|quickbooks|xero)\b/i],
+    ["lodging", /\b(hotel|inn|marriott|hilton)\b/i],
+    ["travel", /\b(airlines|amtrak|uber|lyft)\b/i]
+  ];
+  return rules.find(([, pattern]) => pattern.test(merchant))?.[0] || "review";
+}
+
+function normalizeRow(fields) {
+  const date = normalizeDate(fields.date);
+  const merchant = fields.merchant.trim();
+  const cents = parseAmount(fields.amount);
+  const categoryKey = normalizeKey(fields.category);
+  const category = Object.hasOwn(categories, categoryKey) ? categoryKey :
+    Object.keys(categories).find(key => normalizeKey(categories[key].label) === categoryKey) ||
+    (categoryKey ? "review" : suggestCategory(merchant));
+  const receipt = normalizeKey(fields.receipt);
+  const available = ["yes", "available", "on file", "true", "1"].includes(receipt);
+  const business = fields.business === "" ? 100 : Number(fields.business.replace(/%$/, ""));
+  if (!date || !merchant || !cents) throw Error("Enter a valid date, merchant, and positive USD amount up to $99,999,999.99.");
+  if (!available && !["", "no", "missing", "false", "0"].includes(receipt)) throw Error("Receipt must be yes or no.");
+  if (!Number.isInteger(business) || business < 0 || business > 100) throw Error("Business use must be a whole percentage from 0 to 100.");
+  return {date, merchant, cents, category, available, business, note: fields.note.trim()};
+}
+
+function readDelimited(source) {
+  const text = source.replace(/^\uFEFF/, "").trim();
+  if (!text) throw Error("Paste or open expense rows first.");
+  const separator = text.split(/\r?\n/, 1)[0].includes("\t") ? "\t" : ",";
+  const records = [];
+  let cells = [], value = "", quoted = false, closed = false;
+  for (let index = 0; index <= text.length; index += 1) {
+    const char = text[index];
+    if (quoted) {
+      if (char === undefined) throw Error("An imported field has an unclosed quote.");
+      if (char === '"' && text[index + 1] === '"') {
+        value += '"';
+        index += 1;
+      } else if (char === '"') {
+        quoted = false;
+        closed = true;
+      } else {
+        value += char;
+      }
+    } else if (char === separator || char === "\n" || char === "\r" || char === undefined) {
+      cells.push(value.trim());
+      value = "";
+      closed = false;
+      if (char !== separator) {
+        if (cells.some(Boolean)) records.push(cells);
+        cells = [];
+        if (char === "\r" && text[index + 1] === "\n") index += 1;
+      }
+    } else if (char === '"' && !closed && !value.trim()) {
+      value = "";
+      quoted = true;
+    } else if (closed || char === '"') {
+      if (char !== " ") throw Error("Check the quotation marks in the imported rows.");
+    } else {
+      value += char;
+    }
+  }
+  return records;
+}
+
+function parseImport(source) {
+  const records = readDelimited(source);
+  const aliases = [
+    ["date", "transaction date"], ["merchant", "vendor", "payee", "description"], ["amount", "expense", "paid"],
+    ["category"], ["receipt", "supporting document"], ["business %", "business use", "business use %"], ["note", "purpose", "memo"]
+  ];
+  const headers = records[0].map(normalizeKey);
+  const indexes = aliases.map(names => headers.findIndex(header => names.includes(header)));
+  const hasHeader = !normalizeDate(records[0][0]) && indexes.slice(0, 3).some(index => index >= 0);
+  if (hasHeader && indexes.slice(0, 3).includes(-1)) throw Error("Headers must include Date, Merchant (or Payee), and Amount.");
+  const positions = hasHeader ? indexes : aliases.map((_, index) => index);
+  const rows = hasHeader ? records.slice(1) : records;
+  if (!rows.length) throw Error("The import contains headers only.");
+  return rows.map((cells, index) => {
+    try {
+      if (cells.length > (hasHeader ? headers.length : positions.length)) throw Error("Too many columns. Quote values containing commas.");
+      const [date, merchant, amount, category, receipt, business, note] = positions.map(position => cells[position] ?? "");
+      return normalizeRow({date, merchant, amount, category, receipt, business, note});
+    } catch (error) {
+      throw Error("Record " + (index + (hasHeader ? 2 : 1)) + " · " + error.message);
+    }
+  });
+}
+
+function priority(row) {
+  return !row.available && (row.cents >= threshold || row.category === "lodging");
+}
+
+function evidence(row) {
+  if (row.available) return "On file";
+  return priority(row) ? "Missing · priority" : "Missing";
+}
+
+function deduction(row) {
+  return Math.round(row.cents * row.business * categories[row.category].rate / 10000);
+}
+
+function summarize(rows) {
+  const groups = new Map();
+  let paid = 0, deductible = 0, missing = 0, flagged = 0;
+  for (const row of rows) {
+    const estimate = deduction(row);
+    const group = groups.get(row.category) || {paid: 0, deductible: 0};
+    group.paid += row.cents;
+    group.deductible += estimate;
+    groups.set(row.category, group);
+    paid += row.cents;
+    deductible += estimate;
+    missing += Number(!row.available);
+    flagged += Number(priority(row));
+  }
+  return {paid, deductible, missing, flagged, groups};
+}
+
+function csvCell(value) {
+  const safe = /^[\s\uFEFF]*[=+\-@]/u.test(value) ? "'" + value : value;
+  return '"' + safe.replace(/"/g, '""') + '"';
+}
+
+function bankCsv(rows, platform) {
+  const xero = platform === "xero";
+  const headers = xero ? "Date,Amount,Payee,Description" : "Date,Description,Amount";
+  const lines = rows.map(row => {
+    const [year, month, day] = row.date.split("-");
+    const date = month + "/" + day + "/" + year;
+    const amount = amountText(-row.cents);
+    const memo = row.note ? row.merchant + " — " + row.note : row.merchant;
+    return xero ? [date, amount, csvCell(row.merchant), csvCell(row.note)].join(",") :
+      [date, csvCell(memo), amount].join(",");
+  });
+  return [headers, ...lines].join("\r\n") + "\r\n";
+}
+
+function markdownCell(value) {
+  return String(value).replace(/[&<>|\\`*_!\[\]~]/g, char => "&#" + char.charCodeAt(0) + ";").replace(/\s+/g, " ");
+}
+
+function markdownTable(headers, rows) {
+  const line = cells => "| " + cells.map(markdownCell).join(" | ") + " |";
+  return [line(headers), line(headers.map(() => "---")), ...rows.map(line)].join("\n");
+}
+
+function expenseMarkdown(rows, year) {
+  const totals = summarize(rows);
+  const groups = [...totals.groups].map(([key, total]) => {
+    const category = categories[key];
+    return [categoryLabel(category), category.quickbooks, category.xero, money(total.paid), money(total.deductible)];
+  });
+  return [
+    "# CPA expense summary — " + year,
+    rows.length + " expenses · " + money(totals.paid) + " paid · " + money(totals.deductible) + " estimated deductible · " + totals.missing + " missing documents (" + totals.flagged + " priority)",
+    "USD estimates use the business-use percentage and the standard 50% limit on ordinary business meals. Review eligibility, special treatment and supporting evidence before filing. Priority flags cover missing lodging documents at any amount and other missing documents at $75 or more. See [IRS Publication 463](https://www.irs.gov/publications/p463) and [Schedule C instructions](https://www.irs.gov/instructions/i1040sc).",
+    "## Category totals",
+    markdownTable(["Schedule C", "QuickBooks", "Xero", "Paid", "Est. deductible"], groups),
+    "## Expense detail",
+    markdownTable(["Date", "Merchant", "Purpose / reference", "Category", "Paid", "Business use", "Est. deductible", "Evidence"], rows.map(row =>
+      [row.date, row.merchant, row.note, categoryLabel(categories[row.category]), money(row.cents), row.business + "%", money(deduction(row)), evidence(row)]))
+  ].join("\n\n") + "\n";
+}
+
+const sample = `Date,Merchant,Amount,Category,Receipt,Business %,Note
+2025-03-04,Staples,46.82,office,yes,100,Printer paper and mailing envelopes
+2025-03-07,Adobe,59.99,software,yes,100,Monthly design software
+2025-03-12,Harbor Hotel,184.60,lodging,no,100,Overnight client site visit
+2025-03-13,"Elm Street Café, Downtown",86.40,meals,no,100,Project planning lunch with client
+2025-03-18,Metro Fiber,95.00,utilities,yes,60,Shared internet connection
+2025-03-21,Northline Design,375.00,contractors,yes,100,Subcontracted illustration
+2025-03-27,Union Station Hotel,58.50,lodging,no,100,Overnight conference stay`;
+
+const get = id => document.getElementById(id);
+const form = get("receipt-form");
+const yearSelect = get("year");
+let rows = [];
+let editing = null;
+
+function message(text, error = false) {
+  get("message").textContent = text;
+  get("message").classList.toggle("error", error);
+}
+
+function shownRows() {
+  return rows.filter(row => row.date.startsWith(yearSelect.value)).sort((a, b) => a.date.localeCompare(b.date));
+}
+
+function addCells(table, values, numbers, flagged = false) {
+  const tr = table.insertRow();
+  if (flagged) tr.className = "flag";
+  values.forEach((value, index) => {
+    const cell = tr.insertCell();
+    cell.textContent = value;
+    if (numbers.includes(index)) cell.className = "number";
+  });
+  return tr;
+}
+
+function render(preferredYear = yearSelect.value) {
+  const years = [...new Set(rows.map(row => row.date.slice(0, 4)))].sort().reverse();
+  yearSelect.replaceChildren(...years.map(year => new Option(year, year)));
+  if (years.includes(preferredYear)) yearSelect.value = preferredYear;
+  yearSelect.disabled = !years.length;
+  const visible = shownRows();
+  const totals = summarize(visible);
+  get("period").textContent = visible.length ?
+    "Tax year " + yearSelect.value + " · " + visible.length + " expenses · USD" : "Add expenses to create a tax-year summary.";
+  const figures = [
+    ["Paid", money(totals.paid)], ["Estimated deductible", money(totals.deductible)],
+    ["Missing documents", String(totals.missing)], ["Priority review", String(totals.flagged)]
+  ];
+  get("totals").replaceChildren(...figures.map(([label, value]) => {
+    const box = document.createElement("div");
+    const strong = document.createElement("strong");
+    strong.textContent = value;
+    box.append(strong, label);
+    return box;
+  }));
+  const categoryTable = get("category-totals");
+  categoryTable.replaceChildren();
+  for (const [key, category] of Object.entries(categories)) {
+    const group = totals.groups.get(key);
+    if (group) addCells(categoryTable, [
+      categoryLabel(category), category.quickbooks, category.xero, money(group.paid), money(group.deductible)
+    ], [3, 4]);
+  }
+  const ledger = get("ledger");
+  ledger.replaceChildren();
+  for (const row of visible) {
+    const tr = addCells(ledger, [
+      row.date, [row.merchant, row.note].filter(Boolean).join(" · "), categoryLabel(categories[row.category]),
+      money(row.cents), row.business + "%", money(deduction(row)), evidence(row)
+    ], [3, 4, 5], priority(row));
+    const actions = tr.insertCell();
+    actions.className = "screen";
+    for (const [label, action] of [["Edit", () => startEdit(row)], ["Remove", () => removeRow(row)]]) {
+      const button = document.createElement("button");
+      button.textContent = label;
+      button.setAttribute("aria-label", label + " expense for " + row.merchant);
+      button.addEventListener("click", action);
+      actions.append(button);
+    }
+  }
+  document.querySelectorAll("[data-export]").forEach(button => { button.disabled = !visible.length; });
+}
+
+function endEdit() {
+  editing = null;
+  form.reset();
+  get("submit-row").textContent = "Add expense";
+  get("cancel-edit").hidden = true;
+}
+
+function startEdit(row) {
+  const fields = form.elements;
+  editing = row;
+  for (const key of ["date", "merchant", "category", "business", "note"]) fields[key].value = row[key];
+  fields.amount.value = amountText(row.cents);
+  fields.receipt.value = row.available ? "available" : "missing";
+  get("submit-row").textContent = "Update expense";
+  get("cancel-edit").hidden = false;
+  fields.merchant.focus();
+}
+
+function removeRow(row) {
+  rows.splice(rows.indexOf(row), 1);
+  if (editing === row) endEdit();
+  render();
+  message("Expense removed. Save to update the stored ledger.");
+}
+
+function appendImport(source) {
+  const imported = parseImport(source);
+  rows = rows.concat(imported);
+  render(imported[0].date.slice(0, 4));
+  message("Added " + imported.length + " expenses. Review category suggestions before exporting.");
+}
+
+function download(name, type, body) {
+  const url = URL.createObjectURL(new Blob([body], {type}));
+  const anchor = document.createElement("a");
+  anchor.href = url;
+  anchor.download = name;
+  document.body.append(anchor);
+  anchor.click();
+  anchor.remove();
+  setTimeout(() => URL.revokeObjectURL(url), 1000);
+}
+
+get("category").append(new Option("Suggest from merchant", ""), ...Object.entries(categories).map(([key, category]) =>
+  new Option(categoryLabel(category), key)));
+form.addEventListener("submit", event => {
+  event.preventDefault();
+  try {
+    const row = normalizeRow(Object.fromEntries(new FormData(form)));
+    const updating = Boolean(editing);
+    if (updating) rows[rows.indexOf(editing)] = row;
+    else rows.push(row);
+    endEdit();
+    render(row.date.slice(0, 4));
+    message(updating ? "Expense updated." : "Expense added.");
+  } catch (error) {
+    message(error.message, true);
+  }
+});
+
+get("cancel-edit").addEventListener("click", endEdit);
+yearSelect.addEventListener("change", () => render());
+get("import").addEventListener("click", () => {
+  try {
+    appendImport(get("paste").value);
+    get("paste").value = "";
+  } catch (error) {
+    message(error.message, true);
+  }
+});
+get("sample").addEventListener("click", () => appendImport(sample));
+get("file").addEventListener("change", async event => {
+  const input = event.currentTarget;
+  const file = input.files[0];
+  if (!file) return;
+  input.value = "";
+  try {
+    appendImport(await file.text());
+  } catch (error) {
+    message(error.message, true);
+  }
+});
+get("save").addEventListener("click", () => {
+  try {
+    localStorage.setItem(storageKey, JSON.stringify({rows, year: yearSelect.value}));
+    message("Ledger saved on this device.");
+  } catch {
+    message("This browser could not save the ledger. Download a copy to keep your records.", true);
+  }
+});
+get("clear-ledger").addEventListener("click", () => {
+  if (!window.confirm("Clear all expenses and remove the saved ledger from this browser?")) return;
+  try {
+    localStorage.removeItem(storageKey);
+  } catch {
+    message("This browser could not clear local storage. The ledger has been kept.", true);
+    return;
+  }
+  rows = [];
+  endEdit();
+  get("file").value = "";
+  get("paste").value = "";
+  render();
+  message("Ledger and saved data cleared.");
+});
+get("print").addEventListener("click", () => window.print());
+get("markdown").addEventListener("click", () => download("cpa-expenses-" + yearSelect.value + ".md",
+  "text/markdown;charset=utf-8", expenseMarkdown(shownRows(), yearSelect.value)));
+for (const platform of ["quickbooks", "xero"]) {
+  get(platform).addEventListener("click", () => download(platform + "-expenses-" + yearSelect.value + ".csv",
+    "text/csv;charset=utf-8", bankCsv(shownRows(), platform)));
+}
+
+let savedYear;
+try {
+  const saved = JSON.parse(localStorage.getItem(storageKey));
+  if (saved) {
+    rows = saved.rows.map(row => normalizeRow({
+      ...row, amount: amountText(row.cents), receipt: row.available ? "yes" : "no", business: String(row.business)
+    }));
+    savedYear = saved.year;
+  }
+} catch {
+  message("Saved expenses could not be loaded in this browser.", true);
+}
+render(savedYear);
+</script>
+</body>
+</html>
