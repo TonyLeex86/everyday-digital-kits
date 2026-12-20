@@ -6,11 +6,6 @@
 <title>Bank Statement Date-Gap &amp; Duplicate Import Checker</title>
 <meta name="description" content="Audit monthly bank CSV exports for missing statement dates, overlapping periods, and probable duplicate transactions. Free, private, and runs in your browser.">
 <link rel="canonical" href="https://tonyleex86.github.io/everyday-digital-kits/cld-02/statement-gap-finder.html">
-<meta property="og:type" content="website">
-<meta property="og:title" content="Bank Statement Date-Gap &amp; Duplicate Import Checker">
-<meta property="og:description" content="Find gaps, overlaps, and probable duplicates in bank CSV exports before importing.">
-<meta property="og:url" content="https://tonyleex86.github.io/everyday-digital-kits/cld-02/statement-gap-finder.html">
-<meta name="twitter:card" content="summary">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -53,8 +48,68 @@
   th { background: #eef4ef; }
   #status { min-height: 1.55em; }
 </style>
+  <!-- edk-og-meta:start -->
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Everyday Digital Kits">
+  <meta property="og:url" content="https://tonyleex86.github.io/everyday-digital-kits/cld-02/statement-gap-finder.html">
+  <meta property="og:title" content="Bank Statement Date-Gap &amp; Duplicate Import Checker">
+  <meta property="og:description" content="Find gaps, overlaps, and probable duplicates in bank CSV exports before importing.">
+  <meta property="og:image" content="https://tonyleex86.github.io/everyday-digital-kits/assets/cards/cld-02-catchup-bookkeeping-og-1200x630.png">
+  <meta property="og:image:type" content="image/png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Catch-Up Bookkeeping Skill Pack (CLD-02) — 6 Agent Skills + Exact-Cents Python Scripts">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Bank Statement Date-Gap &amp; Duplicate Import Checker">
+  <meta name="twitter:description" content="Find gaps, overlaps, and probable duplicates in bank CSV exports before importing.">
+  <meta name="twitter:image" content="https://tonyleex86.github.io/everyday-digital-kits/assets/cards/cld-02-catchup-bookkeeping-og-1200x630.png">
+  <meta name="twitter:image:alt" content="Catch-Up Bookkeeping Skill Pack (CLD-02) — 6 Agent Skills + Exact-Cents Python Scripts">
+  <!-- edk-og-meta:end -->
+<!-- edk-cta-style:start -->
+<style id="edk-atf-cta-styles">
+.edk-atf-cta{box-sizing:border-box;font-family:system-ui,-apple-system,Segoe UI,Roboto,Helvetica,Arial,sans-serif;background:#f8fafc;border-bottom:1px solid #e2e8f0;color:#0f172a;padding:12px 16px;line-height:1.4}
+.edk-atf-cta *{box-sizing:border-box}
+.edk-atf-cta-inner{max-width:1160px;margin:0 auto}
+.edk-atf-cta-bar{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px}
+.edk-atf-cta-copy{display:flex;flex-wrap:wrap;align-items:center;gap:8px;font-size:14px}
+.edk-atf-badge{display:inline-block;padding:2px 8px;border-radius:999px;font-size:11px;font-weight:700;letter-spacing:.04em;color:#fff;background:var(--edk-accent,#0f766e)}
+.edk-atf-actions{display:flex;flex-wrap:wrap;align-items:center;gap:8px}
+.edk-btn{display:inline-flex;align-items:center;justify-content:center;padding:7px 13px;border-radius:8px;font-size:13px;font-weight:700;text-decoration:none;border:1px solid transparent;white-space:nowrap}
+.edk-btn-primary{background:var(--edk-accent,#0f766e);color:#fff !important}
+.edk-btn-primary:hover{filter:brightness(1.08)}
+.edk-btn-free{background:#fff;color:#0f172a !important;border-color:#cbd5e1}
+.edk-btn-free:hover{background:#f1f5f9}
+.edk-btn-hub{background:transparent;color:#334155 !important;border-color:transparent;font-weight:600;padding:7px 8px}
+.edk-atf-hub-head{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:8px;margin-bottom:10px}
+.edk-atf-hub-head strong{font-size:14px;color:#0f172a}
+.edk-atf-hub-head span{font-size:12px;color:#475569}
+.edk-atf-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:10px}
+.edk-atf-card{background:#fff;border:1px solid #cbd5e1;border-top:3px solid var(--edk-accent,#0f766e);border-radius:10px;padding:12px;display:flex;flex-direction:column;justify-content:space-between;gap:8px}
+.edk-atf-card-top{display:flex;align-items:center;justify-content:space-between;gap:6px}
+.edk-atf-card h2{margin:4px 0 2px;font-size:15px;line-height:1.25;color:#0f172a}
+.edk-atf-card p{margin:0;font-size:12.5px;color:#475569}
+.edk-atf-price{font-size:13px;font-weight:800;color:#0f172a}
+@media print{.edk-atf-cta{display:none !important}}
+</style>
+<!-- edk-cta-style:end -->
 </head>
 <body>
+<!-- edk-atf-cta:start -->
+<aside class="edk-atf-cta" style="--edk-accent:#0f766e" aria-label="Catch-Up Bookkeeping Skill Pack Quick Checkout">
+  <div class="edk-atf-cta-inner edk-atf-cta-bar">
+    <div class="edk-atf-cta-copy">
+      <span class="edk-atf-badge">CLD-02</span>
+      <strong>Catch-Up Bookkeeping Skill Pack</strong>
+      <span>6 offline Python workflows that normalize messy bank CSVs and reconcile to the exact cent.</span>
+    </div>
+    <div class="edk-atf-actions">
+      <a class="edk-btn edk-btn-primary" href="https://mindscape616.gumroad.com/l/cld-02?sku=CLD-02&amp;utm_source=CLD-02&amp;utm_medium=atf_card&amp;utm_campaign=cycle66" target="_blank" rel="noopener">Get Full Pack · $39</a>
+      <a class="edk-btn edk-btn-free" href="https://mindscape616.gumroad.com/l/cld-02-free?sku=CLD-02&amp;utm_source=CLD-02&amp;utm_medium=atf_card&amp;utm_campaign=cycle66" target="_blank" rel="noopener">Free Starter · $0+</a>
+      <a class="edk-btn edk-btn-hub" href="../index.html">All Kits &rarr;</a>
+    </div>
+  </div>
+</aside>
+<!-- edk-atf-cta:end -->
 <header><div class="wrap">
   <h1>Bank Statement Date-Gap &amp; Duplicate Import Checker</h1>
   <p>Check monthly bank exports before a catch-up import. Transaction data stays in this browser tab.</p>
