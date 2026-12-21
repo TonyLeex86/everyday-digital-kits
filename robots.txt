@@ -1,3 +1,4 @@
+# Everyday Digital Kits — RFC 9309 robots.txt
 User-agent: *
 Allow: /
 Sitemap: https://tonyleex86.github.io/everyday-digital-kits/sitemap.xml
